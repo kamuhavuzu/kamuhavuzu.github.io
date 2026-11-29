@@ -1,0 +1,43 @@
+const CACHE_NAME="kamuhavuzu-shell-v13";
+const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png"];
+self.addEventListener("install",event=>{
+ event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
+});
+self.addEventListener("activate",event=>{
+ event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+});
+self.addEventListener("fetch",event=>{
+ const req=event.request;
+ if(req.method!=="GET")return;
+ const url=new URL(req.url);
+ if(url.origin!==self.location.origin)return;
+ if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")){
+  event.respondWith(fetch(req).then(res=>{
+   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put("./"+url.pathname.split("/").pop(),copy));}
+   return res;
+  }).catch(()=>caches.match("./"+url.pathname.split("/").pop())));
+  return;
+ }
+ if(req.mode==="navigate"){
+  event.respondWith(fetch(req).then(res=>{
+   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put("./index.html",copy));}
+   return res;
+  }).catch(()=>caches.match("./index.html")));
+  return;
+ }
+ event.respondWith(caches.match(req).then(cached=>cached||fetch(req).then(res=>{
+  if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(req,copy));}
+  return res;
+ })));
+});
+self.addEventListener("push",event=>{
+ let d={};try{d=event.data?event.data.json():{}}catch(e){}
+ event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./icon-192.png",badge:"./logo-simge.png",tag:d.tag||"kh",data:{url:d.url||"./"}}));
+});
+self.addEventListener("notificationclick",event=>{
+ event.notification.close();
+ const u=(event.notification.data&&event.notification.data.url)||"./";
+ event.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(l=>{
+  for(const c of l){if("focus" in c){return c.focus().then(w=>(w&&"navigate" in w?w.navigate(u):w)).catch(()=>clients.openWindow(u));}}
+  return clients.openWindow(u);}));
+});
