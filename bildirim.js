@@ -1,6 +1,6 @@
 /* KH-fb91ce4cf50a-2026 (c) KamuHavuzu. Bildirim paneli (Web Push, istege bagli). */
 (function(){
-var PUSH_API="";/* Cloudflare Worker adresi: https://....workers.dev */
+var PUSH_API="https://kamuhavuzu-push.nazanamk.workers.dev";/* Cloudflare Worker adresi: https://....workers.dev */
 var VAPID="BOTIyn2_y4zKPi4ku4fXKyq-Imy5a74NQIBoTq9xkThqxXdKdFm0tDxQ-PU1Ugpr_3FExPaBEaaf4dyHqWwFMOU";
 if(!PUSH_API)return;
 var destek=("serviceWorker" in navigator)&&("PushManager" in window)&&("Notification" in window);
