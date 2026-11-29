@@ -1,0 +1,50 @@
+name: Bildirim gonder
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 09:00 TR - son gunu yaklasanlar
+    - cron: "0 15 * * *"  # 18:00 TR - yeni ilanlar
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "sabah, aksam veya test"
+        default: "test"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pywebpush requests
+      - name: Gonder
+        env:
+          PUSH_API: ${{ secrets.PUSH_API }}
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          MOD: ${{ github.event.inputs.mod }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          MODE="$MOD"
+          if [ -z "$MODE" ]; then
+            if [ "$CRON" = "0 6 * * *" ]; then MODE=sabah; else MODE=aksam; fi
+          fi
+          python bildirim_gonder.py "$MODE"
+      - name: Durumu kaydet
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add bildirim_durum.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "bildirim durumu"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

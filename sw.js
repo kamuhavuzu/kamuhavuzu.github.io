@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v8";
+const CACHE_NAME="kamuhavuzu-shell-v9";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -29,4 +29,13 @@ self.addEventListener("fetch",event=>{
   if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(req,copy));}
   return res;
  })));
+});
+self.addEventListener("push",event=>{
+ let d={};try{d=event.data?event.data.json():{}}catch(e){}
+ event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./icon-192.png",badge:"./logo-simge.png",tag:d.tag||"kh",data:{url:d.url||"./"}}));
+});
+self.addEventListener("notificationclick",event=>{
+ event.notification.close();
+ const u=(event.notification.data&&event.notification.data.url)||"./";
+ event.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(l=>{for(const c of l){if("focus" in c)return c.focus();}return clients.openWindow(u);}));
 });
