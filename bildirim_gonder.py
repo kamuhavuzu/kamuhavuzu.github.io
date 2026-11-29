@@ -85,7 +85,7 @@ def api(yol, token, govde=None):
     base = os.environ["PUSH_API"].rstrip("/")
     req = urllib.request.Request(base + yol, data=json.dumps(govde).encode() if govde is not None else None,
                                  method="POST" if govde is not None else "GET",
-                                 headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"})
+                                 headers={"Authorization": "Bearer " + token, "Content-Type": "application/json", "User-Agent": "KamuHavuzu-Bildirim/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
