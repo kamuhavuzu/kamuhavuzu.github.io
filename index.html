@@ -1469,13 +1469,47 @@ window.addEventListener('online',()=>veriYenile(false));
 (function () {
   try {
     if (location.hostname !== "kamuhavuzu.github.io") return;
+    try { if (localStorage.getItem("kh_ben") === "1") return; } catch (e) {}
     var W = "https://kamuhavuzu-push.nazanamk.workers.dev";
-    fetch(W + "/say", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      keepalive: true,
-      body: JSON.stringify({ sayfa: location.pathname, ref: document.referrer })
-    }).catch(function () {});
+    function gonder(yol, v) {
+      try { fetch(W + yol, { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify(v) }).catch(function () {}); } catch (e) {}
+    }
+    gonder("/say", { sayfa: location.pathname, ref: document.referrer });
+    var harita = null, bekle = [], yukleniyor = false, gonderildi = {};
+    function bitir() { bekle.forEach(function (f) { f(); }); bekle = []; }
+    function dene(adresler) {
+      if (!adresler.length) { harita = {}; bitir(); return; }
+      fetch(adresler[0], { cache: "force-cache" })
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function (j) {
+          harita = {};
+          (j.ilanlar || []).forEach(function (i) { harita[String(i.id)] = { b: i.title || "", k: i.institution || "" }; });
+          bitir();
+        })
+        .catch(function () { dene(adresler.slice(1)); });
+    }
+    function haritaHazirla(cb) {
+      if (harita) return cb();
+      bekle.push(cb);
+      if (yukleniyor) return;
+      yukleniyor = true;
+      dene(["ilanlar-site.json", "ilanlar.json", "https://raw.githubusercontent.com/kamuhavuzu/kamuhavuzu.github.io/main/ilanlar-site.json"]);
+    }
+    document.addEventListener("click", function (ev) {
+      try {
+        var t = ev.target;
+        if (!t || !t.closest) return;
+        var kart = t.closest("article.ilan[data-id]");
+        if (!kart || t.closest("button,input,[data-kopya]")) return;
+        var id = kart.getAttribute("data-id");
+        if (!id || gonderildi[id]) return;
+        gonderildi[id] = 1;
+        haritaHazirla(function () {
+          var b = harita[id] || {};
+          gonder("/olay", { id: id, b: b.b || "", k: b.k || "", tur: "detay" });
+        });
+      } catch (e) {}
+    }, true);
   } catch (e) {}
 })();
 </script>
