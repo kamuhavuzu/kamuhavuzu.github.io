@@ -1469,7 +1469,7 @@ window.addEventListener('online',()=>veriYenile(false));
 (function () {
   try {
     if (location.hostname !== "kamuhavuzu.github.io") return;
-    var W = "BURAYA_WORKER_ADRESI";
+    var W = "https://kamuhavuzu-push.nazanamk.workers.dev";
     fetch(W + "/say", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
