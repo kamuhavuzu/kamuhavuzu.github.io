@@ -1465,12 +1465,19 @@ window.addEventListener('online',()=>veriYenile(false));
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)veriYenile(false)});
 })();
 </script>
-<div id="krEkle" hidden role="dialog" aria-label="Ana ekrana ekle"><div id="krEkleMetin"></div><button type="button" id="krEkleKapat">Tamam</button></div>
-<script src="bildirim.js" defer></script>
-
-<!-- Cloudflare Web Analytics -->
-<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f0393d6acdab497a892aa476015ed947"}'></script>
-<!-- End Cloudflare Web Analytics -->
-
+<script>
+(function () {
+  try {
+    if (location.hostname !== "kamuhavuzu.github.io") return;
+    var W = "BURAYA_WORKER_ADRESI";
+    fetch(W + "/say", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      keepalive: true,
+      body: JSON.stringify({ sayfa: location.pathname, ref: document.referrer })
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
