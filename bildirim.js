@@ -28,8 +28,9 @@ function ciz(acik){
  secili(d);var bs=kutu.querySelectorAll("#bDuzey button");for(var i=0;i<bs.length;i++)bs[i].onclick=function(){secili(this.getAttribute("data-v"))};
  kutu.querySelector("#bAc").onclick=ac;
  var k=kutu.querySelector("#bKapat");if(k)k.onclick=kapat;
- if(ios&&!kurulu)goster("iPhone'da önce siteyi 'Ana Ekrana Ekle' ile ekleyip oradan açman gerekir.");
- else if(!destek)goster("Bu tarayıcı bildirimleri desteklemiyor.");
+ goster(acik?"✓ Bildirimler açık.":"Bildirimler kapalı.");
+ if(!acik){if(ios&&!kurulu)goster("Bildirimler kapalı. iPhone'da önce siteyi 'Ana Ekrana Ekle' ile ekleyip oradan açman gerekir.");
+ else if(!destek)goster("Bu tarayıcı bildirimleri desteklemiyor.")}
 }
 function kayit(){return navigator.serviceWorker.register("sw.js").then(function(){return navigator.serviceWorker.ready})}
 function ac(){
@@ -54,4 +55,5 @@ function kapat(){
  }).then(function(){ls("kh_push","0");ciz(false);goster("Bildirimler kapatıldı.")}).catch(function(){goster("Kapatılamadı, tekrar dene.")});
 }
 ciz(ls("kh_push")==="1");
+if(destek)navigator.serviceWorker.getRegistration().then(function(reg){return reg?reg.pushManager.getSubscription():null}).then(function(s){var g=!!s&&Notification.permission==="granted";if(g!==(ls("kh_push")==="1")){ls("kh_push",g?"1":"0");ciz(g)}}).catch(function(){});
 })();
