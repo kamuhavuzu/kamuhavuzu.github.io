@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v13";
+const CACHE_NAME="kamuhavuzu-shell-v14";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -16,6 +16,13 @@ self.addEventListener("fetch",event=>{
    if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put("./"+url.pathname.split("/").pop(),copy));}
    return res;
   }).catch(()=>caches.match("./"+url.pathname.split("/").pop())));
+  return;
+ }
+ if(url.pathname.endsWith(".js")){
+  event.respondWith(fetch(req).then(res=>{
+   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(req,copy));}
+   return res;
+  }).catch(()=>caches.match(req)));
   return;
  }
  if(req.mode==="navigate"){

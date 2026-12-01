@@ -1425,7 +1425,7 @@ window.addEventListener('load',function(){
  if(standalone||oku('k_ekle_gizle')==='1')return;
  if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent))return;
  const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent);
- const m=$('krEkleMetin');
+ const m=$('krEkleMetin');if(!m||!$('krEkle')||!$('krEkleKapat'))return;
  m.innerHTML=ios?'<b>Ana ekrana ekle</b>Safari’de alttaki <b style="display:inline">Paylaş</b> düğmesine, sonra “Ana Ekrana Ekle”ye dokun. Kısayoldan siteye tek dokunuşla girersin.':'<b>Ana ekrana ekle</b>Tarayıcı menüsünden (⋮) “Uygulamayı yükle” veya “Ana ekrana ekle”ye dokun. Kısayoldan siteye tek dokunuşla girersin.';
  setTimeout(()=>{const e=$('krEkle');if(document.getElementById('krCerez'))e.style.bottom='230px';e.hidden=false},8000);
  $('krEkleKapat').addEventListener('click',()=>{$('krEkle').hidden=true;yaz('k_ekle_gizle','1')});
