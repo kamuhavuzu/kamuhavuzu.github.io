@@ -572,6 +572,37 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 .kr-yeni .ikon-btn svg{display:block;width:19px;height:19px;flex:none}
 </style>
 <style>#krEkle{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#173e66;color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.4;box-shadow:0 6px 24px rgba(0,0,0,.3);display:flex;gap:10px;align-items:flex-start;max-width:520px;margin:0 auto}#krEkle[hidden]{display:none}#krEkle b{display:block;margin-bottom:2px}#krEkle button{background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:8px;padding:6px 10px;font-weight:700;cursor:pointer;white-space:nowrap}</style>
+<style>
+#btnZil{position:relative}
+.zil-sayi{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#e11d48;color:#fff;font-size:11px;font-weight:800;line-height:18px;text-align:center}
+.zil-sayi[hidden]{display:none}
+.zil-panel{position:fixed;right:12px;top:70px;width:min(420px,calc(100vw - 24px));max-height:min(72vh,580px);overflow:auto;z-index:70;background:var(--kart,#fff);color:var(--yazi,#17243a);border:1px solid var(--cizgi,#d8e0ea);border-radius:16px;box-shadow:0 18px 50px rgba(8,20,40,.28)}
+.zil-panel[hidden]{display:none}
+.zil-bas{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border-bottom:1px solid var(--cizgi,#d8e0ea);position:sticky;top:0;background:var(--kart,#fff);z-index:1}
+.zil-bas b{font-size:15px}
+.zil-bas span{display:flex;gap:6px;align-items:center}
+.zil-bas button{background:none;border:0;color:var(--soluk,#5b6b7b);font:inherit;font-size:12.5px;cursor:pointer;text-decoration:underline;padding:4px 6px}
+.zil-bas button#zilKapat{text-decoration:none;font-size:16px}
+.zil-oge{border-bottom:1px solid var(--cizgi,#e6ecf3)}
+.zil-oge:last-child{border-bottom:0}
+.zil-ana{display:flex;gap:10px;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:12px 14px;cursor:pointer;align-items:flex-start}
+.zil-ana:hover{background:rgba(36,91,145,.07)}
+.zil-nokta{flex:none;width:9px;height:9px;border-radius:50%;margin-top:6px;background:#2563eb}
+.zil-metin{display:flex;flex-direction:column;gap:2px;min-width:0}
+.zil-metin b{font-size:14px;line-height:1.35}
+.zil-metin span{font-size:13px;line-height:1.4;color:var(--soluk,#5b6b7b)}
+.zil-metin small{font-size:11.5px;color:var(--soluk,#5b6b7b)}
+.zil-oge.yeni .zil-metin b{font-weight:800}
+.zil-oge.yeni .zil-metin span{color:var(--yazi,#17243a);font-weight:600}
+.zil-oge.okundu .zil-nokta{visibility:hidden}
+.zil-oge.okundu .zil-metin b,.zil-oge.okundu .zil-metin span{font-weight:400;opacity:.6}
+.zil-ilanlar{display:flex;flex-direction:column;gap:2px;padding:0 14px 10px 33px}
+.zil-ilan{background:none;border:0;text-align:left;font:inherit;font-size:12.5px;line-height:1.4;padding:4px 0;color:var(--yazi,#17243a);font-weight:700;cursor:pointer}
+.zil-ilan.okundu{font-weight:400;opacity:.6}
+.zil-daha{font-size:12px;color:var(--soluk,#5b6b7b)}
+.zil-bos{padding:22px 16px;color:var(--soluk,#5b6b7b);font-size:13.5px;line-height:1.5;text-align:center}
+@media(max-width:560px){.zil-panel{left:8px;right:8px;width:auto}}
+</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
@@ -590,9 +621,13 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
       <button type="button" id="mnBildirim">Son gün bildirimleri</button>
       <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
     </nav>
-    <div class="sag"><div class="sosyal" id="sosyal"></div><button class="ikon-btn" id="btnTema" title="Açık / koyu tema" aria-label="Temayı değiştir"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
+    <div class="sag"><div class="sosyal" id="sosyal"></div><button class="ikon-btn" id="btnZil" type="button" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="zil-sayi" id="zilSayi" hidden>0</span></button><button class="ikon-btn" id="btnTema" title="Açık / koyu tema" aria-label="Temayı değiştir"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
   </div>
 </header>
+<div class="zil-panel" id="zilPanel" role="dialog" aria-label="Bildirimler" hidden>
+  <div class="zil-bas"><b>🔔 Bildirimler</b><span><button type="button" id="zilHepsi">Tümünü okundu say</button><button type="button" id="zilKapat" aria-label="Kapat">✕</button></span></div>
+  <div class="zil-liste" id="zilListe"></div>
+</div>
 
 <section class="hero kr-hero">
   <div class="kap kr-hero-inner">
@@ -994,11 +1029,19 @@ function ilanSoruCevap(i,k){
  if(k==="belge")return (ai.ozel_sartlar||[]).length?ai.ozel_sartlar.join("; "):"Belgeler için ilanın başvuru kılavuzunu ve eklerini incele. Sistem belge listesi uydurmaz.";
  return "Bu yanıtlar ilandan çıkarılan mevcut verilere dayanır; kesin başvuru şartı için resmî ilanı aç.";
 }
+function ilanlaraKaydir(){
+ /* #ilanlar sayfanın tüm ana kapsayıcısıdır (üstünü gösterir); asıl liste "Yayındaki ilanlar" bölümündedir */
+ setTimeout(()=>{
+  const hedef=document.querySelector('.kr-results')||$('liste'); if(!hedef)return;
+  const ust=document.querySelector('header.ust'), pay=(ust?ust.offsetHeight:0)+8;
+  window.scrollTo({top:Math.max(0,hedef.getBoundingClientRect().top+window.scrollY-pay),behavior:'smooth'});
+ },60);
+}
 function hizliProfilDoldur(){
  const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value;
  $("fEgitim").value=edu;bolumDoldur();otoTur();$("fSehir").value=city||"Tümü";$("fPuan").value=score;$("fBolumYaz").value=dept;
  kaydet();yaz("k_quick_edu",edu);yaz("k_quick_city",city);yaz("k_quick_score",score);yaz("k_quick_dept",dept);
- yenidenCiz();$("ilanlar").scrollIntoView({behavior:"smooth"});
+ yenidenCiz();ilanlaraKaydir();
 }
 function kayitliAramaCiz(){
  const el=$("krSavedSearches");if(!el)return;let a=[];try{a=JSON.parse(oku("k_saved_searches")||"[]")}catch(e){}
@@ -1031,6 +1074,7 @@ function modalAc(id){
   id=String(i.id);
   if(!gorulen.has(id)){gorulen.add(id);yaz('k_gorulen',JSON.stringify([...gorulen].slice(-800)));
     document.querySelectorAll('article.ilan').forEach(x=>{if(x.dataset.id===id)x.classList.add('gorulmus')})}
+  try{zilCiz()}catch(x){}
   const S=[];
   const durumMetni=i.kalan!==null&&i.kalan<0?'Süresi doldu':(i.bas&&i.bas>new Date()?'Başvuru henüz başlamadı':'Başvuru açık');
   S.push(['Durum',durumMetni]);
@@ -1142,6 +1186,7 @@ function listele(){
   $('aktifBar').innerHTML=A.length?`<div class="aktifbar">🔎 <span>Açık filtreler: <b>${A.map(esc).join(' · ')}</b></span><button type="button" id="btnHepsiniKaldir">Hepsini kaldır</button></div>`:'';
   yaklasanCiz(aday);
   yenilerCiz();
+  try{zilCiz()}catch(e){}
   cipSayilari(d);
   listele.son=sonuc;
   return sonuc.length;
@@ -1336,18 +1381,18 @@ $('krSaveSearch').addEventListener('click',()=>{let a=[];try{a=JSON.parse(oku('k
 $('krSavedSearches').addEventListener('change',e=>{if(e.target.value==='')return;let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};const x=a[+e.target.value];if(x)aramaUygula(x)});
 $('krDeleteSearch').addEventListener('click',()=>{const el=$('krSavedSearches');if(el.value===''){alert('Önce silinecek aramayı seç.');return}let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};a.splice(+el.value,1);yaz('k_saved_searches',JSON.stringify(a));kayitliAramaCiz()});
 $('fEgitim').addEventListener('change',()=>{bolumDoldur();otoTur();yenidenCiz()});
-$('cipler').parentNode.addEventListener('click',e=>{const b=e.target.closest('[data-kurum-sec]');if(!b)return;$('fKurum').value=b.dataset.kurumSec;kaydet();yenidenCiz();$('ilanlar').scrollIntoView({behavior:'smooth'})});
+$('cipler').parentNode.addEventListener('click',e=>{const b=e.target.closest('[data-kurum-sec]');if(!b)return;$('fKurum').value=b.dataset.kurumSec;kaydet();yenidenCiz();ilanlaraKaydir()});
 $('fBolumYaz').addEventListener('input',()=>yenidenCiz());
 $('fBelge').addEventListener('input',()=>yenidenCiz());
 ['fBolum','fTur','fSehir','fKurum','fCalisma','fKaynak','fAkademik','fBitmis','fListe','fSira'].forEach(id=>$(id).addEventListener('change',()=>{kaydet();yenidenCiz()}));
 $('fPuan').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fYas').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fEhliyet').addEventListener('change',()=>{kaydet();yenidenCiz()});
-function sekmeAc(k){sekme=k;yenidenCiz();$('ilanlar').scrollIntoView({behavior:'smooth'})}
+function sekmeAc(k){sekme=k;yenidenCiz();ilanlaraKaydir()}
 $('sekmeler').addEventListener('click',e=>{const b=e.target.closest('.sekme');if(b)sekmeAc(b.dataset.sekme)});
 document.querySelectorAll('.sayac[data-sekme]').forEach(x=>x.addEventListener('click',()=>sekmeAc(x.dataset.sekme)));
 document.querySelectorAll('.sayac[data-arsiv]').forEach(x=>x.addEventListener('click',()=>{
-  $('fBitmis').checked=true; kaydet(); yenidenCiz(); $('ilanlar').scrollIntoView({behavior:'smooth'});
+  $('fBitmis').checked=true; kaydet(); yenidenCiz(); ilanlaraKaydir();
 }));
 let zaman; $('q').addEventListener('input',()=>{clearTimeout(zaman);zaman=setTimeout(yenidenCiz,200)});
 $('btnAra').addEventListener('click',yenidenCiz);
@@ -1379,19 +1424,20 @@ function gorIsaretle(e){
   const id=a.dataset.gor;
   if(!gorulen.has(id)){gorulen.add(id); yaz('k_gorulen',JSON.stringify([...gorulen].slice(-800)))}
   document.querySelectorAll('a.incele').forEach(x=>{if(x.dataset.gor===id){const k=x.closest('article'); if(k) k.classList.add('gorulmus')}});
+  try{zilCiz()}catch(x){}
   if(!document.querySelector('.ky-sifirla')&&$('yeniler').querySelector('.serit-baslik>span')) setTimeout(yenilerCiz,80);
 }
 ['click','auxclick'].forEach(t=>{$('liste').addEventListener(t,gorIsaretle);$('yeniler').addEventListener(t,gorIsaretle)});
 $('liste').addEventListener('click',karsilastirmaTik);
 $('liste').addEventListener('click',listeTik);
 $('yeniler').addEventListener('click',e=>{
-  if(e.target.closest('[data-gsifirla]')){gorulen.clear();yaz('k_gorulen','[]');document.querySelectorAll('.gorulmus').forEach(x=>x.classList.remove('gorulmus'));yenilerCiz();return}
+  if(e.target.closest('[data-gsifirla]')){gorulen.clear();yaz('k_gorulen','[]');document.querySelectorAll('.gorulmus').forEach(x=>x.classList.remove('gorulmus'));yenilerCiz();try{zilCiz()}catch(x){}return}
   const ok=e.target.closest('[data-ky]');
   if(ok){kyKaydir($('yeniler').querySelector('.ky-yol'),+ok.dataset.ky);return}
   listeTik(e);
 });
-$('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)$('ilanlar').scrollIntoView()});
-$('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();$('ilanlar').scrollIntoView()});
+$('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)ilanlaraKaydir()});
+$('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
 $('mnBildirim').addEventListener('click',async()=>{
  if(!('Notification' in window)){alert('Bu tarayıcı bildirimleri desteklemiyor.');return}
@@ -1399,6 +1445,74 @@ $('mnBildirim').addEventListener('click',async()=>{
  if(izin==='granted'){yaz('k_bildirim','1');favoriBildirimleriniGoster();alert('Bildirimler açıldı. Favori ilanlarının son başvuru tarihleri yaklaşınca site açıkken hatırlatma alırsın.')}
  else alert('Bildirim izni verilmedi. Tarayıcı ayarlarından izin verebilirsin.');
 });
+/* ---------- bildirim kutusu (zil): cihaza giden bildirimlerin site içi kaydı ---------- */
+let bildirimler=[];
+const okunan=new Set((()=>{try{return JSON.parse(oku('kh_okunan')||'[]').map(String)}catch(e){return[]}})());
+const KH_EDU={'Ortaöğretim':'lise','Ön Lisans':'onlisans','Lisans':'lisans'};
+const zilKisa=(s,n)=>{s=String(s||'').replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1).trimEnd()+'…':s};
+function zilKaydet(){yaz('kh_okunan',JSON.stringify([...okunan].slice(-400)))}
+function bildirimDuzey(){
+ const d=oku('kh_duzey'); if(['hepsi','lise','onlisans','lisans'].includes(d)) return d;
+ return KH_EDU[oku('k_quick_edu')]||'hepsi';
+}
+function bildirimGorunur(){
+ const d=bildirimDuzey();
+ return bildirimler.filter(b=>b&&b.duzey===d).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
+}
+function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(Boolean)}
+function bildirimOkundu(b){
+ if(okunan.has(String(b.id))) return true;
+ const L=bildirimIlanlari(b).map(i=>String(i.id));
+ return L.length>0&&L.every(id=>gorulen.has(id));
+}
+function zilZaman(t){
+ const ms=Date.now()-Date.parse(t); if(isNaN(ms)) return '';
+ const dk=Math.max(0,Math.round(ms/6e4));
+ if(dk<1) return 'şimdi'; if(dk<60) return dk+' dk önce';
+ const sa=Math.round(dk/60); if(sa<24) return sa+' sa önce';
+ const g=Math.round(sa/24); return g===1?'dün':g+' gün önce';
+}
+function zilCiz(){
+ const L=bildirimGorunur(), sayi=L.filter(b=>!bildirimOkundu(b)).length;
+ const s=$('zilSayi'); s.hidden=!sayi; s.textContent=sayi>9?'9+':String(sayi);
+ $('btnZil').setAttribute('aria-label',sayi?'Bildirimler, '+sayi+' okunmamış':'Bildirimler');
+ if($('zilPanel').hidden) return;
+ $('zilListe').innerHTML=L.length?L.slice(0,30).map(b=>{
+  const ok=bildirimOkundu(b), ils=bildirimIlanlari(b);
+  const alt=ils.length>1?'<div class="zil-ilanlar">'+ils.slice(0,4).map(i=>'<button type="button" class="zil-ilan'+(gorulen.has(String(i.id))?' okundu':'')+'" data-zil-ilan="'+esc(i.id)+'">'+esc(zilKisa(i.title||i.institution,70))+'</button>').join('')+(ils.length>4?'<span class="zil-daha">+'+(ils.length-4)+' ilan daha</span>':'')+'</div>':'';
+  return '<div class="zil-oge '+(ok?'okundu':'yeni')+'"><button type="button" class="zil-ana" data-zil-ac="'+esc(b.id)+'"><span class="zil-nokta"></span><span class="zil-metin"><b>'+esc(b.baslik)+'</b><span>'+esc(b.govde)+'</span><small>'+esc(zilZaman(b.t))+'</small></span></button>'+alt+'</div>';
+ }).join(''):'<div class="zil-bos">Henüz bildirim yok. Yeni ilanlar ve son gün hatırlatmaları burada da görünür.</div>';
+}
+function zilAc(){
+ const ust=document.querySelector('header.ust'), alt=ust?ust.getBoundingClientRect().bottom:0;
+ $('zilPanel').style.top=(Math.max(0,alt)+6)+'px';
+ $('zilPanel').hidden=false; $('btnZil').setAttribute('aria-expanded','true');
+ zilCiz();
+}
+function zilKapat(){$('zilPanel').hidden=true;$('btnZil').setAttribute('aria-expanded','false')}
+function bildirimAc(id){
+ const b=bildirimler.find(x=>String(x.id)===String(id)); if(!b) return;
+ okunan.add(String(b.id)); zilKaydet(); zilKapat();
+ const ils=bildirimIlanlari(b);
+ if(ils.length===1){modalAc(ils[0].id)}
+ else if(b.sekme){ if(b.egitim){$('fEgitim').value=b.egitim;bolumDoldur();otoTur()} sekmeAc(b.sekme) }
+ zilCiz();
+}
+async function bildirimYenile(){
+ try{
+  const r=await fetch('bildirimler.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
+  const j=await r.json(); bildirimler=Array.isArray(j.liste)?j.liste:[]; zilCiz();
+ }catch(e){}
+}
+$('btnZil').addEventListener('click',e=>{e.stopPropagation();$('zilPanel').hidden?zilAc():zilKapat()});
+$('zilKapat').addEventListener('click',zilKapat);
+$('zilHepsi').addEventListener('click',()=>{bildirimGorunur().forEach(b=>okunan.add(String(b.id)));zilKaydet();zilCiz()});
+$('zilListe').addEventListener('click',e=>{
+ const i=e.target.closest('[data-zil-ilan]'); if(i){zilKapat();modalAc(i.dataset.zilIlan);zilCiz();return}
+ const a=e.target.closest('[data-zil-ac]'); if(a) bildirimAc(a.dataset.zilAc);
+});
+document.addEventListener('click',e=>{if(!$('zilPanel').hidden&&!e.target.closest('#zilPanel')&&!e.target.closest('#btnZil')) zilKapat()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('zilPanel').hidden) zilKapat()});
 $('karsilastirmaCubugu').addEventListener('click',e=>{if(e.target.id==='btnKarsilastir')karsilastirmaAc();if(e.target.id==='btnKarsilastirmaTemizle'){karsilastirma.clear();yaz('k_compare','[]');listele()}});
 $('modal').addEventListener('change',e=>{const cb=e.target.closest('[data-check]');if(!cb||!modalId)return;const key='k_check_'+modalId;let obj={};try{obj=JSON.parse(oku(key)||'{}')}catch(x){};obj[cb.dataset.check]=cb.checked;yaz(key,JSON.stringify(obj));const box=cb.closest('.kr-checklist');if(box){const n=box.querySelectorAll('input:checked').length;box.querySelector('.kr-check-progress').textContent=n+'/'+checklistAdimlari.length+' adım tamamlandı · yalnızca bu cihazda saklanır'}});
 $('modal').addEventListener('click',e=>{
@@ -1459,10 +1573,15 @@ window.addEventListener('online',()=>veriYenile(false));
   await veriYenile(true);
   if(oku('k_kurum')) $('fKurum').value=oku('k_kurum'); if(oku('k_kaynak')) $('fKaynak').value=oku('k_kaynak');
   listele();
+  if(P.get('bid')){okunan.add(String(P.get('bid')));zilKaydet()}
+  if(P.get('ilan')){const hid=P.get('ilan');setTimeout(()=>{try{modalAc(hid)}catch(x){}},300)}
+  bildirimYenile();
   if(P.get('sekme')&&$('liste'))setTimeout(()=>$('liste').scrollIntoView({behavior:'smooth',block:'start'}),400);
   if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
   setInterval(()=>veriYenile(false),5*60*1000);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)veriYenile(false)});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){veriYenile(false);bildirimYenile()}});
+  window.addEventListener('online',()=>{veriYenile(false);bildirimYenile()});
+  setInterval(bildirimYenile,5*60*1000);
 })();
 </script>
 <script>
