@@ -49,6 +49,8 @@ st.textContent=".khH-ov{position:fixed;inset:0;z-index:2147482000;background:rgb
 ".khH .b2{background:transparent;color:inherit;border:1px solid #c5d0dc}.khH .b3{background:#b3261e;color:#fff;border:0}"+
 ".khH .sek{display:flex;gap:6px;margin:10px 0}.khH .sek button{flex:1;padding:8px}.khH .sek .ac{background:#173e66;color:#fff;border:0}.khH .sek .pa{background:transparent;border:1px solid #c5d0dc;color:inherit}"+
 ".khH .ms{min-height:20px;font-weight:700;margin-top:8px}.khH .ms.h{color:#b3261e}.khH .ms.t{color:#1a7f4b}"+
+"#mnHesap{background:#2563eb;color:#fff;border:0;border-radius:10px;height:36px;padding:0 12px;font:700 13.5px system-ui,Arial,sans-serif;cursor:pointer;white-space:nowrap}#mnHesap:hover{background:#1d4ed8}"+
+"#btnZil{color:#f5b301;background:rgba(245,179,1,.16)}#btnZil:hover{background:rgba(245,179,1,.28)}"+
 ".khH .lnk{background:none;border:0;padding:0;color:#174d7a;text-decoration:underline;font-weight:600}";
 document.head.appendChild(st);
 var ov=null;
@@ -137,10 +139,10 @@ function hesapEkrani(){
  };
 }
 var btn=null;
-function dugme(){if(btn)btn.textContent=ls("kh_oturum")?"👤 Hesabım":"👤 Giriş yap"}
+function dugme(){if(btn)btn.textContent=ls("kh_oturum")?"Hesabım":"Giriş yap"}
 function kur(){
- var nav=document.querySelector("header .menu");
- if(nav){btn=document.createElement("button");btn.type="button";btn.id="mnHesap";var f=document.getElementById("mnFav");nav.insertBefore(btn,f||null);
+ var sag=document.querySelector("header .sag");
+ if(sag){btn=document.createElement("button");btn.type="button";btn.id="mnHesap";sag.insertBefore(btn,document.getElementById("btnZil")||sag.firstChild);
   btn.onclick=function(){ls("kh_oturum")?hesapEkrani():girisEkrani("giris")};dugme()}
  var m=location.search.match(/[?&]sifirla=([^&]+)/);
  if(m)sifirlaEkrani(decodeURIComponent(m[1]));
