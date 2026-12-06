@@ -849,3 +849,19 @@ window.addEventListener('online',()=>veriYenile(false));
   window.addEventListener('online',()=>{veriYenile(false);bildirimYenile()});
   setInterval(bildirimYenile,5*60*1000);
 })();
+
+/* Ana ekrandan (yüklü uygulama) açılınca dış bağlantılar sitenin içinde küçük bir pencerede açılıyordu; e-Devlet oturumu görünmüyordu.
+   Android'de bunları telefonun varsayılan tarayıcısına yönlendir. Bilgisayarda ve iPhone'da tarayıcı davranışı zaten sistemin elinde. */
+(function(){
+  var kurulu=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
+  if(!kurulu||!/Android/i.test(navigator.userAgent)) return;
+  document.addEventListener('click',function(e){
+    if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey) return;
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
+    var u; try{u=new URL(a.href,location.href)}catch(x){return}
+    if(!/^https?:$/.test(u.protocol)||u.origin===location.origin) return;
+    e.preventDefault();
+    var gec=u.href.split('#')[0];
+    location.href='intent://'+gec.replace(/^https?:\/\//,'')+'#Intent;scheme='+u.protocol.replace(':','')+';action=android.intent.action.VIEW;S.browser_fallback_url='+encodeURIComponent(gec)+';end';
+  },true);
+})();
