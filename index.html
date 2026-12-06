@@ -532,8 +532,12 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 .kh-vstrip{display:flex;justify-content:center;padding:10px 12px 0}
 .kh-vbtn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#0d9488;color:#fff;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-shadow:0 2px 10px rgba(13,148,136,.35)}
 .kh-vbtn[hidden]{display:none}
-.kh-video{margin:0 0 18px;padding:14px 15px;border:1.5px solid #5eead4;border-radius:16px;background:var(--kart,#fff)}
-.kh-video>h2{font-size:15px;margin:0 0 12px}
+.kh-video{position:fixed;inset:0;z-index:90;overflow:auto;background:var(--bg);color:var(--yazi);-webkit-overflow-scrolling:touch}
+.kh-video[hidden]{display:none}
+.kh-v-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--lacivert,#0b2a4a);color:#fff}
+.kh-v-bar button{border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-weight:700;padding:9px 13px;cursor:pointer}
+.kh-v-bar b{font-size:16px}
+.kh-v-ic{max-width:760px;margin:0 auto;padding:16px 14px 40px}
 .kh-v{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
 .kh-v+.kh-v{margin-top:16px;padding-top:16px;border-top:1px solid var(--cizgi)}
 .kh-v-poster{position:relative;flex:none;width:200px;aspect-ratio:9/16;border:0;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0b2a4a,#1d4ed8);cursor:pointer;color:#fff;padding:0;font:inherit}
