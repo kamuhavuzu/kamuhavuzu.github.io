@@ -705,6 +705,53 @@ $('yeniler').addEventListener('click',e=>{
 $('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)ilanlaraKaydir()});
 $('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
+
+/* ---------- çoklu platform paylaşım penceresi ---------- */
+function khShareClose(){const el=document.getElementById('khShareSheet');if(el)el.remove()}
+function khShareToast(message){
+ const old=document.getElementById('khShareToast');if(old)old.remove();
+ const t=document.createElement('div');t.id='khShareToast';t.textContent=message;
+ t.style.cssText='position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:10020;background:#102b49;color:#fff;padding:12px 17px;border-radius:13px;box-shadow:0 8px 28px rgba(0,0,0,.28);font-weight:650;text-align:center;max-width:calc(100vw - 36px)';
+ document.body.appendChild(t);setTimeout(()=>t.remove(),2600);
+}
+function khShareOpen(id){
+ const i=tum.find(x=>String(x.id)===String(id));if(!i)return;
+ khShareClose();
+ const url=ilanPaylasUrl(i),title=i.title||'Kamu ilanı',text=ilanPaylasMetni(i);
+ const overlay=document.createElement('div');overlay.id='khShareSheet';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','İlanı paylaş');
+ overlay.innerHTML='<div class="kh-share-backdrop" data-share-close></div><section class="kh-share-box"><button type="button" class="kh-share-close" data-share-close aria-label="Kapat">×</button><div class="kh-share-grip"></div><h3>İlanı paylaş</h3><p>Paylaşılan bağlantı doğrudan KamuHavuzu’ndaki bu ilanı açar.</p><div class="kh-share-grid"><button type="button" data-share-action="whatsapp"><span>🟢</span>WhatsApp</button><button type="button" data-share-action="instagram"><span>📸</span>Instagram</button><button type="button" data-share-action="tiktok"><span>🎵</span>TikTok</button><button type="button" data-share-action="x"><span>𝕏</span>X</button><button type="button" data-share-action="email"><span>✉️</span>E-posta</button><button type="button" data-share-action="system"><span>📲</span>Diğer uygulamalar</button><button type="button" data-share-action="bluetooth"><span>🔵</span>Bluetooth</button><button type="button" data-share-action="copy"><span>🔗</span>Bağlantıyı kopyala</button></div><small>Instagram, TikTok ve Bluetooth paylaşımı cihazındaki paylaşım menüsünden açılır. Kullanılabilir uygulamalar telefona göre değişir.</small></section>';
+ const style=document.createElement('style');style.id='khShareStyle';style.textContent='#khShareSheet{position:fixed;inset:0;z-index:10010;display:flex;align-items:flex-end;justify-content:center;font-family:inherit}#khShareSheet .kh-share-backdrop{position:absolute;inset:0;background:rgba(4,15,30,.62);backdrop-filter:blur(3px)}#khShareSheet .kh-share-box{position:relative;width:min(100%,560px);max-height:86dvh;overflow:auto;background:var(--kart,#fff);color:var(--metin,#152238);border-radius:24px 24px 0 0;padding:12px 20px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -12px 44px rgba(0,0,0,.25)}#khShareSheet .kh-share-grip{width:42px;height:5px;border-radius:8px;background:#9aa8b8;margin:0 auto 16px}#khShareSheet h3{font-size:21px;margin:0 42px 6px 0}#khShareSheet p{font-size:13px;line-height:1.5;color:var(--soluk,#64748b);margin:0 0 17px}#khShareSheet .kh-share-close{position:absolute;right:16px;top:14px;border:0;border-radius:50%;width:36px;height:36px;background:rgba(120,140,160,.16);font-size:25px;color:inherit}#khShareSheet .kh-share-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}#khShareSheet .kh-share-grid button{min-height:84px;border:1px solid var(--cizgi,#dbe3ed);border-radius:15px;background:var(--zemin,#f6f8fb);color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-family:inherit;font-size:12px;font-weight:600;padding:9px 3px}#khShareSheet .kh-share-grid button span{font-size:25px;line-height:1.2}#khShareSheet small{display:block;color:var(--soluk,#64748b);font-size:11px;line-height:1.5;margin-top:14px}#khShareSheet .kh-share-grid button:active{transform:scale(.97)}@media(min-width:600px){#khShareSheet{align-items:center;padding:18px}#khShareSheet .kh-share-box{border-radius:24px;padding-bottom:22px}}@media(max-width:360px){#khShareSheet .kh-share-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}';
+ document.head.appendChild(style);document.body.appendChild(overlay);
+ overlay.addEventListener('click',async function(e){
+  if(e.target.closest('[data-share-close]')){khShareClose();return}
+  const b=e.target.closest('[data-share-action]');if(!b)return;
+  const action=b.dataset.shareAction;
+  if(action==='copy'){
+   try{await navigator.clipboard.writeText(url);khShareToast('KamuHavuzu ilan bağlantısı kopyalandı.');khShareClose()}
+   catch(err){khShareToast('Bağlantıyı kopyalamak için tarayıcı izin vermedi.')}
+   return;
+  }
+  if(action==='whatsapp'){window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');khShareClose();return}
+  if(action==='x'){window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(title+' · KamuHavuzu')+'&url='+encodeURIComponent(url),'_blank','noopener');khShareClose();return}
+  if(action==='email'){location.href='mailto:?subject='+encodeURIComponent('KamuHavuzu ilanı: '+title)+'&body='+encodeURIComponent(text);khShareClose();return}
+  if(action==='instagram'||action==='tiktok'||action==='bluetooth'||action==='system'){
+   if(navigator.share){
+    try{await navigator.share({title:title,text:text,url:url})}
+    catch(err){if(err&&err.name!=='AbortError')khShareToast('Paylaşım menüsü açılamadı. Bağlantıyı kopyalamayı deneyebilirsin.')}
+   }else{
+    try{await navigator.clipboard.writeText(url);khShareToast('Bağlantı kopyalandı. '+(action==='instagram'?'Instagram':action==='tiktok'?'TikTok':action==='bluetooth'?'Bluetooth':'Diğer uygulamalar')+' üzerinden yapıştırabilirsin.')}
+    catch(err){khShareToast('Cihazın paylaşım menüsünü desteklemiyor.')}
+   }
+   khShareClose();return;
+  }
+ });
+}
+document.addEventListener('click',function(e){
+ const b=e.target.closest('[data-share-id]');
+ if(b){e.preventDefault();e.stopPropagation();khShareOpen(b.dataset.shareId)}
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('khShareSheet'))khShareClose()});
+
 /* ---------- bildirim kutusu (zil): cihaza giden bildirimlerin site içi kaydı ---------- */
 let bildirimler=[];
 const okunan=new Set((()=>{try{return JSON.parse(oku('kh_okunan')||'[]').map(String)}catch(e){return[]}})());
