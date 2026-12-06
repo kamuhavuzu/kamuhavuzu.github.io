@@ -582,7 +582,7 @@ async function videoYukle(){
 async function videoCiz(){
   await videoYukle();
   const b=$('khVideoBtn'); if(!b) return;
-  const L=videoVeri.filter(v=>v&&/^[\\w-]{11}$/.test(v.yt||''))
+  const L=videoVeri.filter(v=>v&&/^[\w-]{11}$/.test(v.yt||''))
     .map(v=>({v,i:tum.find(x=>String(x.id)===String(v.ilan))}))
     .filter(o=>o.i&&!o.i.iptal&&o.i.kalan!==null&&o.i.kalan>=0)
     .sort((x,y)=>String(y.v.tarih||'').localeCompare(String(x.v.tarih||''))).slice(0,3);
