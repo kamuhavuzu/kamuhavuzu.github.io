@@ -736,7 +736,7 @@ function khShareOpen(id){
   if(action==='email'){location.href='mailto:?subject='+encodeURIComponent('KamuHavuzu ilanı: '+title)+'&body='+encodeURIComponent(text);khShareClose();return}
   if(action==='instagram'||action==='tiktok'||action==='bluetooth'||action==='system'){
    if(navigator.share){
-    try{await navigator.share({title:title,text:title+' · KamuHavuzu üzerinde incele',url:url})
+    try{await navigator.share({title:title,text:title+' · KamuHavuzu üzerinde incele',url:url})}
     catch(err){if(err&&err.name!=='AbortError')khShareToast('Paylaşım menüsü açılamadı. Bağlantıyı kopyalamayı deneyebilirsin.')}
    }else{
     try{await navigator.clipboard.writeText(url);khShareToast('Bağlantı kopyalandı. '+(action==='instagram'?'Instagram':action==='tiktok'?'TikTok':action==='bluetooth'?'Bluetooth':'Diğer uygulamalar')+' üzerinden yapıştırabilirsin.')}
