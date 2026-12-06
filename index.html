@@ -636,25 +636,47 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 .yeniler,#yaklasan{display:none!important}
 @media(max-width:520px){.kh-fav-toast{align-items:flex-start;flex-wrap:wrap}.kh-fav-toast span{flex-basis:100%}.btn-share{padding:6px 7px}}
 </style>
+<style>
+/* Açılır ana menü kataloğu */
+.menu-katalog{position:relative;margin-left:10px;flex:none}
+.menu-katalog>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid rgba(255,255,255,.22);border-radius:11px;background:rgba(255,255,255,.1);color:#fff;font-size:14px;font-weight:750;white-space:nowrap;user-select:none}
+.menu-katalog>summary::-webkit-details-marker{display:none}
+.menu-katalog>summary:after{content:"⌄";font-size:16px;opacity:.8}
+.menu-katalog>summary:hover,.menu-katalog[open]>summary{background:rgba(255,255,255,.19);border-color:rgba(255,255,255,.4)}
+.menu-katalog .menu{display:none;position:absolute;top:calc(100% + 10px);left:0;z-index:60;width:min(340px,calc(100vw - 32px));margin:0;padding:10px;overflow:visible;white-space:normal;grid-template-columns:1fr 1fr;gap:5px;background:var(--kart);color:var(--yazi);border:1px solid var(--cizgi);border-radius:15px;box-shadow:0 16px 42px rgba(0,0,0,.22)}
+.menu-katalog:hover .menu,.menu-katalog[open] .menu{display:grid}
+.menu-katalog .menu a,.menu-katalog .menu button{display:flex;align-items:center;min-height:42px;padding:10px 11px;border-radius:9px;background:transparent;color:var(--yazi);font-size:13.5px;font-weight:650;text-align:left;white-space:normal;text-decoration:none}
+.menu-katalog .menu a:hover,.menu-katalog .menu button:hover{background:rgba(59,130,196,.12);color:var(--mavi)}
+@media(max-width:700px){
+ .menu-katalog{order:3;width:100%;margin:0}
+ .menu-katalog>summary{justify-content:center;width:100%;min-height:42px}
+ .menu-katalog .menu{position:static;width:100%;margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr));box-shadow:0 8px 24px rgba(0,0,0,.12)}
+}
+@media(min-width:701px){
+ .menu-katalog:hover .menu{display:grid}
+}
+</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
 <header class="ust">
   <div class="kap">
     <a class="logo" href="#" aria-label="KamuHavuzu ana sayfa"><img src="logo-simge.png" alt="" width="36" height="36"> <span>KamuHavuzu</span></a>
-    <nav class="menu" aria-label="Ana menü">
-      <a href="#ilanlar">İlanlar</a>
-      <a href="#krQuickTitle">Bana uygun</a>
-      <a href="kesfet/">Keşfet</a>
-      <a href="rehber/">Rehber</a>
-      <a href="#sss">Nasıl çalışır?</a>
-      <a href="bilgi.html#hakkinda">Hakkımızda</a>
-      <button type="button" id="mnIller">Şehirlere göre</button>
-      <button type="button" id="mnFav">Favorilerim</button>
-      <button type="button" id="mnTakvim">Takvime ekle</button>
-      <button type="button" id="mnBildirim">Bildirimler</button>
-      <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
-    </nav>
+    <details class="menu-katalog">
+      <summary aria-label="Menüyü aç">☰ Menü</summary>
+      <nav class="menu" aria-label="Ana menü">
+        <a href="#ilanlar">İlanlar</a>
+        <a href="#krQuickTitle">Bana uygun</a>
+        <a href="kesfet/">Keşfet</a>
+        <a href="rehber/">Rehber</a>
+        <a href="#sss">Nasıl çalışır?</a>
+        <a href="bilgi.html#hakkinda">Hakkımızda</a>
+        <button type="button" id="mnIller">Şehirlere göre</button>
+        <button type="button" id="mnFav">Favorilerim</button>
+        <button type="button" id="mnTakvim">Takvime ekle</button>
+        <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
+      </nav>
+    </details>
     <div class="sag"><div class="sosyal" id="sosyal"></div><button class="ikon-btn" id="btnZil" type="button" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="zil-sayi" id="zilSayi" hidden>0</span></button><button class="ikon-btn" id="btnTema" title="Açık / koyu tema" aria-label="Temayı değiştir"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
   </div>
 </header>
