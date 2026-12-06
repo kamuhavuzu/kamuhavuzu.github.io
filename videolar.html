@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2a4a">
+<title>Video Merkezi · KamuHavuzu</title>
+<meta name="description" content="KamuHavuzu ilan rehber videoları">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fb;--card:#fff;--text:#13233a;--muted:#5b6b82;--line:#e1e7f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1524;--card:#14213a;--text:#e8eef9;--muted:#9fb0c9;--line:#243452}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:#0b2a4a;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:14px}
+header a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}
+header h1{font-size:18px;margin:0;font-weight:800}
+main{max-width:900px;margin:0 auto;padding:18px 14px 40px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.title{font-size:14px;line-height:1.35;font-weight:800;text-align:center;overflow-wrap:anywhere;width:100%}
+.play{width:min(100%,150px);aspect-ratio:1/1;border:0;border-radius:12px;background:#e0001b;display:grid;place-items:center;cursor:pointer}
+.play:before{content:"";width:0;height:0;border-top:16px solid transparent;border-bottom:16px solid transparent;border-left:24px solid white;margin-left:6px}
+.player{width:min(100%,240px);aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden}
+.player iframe{width:100%;height:100%;border:0}
+.empty{color:var(--muted);text-align:center;padding:40px 12px}
+@media(max-width:360px){.grid{gap:8px}.card{padding:8px}.title{font-size:12px}.play{width:min(100%,125px)}}
+</style>
+</head>
+<body>
+<header><a href="/" aria-label="KamuHavuzu ana sayfasına dön">← Geri</a><h1>Video Merkezi</h1></header>
+<main><div id="videoGrid" class="grid" aria-live="polite"><p class="empty">Videolar yükleniyor…</p></div></main>
+<script>
+(async function(){
+ const root=document.getElementById('videoGrid');
+ const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ try{
+  const [vr,ir]=await Promise.all([fetch('videolar.json',{cache:'no-store'}),fetch('ilanlar.json',{cache:'no-store'})]);
+  if(!vr.ok||!ir.ok)throw new Error('Video veya ilan verisi alınamadı');
+  const vd=await vr.json(),id=await ir.json(),ilanlar=Array.isArray(id.ilanlar)?id.ilanlar:[];
+  const bugun=new Date();bugun.setHours(0,0,0,0);
+  const videos=(Array.isArray(vd.videolar)?vd.videolar:[]).map(v=>({v,i:ilanlar.find(x=>String(x.id)===String(v.ilan))}))
+   .filter(o=>o.i&&o.i.iptal!==true&&o.i.deadline&&new Date(o.i.deadline+'T23:59:59')>=bugun&&/^[\\w-]{11}$/.test(o.v.yt||''))
+   .sort((a,b)=>String(b.v.tarih||'').localeCompare(String(a.v.tarih||''))).slice(0,3);
+  if(!videos.length){root.innerHTML='<p class="empty">Şu anda yayında video bulunmuyor.</p>';return}
+  root.innerHTML=videos.map(({v,i})=>'<article class="card"><div class="title">'+esc(v.baslik||i.title)+'</div><button class="play" type="button" aria-label="Videoyu başlat" data-yt="'+esc(v.yt)+'"></button></article>').join('');
+  root.addEventListener('click',e=>{
+   const b=e.target.closest('[data-yt]');if(!b)return;
+   const id=b.dataset.yt;if(!/^[\\w-]{11}$/.test(id))return;
+   const player=document.createElement('div');player.className='player';
+   const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
+   frame.title='KamuHavuzu ilan rehber videosu';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+   player.appendChild(frame);b.replaceWith(player);
+  });
+ }catch(e){root.innerHTML='<p class="empty">Videolar şu anda yüklenemedi. Lütfen daha sonra tekrar dene.</p>'}
+})();
+</script>
+</body>
+</html>
