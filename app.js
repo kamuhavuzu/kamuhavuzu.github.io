@@ -357,11 +357,16 @@ function modalAc(id){
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
      <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
      <div class="m-not">Bilgiler ilan metninden otomatik okunur ve hatalı olabilir. Başvuru her zaman resmî ilandaki yöntemle yapılır.</div></div></div>`;
-  $('modal').hidden=false; document.body.classList.add('modal-acik'); modalId=id;
+  $('modal').hidden=false; document.body.classList.add('modal-acik'); modalId=id; katmanAc();
   $('modalIc').scrollTop=0; const k=$('modalIc').querySelector('[data-mkapat]'); if(k) k.focus();
 }
 let modalId=null;
-function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null}
+/* Geri tuşu / yana kaydırma: açık pencere (ilan, bildirim paneli) varsa uygulamadan çıkmak yerine yalnızca onu kapatır */
+let katman=false;
+function katmanAc(){ if(!katman){ try{history.pushState({kh:1},'')}catch(e){return} katman=true } }
+function katmanBirak(){ setTimeout(()=>{ if(katman&&$('modal').hidden&&$('zilPanel').hidden){ katman=false; try{history.back()}catch(e){} } },0) }
+window.addEventListener('popstate',()=>{ if(katman){ katman=false; if(!$('modal').hidden) modalKapat(); if(!$('zilPanel').hidden) zilKapat() } });
+function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null;katmanBirak()}
 
 function ozetCiz(d,bugun){
   const k=$('khOzet'); if(!k) return;
@@ -599,7 +604,7 @@ function karsilastirmaAc(){
  const alanlar=[['Kurum',i=>i.institution],['İlan',i=>i.title],['Şehir',i=>i.city||'Belirtilmemiş'],['Kontenjan',i=>i.quota||'Belirtilmemiş'],['KPSS',i=>i.kpss_type||'Belirtilmemiş'],['Taban puan',i=>i.minP||'Belirtilmemiş'],['Eğitim',i=>(i.egitimler||[]).join(', ')||i.education_level||'Belirtilmemiş'],['Son başvuru',i=>i.bitis?gunFmt(i.bitis):'Belirtilmemiş'],['Yaş sınırı',i=>i.yasMax||'Belirtilmemiş']];
  const h='<table class="kr-compare-table"><tr><th>Özellik</th>'+sec.map(i=>'<th>'+esc(i.institution)+'</th>').join('')+'</tr>'+alanlar.map(([a,fn])=>'<tr><th>'+esc(a)+'</th>'+sec.map(i=>'<td>'+esc(fn(i))+'</td>').join('')+'</tr>').join('')+'</table>';
  $('modalIc').innerHTML='<button class="m-kapat" data-mkapat>✕</button><h2 id="mBaslik">İlanları karşılaştır</h2><div class="kr-compare-table-wrap">'+h+'</div>';
- $('modal').hidden=false;document.body.classList.add('modal-acik');modalId=null;
+ $('modal').hidden=false;document.body.classList.add('modal-acik');modalId=null;katmanAc();
 }
 function karsilastirmaTik(e){
  const b=e.target.closest('[data-compare]');if(!b)return;
@@ -740,11 +745,11 @@ function zilSekme(k){
 function zilAc(sekmeAd){
  const ust=document.querySelector('header.ust'), alt=ust?ust.getBoundingClientRect().bottom:0;
  $('zilPanel').style.top=(Math.max(0,alt)+6)+'px';
- $('zilPanel').hidden=false; $('btnZil').setAttribute('aria-expanded','true');
+ $('zilPanel').hidden=false; $('btnZil').setAttribute('aria-expanded','true'); katmanAc();
  zilSekme(typeof sekmeAd==='string'?sekmeAd:(bildirimGorunur().some(b=>!bildirimOkundu(b))?'gelen':'ayar'));
  zilCiz();
 }
-function zilKapat(){$('zilPanel').hidden=true;$('btnZil').setAttribute('aria-expanded','false')}
+function zilKapat(){$('zilPanel').hidden=true;$('btnZil').setAttribute('aria-expanded','false');katmanBirak()}
 function bildirimAc(id){
  const b=bildirimler.find(x=>String(x.id)===String(id)); if(!b) return;
  okunan.add(String(b.id)); zilKaydet(); zilKapat();
