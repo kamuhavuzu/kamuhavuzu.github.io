@@ -673,7 +673,6 @@ $('yeniler').addEventListener('click',e=>{
 $('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)ilanlaraKaydir()});
 $('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
-$('mnBildirim').addEventListener('click',e=>{e.stopPropagation();zilAc('ayar')});
 /* ---------- bildirim kutusu (zil): cihaza giden bildirimlerin site içi kaydı ---------- */
 let bildirimler=[];
 const okunan=new Set((()=>{try{return JSON.parse(oku('kh_okunan')||'[]').map(String)}catch(e){return[]}})());
