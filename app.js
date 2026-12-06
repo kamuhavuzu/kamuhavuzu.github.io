@@ -355,6 +355,7 @@ function modalAc(id){
      <button type="button" class="btn-ikinci" data-linkkopya="${esc(i.link)}">🔗 Bağlantıyı kopyala</button>
      ${checklistHtml(i)}
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
+     <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
      <div class="m-not">Bilgiler ilan metninden otomatik okunur ve hatalı olabilir. Başvuru her zaman resmî ilandaki yöntemle yapılır.</div></div></div>`;
   $('modal').hidden=false; document.body.classList.add('modal-acik'); modalId=id;
   $('modalIc').scrollTop=0; const k=$('modalIc').querySelector('[data-mkapat]'); if(k) k.focus();
@@ -362,11 +363,31 @@ function modalAc(id){
 let modalId=null;
 function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null}
 
+function ozetCiz(d,bugun){
+  const k=$('khOzet'); if(!k) return;
+  let bv={}; try{bv=JSON.parse(localStorage.getItem('k_basvuru')||'{}')||{}}catch(e){}
+  const bn=Object.keys(bv).length, fav=tum.filter(i=>favoriler.has(String(i.id))&&!i.iptal&&i.kalan!==null&&i.kalan>=0).sort((a,b)=>a.kalan-b.kalan);
+  const uyg=d.puan>0?tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,'uygun')).length:null;
+  if(uyg===null&&!fav.length&&!bn){k.hidden=true;return}
+  const yeni=tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,'yeni7')).length;
+  const kutu=(act,n,t)=>`<button type="button" data-oz="${act}"><b>${n}</b><span>${t}</span></button>`;
+  k.innerHTML='<h2>Benim özetim</h2><div class="kh-ozet-grid">'
+   +(uyg!==null?kutu('uygun',uyg,'sana uygun ilan'):kutu('puan','?','puanını girince uygun ilanlar çıkar'))
+   +kutu('yeni',yeni,'son 7 günde eklenen')
+   +kutu('fav',fav.length,fav.length?'favorin açık, en yakın bitiş '+(fav[0].kalan===0?'bugün':fav[0].kalan+' gün sonra'):'açık favori ilanın')
+   +kutu('takip',bn,'başvuru takibinde')+'</div>';
+  k.hidden=false;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-oz]');if(!b)return;const a=b.dataset.oz;
+  if(a==='uygun')sekmeAc('uygun');else if(a==='yeni')sekmeAc('yeni7');else if(a==='fav'){const m=$('mnFav');if(m)m.click()}
+  else if(a==='takip'){const t=document.getElementById('khTrack');if(t)t.scrollIntoView({behavior:'smooth'})}
+  else if(a==='puan'){const q=$('krQuickScore');if(q){q.scrollIntoView({behavior:'smooth',block:'center'});q.focus()}}});
 function listele(){
   const d=durum(), bugun=new Date(); bugun.setHours(0,0,0,0);
   tum.forEach(i=>{i.kalan=i.bitis?Math.round((i.bitis-bugun)/864e5):null; durumHesapla(i,d.puan,d.tur)});
   const aday=tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,sekme));
   sekmeCiz(d,bugun);
+  try{ozetCiz(d,bugun)}catch(e){}
 
   // il sayıları (şehir süzgeci hariç)
   if(iller){const s={};tum.filter(i=>uygun(i,{...d,sehir:''})).forEach(i=>{if(i.city)s[i.city]=(s[i.city]||0)+1});
