@@ -2,7 +2,7 @@
 (function(){
 var API="https://kamuhavuzu-hesap.nazanamk.workers.dev";/* Cloudflare Worker adresi */
 if(!API)return;
-var KEYS=["k_egitim","k_bolum","k_tur","k_puan","k_sehir","k_kurum","k_calisma","k_kaynak","k_ehliyet","k_cip","k_fav","k_manuel","k_gorulen","k_compare"];
+var KEYS=["k_egitim","k_bolum","k_tur","k_puan","k_sehir","k_kurum","k_calisma","k_kaynak","k_ehliyet","k_cip","k_fav","k_manuel","k_gorulen","k_compare","k_saved_searches","k_basvuru"];
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return null}
 function api(yol,metot,govde,keep){
  var h={"Content-Type":"application/json"},t=ls("kh_oturum");if(t)h.Authorization="Bearer "+t;
