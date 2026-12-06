@@ -657,6 +657,16 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
  .menu-katalog:hover .menu{display:grid}
 }
 </style>
+<style>
+.kh-track-panel{margin:18px 0 22px;padding:20px;background:var(--kart);color:var(--yazi);border:1px solid var(--cizgi);border-radius:18px;box-shadow:var(--gol)}
+.kh-track-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.kh-track-head h2{margin:3px 0;font-size:22px}.kh-track-head p{margin:0;color:var(--soluk);font-size:14px}
+.kh-track-counts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.kh-track-counts span{padding:6px 10px;border:1px solid var(--cizgi);border-radius:999px;font-size:12px;font-weight:700}
+.kh-track-list{display:grid;gap:9px}.kh-track-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--cizgi);border-radius:12px}
+.kh-track-item b{display:block;font-size:14px}.kh-track-item small{color:var(--soluk)}.kh-track-item select{padding:8px;border:1px solid var(--cizgi);border-radius:9px;background:var(--bg);color:var(--yazi);max-width:210px}
+.kh-track-empty,.kh-track-note{font-size:13px;color:var(--soluk)}.kh-track-note{margin:12px 0 0}.kh-track-controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.kh-track-remove{border:0;background:transparent;color:var(--kirmizi);font-weight:700;cursor:pointer;padding:5px}
+.kh-track-modal{padding:12px;border:1px solid var(--cizgi);border-radius:12px;margin:8px 0}.kh-track-modal label{display:block;font-size:13px;color:var(--soluk);font-weight:700;margin-bottom:6px}.kh-track-modal select{width:100%;padding:10px;border:1px solid var(--cizgi);border-radius:9px;background:var(--bg);color:var(--yazi)}
+@media(max-width:520px){.kh-track-item{grid-template-columns:1fr}.kh-track-item select{max-width:none;width:100%}}
+</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
@@ -668,6 +678,7 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
       <nav class="menu" aria-label="Ana menü">
         <a href="#ilanlar">İlanlar</a>
         <a href="#krQuickTitle">Bana uygun</a>
+        <a href="#khTrack">Başvurularım</a>
         <a href="kesfet/">Keşfet</a>
         <a href="rehber/">Rehber</a>
         <a href="#sss">Nasıl çalışır?</a>
@@ -718,6 +729,12 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
     <div class="kr-quick-actions"><button type="button" id="krQuickApply">Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset">Temizle</button><span>Bilgilerin yalnızca bu cihazda saklanır.</span></div>
   </section>
 
+  <section class="kh-track-panel" id="khTrack" aria-labelledby="khTrackTitle">
+    <div class="kh-track-head"><div><span class="kr-kicker">KİŞİSEL TAKİP</span><h2 id="khTrackTitle">Başvurularım</h2><p>İlgilendiğin ilanları ve başvuru aşamalarını tek yerde takip et.</p></div><button type="button" id="khTrackCalendar" class="btn-ikinci">📅 Takvime aktar</button></div>
+    <div class="kh-track-counts" id="khTrackCounts"></div>
+    <div id="khTrackList" class="kh-track-list"><p class="kh-track-empty">Bir ilanın detayını açıp takip etmeye başlayabilirsin.</p></div>
+    <p class="kh-track-note">Kayıtlar cihazında tutulur. Hesabına giriş yaptıysan şifreli hesap eşitlemesiyle diğer cihazlarında da kullanılabilir.</p>
+  </section>
   <div class="kr-stats">
     <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
     <div class="sayac kr-stat"><b id="sKontenjan">0</b><span>toplam kontenjan</span></div>
@@ -887,6 +904,7 @@ window.addEventListener('unhandledrejection',function(e){var c=document.getEleme
 })();
 </script>
 <script src="bildirim.js"></script>
+<script src="basvuru-takip.js" defer></script>
 <script src="hesap.js"></script>
 <script src="uye-sayaci.js" defer></script>
 </body>
