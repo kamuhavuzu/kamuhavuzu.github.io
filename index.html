@@ -639,10 +639,10 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 <style>
 /* Açılır ana menü kataloğu */
 .menu-katalog{position:relative;margin-left:10px;flex:none}
-.menu-katalog>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid rgba(255,255,255,.22);border-radius:11px;background:rgba(255,255,255,.1);color:#fff;font-size:14px;font-weight:750;white-space:nowrap;user-select:none}
+.menu-katalog>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid #173b63;border-radius:11px;background:#173b63;color:#fff;font-size:14px;font-weight:800;white-space:nowrap;user-select:none;box-shadow:0 3px 10px rgba(23,59,99,.18)}
 .menu-katalog>summary::-webkit-details-marker{display:none}
 .menu-katalog>summary:after{content:"⌄";font-size:16px;opacity:.8}
-.menu-katalog>summary:hover,.menu-katalog[open]>summary{background:rgba(255,255,255,.19);border-color:rgba(255,255,255,.4)}
+.menu-katalog>summary:hover,.menu-katalog[open]>summary{background:#245b91;border-color:#245b91;color:#fff}
 .menu-katalog .menu{display:none;position:absolute;top:calc(100% + 10px);left:0;z-index:60;width:min(340px,calc(100vw - 32px));margin:0;padding:10px;overflow:visible;white-space:normal;grid-template-columns:1fr 1fr;gap:5px;background:var(--kart);color:var(--yazi);border:1px solid var(--cizgi);border-radius:15px;box-shadow:0 16px 42px rgba(0,0,0,.22)}
 .menu-katalog:hover .menu,.menu-katalog[open] .menu{display:grid}
 .menu-katalog .menu a,.menu-katalog .menu button{display:flex;align-items:center;min-height:42px;padding:10px 11px;border-radius:9px;background:transparent;color:var(--yazi);font-size:13.5px;font-weight:650;text-align:left;white-space:normal;text-decoration:none}
