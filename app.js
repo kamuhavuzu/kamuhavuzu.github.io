@@ -352,6 +352,7 @@ function modalAc(id){
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
      <button type="button" class="btn-ikinci" data-fav="${esc(i.id)}">${f?'★ Favorilerden çıkar':'☆ Favoriye ekle'}</button>
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(i.title+' - '+(i.link||location.href))}">WhatsApp'ta paylaş</a>
+     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(i.title+' ('+i.institution+')\n'+i.link+'\n\nKamuHavuzu: https://kamuhavuzu.github.io/')}">💬 WhatsApp'ta paylaş</a>
      <button type="button" class="btn-ikinci" data-linkkopya="${esc(i.link)}">🔗 Bağlantıyı kopyala</button>
      ${checklistHtml(i)}
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
@@ -408,7 +409,7 @@ function listele(){
   if(d.q)A.push('Arama: '+$('q').value.trim()); cip.forEach(k=>{const c=CIP_LISTE.find(x=>x[0]===k);if(c)A.push(c[1])});
   if(durumFiltre!=='hepsi'&&d.puan>0)A.push('Renk: '+durumFiltre);
   $('aktifBar').innerHTML=A.length?`<div class="aktifbar">🔎 <span>Açık filtreler: <b>${A.map(esc).join(' · ')}</b></span><button type="button" id="btnHepsiniKaldir">Hepsini kaldır</button></div>`:'';
-  yaklasanCiz(aday);
+  $('yaklasan').innerHTML=''; /* Son gün listesi artık '⏰ Son 5 gün' sekmesinde; aynı ilanlar tekrar etmesin */
   yenilerCiz();
   try{zilCiz()}catch(e){}
   cipSayilari(d);
