@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v27";
+const CACHE_NAME="kamuhavuzu-shell-v28";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -11,7 +11,7 @@ self.addEventListener("fetch",event=>{
  if(req.method!=="GET")return;
  const url=new URL(req.url);
  if(url.origin!==self.location.origin)return;
- if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")){
+ if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")||url.pathname.endsWith("/videolar.json")){
   const key="./"+url.pathname.split("/").pop();
   event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
    const cached=await cache.match(key);
