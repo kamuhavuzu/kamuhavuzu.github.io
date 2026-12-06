@@ -372,8 +372,7 @@ function katmanAc(){ if(!katman){ try{history.pushState({kh:1},'')}catch(e){retu
 function katmanBirak(){ setTimeout(()=>{ if(katman&&$('modal').hidden&&$('zilPanel').hidden&&videoKapaliMi()){ katman=false; try{history.back()}catch(e){} } },0) }
 function videoKapaliMi(){const k=document.getElementById('khVideo');return !k||k.hidden}
 window.addEventListener('popstate',()=>{ if(katman){ katman=false; const m=!$('modal').hidden, z=!$('zilPanel').hidden;
-  if(m) modalKapat(); if(z) zilKapat();
-  if(!m&&!z) videoKapat(true); else if(!videoKapaliMi()) katmanAc() } });
+  if(m) modalKapat(); if(z) zilKapat(); } });
 function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null;katmanBirak()}
 
 function ozetCiz(d,bugun){
@@ -574,7 +573,7 @@ async function veriYenile(ilk){
   if(!ilanLinkAcildi){ilanLinkAcildi=true;try{const x=new URLSearchParams(location.search).get('ilan');if(x&&tum.some(i=>String(i.id)===x))modalAc(x)}catch(e){}}
 }
 
-/* Günün ilanı rehber videoları: videolar.json; ilan bitince ya da listeden kalkınca otomatik gizlenir, en fazla 3 video gösterilir. */
+/* Video Merkezi: ayrı sayfaya normal tarayıcı navigasyonu. */
 let videoVeri=null;
 async function videoYukle(){
   if(videoVeri) return;
@@ -582,28 +581,13 @@ async function videoYukle(){
 }
 async function videoCiz(){
   await videoYukle();
-  const k=$('khVideo'),b=$('khVideoBtn'); if(!k||!b) return;
-  if(!k.hidden&&k.querySelector('iframe')) return;
-  const L=videoVeri.filter(v=>v&&/^[\w-]{11}$/.test(v.yt||'')).map(v=>({v,i:tum.find(x=>String(x.id)===String(v.ilan))}))
+  const b=$('khVideoBtn'); if(!b) return;
+  const L=videoVeri.filter(v=>v&&/^[\\w-]{11}$/.test(v.yt||''))
+    .map(v=>({v,i:tum.find(x=>String(x.id)===String(v.ilan))}))
     .filter(o=>o.i&&!o.i.iptal&&o.i.kalan!==null&&o.i.kalan>=0)
     .sort((x,y)=>String(y.v.tarih||'').localeCompare(String(x.v.tarih||''))).slice(0,3);
-  if(!L.length){if(!k.hidden)videoKapat();b.hidden=true;return}
-  k.innerHTML='<div class="kh-v-kart" role="dialog" aria-modal="true" aria-label="Video Merkezi"><h2>Video Merkezi</h2><button type="button" class="kh-v-x" id="khVideoKapat" aria-label="Kapat">✕</button><div class="kh-v-grid">'+L.map(({v,i})=>
-    '<div class="kh-v"><button type="button" class="kh-v-poster" data-vid="'+esc(v.yt)+'" aria-label="Videoyu oynat: '+esc(v.baslik||i.title)+'"><span class="kh-v-play"></span></button>'
-    +'<div class="kh-v-baslik">'+esc(v.baslik||i.title)+'</div></div>').join('')+'</div></div>';
-  b.hidden=false;
+  b.hidden=!L.length;
 }
-function videoAc(){const k=$('khVideo');if(!k||!k.querySelector('.kh-v'))return;k.hidden=false;k.scrollTop=0;document.body.style.overflow='hidden';katmanAc()}
-function videoKapat(popstateden){const k=$('khVideo');if(!k)return;k.hidden=true;document.body.style.overflow='';
-  k.querySelectorAll('iframe').forEach(f=>{const p=f.parentNode;p.dataset.vid=(f.src.match(/embed\/([\w-]{11})/)||[])[1]||'';p.classList.remove('oynuyor');p.innerHTML='<span class="kh-v-play"></span>'});
-  if(!popstateden)katmanBirak()}
-document.addEventListener('click',e=>{
-  const p=e.target.closest('[data-vid]');
-  if(p){const id=p.dataset.vid;if(/^[\w-]{11}$/.test(id)){p.classList.add('oynuyor');p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Rehber video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';p.removeAttribute('data-vid')}return}
-  const o=e.target.closest('[data-vopen]');if(o){modalAc(o.dataset.vopen);return}
-  if(e.target.closest('#khVideoBtn')){videoAc();return}
-  if(e.target.closest('#khVideoKapat')||e.target.id==='khVideo'){videoKapat();return}
-});
 function favoriBildirimleriniGoster(){
  if(!('Notification' in window)||Notification.permission!=='granted'||oku('k_bildirim')!=='1')return;
  tum.filter(i=>favoriler.has(String(i.id))&&i.bitis&&i.kalan!==null&&i.kalan>=0&&i.kalan<=2).forEach(i=>{
