@@ -94,9 +94,10 @@ const KURUM_KURALLARI=[
  ['ÖSYM',/OSYM|OLCME, SECME/],
  ['Bakanlık / Genel Müdürlük',/BAKANLIK|GENEL MUDURLUK|BASKANLIGI|BASKANLIK|MUDURLUGU|KURUMU|KURULU|AJANS/],
  ['Oda / Birlik / Borsa',/ODASI|BIRLIGI|BORSASI|BIRLIK/]];
-/* WhatsApp paylaşımı: ilanın KamuHavuzu sayfasına (?ilan=) götürür; resmî bağlantı mesajda ayrıca yer alır */
-function waLink(i){const site='https://kamuhavuzu.github.io/?ilan='+encodeURIComponent(i.id);
-  return 'https://wa.me/?text='+encodeURIComponent(i.title+(i.institution?' ('+i.institution+')':'')+'\n\nŞartlar ve başvuru bilgisi: '+site)}
+/* Paylaşım bağlantısı daima KamuHavuzu'ndaki ilan detayına gider; kaynak site bağlantısı paylaşılmaz. */
+function ilanPaylasUrl(i){return 'https://kamuhavuzu.github.io/?ilan='+encodeURIComponent(i.id)}
+function ilanPaylasMetni(i){return (i.title||'Kamu ilanı')+(i.institution?' · '+i.institution:'')+'\n\nİlanın tüm şartlarını ve başvuru bilgilerini KamuHavuzu üzerinden incele: '+ilanPaylasUrl(i)}
+function waLink(i){return 'https://wa.me/?text='+encodeURIComponent(ilanPaylasMetni(i))}
 let ilanLinkAcildi=false;
 function logoUrl(u){try{const x=new URL(String(u||''));return (x.protocol==='https:'&&/^((www\.)?ilan|kariyerkapisi|medya\.ilan)\.gov\.tr$/.test(x.hostname))?x.href:''}catch(e){return ''}}
 function avatarHtml(i){const ik=KURUM_IKON[i.tur]||esc(bas(i.institution)),lg=logoUrl(i.logo);
@@ -239,7 +240,7 @@ function kart(i,idx){
      <button class="fav ${f?'acik':''}" data-fav="${esc(i.id)}" title="Favori">${f?'★':'☆'}</button></div>
    <h3 class="baslik">${esc(i.title)}</h3>
    <div class="rozetler">${rz.filter(Boolean).join('')}</div>
-   <div class="alt"><div>${son(i)}</div><a class="btn-share" target="_blank" rel="noopener" href="${waLink(i)}" aria-label="WhatsApp ile paylaş">WhatsApp</a><button type="button" class="btn-karsilastir" data-compare="${esc(i.id)}">${secili?"✓ Seçildi":"＋ Karşılaştır"}</button><span class="detay">Detay →</span></div></article>`;
+   <div class="alt"><div>${son(i)}</div><button type="button" class="btn-share" data-share-id="${esc(i.id)}" aria-label="İlanı paylaş">Paylaş ↗</button><button type="button" class="btn-karsilastir" data-compare="${esc(i.id)}">${secili?"✓ Seçildi":"＋ Karşılaştır"}</button><span class="detay">Detay →</span></div></article>`;
 }
 
 
@@ -355,8 +356,8 @@ function modalAc(id){
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
      <button type="button" class="btn-ikinci" data-fav="${esc(i.id)}">${f?'★ Favorilerden çıkar':'☆ Favoriye ekle'}</button>
-     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${waLink(i)}">WhatsApp'ta paylaş</a>
-     <button type="button" class="btn-ikinci" data-linkkopya="${esc(i.link)}">🔗 Bağlantıyı kopyala</button>
+     <button type="button" class="btn-ikinci" data-share-id="${esc(i.id)}">↗ İlanı paylaş</button>
+     <button type="button" class="btn-ikinci" data-linkkopya="${esc(ilanPaylasUrl(i))}">🔗 KamuHavuzu bağlantısını kopyala</button>
      ${checklistHtml(i)}
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
      <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
