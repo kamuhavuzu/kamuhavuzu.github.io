@@ -588,26 +588,21 @@ async function videoCiz(){
     .filter(o=>o.i&&!o.i.iptal&&o.i.kalan!==null&&o.i.kalan>=0)
     .sort((x,y)=>String(y.v.tarih||'').localeCompare(String(x.v.tarih||''))).slice(0,3);
   if(!L.length){if(!k.hidden)videoKapat();b.hidden=true;return}
-  k.innerHTML='<div class="kh-v-bar"><button type="button" id="khVideoKapat">← Geri</button><b>🎬 Günün ilanı · rehber video</b></div><div class="kh-v-ic">'+L.map(({v,i})=>{
-    const kal=i.kalan===0?'bugün son gün':i.kalan+' gün kaldı';
-    const ad=(Array.isArray(v.adimlar)?v.adimlar:[]).slice(0,4).map(t=>'<li>'+esc(t)+'</li>').join('');
-    return '<article class="kh-v"><button type="button" class="kh-v-poster" data-vid="'+esc(v.yt)+'" aria-label="Videoyu oynat: '+esc(v.baslik||i.title)+'"><span class="kh-v-et">Başvuru rehberi · YouTube</span><span class="kh-v-play"></span><span class="kh-v-ad">Videoyu izle</span></button>'
-      +'<div class="kh-v-yan"><h3>'+esc(v.baslik||i.title)+'</h3><div class="kh-v-alt">'+esc(i.institution||'')+' · Son gün: '+esc(kal)+'</div>'
-      +(v.ozet?'<p>'+esc(v.ozet)+'</p>':'')+(ad?'<b style="font-size:14px;display:block;margin-top:10px">Nasıl başvurulur?</b><ol>'+ad+'</ol>':'')
-      +'<button type="button" class="kh-v-btn" data-vopen="'+esc(String(i.id))+'">İlan şartlarını gör</button></div></article>';
-  }).join('')+'</div>';
-  b.hidden=false; b.textContent='▶ Günün ilanı videosu'+(L.length>1?' ('+L.length+')':'');
+  k.innerHTML='<div class="kh-v-kart" role="dialog" aria-label="Günün ilanı videosu"><button type="button" class="kh-v-x" id="khVideoKapat" aria-label="Kapat">✕</button>'+L.map(({v,i})=>
+    '<div class="kh-v"><button type="button" class="kh-v-poster" data-vid="'+esc(v.yt)+'" aria-label="Videoyu oynat: '+esc(v.baslik||i.title)+'"><span class="kh-v-play"></span></button>'
+    +'<button type="button" class="kh-v-baslik" data-vopen="'+esc(String(i.id))+'">'+esc(v.baslik||i.title)+'</button></div>').join('')+'</div>';
+  b.hidden=false;
 }
 function videoAc(){const k=$('khVideo');if(!k||!k.querySelector('.kh-v'))return;k.hidden=false;k.scrollTop=0;document.body.style.overflow='hidden';katmanAc()}
 function videoKapat(popstateden){const k=$('khVideo');if(!k)return;k.hidden=true;document.body.style.overflow='';
-  k.querySelectorAll('iframe').forEach(f=>{const p=f.parentNode;p.dataset.vid=(f.src.match(/embed\/([\w-]{11})/)||[])[1]||'';p.innerHTML='<span class="kh-v-et">Başvuru rehberi · YouTube</span><span class="kh-v-play"></span><span class="kh-v-ad">Videoyu izle</span>'});
+  k.querySelectorAll('iframe').forEach(f=>{const p=f.parentNode;p.dataset.vid=(f.src.match(/embed\/([\w-]{11})/)||[])[1]||'';p.classList.remove('oynuyor');p.innerHTML='<span class="kh-v-play"></span>'});
   if(!popstateden)katmanBirak()}
 document.addEventListener('click',e=>{
   const p=e.target.closest('[data-vid]');
-  if(p){const id=p.dataset.vid;if(/^[\w-]{11}$/.test(id)){p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Rehber video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';p.removeAttribute('data-vid')}return}
+  if(p){const id=p.dataset.vid;if(/^[\w-]{11}$/.test(id)){p.classList.add('oynuyor');p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Rehber video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';p.removeAttribute('data-vid')}return}
   const o=e.target.closest('[data-vopen]');if(o){modalAc(o.dataset.vopen);return}
   if(e.target.closest('#khVideoBtn')){videoAc();return}
-  if(e.target.closest('#khVideoKapat')){videoKapat();return}
+  if(e.target.closest('#khVideoKapat')||e.target.id==='khVideo'){videoKapat();return}
 });
 function favoriBildirimleriniGoster(){
  if(!('Notification' in window)||Notification.permission!=='granted'||oku('k_bildirim')!=='1')return;
