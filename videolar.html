@@ -38,13 +38,13 @@ main{max-width:900px;margin:0 auto;padding:18px 14px 40px}
   const vd=await vr.json(),id=await ir.json(),ilanlar=Array.isArray(id.ilanlar)?id.ilanlar:[];
   const bugun=new Date();bugun.setHours(0,0,0,0);
   const videos=(Array.isArray(vd.videolar)?vd.videolar:[]).map(v=>({v,i:ilanlar.find(x=>String(x.id)===String(v.ilan))}))
-   .filter(o=>o.i&&o.i.iptal!==true&&o.i.deadline&&new Date(o.i.deadline+'T23:59:59')>=bugun&&/^[\\w-]{11}$/.test(o.v.yt||''))
+   .filter(o=>o.i&&o.i.iptal!==true&&o.i.deadline&&new Date(o.i.deadline+'T23:59:59')>=bugun&&/^[\w-]{11}$/.test(o.v.yt||''))
    .sort((a,b)=>String(b.v.tarih||'').localeCompare(String(a.v.tarih||''))).slice(0,3);
   if(!videos.length){root.innerHTML='<p class="empty">Şu anda yayında video bulunmuyor.</p>';return}
   root.innerHTML=videos.map(({v,i})=>'<article class="card"><div class="title">'+esc(v.baslik||i.title)+'</div><button class="play" type="button" aria-label="Videoyu başlat" data-yt="'+esc(v.yt)+'"></button></article>').join('');
   root.addEventListener('click',e=>{
    const b=e.target.closest('[data-yt]');if(!b)return;
-   const id=b.dataset.yt;if(!/^[\\w-]{11}$/.test(id))return;
+   const id=b.dataset.yt;if(!/^[\w-]{11}$/.test(id))return;
    const player=document.createElement('div');player.className='player';
    const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
    frame.title='KamuHavuzu ilan rehber videosu';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
