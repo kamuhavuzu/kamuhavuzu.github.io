@@ -588,9 +588,9 @@ async function videoCiz(){
     .filter(o=>o.i&&!o.i.iptal&&o.i.kalan!==null&&o.i.kalan>=0)
     .sort((x,y)=>String(y.v.tarih||'').localeCompare(String(x.v.tarih||''))).slice(0,3);
   if(!L.length){if(!k.hidden)videoKapat();b.hidden=true;return}
-  k.innerHTML='<div class="kh-v-kart" role="dialog" aria-label="Günün ilanı videosu"><button type="button" class="kh-v-x" id="khVideoKapat" aria-label="Kapat">✕</button>'+L.map(({v,i})=>
+  k.innerHTML='<div class="kh-v-kart" role="dialog" aria-modal="true" aria-label="Video Merkezi"><h2>Video Merkezi</h2><button type="button" class="kh-v-x" id="khVideoKapat" aria-label="Kapat">✕</button><div class="kh-v-grid">'+L.map(({v,i})=>
     '<div class="kh-v"><button type="button" class="kh-v-poster" data-vid="'+esc(v.yt)+'" aria-label="Videoyu oynat: '+esc(v.baslik||i.title)+'"><span class="kh-v-play"></span></button>'
-    +'<button type="button" class="kh-v-baslik" data-vopen="'+esc(String(i.id))+'">'+esc(v.baslik||i.title)+'</button></div>').join('')+'</div>';
+    +'<div class="kh-v-baslik">'+esc(v.baslik||i.title)+'</div></div>').join('')+'</div></div>';
   b.hidden=false;
 }
 function videoAc(){const k=$('khVideo');if(!k||!k.querySelector('.kh-v'))return;k.hidden=false;k.scrollTop=0;document.body.style.overflow='hidden';katmanAc()}
