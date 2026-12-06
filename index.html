@@ -530,22 +530,8 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 <style>.kr-kurum-rehberi{margin:0 0 18px;border:1px solid var(--cizgi);border-radius:13px;background:var(--kart);padding:12px 14px}.kr-kurum-rehberi summary{cursor:pointer;color:var(--yazi);font-size:13px}.kr-kurum-rehberi summary span{color:var(--soluk);font-size:11px;margin-left:6px}.kr-kurum-grid{display:flex;flex-wrap:wrap;gap:7px;padding-top:12px}.kr-kurum-grid button{border:1px solid var(--cizgi);background:var(--bg);color:var(--yazi);border-radius:999px;padding:7px 11px;font-size:11px;font-weight:650;cursor:pointer}.kr-kurum-grid button:hover{border-color:var(--mavi);color:var(--mavi)}</style>
 <style>
 .kh-vstrip{display:block}
-.kh-vbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 14px;border:0;border-radius:0;background:#e0001b;color:#fff;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer;letter-spacing:.2px}
+.kh-vbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 14px;border:0;border-radius:0;background:#e0001b;color:#fff;text-decoration:none;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer;letter-spacing:.2px}
 .kh-vbtn[hidden]{display:none}
-.kh-video{position:fixed;inset:0;z-index:90;background:rgba(8,15,30,.68);display:flex;align-items:center;justify-content:center;padding:16px}
-.kh-video[hidden]{display:none}
-.kh-v-kart{position:relative;background:var(--kart);color:var(--yazi);border:1px solid var(--cizgi);border-radius:18px;padding:54px 18px 20px;width:min(760px,100%);max-height:88vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.45)}
-.kh-v-kart h2{position:absolute;top:15px;left:18px;margin:0;font-size:19px;font-weight:850}
-.kh-v-x{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:var(--cizgi);color:inherit;font-size:15px;cursor:pointer}
-.kh-v-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.kh-v{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding:12px;border:1px solid var(--cizgi);border-radius:14px;background:var(--bg)}
-.kh-v-poster{position:relative;width:min(100%,148px);aspect-ratio:1/1;border:0;border-radius:13px;overflow:hidden;background:#f0f0f0;cursor:pointer;padding:0}
-.kh-v-poster.oynuyor{width:min(100%,220px);aspect-ratio:9/16;background:#000}
-.kh-v-poster iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.kh-v-play{position:absolute;left:50%;top:50%;width:58px;height:42px;margin:-21px 0 0 -29px;border-radius:12px;background:#e0001b;display:flex;align-items:center;justify-content:center}
-.kh-v-play::after{content:"";border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
-.kh-v-baslik{width:100%;border:0;background:none;color:inherit;font:inherit;font-weight:800;font-size:14px;line-height:1.35;text-align:center;cursor:pointer;padding:0 2px;overflow-wrap:anywhere}
-@media(max-width:420px){.kh-v-kart{padding:52px 10px 14px}.kh-v-grid{gap:9px}.kh-v{padding:9px 7px}.kh-v-poster{width:min(100%,128px)}.kh-v-baslik{font-size:13px}}
 .kh-ozet{margin:0 0 14px;padding:14px 15px;border:1px solid var(--cizgi);border-radius:16px;background:var(--kart,#fff)}
 .kh-ozet h2{font-size:14px;margin:0 0 10px}
 .kh-ozet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
@@ -715,7 +701,7 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
     <div class="sag"><div class="sosyal" id="sosyal"></div><button class="ikon-btn" id="btnZil" type="button" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="zil-sayi" id="zilSayi" hidden>0</span></button><button class="ikon-btn" id="btnTema" title="Açık / koyu tema" aria-label="Temayı değiştir"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
   </div>
 </header>
-<div class="kh-vstrip"><button type="button" class="kh-vbtn" id="khVideoBtn" hidden>▶ Günün ilanı videosu</button></div>
+<div class="kh-vstrip"><a class="kh-vbtn" id="khVideoBtn" href="videolar.html" hidden>▶ Video Merkezi</a></div>
 <div class="zil-panel" id="zilPanel" role="dialog" aria-label="Bildirimler" hidden>
   <div class="zil-bas"><b>🔔 Bildirimler</b><span><button type="button" id="zilHepsi">Tümünü okundu say</button><button type="button" id="zilKapat" aria-label="Kapat">✕</button></span></div>
   <div class="zil-sek" role="tablist"><button type="button" role="tab" id="zilSekGelen" data-zs="gelen" aria-selected="false">Gelenler</button><button type="button" role="tab" id="zilSekAyar" data-zs="ayar" aria-selected="true">⚙ Ayarlar</button></div>
@@ -742,7 +728,6 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 </section>
 
 <main class="kap kr-main" id="ilanlar">
-  <section class="kh-video" id="khVideo" aria-label="Günün ilanı rehber videosu" hidden></section>
   <section class="kh-ozet" id="khOzet" aria-label="Benim özetim" hidden></section>
   <section class="kr-quick-match" aria-labelledby="krQuickTitle">
     <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL İLAN EŞLEŞTİRMESİ</span><h2 id="krQuickTitle">Sana uygun ilanları bul</h2><p>İstersen birkaç bilgi gir; eşleşme cihazında hesaplanır ve sunucuya gönderilmez.</p></div>
