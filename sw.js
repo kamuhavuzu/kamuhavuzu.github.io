@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v19";
+const CACHE_NAME="kamuhavuzu-shell-v20";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -12,10 +12,16 @@ self.addEventListener("fetch",event=>{
  const url=new URL(req.url);
  if(url.origin!==self.location.origin)return;
  if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")){
-  event.respondWith(fetch(req).then(res=>{
-   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put("./"+url.pathname.split("/").pop(),copy));}
-   return res;
-  }).catch(()=>caches.match("./"+url.pathname.split("/").pop())));
+  const key="./"+url.pathname.split("/").pop();
+  event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
+   const cached=await cache.match(key);
+   const yenile=fetch(req).then(async res=>{
+    if(res.ok) await cache.put(key,res.clone());
+    return res;
+   }).catch(()=>null);
+   if(cached){event.waitUntil(yenile.then(()=>{}));return cached;}
+   return (await yenile)||new Response("Veri şu an alınamıyor.",{status:503});
+  }));
   return;
  }
  if(url.pathname.endsWith(".js")){
