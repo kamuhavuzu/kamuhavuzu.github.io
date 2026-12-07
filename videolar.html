@@ -4,53 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b2a4a">
-<title>Video Merkezi · KamuHavuzu</title>
-<meta name="description" content="KamuHavuzu ilan rehber videoları">
+<title>Günün ilanı videosu · KamuHavuzu</title>
+<meta name="description" content="KamuHavuzu günün ilanı rehber videosu: şartlar, puan ve başvuru adımları.">
+<link rel="icon" href="favicon.ico">
 <style>
-:root{color-scheme:light dark;--bg:#f5f7fb;--card:#fff;--text:#13233a;--muted:#5b6b82;--line:#e1e7f0}
-@media(prefers-color-scheme:dark){:root{--bg:#0c1524;--card:#14213a;--text:#e8eef9;--muted:#9fb0c9;--line:#243452}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{background:#0b2a4a;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:14px}
-header a{color:#fff;text-decoration:none;font-size:14px;font-weight:700}
-header h1{font-size:18px;margin:0;font-weight:800}
-main{max-width:900px;margin:0 auto;padding:18px 14px 40px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:10px}
-.title{font-size:14px;line-height:1.35;font-weight:800;text-align:center;overflow-wrap:anywhere;width:100%}
-.play{width:min(100%,150px);aspect-ratio:1/1;border:0;border-radius:12px;background:#e0001b;display:grid;place-items:center;cursor:pointer}
-.play:before{content:"";width:0;height:0;border-top:16px solid transparent;border-bottom:16px solid transparent;border-left:24px solid white;margin-left:6px}
-.player{width:min(100%,240px);aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden}
+:root{--bg:#f5f7fb;--kart:#fff;--yazi:#13233a;--soluk:#5b6b82;--cizgi:#e1e7f0;--lacivert:#0b2a4a}
+@media(prefers-color-scheme:dark){:root:not([data-tema="acik"]){--bg:#0c1524;--kart:#14213a;--yazi:#e8eef9;--soluk:#9fb0c9;--cizgi:#243452}}
+:root[data-tema="koyu"]{--bg:#0c1524;--kart:#14213a;--yazi:#e8eef9;--soluk:#9fb0c9;--cizgi:#243452}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--lacivert);color:#fff;position:sticky;top:0;z-index:5}
+.ust{max-width:760px;margin:0 auto;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.geri{border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-weight:700;font-size:14px;padding:9px 13px;cursor:pointer}
+.logo{display:flex;align-items:center;gap:9px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.3px}
+.logo img{width:34px;height:34px;border-radius:10px;display:block}
+main{max-width:760px;margin:0 auto;padding:18px 14px 48px}
+h1{font-size:20px;margin:0 0 14px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:18px;padding:18px 16px 20px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.kart+.kart{margin-top:16px}
+.etiketler{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font-size:13px;font-weight:700}
+.etiketler span{padding:4px 10px;border-radius:999px;background:var(--cizgi);color:var(--yazi)}
+.etiketler .kalan{background:#fee2e2;color:#b91c1c}
+:root[data-tema="koyu"] .etiketler .kalan{background:#7f1d1d;color:#fecaca}
+@media(prefers-color-scheme:dark){:root:not([data-tema="acik"]) .etiketler .kalan{background:#7f1d1d;color:#fecaca}}
+.baslik{font-size:20px;line-height:1.3;font-weight:800;margin:0;max-width:30ch}
+.oynat{width:min(62vw,210px);aspect-ratio:1/1;border:0;border-radius:18px;background:#e0001b;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(224,0,27,.3)}
+.oynat:before{content:"";border-top:17px solid transparent;border-bottom:17px solid transparent;border-left:26px solid #fff;margin-left:7px}
+.oynat-yazi{font-size:13px;color:var(--soluk);margin-top:-4px}
+.player{width:min(80vw,290px);aspect-ratio:9/16;background:#000;border-radius:16px;overflow:hidden}
 .player iframe{width:100%;height:100%;border:0}
-.empty{color:var(--muted);text-align:center;padding:40px 12px}
-@media(max-width:360px){.grid{gap:8px}.card{padding:8px}.title{font-size:12px}.play{width:min(100%,125px)}}
+.ilan-btn{display:inline-block;padding:13px 22px;border-radius:12px;background:#1d4ed8;color:#fff;font-weight:800;font-size:15px;text-decoration:none}
+.bos{text-align:center;color:var(--soluk);padding:36px 12px}
+.bos a{color:#1d4ed8;font-weight:700}
 </style>
+<script>try{var t=localStorage.getItem('k_tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
 <body>
-<header><a href="/" aria-label="KamuHavuzu ana sayfasına dön">← Geri</a><h1>Video Merkezi</h1></header>
-<main><div id="videoGrid" class="grid" aria-live="polite"><p class="empty">Videolar yükleniyor…</p></div></main>
+<header><div class="ust"><button type="button" class="geri" id="geri" aria-label="Geri dön">← Geri</button><a class="logo" href="./"><img src="logo-simge.png" alt="" width="34" height="34"><span>KamuHavuzu</span></a></div></header>
+<main>
+<h1>🎬 Günün ilanı videosu</h1>
+<div id="liste" aria-live="polite"><p class="bos">Yükleniyor…</p></div>
+</main>
 <script>
 (async function(){
- const root=document.getElementById('videoGrid');
- const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const kok=document.getElementById('liste');
+ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ document.getElementById('geri').onclick=function(){
+  try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){history.back();return}}catch(e){}
+  location.href='./';
+ };
+ async function getir(adlar){for(const a of adlar){try{const r=await fetch(a,{cache:'no-store'});if(r.ok)return await r.json()}catch(e){}}return null}
  try{
-  const [vr,ir]=await Promise.all([fetch('videolar.json',{cache:'no-store'}),fetch('ilanlar.json',{cache:'no-store'})]);
-  if(!vr.ok||!ir.ok)throw new Error('Video veya ilan verisi alınamadı');
-  const vd=await vr.json(),id=await ir.json(),ilanlar=Array.isArray(id.ilanlar)?id.ilanlar:[];
+  const [vd,idv]=await Promise.all([getir(['videolar.json']),getir(['ilanlar-site.json','ilanlar.json'])]);
+  const ilanlar=idv?(Array.isArray(idv)?idv:(idv.ilanlar||[])):[];
   const bugun=new Date();bugun.setHours(0,0,0,0);
-  const videos=(Array.isArray(vd.videolar)?vd.videolar:[]).map(v=>({v,i:ilanlar.find(x=>String(x.id)===String(v.ilan))}))
-   .filter(o=>o.i&&o.i.iptal!==true&&o.i.deadline&&new Date(o.i.deadline+'T23:59:59')>=bugun&&/^[\w-]{11}$/.test(o.v.yt||''))
+  const L=((vd&&vd.videolar)||[]).filter(v=>v&&/^[\w-]{11}$/.test(v.yt||''))
+   .map(v=>({v,i:ilanlar.find(x=>String(x.id)===String(v.ilan))}))
+   .map(o=>{if(o.i&&o.i.deadline){const b=new Date(o.i.deadline+'T00:00:00');o.kalan=Math.round((b-bugun)/864e5)}return o})
+   .filter(o=>o.i&&o.i.iptal!==true&&o.kalan!=null&&o.kalan>=0)
    .sort((a,b)=>String(b.v.tarih||'').localeCompare(String(a.v.tarih||''))).slice(0,3);
-  if(!videos.length){root.innerHTML='<p class="empty">Şu anda yayında video bulunmuyor.</p>';return}
-  root.innerHTML=videos.map(({v,i})=>'<article class="card"><div class="title">'+esc(v.baslik||i.title)+'</div><button class="play" type="button" aria-label="Videoyu başlat" data-yt="'+esc(v.yt)+'"></button></article>').join('');
-  root.addEventListener('click',e=>{
+  if(!L.length){kok.innerHTML='<p class="bos">Şu anda yayında video yok.<br><a href="./">İlanlara dön</a></p>';return}
+  kok.innerHTML=L.map(({v,i,kalan})=>'<article class="kart"><div class="etiketler"><span>'+esc(i.institution||'Kamu ilanı')+'</span><span class="kalan">'+(kalan===0?'Bugün son gün':kalan+' gün kaldı')+'</span></div>'
+   +'<h2 class="baslik">'+esc(v.baslik||i.title)+'</h2>'
+   +'<button type="button" class="oynat" data-yt="'+esc(v.yt)+'" aria-label="Videoyu oynat: '+esc(v.baslik||i.title)+'"></button><div class="oynat-yazi">Videoyu başlatmak için dokun</div>'
+   +'<a class="ilan-btn" href="./?ilan='+encodeURIComponent(i.id)+'">İlan şartlarını gör</a></article>').join('');
+  kok.addEventListener('click',function(e){
    const b=e.target.closest('[data-yt]');if(!b)return;
    const id=b.dataset.yt;if(!/^[\w-]{11}$/.test(id))return;
-   const player=document.createElement('div');player.className='player';
-   const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
-   frame.title='KamuHavuzu ilan rehber videosu';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
-   player.appendChild(frame);b.replaceWith(player);
+   const p=document.createElement('div');p.className='player';
+   const f=document.createElement('iframe');
+   f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
+   f.title='KamuHavuzu rehber videosu';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+   f.referrerPolicy='strict-origin-when-cross-origin';
+   p.appendChild(f);const y=b.nextElementSibling;if(y&&y.classList.contains('oynat-yazi'))y.remove();b.replaceWith(p);
   });
- }catch(e){root.innerHTML='<p class="empty">Videolar şu anda yüklenemedi. Lütfen daha sonra tekrar dene.</p>'}
+ }catch(e){kok.innerHTML='<p class="bos">Videolar şu anda yüklenemedi. Biraz sonra tekrar dene.<br><a href="./">İlanlara dön</a></p>'}
 })();
 </script>
 </body>
