@@ -282,7 +282,7 @@ function aramaUygula(x){
  $("q").value=x.q||"";$("fEgitim").value=x.egitim||"";bolumDoldur(x.bolum);$("fBolumYaz").value=x.bolumYaz||"";
  $("fTur").value=x.tur||OTO_TUR[$("fEgitim").value]||"P3";$("fPuan").value=x.puan||"";$("fSehir").value=x.sehir||"Tümü";
  $("fKurum").value=x.kurum||"Tümü";$("fCalisma").value=x.calisma||"";$("fKaynak").value=x.kaynak||"Tümü";
- $("fBelge").value=x.belge||"";$("fYas").value=x.yas||"";$("fEhliyet").value=x.ehliyet||"";$("fAkademik").checked=!!x.akademik;$("fBitmis").checked=!!x.bitmis;
+ $("fBelge").value=x.belge||"";$("fYas").value=x.yas||"";$("fEhliyet").value=x.ehliyet||"";$("fAkademik").checked=true;$("fListe").checked=true;$("fBitmis").checked=!!x.bitmis;
  cip=new Set(x.cip||[]);kaydet();cipCiz();yenidenCiz();
 }
 function analitikCiz(){
@@ -676,7 +676,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();cle
 document.querySelectorAll('a[href="#ilanlar"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();ilanlaraKaydir()}));
 $('btnDaha').addEventListener('click',()=>{gorunen+=SAYFA;listele()});
 $('aktifBar').addEventListener('click',e=>{if(e.target.id==='btnHepsiniKaldir')$('btnTemizle').click()});
-$('btnTemizle').addEventListener('click',()=>{$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=false;$('fBitmis').checked=false;$('fListe').checked=false;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
+$('btnTemizle').addEventListener('click',()=>{$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
 $('cipler').addEventListener('click',e=>{const b=e.target.closest('.cip');if(!b)return;const k=b.dataset.cip;
   if(EG[k]){$('fEgitim').value=$('fEgitim').value===EG[k]?'':EG[k];bolumDoldur();otoTur();kaydet()}
   else{cip.has(k)?cip.delete(k):cip.add(k);kaydet()} yenidenCiz()});
