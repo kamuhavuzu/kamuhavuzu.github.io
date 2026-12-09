@@ -518,7 +518,7 @@ function cipSayilari(){cipCiz()}
 
 function istatistik(){
   const bugun=new Date();bugun.setHours(0,0,0,0);
-  const acik=tum.filter(i=>!i.akademik&&(i.kalan===null||i.kalan>=0));
+  const acik=tum.filter(i=>!i.iptal&&(i.kalan===null||i.kalan>=0));
   $('sAcik').textContent=acik.length;
   const kont=acik.reduce((t,i)=>t+(parseInt(i.quota)||0),0);
   $('sKontenjan').textContent=kont.toLocaleString('tr-TR');
