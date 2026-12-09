@@ -238,7 +238,7 @@ function kart(i,idx){
    <div class="kurum-satir">${avatarHtml(i)}
      <div><div class="kurum-ad">${esc(i.institution)}</div><div class="sehir">${esc(i.city||'Şehir belirtilmemiş')} · ${esc(i.tur)}</div></div>
      <button class="fav ${f?'acik':''}" data-fav="${esc(i.id)}" title="Favori">${f?'★':'☆'}</button></div>
-   <h3 class="baslik">${esc(i.title)}</h3>
+   <h3 class="baslik">${esc(i.title)}${i.bas&&i.bas>new Date()?' <span class="yakin-et">⏳ Yakında açılacak</span>':''}</h3>
    <div class="rozetler">${rz.filter(Boolean).join('')}</div>
    <div class="alt"><div>${son(i)}</div><button type="button" class="btn-share" data-share-id="${esc(i.id)}" aria-label="İlanı paylaş">Paylaş ↗</button><button type="button" class="btn-karsilastir" data-compare="${esc(i.id)}">${secili?"✓ Seçildi":"＋ Karşılaştır"}</button><span class="detay">Detay →</span></div></article>`;
 }
