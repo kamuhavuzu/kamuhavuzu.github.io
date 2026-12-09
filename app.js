@@ -453,9 +453,10 @@ function listele(){
 /* ---------- en son eklenen ilanlar (filtreden bağımsız, kaydırmalı kartlar) ---------- */
 let sekme='hepsi';
 const bugunGun=()=>Math.floor(Date.now()/864e5);
+const basladiMi=(i,bugun)=>!(i.bas&&i.bas>bugun);
 function sekmeGecer(i,d,bugun,s){
   if(s==='yakin') return !!(i.bas&&i.bas>bugun&&!i.akademik);
-  if(s==='yeni7') return !i.akademik&&yeniAnahtar(i)[0]>=bugunGun()-7;
+  if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
   if(s==='uygun') return d.puan>0&&(i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false);
   return true;
@@ -469,12 +470,15 @@ function sekmeCiz(d,bugun){
 function yeniAnahtar(i){
   /* "eklenme günü" = sitenin ilanı ilk gördüğü gün (tarihsiz ilanlar da en üste çıkabilsin); eşitlikte başvuru başlangıcı, sonra saat */
   const ek=Date.parse(i.checked_at), bas=i.bas?+i.bas:0;
-  const gun=!isNaN(ek)?Math.floor(ek/864e5):(bas?Math.floor(bas/864e5):0);
+  let gun=!isNaN(ek)?Math.floor(ek/864e5):(bas?Math.floor(bas/864e5):0);
+  /* başvurusu sonradan başlayan ilan, başvuru başladığı gün "yeni" sayılır */
+  const bg=Date.parse(i.application_start+'T00:00:00Z'); if(!isNaN(bg)) gun=Math.max(gun,Math.floor(bg/864e5));
   return [gun,bas,isNaN(ek)?0:ek];
 }
 function yenilerCiz(){
   const kap=$('yeniler'); if(!kap) return;
-  const L=tum.filter(i=>!i.iptal&&!i.akademik&&(i.kalan===null||i.kalan>=0))
+  const bgn=new Date();bgn.setHours(0,0,0,0);
+  const L=tum.filter(i=>!i.iptal&&!i.akademik&&basladiMi(i,bgn)&&(i.kalan===null||i.kalan>=0))
     .sort((a,b)=>{const x=yeniAnahtar(a),y=yeniAnahtar(b);return (y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])}).slice(0,12);
   if(!L.length){kap.innerHTML='';return}
   const eski=kap.querySelector('.ky-yol'), sl=eski?eski.scrollLeft:0;
@@ -522,7 +526,7 @@ function istatistik(){
   $('sKurum').textContent=new Set(acik.map(i=>i.institution)).size;
   $('sBugun').textContent=acik.filter(i=>i.kalan!==null&&i.kalan<=1).length;
   $('sYakin').textContent=tum.filter(i=>!i.iptal&&!i.akademik&&i.bas&&i.bas>bugun).length;
-  $('sYeni7').textContent=tum.filter(i=>!i.iptal&&!i.akademik&&(i.kalan===null||i.kalan>=0)&&yeniAnahtar(i)[0]>=bugunGun()-7).length;
+  $('sYeni7').textContent=tum.filter(i=>!i.iptal&&!i.akademik&&basladiMi(i,bugun)&&(i.kalan===null||i.kalan>=0)&&yeniAnahtar(i)[0]>=bugunGun()-7).length;
   $('sArsiv').textContent=tum.filter(i=>!i.iptal&&i.kalan!==null&&i.kalan<0).length;
   analitikCiz();
 }
