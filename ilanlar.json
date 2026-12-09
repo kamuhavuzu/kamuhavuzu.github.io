@@ -1,45 +1,44 @@
 {
- "guncelleme": "2026-12-09T14:38:43+00:00",
- "son_kontrol": "2026-12-09T14:38:43+00:00",
+ "guncelleme": "2026-12-09T14:54:20+00:00",
+ "son_kontrol": "2026-12-09T14:54:20+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 14,
-   "son_basari": "2026-12-09T14:31:42+00:00",
+   "son_basari": "2026-12-09T14:47:05+00:00",
    "sayi": 319
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T14:31:43+00:00",
+   "son_basari": "2026-12-09T14:47:14+00:00",
    "sayi": 65
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T14:31:45+00:00",
+   "son_basari": "2026-12-09T14:47:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T14:38:05+00:00",
+   "son_basari": "2026-12-09T14:53:47+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T14:38:10+00:00",
+   "son_basari": "2026-12-09T14:53:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.uab.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by NameResolutionError(\"HTTPSConnection",
    "son_basari": "2026-12-09T14:38:27+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
@@ -2275,7 +2274,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:31+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:19+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -6126,7 +6125,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316209/kamu-akademik-personel-akademik-personel-alimlari-yeditepe-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:27+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:15+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -7735,7 +7734,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:29+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:16+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -8402,7 +8401,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-   "puan_kontrol_at": "2026-12-09T11:11:29+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:18+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -8789,7 +8788,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312495/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:30+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:19+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -8881,7 +8880,7 @@
     "belge_avantaj": []
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T11:11:30+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:19+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2299680/kamu-akademik-personel-akademik-personel-alimlari-yozgat-bozok-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "basvuru_link": "https://personelbasvuru.bozok.edu.tr/",
    "basvuru_tur": "ana"
@@ -9351,7 +9350,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T11:11:31+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:20+00:00",
    "ai": {
     "ozet": "Necmettin Erbakan Universitesi, cesitli fakulte ve birimlerine 2547 sayili Kanun ve yonetmelikler kapsaminda ogretim uyeleri alacaktir.",
     "bolum": "Cesitli Bolumler",
@@ -15963,7 +15962,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2307888/kamu-akademik-personel-akademik-personel-alimlari-kutahya-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T10:56:04+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:13+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -17059,7 +17058,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:24+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:13+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -17739,7 +17738,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:25+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:14+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -19526,7 +19525,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:25+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:14+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -19869,7 +19868,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:26+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:15+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -20159,7 +20158,7 @@
    "basvuru_eposta": "",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2307887/kamu-akademik-personel-akademik-personel-alimlari-istanbul-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T11:11:27+00:00",
+   "puan_kontrol_at": "2026-12-09T14:54:16+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
