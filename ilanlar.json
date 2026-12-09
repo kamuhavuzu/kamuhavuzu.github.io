@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-12-09T21:54:06+00:00",
- "son_kontrol": "2026-12-09T21:54:06+00:00",
+ "guncelleme": "2026-12-09T22:16:20+00:00",
+ "son_kontrol": "2026-12-09T22:16:20+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
-   "durum": "tamam",
-   "yeni": 13,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ilan.gov.tr', port=443): Max retries exceeded with url: /api/api/services/app/Ad/AdsByFilter (Caused by ConnectTim",
    "son_basari": "2026-12-09T21:46:34+00:00",
-   "sayi": 318
+   "sayi": 305
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:46:35+00:00",
+   "son_basari": "2026-12-09T22:01:56+00:00",
    "sayi": 66
   },
   "MSB Personel Temin": {
@@ -22,49 +22,49 @@
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:46:37+00:00",
+   "son_basari": "2026-12-09T22:01:57+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:17+00:00",
+   "son_basari": "2026-12-09T22:06:20+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:24+00:00",
+   "son_basari": "2026-12-09T22:06:25+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:36+00:00",
+   "son_basari": "2026-12-09T22:06:42+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:40+00:00",
+   "son_basari": "2026-12-09T22:06:46+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 5
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:44+00:00",
+   "son_basari": "2026-12-09T22:06:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-09T21:53:47+00:00",
+   "son_basari": "2026-12-09T22:06:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
@@ -630,16 +630,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2284932/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2284932/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2309337/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26e7fbe682aa4aac7b0.png"
   },
   {
@@ -1529,9 +1522,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://ubys.bandirma.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?",
    "basvuru_tur": "ozel",
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312494/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T18:10:10+00:00",
+   "puan_kontrol_at": "2026-12-09T22:13:44+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -1697,9 +1690,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://personel.usak.edu.tr/menu/43112",
    "basvuru_tur": "ozel",
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T18:10:12+00:00",
+   "puan_kontrol_at": "2026-12-09T22:15:47+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -2120,16 +2113,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2308046/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2308046/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2308011/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2308011/kamu-akademik-personel-akademik-personel-alimlari-nuh-naci-yazgan-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "ai": {
     "ozet": "Nuh Naci Yazgan Universitesi, Iktisadi, Idari ve Sosyal Bilimler Fakultesi Psikoloji bolumune 1 docent alacaktir.",
     "bolum": "Psikoloji",
@@ -2869,8 +2855,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
-   "puan_kontrol_at": "2026-12-09T17:52:07+00:00",
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_at": "2026-12-09T22:07:31+00:00",
    "ai": {
     "ozet": "Karayolları Genel Müdürlüğüne bağlı işyerlerine İŞKUR üzerinden 50 işçi personel alımı yapılacağı duyuruldu.",
     "bolum": "belirtilmemis",
@@ -2937,7 +2923,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T17:52:10+00:00",
+   "puan_kontrol_at": "2026-12-09T22:08:04+00:00",
    "ai": {
     "ozet": "Canakkale Onsekiz Mart Universitesi,cesitli birimlerine profesor,docent ve doktor ogretim uyesi alacagini duyurmustur.",
     "bolum": "Cesitli Bolumler",
@@ -2960,7 +2946,7 @@
     ],
     "belge_avantaj": []
    },
-   "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2301171/kamu-akademik-personel-akademik-personel-alimlari-canakkale-onsekiz-mart-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
+   "puan_kontrol_url": "https://cdn.comu.edu.tr/cms/personel/files/1487-01072025-akademik-kadro-atama-kriterleri.pdf"
   },
   {
    "id": 508468475,
@@ -3417,8 +3403,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T17:52:11+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:08:35+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2280927/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Boğaziçi Üniversitesi Rektörlüğü, ilgili kanunlar ve yönetmelikler çerçevesinde profesör ve doçent unvanlarında öğretim üyesi alımı yapacaktır.",
@@ -3526,7 +3512,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
-   "puan_kontrol_at": "2026-12-09T17:52:13+00:00",
+   "puan_kontrol_at": "2026-12-09T22:10:09+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -3701,8 +3687,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T17:52:11+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:09:06+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2288344/kamu-akademik-personel-akademik-personel-alimlari-acibadem-mehmet-ali-aydinlar-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Acıbadem Mehmet Ali Aydınlar Üniversitesi, 2547 sayılı Kanun ve ilgili kriterler kapsamında çeşitli fakülte ve birimlere öğretim üyeleri alacaktır.",
@@ -4479,8 +4465,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T17:52:12+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:09:36+00:00",
    "ai": {
     "ozet": "Segem tarafından yayımlanan 2026 yılı aktüerlik sınavları birinci, ikinci, üçüncü ve dördüncü seviye başvuru tarihlerini ve detaylarını duyurmaktadır.",
     "bolum": "belirtilmemis",
@@ -4918,9 +4904,9 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T17:52:12+00:00",
+   "puan_kontrol_at": "2026-12-09T22:10:07+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -5570,8 +5556,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:05+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:11:10+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2292715/kamu-akademik-personel-akademik-personel-alimlari-erzurum-teknik-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "ai": {
     "ozet": "Erzurum Teknik Üniversitesi Rektörlüğü, çeşitli birimlerine 2547 sayılı Kanun ve ilgili yönetmelikler kapsamında toplam 6 öğretim elemanı alacaktır.",
@@ -5755,8 +5741,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:07+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:11:40+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2283097/kamu-akademik-personel-akademik-personel-alimlari-kahramanmaras-sutcu-imam-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Kahramanmaraş Sütçü İmam Üniversitesi Rektörlüğü, ilgili kanun ve yönetmelikler kapsamında öğretim üyesi alımı yapacağını duyurdu.",
@@ -6300,8 +6286,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:08+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:12:12+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2283118/kamu-akademik-personel-akademik-personel-alimlari-bezmialem-vakif-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
    "ai": {
     "ozet": "Bezmiâlem Vakıf Üniversitesi Rektörlüğü, Sağlık Bilimleri ve Sağlık Hizmetleri Meslek Yüksekokuluna toplam 2 öğretim görevlisi alacak.",
@@ -6351,18 +6337,11 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2283213/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2283213/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2307920/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2307920/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:09+00:00",
+   "diger_kaynaklar": [],
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:12:43+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2283213/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Saglik Bilimleri Universitesi Rektörlügü bünyesinde istihdam edilmek üzere cesitli birimlere ögretim üyesi alimi yapilacaktir.",
@@ -6504,9 +6483,9 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T18:10:09+00:00",
+   "puan_kontrol_at": "2026-12-09T22:13:14+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -6672,8 +6651,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:11+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:14:46+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2294004/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danismanlik-hizmeti-alinacak",
    "ai": {
     "ozet": "Devlet Su İşleri Genel Müdürlüğü, projeler kapsamında baraj güvenliği denetleme ve değerlendirme raporları hazırlamak üzere bağımsız uzman danışmanlık hizmeti alacaktır.",
@@ -6791,8 +6770,8 @@
     "belge_zorunlu": [],
     "belge_avantaj": []
    },
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:11+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:15:17+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2302666/kamu-akademik-personel-akademik-personel-alimlari-cag-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "basvuru_link": "https://İlan.gov.tr",
    "basvuru_tur": "ana"
@@ -6835,8 +6814,8 @@
     }
    ],
    "diger_kaynaklar": [],
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-09T18:10:12+00:00",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
+   "puan_kontrol_at": "2026-12-09T22:16:18+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2295227/kamu-akademik-personel-akademik-personel-alimlari-mehmet-akif-ersoy-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Burdur Mehmet Akif Ersoy Üniversitesi çeşitli birimlerine 2547 sayılı Kanun ve ilgili yönetmelikler kapsamında öğretim üyesi alacaktır.",
@@ -7111,7 +7090,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/2026-1-donem-sozlesmeli-destek-personeli-hizmetli-alimi",
-   "puan_kontrol_at": "2026-12-09T18:25:09+00:00",
+   "puan_kontrol_at": "2026-12-09T22:16:20+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -10590,9 +10569,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris",
    "basvuru_tur": "ozel",
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T17:52:13+00:00",
+   "puan_kontrol_at": "2026-12-09T22:10:39+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -11425,20 +11404,13 @@
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26d7fbe682aa4aac75b.png",
    "basvuru_link": "https://www.beykent.edu.tr/beykent-",
    "basvuru_tur": "ozel",
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2295532/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2304209/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2304209/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
@@ -11497,16 +11469,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2281014/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2281014/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2312475/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2312475/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26b7fbe682aa4aac66b.png"
   },
   {
@@ -11956,14 +11921,14 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 08.12.2026 Tarihli Sözleşmeli Personel Alım İlanı (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - SİVAS BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 08.12.2026 Tarihli Sözleşmeli Personel Alım İlanı (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-12-08T06:01:47+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/c3810d42-2a5b-437d-95d0-b04e71691aa8.png",
    "akademik": false,
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
-   "puan_kontrol_at": "2026-12-09T18:10:07+00:00",
+   "puan_kontrol_at": "2026-12-09T22:11:41+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -12020,16 +11985,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2289992/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2289992/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2314191/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_at": "2026-12-09T19:12:40+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2289992/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
@@ -13027,9 +12985,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
    "basvuru_tur": "ozel",
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi-turkler-ve-akraba-topluluklar-baskanligindan-alan-uzmani-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T18:10:10+00:00",
+   "puan_kontrol_at": "2026-12-09T22:14:15+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -14510,9 +14468,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://hacibayram.edu.tr/personel",
    "basvuru_tur": "ozel",
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-09T17:51:51+00:00",
+   "puan_kontrol_at": "2026-12-09T22:07:28+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -15279,16 +15237,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2312531/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
      "source_url": "https://www.ilan.gov.tr/ilan/2312531/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2312525/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-",
-     "source_url": "https://www.ilan.gov.tr/ilan/2312525/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-usak-universitesi-rektorlugu-"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ]
+   "diger_kaynaklar": []
   },
   {
    "id": 2932148612,
@@ -15350,16 +15301,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2289986/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2289986/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_at": "2026-11-27T22:41:04+00:00",
    "ai": {
@@ -15639,14 +15583,14 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-12-08T06:01:47+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/0bcb2930-6864-4d5e-8d67-2e6c692888cf.png",
    "akademik": false,
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
-   "puan_kontrol_at": "2026-12-09T18:10:08+00:00",
+   "puan_kontrol_at": "2026-12-09T22:12:12+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -16878,16 +16822,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2281012/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2281012/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26b7fbe682aa4aac66b.png",
    "basvuru_link": "https://www.gedik.edu.tr",
    "basvuru_tur": "ana"
@@ -18827,16 +18764,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2283108/kamu-akademik-personel-akademik-personel-alimlari-ankara-muzik-ve-guzel-sanatlar-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2283108/kamu-akademik-personel-akademik-personel-alimlari-ankara-muzik-ve-guzel-sanatlar-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2307985/kamu-akademik-personel-akademik-personel-alimlari-ankara-muzik-ve-guzel-sanatlar-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2307985/kamu-akademik-personel-akademik-personel-alimlari-ankara-muzik-ve-guzel-sanatlar-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2283108/kamu-akademik-personel-akademik-personel-alimlari-ankara-muzik-ve-guzel-sanatlar-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "puan_kontrol_at": "2026-12-09T21:24:10+00:00",
@@ -19643,7 +19573,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "puan_kontrol_at": "2026-12-09T21:53:51+00:00",
+   "puan_kontrol_at": "2026-12-09T22:06:57+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -19654,9 +19584,9 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı 2026 yılı 3. dönem sözleşmeli er temini başvuruları 28 Aralık 2026 tarihine kadar e-Devlet üzerinden yapılacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er alımı yapacaktır; başvurular 28 Aralık 2026'ya kadar e-Devlet üzerinden çevrimiçi yapılacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "En az ilköğretim mezunu",
+    "egitim": "en az ilköğretim mezunu",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
     "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak",
@@ -19666,9 +19596,9 @@
     "ozel_sartlar": [
      "Türk vatandaşı ve erkek olmak",
      "Askerlik hizmetini erbaş/er olarak tamamlayanlarda 25 yaşını bitirmemiş olmak",
-     "Askerlik hizmetine başlamamış veya tamamlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
+     "Askerlik hizmetine başlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
      "Sınav ücretini süresi içinde yatırmak",
-     "Seçim aşaması sınavlarında başarılı olmak"
+     "Seçim aşamalarında başarılı olmak"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [
@@ -21077,16 +21007,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2286638/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2286638/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ]
+   "diger_kaynaklar": []
   },
   {
    "id": 4037089107,
@@ -21651,9 +21574,7 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://bogazici.edu.tr/tr/pages/formlar/343",
    "basvuru_tur": "ozel",
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2307fbe682aa4aabb05.png",
    "durum": "arsiv",
    "kaynak_baglantilari": [
@@ -21661,11 +21582,6 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2272784/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2272784/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2304191/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2304191/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani"
     }
    ],
    "ai": {
@@ -22191,16 +22107,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2307832/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
      "source_url": "https://www.ilan.gov.tr/ilan/2307832/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2310973/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-",
-     "source_url": "https://www.ilan.gov.tr/ilan/2310973/kamu-akademik-personel-akademik-personel-alimlari-iptal-ilani-nigde-omer-halisdemir-universitesi-rektorlugu-"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ]
+   "diger_kaynaklar": []
   },
   {
    "id": 4223237753,
