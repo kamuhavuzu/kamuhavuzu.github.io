@@ -1,0 +1,11 @@
+name = "kamuhavuzu-istatistik"
+main = "src/index.js"
+compatibility_date = "2026-12-10"
+
+[[durable_objects.bindings]]
+name = "STATS_COUNTER"
+class_name = "StatsCounter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["StatsCounter"]
