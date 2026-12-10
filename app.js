@@ -705,13 +705,12 @@ $('cipler').addEventListener('click',e=>{const b=e.target.closest('.cip');if(!b)
 $('durumAlani').addEventListener('click',e=>{const b=e.target.closest('.durum-btn');if(!b)return;durumFiltre=b.dataset.durum;yenidenCiz()});
 $('iller').addEventListener('click',e=>{const b=e.target.closest('.il');if(!b)return;$('fSehir').value=b.dataset.il;kaydet();yenidenCiz();window.scrollTo({top:$('ilanlar').offsetTop,behavior:'smooth'})});
 function favoriHesapHatirlat(){
-  if(oku('kh_oturum')||oku('kh_fav_nudge'))return;
+  if(oku('kh_fav_nudge'))return;
   yaz('kh_fav_nudge','1');
   const t=document.createElement('div');t.className='kh-fav-toast';
-  const m=document.createElement('span');m.textContent='Favorin bu cihazda saklandı. Kaybolmaması için ücretsiz hesap açabilirsin.';
-  const b=document.createElement('button');b.type='button';b.textContent='Hesap aç';b.addEventListener('click',()=>{const h=$('mnHesap');if(h)h.click();t.remove()});
+  const m=document.createElement('span');m.textContent='Favorin yalnızca bu cihazda saklandı. Tarayıcı verilerini silersen kaybolabilir.';
   const x=document.createElement('button');x.type='button';x.setAttribute('aria-label','Kapat');x.textContent='×';x.addEventListener('click',()=>t.remove());
-  t.append(m,b,x);document.body.appendChild(t);
+  t.append(m,x);document.body.appendChild(t);
   setTimeout(()=>{if(t.isConnected)t.remove()},9000);
 }
 const listeTik=e=>{
