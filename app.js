@@ -318,6 +318,18 @@ function analitikCiz(){
 }
 
 /* ---------- ilan ayrıntı penceresi ---------- */
+
+const KH_STATS_API=window.KH_STATS_API||'https://kamuhavuzu-istatistik.nazanamk.workers.dev';
+function khStatsRead(key,fallback){try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback))}catch(e){return fallback}}
+function khStatsWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
+function khStatsBucket(score){const n=Number(score);if(!(n>=40&&n<=100))return null;const lo=Math.floor(n/5)*5;return lo>=100?'100':String(lo)}
+function khStatsBucketLabel(code){return code==='100'?'100':code+'–'+(Number(code)+4)+',99'}
+async function khStatsSend(id,body){try{const r=await fetch(KH_STATS_API+'/event/'+encodeURIComponent(String(id)),{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return r.ok}catch(e){return false}}
+async function khStatsLoad(id){const box=document.getElementById('khRaShared');if(!box)return;try{const r=await fetch(KH_STATS_API+'/stats/'+encodeURIComponent(String(id)),{mode:'cors',credentials:'omit',cache:'no-store'});if(!r.ok)throw new Error('unavailable');const d=await r.json();if(!box.isConnected)return;const bands=Object.entries(d.scores||{}).filter(([k,v])=>Number(v)>=5).sort((a,b)=>Number(a[0])-Number(b[0]));box.innerHTML='<div><small>⭐ Tahmini aktif favori</small><strong>'+Math.max(0,Number(d.favorites)||0).toLocaleString('tr-TR')+'</strong></div><div><small>📊 Puan aralıkları</small><strong>'+(bands.length?bands.map(([k,v])=>khStatsBucketLabel(k)+': '+v+' kişi').join(' · '):'Henüz yeterli anonim katılım yok')+'</strong></div>'}catch(e){if(box.isConnected)box.innerHTML='<div><small>⭐ Tahmini aktif favori</small><strong>Şu an alınamıyor</strong></div><div><small>📊 Puan aralıkları</small><strong>İstatistik hizmeti henüz etkin değil</strong></div>'}}
+async function khStatsFav(id,added){if(oku('k_stats_consent')!=='1')return;const list=khStatsRead('k_stats_favs',[]),has=list.includes(String(id));if(added&&!has){list.push(String(id));khStatsWrite('k_stats_favs',list);await khStatsSend(id,{type:'favorite',delta:1})}if(!added&&has){khStatsWrite('k_stats_favs',list.filter(x=>x!==String(id)));await khStatsSend(id,{type:'favorite',delta:-1})}}
+async function khStatsScore(id,score){if(oku('k_stats_consent')!=='1')return;const next=khStatsBucket(score);if(!next)return;const map=khStatsRead('k_stats_scores',{}),prev=map[String(id)];if(prev===next)return;if(prev)await khStatsSend(id,{type:'score',bucket:prev,delta:-1});map[String(id)]=next;khStatsWrite('k_stats_scores',map);await khStatsSend(id,{type:'score',bucket:next,delta:1})}
+async function khStatsSetConsent(enabled,currentId,currentScore){if(enabled){yaz('k_stats_consent','1');const synced=khStatsRead('k_stats_favs',[]);for(const id of favoriler)if(!synced.includes(String(id))){synced.push(String(id));await khStatsSend(id,{type:'favorite',delta:1})}khStatsWrite('k_stats_favs',synced);if(currentId)await khStatsScore(currentId,currentScore)}else{yaz('k_stats_consent','0');const synced=khStatsRead('k_stats_favs',[]);for(const id of synced)await khStatsSend(id,{type:'favorite',delta:-1});khStatsWrite('k_stats_favs',[]);const scores=khStatsRead('k_stats_scores',{});for(const [id,bucket] of Object.entries(scores))await khStatsSend(id,{type:'score',bucket,delta:-1});khStatsWrite('k_stats_scores',{})}if(currentId)khStatsLoad(currentId)}
+
 function modalAc(id){
   const i=tum.find(x=>String(x.id)===String(id)); if(!i) return;
   id=String(i.id);
@@ -372,7 +384,8 @@ function modalAc(id){
     let sonuc='Puan karşılaştırması yapılamıyor.';
     if(puan>0&&taban>0) sonuc=puan>=taban?'Girilen puanın ilandaki taban puanı karşılıyor.':'Girilen puanın ilandaki taban puanının altında.';
     else if(puan>0&&i.kpssVar===false) sonuc='İlan verisinde KPSS şartı görünmüyor; resmî metni kontrol et.';
-    return '<section class="kh-rakip-analiz" aria-label="Analiz ve rakipler"><div class="kh-ra-head"><span>▥</span><div><b>Analiz &amp; Rakipler</b><small>Kişisel ve cihazında yapılan değerlendirme</small></div></div><div class="kh-ra-grid"><div><small>Senin KPSS puanın</small><strong>'+esc(puanMetni)+'</strong></div><div><small>İlan taban puanı</small><strong>'+esc(tabanMetni)+'</strong></div></div><p class="kh-ra-result">'+esc(sonuc)+'</p><div class="kh-ra-note"><b>Rakip sıralaması neden görünmüyor?</b><br>Diğer kullanıcıların puanlarını veya favorilerini toplamıyoruz. Bu nedenle “önünde 55 kişi”, “56. sıradasın” gibi doğrulanamayan sayılar üretmiyoruz. Kişisel bilgilerin ve puanın başka kullanıcılara gönderilmez.</div><div class="kh-ra-foot">Bu değerlendirme resmî başvuru sırası veya atanma olasılığı değildir. Son karar ve şartlar için kurumun resmî ilanını esas al.</div></section>';
+    const katilim=oku('k_stats_consent')==='1';
+    return '<section class="kh-rakip-analiz" data-kh-ilan="'+esc(i.id)+'" aria-label="Analiz ve rakipler"><div class="kh-ra-head"><span>▥</span><div><b>Analiz &amp; Rakipler</b><small>Puan karşılaştırması ve anonim toplu istatistik</small></div></div><div class="kh-ra-grid"><div><small>Senin KPSS puanın</small><strong>'+esc(puanMetni)+'</strong></div><div><small>İlan taban puanı</small><strong>'+esc(tabanMetni)+'</strong></div></div><p class="kh-ra-result">'+esc(sonuc)+'</p><div class="kh-ra-shared" id="khRaShared" aria-live="polite"><div><small>⭐ Tahmini aktif favori</small><strong>İstatistik yükleniyor…</strong></div><div><small>📊 Puan aralıkları</small><strong>İstatistik yükleniyor…</strong></div></div><label class="kh-ra-consent"><input type="checkbox" data-kh-consent '+(katilim?'checked':'')+'> <span><b>Anonim ilan istatistiklerine katıl</b><small>Onay verirsen yalnızca bu ilana ait favori hareketin ve 5 puanlık KPSS aralığın toplu sayımlara eklenir. Adın, e-postan, tam puanın ve profilin gönderilmez. İstediğin zaman kapatabilirsin.</small></span></label><div class="kh-ra-note">Sayılar yaklaşık toplu göstergelerdir; favori sayısı benzersiz kişi sayısı garantisi vermez. Puan aralıkları en az 5 katılım olduğunda gösterilir.</div><div class="kh-ra-foot">Bu istatistikler resmî başvuru listesi, gerçek rakip sırası veya atanma olasılığı değildir. Kurumun resmî ilanını esas al. İstatistik hizmeti bağlantısı henüz kurulmamışsa veriler gösterilmez.</div></section>';
   })();
   const giris=(i.durum==='bilinmiyor')?`<div class="puan-giris"><input type="number" step="0.01" min="40" max="100" placeholder="Taban puanı biliyorsan yaz" data-id="${esc(i.id)}"><button type="button" data-kaydet="${esc(i.id)}">Kaydet</button></div>`:'';
   const f=favoriler.has(id), kopya=String(i.link).includes('#');
@@ -392,6 +405,7 @@ function modalAc(id){
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
      <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
      <div class="m-not">Bilgiler ilan metninden otomatik okunur ve hatalı olabilir. Başvuru her zaman resmî ilandaki yöntemle yapılır.</div></div></div>`;
+  khStatsLoad(id); if(oku('k_stats_consent')==='1')khStatsScore(id,d.puan);
   $('modal').hidden=false; document.body.classList.add('modal-acik'); modalId=id; katmanAc();
   $('modalIc').scrollTop=0; const k=$('modalIc').querySelector('[data-mkapat]'); if(k) k.focus();
 }
@@ -403,6 +417,7 @@ function katmanBirak(){ setTimeout(()=>{ if(katman&&$('modal').hidden&&$('zilPan
 function videoKapaliMi(){const k=document.getElementById('khVideo');return !k||k.hidden}
 window.addEventListener('popstate',()=>{ if(katman){ katman=false; const m=!$('modal').hidden, z=!$('zilPanel').hidden;
   if(m) modalKapat(); if(z) zilKapat(); } });
+$('modalIc').addEventListener('change',e=>{const c=e.target.closest('[data-kh-consent]');if(!c)return;const panel=c.closest('.kh-rakip-analiz'),id=panel&&panel.dataset.khIlan;khStatsSetConsent(c.checked,id,Number(durum().puan)||0).then(()=>khStatsLoad(id))});
 function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null;katmanBirak()}
 
 function ozetCiz(d,bugun){
@@ -729,7 +744,7 @@ const listeTik=e=>{
     t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#0b2a4a;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:90vw';
     document.body.appendChild(t);setTimeout(()=>t.remove(),4500)}
   const f=e.target.closest('[data-fav]');
-  if(f){const id=f.dataset.fav, eklendi=!favoriler.has(id);favoriler.has(id)?favoriler.delete(id):favoriler.add(id);yaz('k_fav',JSON.stringify([...favoriler]));try{window.khSenkron&&khSenkron()}catch(x){}listele();if(modalId)modalAc(modalId);if(eklendi)favoriHesapHatirlat();return}
+  if(f){const id=f.dataset.fav, eklendi=!favoriler.has(id);favoriler.has(id)?favoriler.delete(id):favoriler.add(id);khStatsFav(id,eklendi);yaz('k_fav',JSON.stringify([...favoriler]));try{window.khSenkron&&khSenkron()}catch(x){}listele();if(modalId)modalAc(modalId);if(eklendi)favoriHesapHatirlat();return}
   const k=e.target.closest('[data-kaydet]');
   if(k){const id=k.dataset.kaydet,g=e.currentTarget.querySelector(`input[data-id="${CSS.escape(id)}"]`),v=parseFloat(String(g.value).replace(',','.'));
     if(!(v>=40&&v<=100)){g.style.borderColor='var(--kirmizi)';return}
@@ -965,5 +980,5 @@ window.addEventListener('online',()=>veriYenile(false));
     location.href='intent://'+gec.replace(/^https?:\/\//,'')+'#Intent;scheme='+u.protocol.replace(':','')+';action=android.intent.action.VIEW;S.browser_fallback_url='+encodeURIComponent(gec)+';end';
   },true);
 })();
-(function(){var st=document.createElement('style');st.textContent=".kh-rakip-analiz{margin:14px 0;padding:15px;border:1px solid #d8c9f4;border-radius:16px;background:linear-gradient(145deg,#fbf9ff,#f2effb);color:#202338}.kh-ra-head{display:flex;gap:10px;align-items:center;color:#7040bd;font-size:16px}.kh-ra-head>span{font-size:25px}.kh-ra-head small{display:block;color:#687084;font-size:12px;margin-top:2px}.kh-ra-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0}.kh-ra-grid>div{background:#fff;border:1px solid #e4def0;border-radius:11px;padding:10px}.kh-ra-grid small{display:block;color:#697184;font-size:11px}.kh-ra-grid strong{display:block;font-size:17px;margin-top:4px}.kh-ra-result{font-weight:700;margin:8px 0;color:#26334a}.kh-ra-note{font-size:12px;line-height:1.55;background:#fff;border-left:3px solid #8050c5;border-radius:8px;padding:10px;color:#4d5669}.kh-ra-foot{font-size:11px;color:#70798b;margin-top:9px;line-height:1.45}";document.head.appendChild(st)})();
+(function(){var st=document.createElement('style');st.textContent=".kh-ra-shared{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}.kh-ra-shared>div{background:#fff;border:1px solid #e4def0;border-radius:11px;padding:10px}.kh-ra-shared small{display:block;color:#697184;font-size:11px}.kh-ra-shared strong{display:block;font-size:15px;margin-top:4px;line-height:1.5}.kh-ra-consent{display:flex;gap:9px;align-items:flex-start;background:#fff;border:1px solid #d8c9f4;border-radius:11px;padding:11px;margin:10px 0}.kh-ra-consent input{width:19px;height:19px;flex:0 0 auto;margin-top:2px;accent-color:#7040bd}.kh-ra-consent b,.kh-ra-consent small{display:block}.kh-ra-consent b{font-size:13px}.kh-ra-consent small{font-size:11px;line-height:1.5;color:#697184;margin-top:4px}";document.head.appendChild(st)})();
 
