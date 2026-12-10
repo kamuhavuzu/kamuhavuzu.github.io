@@ -266,8 +266,8 @@ function ilanlaraKaydir(){
  },60);
 }
 function hizliProfilDoldur(){
- const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value;
- $("fEgitim").value=edu;bolumDoldur();otoTur();$("fSehir").value=city||"Tümü";$("fPuan").value=score;$("fBolumYaz").value=dept;
+ const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value,age=$("krQuickAge").value,license=$("krQuickLicense").value;
+ $("fEgitim").value=edu;bolumDoldur();otoTur();$("fSehir").value=city||"Tümü";$("fPuan").value=score;$("fBolumYaz").value=dept;$("fYas").value=age;$("fEhliyet").value=license;
  kaydet();yaz("k_quick_edu",edu);yaz("k_quick_city",city);yaz("k_quick_score",score);yaz("k_quick_dept",dept);
  yenidenCiz();ilanlaraKaydir();
 }
@@ -650,9 +650,9 @@ $('btnTamam').addEventListener('click',()=>{
     setTimeout(()=>{b.classList.remove('tamam');ik.textContent='🔍';mt.textContent='Tamam / Filtrele'},1700)},450);
 });
 $('krQuickCity').innerHTML='<option value="">Tüm Türkiye</option>'+SEHIRLER.map(x=>'<option>'+esc(x)+'</option>').join('');
-$('krQuickEdu').value=oku('k_quick_edu')||'';$('krQuickCity').value=oku('k_quick_city')||'';$('krQuickScore').value=oku('k_quick_score')||'';$('krQuickDept').value=oku('k_quick_dept')||'';
+$('krQuickEdu').value=oku('k_quick_edu')||'';$('krQuickCity').value=oku('k_quick_city')||'';$('krQuickScore').value=oku('k_quick_score')||'';$('krQuickDept').value=oku('k_quick_dept')||'';$('krQuickAge').value=oku('k_yas')||'';$('krQuickLicense').value=oku('k_ehliyet')||'';
 $('krQuickApply').addEventListener('click',hizliProfilDoldur);
-$('krQuickReset').addEventListener('click',()=>{['krQuickEdu','krQuickCity','krQuickScore','krQuickDept'].forEach(id=>$(id).value='');hizliProfilDoldur()});
+$('krQuickReset').addEventListener('click',()=>{['krQuickEdu','krQuickCity','krQuickScore','krQuickDept','krQuickAge','krQuickLicense'].forEach(id=>$(id).value='');hizliProfilDoldur()});
 $('krSaveSearch').addEventListener('click',()=>{let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(e){};if(a.length>=8){alert('En fazla 8 arama saklayabilirsin. Önce birini sil.');return}const x=aramaAnlikDurum();x.name=prompt('Bu aramaya bir ad ver:',x.name);if(!x.name)return;a.push(x);yaz('k_saved_searches',JSON.stringify(a));kayitliAramaCiz()});
 $('krSavedSearches').addEventListener('change',e=>{if(e.target.value==='')return;let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};const x=a[+e.target.value];if(x){aramaUygula(x);ilanlaraKaydir()}});
 $('krDeleteSearch').addEventListener('click',()=>{const el=$('krSavedSearches');if(el.value===''){alert('Önce silinecek aramayı seç.');return}let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};a.splice(+el.value,1);yaz('k_saved_searches',JSON.stringify(a));kayitliAramaCiz()});
