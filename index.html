@@ -576,7 +576,17 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 @media(max-width:850px){.kr-quick-match{grid-template-columns:1fr}.kr-quick-actions{grid-column:1}.kr-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kr-analytics-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.kr-quick-match{padding:13px}.kr-quick-grid{grid-template-columns:1fr 1fr}.kr-analytics-grid{grid-template-columns:1fr}.kr-saved-search select{flex:1;min-width:120px}}
 </style>
-
+<style>
+.kh-profile-extra{grid-column:1/-1;border:1px solid var(--cizgi);border-radius:12px;padding:11px;background:var(--bg);color:var(--yazi)}
+.kh-profile-extra summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--yazi)}
+.kh-profile-group{margin-top:13px}.kh-profile-group>b{display:block;font-size:11px;margin-bottom:7px}.kh-profile-group>p{font-size:10px;color:var(--soluk);margin:0 0 7px}
+.kh-profile-options{display:flex;flex-wrap:wrap;gap:7px}
+.kh-profile-options label{display:flex;align-items:center;gap:5px;padding:7px 9px;border:1px solid var(--cizgi);border-radius:9px;background:var(--kart);font-size:11px;color:var(--yazi)}
+.kh-profile-options input{accent-color:#7040bd}
+.kh-profile-flags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.kh-profile-sgk{display:grid;gap:5px;margin-top:12px}.kh-profile-sgk a{color:#7040bd;font-size:11px;font-weight:750}.kh-profile-sgk small{font-size:10px;color:var(--soluk);line-height:1.5}
+@media(max-width:560px){.kh-profile-flags{grid-template-columns:1fr}}
+</style>
 <style>#krInstallApp[hidden]{display:none}#krInstallApp{border:1px solid #b8cce0!important;border-radius:8px!important;background:#edf4fb!important;color:#174d7a!important;font-weight:750!important}@media(max-width:600px){#krInstallApp{white-space:nowrap}}</style>
 <style>body .mini{flex:0 0 260px}body .mini b{font-size:13px;font-weight:700;line-height:1.35;color:var(--yazi)}body .mini span{display:block;font-size:12px;line-height:1.4;text-transform:none;letter-spacing:0;font-weight:500;color:var(--soluk)}.ikon-btn{display:inline-flex;align-items:center;justify-content:center;padding:0}</style>
 <style>
@@ -746,6 +756,26 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
       <label>Bölümün (isteğe bağlı)<input id="krQuickDept" type="text" maxlength="80" placeholder="Örn. Bölümü"></label>
       <label>Yaşın (isteğe bağlı)<input id="krQuickAge" type="number" min="15" max="70" inputmode="numeric" placeholder="Yaşın"></label>
       <label>Sürücü belgen<select id="krQuickLicense"><option value="">Belirtmek istemiyorum</option><option value="Var">Var</option><option value="Yok">Yok</option></select></label>
+      <label>Toplam SGK günün<input id="krQuickSgk" type="number" min="0" max="20000" inputmode="numeric" placeholder="Örn. 1200"></label>
+      <label>Staj günün (isteğe bağlı)<input id="krQuickIntern" type="number" min="0" max="10000" inputmode="numeric" placeholder="Örn. 40"></label>
+      <details class="kh-profile-extra"><summary>Ek bilgilerini ve belgelerini ekle</summary>
+        <div class="kh-profile-group"><b>Ehliyet sınıfları</b><div class="kh-profile-options" id="khLicenseOptions">
+          <label><input type="checkbox" value="A" data-profile-license> A</label><label><input type="checkbox" value="B" data-profile-license> B</label><label><input type="checkbox" value="C" data-profile-license> C</label><label><input type="checkbox" value="CE" data-profile-license> CE</label><label><input type="checkbox" value="D" data-profile-license> D</label><label><input type="checkbox" value="E" data-profile-license> E</label><label><input type="checkbox" value="F" data-profile-license> F</label><label><input type="checkbox" value="G" data-profile-license> G</label><label><input type="checkbox" value="M" data-profile-license> M</label><label><input type="checkbox" value="T" data-profile-license> T</label>
+        </div></div>
+        <div class="kh-profile-group"><b>Sana uyan ilanları bulmak için</b><div class="kh-profile-options kh-profile-flags">
+          <label><input type="checkbox" id="khDisabled"> Engelli raporum var</label>
+          <label><input type="checkbox" id="khSecurity"> Özel güvenlik kartım var</label>
+          <label><input type="checkbox" id="khStudent"> Şu an öğrenciyim</label>
+          <label><input type="checkbox" id="khInsured"> Sigortalı çalıştım</label>
+          <label><input type="checkbox" id="khNeverWorked"> Hiç sigortalı çalışmadım / stajım olmadı</label>
+        </div></div>
+        <div class="kh-profile-group"><b>Sertifika ve belgeler</b><p>Yalnızca gerçekten sahip olduğun belgeleri seç.</p>
+          <div class="kh-profile-options kh-profile-docs" id="khDocumentOptions">
+          <label><input type="checkbox" value="Bilgisayar İşletmenliği" data-profile-document> Bilgisayar İşletmenliği</label><label><input type="checkbox" value="Hijyen Belgesi" data-profile-document> Hijyen Belgesi</label><label><input type="checkbox" value="İlk Yardım" data-profile-document> İlk Yardım</label><label><input type="checkbox" value="Aşçılık" data-profile-document> Aşçılık</label><label><input type="checkbox" value="Mesleki Yeterlilik" data-profile-document> Mesleki Yeterlilik</label><label><input type="checkbox" value="Yabancı Dil Belgesi" data-profile-document> Yabancı Dil Belgesi</label><label><input type="checkbox" value="SRC 1 · Uluslararası yolcu" data-profile-document> SRC 1 · Uluslararası yolcu</label><label><input type="checkbox" value="SRC 2 · Yurtiçi yolcu" data-profile-document> SRC 2 · Yurtiçi yolcu</label><label><input type="checkbox" value="SRC 3 · Uluslararası yük" data-profile-document> SRC 3 · Uluslararası yük</label><label><input type="checkbox" value="SRC 4 · Yurtiçi yük" data-profile-document> SRC 4 · Yurtiçi yük</label><label><input type="checkbox" value="SRC 5 · Tehlikeli madde" data-profile-document> SRC 5 · Tehlikeli madde</label><label><input type="checkbox" value="A Sınıfı İş Güvenliği" data-profile-document> A Sınıfı İş Güvenliği</label><label><input type="checkbox" value="B Sınıfı İş Güvenliği" data-profile-document> B Sınıfı İş Güvenliği</label><label><input type="checkbox" value="C Sınıfı İş Güvenliği" data-profile-document> C Sınıfı İş Güvenliği</label><label><input type="checkbox" value="Forklift Operatörü" data-profile-document> Forklift Operatörü</label><label><input type="checkbox" value="İş Makineleri Operatörü" data-profile-document> İş Makineleri Operatörü</label><label><input type="checkbox" value="Kaynakçılık" data-profile-document> Kaynakçılık</label>
+          </div>
+        </div>
+        <div class="kh-profile-sgk"><a href="https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu" target="_blank" rel="noopener">↗ e-Devlet SGK Tescil ve Hizmet Dökümü'nü aç</a><small>SGK gününü e-Devlet'ten kontrol edip kendin gir. Staj günleri kurumun ilan şartlarına göre ayrıca değerlendirilebilir.</small></div>
+      </details>
     </div>
     <div class="kr-quick-actions"><button type="button" id="krQuickApply">Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset">Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
   </section>
