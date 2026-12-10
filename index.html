@@ -22,8 +22,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="KamuHavuzu · Kamu personel alım ilanları">
 <meta property="og:description" content="Tüm kamu alımları tek havuzda. Eğitim, KPSS puanı ve şehre göre filtrele.">
 <meta property="og:image" content="https://kamuhavuzu.github.io/logo-yazili.png"><meta property="og:url" content="https://kamuhavuzu.github.io/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; worker-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.googletagservices.com https://*.adtrafficquality.google https://*.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.ilan.gov.tr https://ilan.gov.tr https://kariyerkapisi.gov.tr https://medya.ilan.gov.tr https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://*.adtrafficquality.google; frame-src https://www.youtube-nocookie.com https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net; connect-src 'self' https://*.workers.dev https://raw.githubusercontent.com https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://*.adtrafficquality.google; base-uri 'none'; form-action 'none'">
-<script src="cerez.js"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; worker-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.ilan.gov.tr https://ilan.gov.tr https://kariyerkapisi.gov.tr https://medya.ilan.gov.tr; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <!-- AdSense kodu, kullanıcı çerez tercihini kabul ederse cerez.js tarafından yüklenir. -->
 <meta name="referrer" content="no-referrer">
 <style>
@@ -784,13 +783,12 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
     <div class="kh-track-head"><div><span class="kr-kicker">KİŞİSEL TAKİP</span><h2 id="khTrackTitle">Başvurularım</h2><p>İlgilendiğin ilanları ve başvuru aşamalarını tek yerde takip et.</p></div><button type="button" id="khTrackCalendar" class="btn-ikinci">📅 Takvime aktar</button></div>
     <div class="kh-track-counts" id="khTrackCounts"></div>
     <div id="khTrackList" class="kh-track-list"><p class="kh-track-empty">Bir ilanın detayını açıp takip etmeye başlayabilirsin.</p></div>
-    <p class="kh-track-note">Kayıtlar cihazında tutulur. Hesabına giriş yaptıysan şifreli hesap eşitlemesiyle diğer cihazlarında da kullanılabilir.</p>
+    <p class="kh-track-note">Kayıtlar yalnızca bu cihazdaki tarayıcıda tutulur. Hesap eşitlemesi kapalıdır; başka cihazlara aktarılmaz.</p>
   </section>
   <div class="kr-stats">
     <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
     <div class="sayac kr-stat"><b id="sKontenjan">0</b><span>toplam kontenjan</span></div>
     <div class="sayac kr-stat"><b id="sKurum">0</b><span>kurum</span></div>
-    <div class="sayac kr-stat"><b id="sUyeler" aria-live="polite">—</b><span>kayıtlı üye</span></div>
     <div class="sayac kr-stat kr-stat-deadline kr-stat-link" data-sekme="son" title="Son başvurusu yaklaşan ilanlar"><b id="sBugun">0</b><span>bugün / yarın bitiyor</span></div>
     <div class="sayac kr-stat kr-stat-link" data-sekme="yakin" title="Başvurusu henüz başlamamış ilanlar"><b id="sYakin">0</b><span>yakında açılacak</span></div>
     <div class="sayac kr-stat kr-stat-link" data-sekme="yeni7" title="Son 7 günde eklenen ilanlar"><b id="sYeni7">0</b><span>yeni eklenen</span></div>
@@ -903,59 +901,14 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 window.addEventListener('error',function(e){var c=document.getElementById('canli');if(c)c.innerHTML='⚠ Sayfa kodunda hata: '+String(e.message).replace(/</g,'&lt;')+' (satır '+e.lineno+')'});
 window.addEventListener('unhandledrejection',function(e){var c=document.getElementById('canli');if(c)c.innerHTML='⚠ Veri hatası: '+String(e.reason).replace(/</g,'&lt;')});
 </script>
+<script>
+(function(){try{["kh_oturum","kh_eposta","kh_senk_t"].forEach(function(k){localStorage.removeItem(k)});}catch(e){}})();
+</script>
 <script src="app.js"></script>
 <script>
-(function () {
-  try {
-    if (location.hostname !== "kamuhavuzu.github.io") return;
-    try { if (localStorage.getItem("kh_ben") === "1") return; } catch (e) {}
-    var W = "https://kamuhavuzu-push.nazanamk.workers.dev";
-    function gonder(yol, v) {
-      try { fetch(W + yol, { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify(v) }).catch(function () {}); } catch (e) {}
-    }
-    gonder("/say", { sayfa: location.pathname, ref: document.referrer });
-    var harita = null, bekle = [], yukleniyor = false, gonderildi = {};
-    function bitir() { bekle.forEach(function (f) { f(); }); bekle = []; }
-    function dene(adresler) {
-      if (!adresler.length) { harita = {}; bitir(); return; }
-      fetch(adresler[0], { cache: "force-cache" })
-        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-        .then(function (j) {
-          harita = {};
-          (j.ilanlar || []).forEach(function (i) { harita[String(i.id)] = { b: i.title || "", k: i.institution || "" }; });
-          bitir();
-        })
-        .catch(function () { dene(adresler.slice(1)); });
-    }
-    function haritaHazirla(cb) {
-      if (harita) return cb();
-      bekle.push(cb);
-      if (yukleniyor) return;
-      yukleniyor = true;
-      dene(["ilanlar-site.json", "ilanlar.json", "https://raw.githubusercontent.com/kamuhavuzu/kamuhavuzu.github.io/main/ilanlar-site.json"]);
-    }
-    document.addEventListener("click", function (ev) {
-      try {
-        var t = ev.target;
-        if (!t || !t.closest) return;
-        var kart = t.closest("article.ilan[data-id]");
-        if (!kart || t.closest("button,input,[data-kopya]")) return;
-        var id = kart.getAttribute("data-id");
-        if (!id || gonderildi[id]) return;
-        gonderildi[id] = 1;
-        haritaHazirla(function () {
-          var b = harita[id] || {};
-          gonder("/olay", { id: id, b: b.b || "", k: b.k || "", tur: "detay" });
-        });
-      } catch (e) {}
-    }, true);
-  } catch (e) {}
-})();
-</script>
-<script src="bildirim.js"></script>
+
+<script src="bildirim.js" defer></script>
 <script src="basvuru-takip.js" defer></script>
-<script src="hesap.js"></script>
-<script src="uye-sayaci.js" defer></script>
 <script src="tur.js" defer></script>
 </body>
 </html>
