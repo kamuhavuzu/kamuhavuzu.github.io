@@ -900,6 +900,7 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 window.addEventListener('error',function(e){var c=document.getElementById('canli');if(c)c.innerHTML='⚠ Sayfa kodunda hata: '+String(e.message).replace(/</g,'&lt;')+' (satır '+e.lineno+')'});
 window.addEventListener('unhandledrejection',function(e){var c=document.getElementById('canli');if(c)c.innerHTML='⚠ Veri hatası: '+String(e.reason).replace(/</g,'&lt;')});
 </script>
+<div id="krEkle" hidden role="status"><div id="krEkleMetin"></div><button type="button" id="krEkleKapat" aria-label="Kapat">Kapat</button></div>
 <script src="app.js"></script>
 <script src="hesap.js" defer></script>
 <script src="bildirim.js" defer></script>
