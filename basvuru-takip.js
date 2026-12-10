@@ -18,8 +18,8 @@ function attachModal(){
  var modal=document.getElementById("modal"),ic=document.getElementById("modalIc");if(!modal||!ic||modal.hidden)return;
  var fav=ic.querySelector("button[data-fav]"),side=ic.querySelector(".m-yan");if(!fav||!side)return;
  var id=fav.getAttribute("data-fav");if(!id||ic.querySelector("[data-kh-current]"))return;
- var title=ic.querySelector("h2"),institution=ic.querySelector(".m-kurum"),deadline="";
- Array.prototype.forEach.call(ic.querySelectorAll(".m-satir"),function(row){var label=row.querySelector("span");if(label&&label.textContent.trim()==="Son başvuru"){var b=row.querySelector("b");deadline=b?b.textContent.trim().split(" (")[0]:""}});
+ var title=ic.querySelector("h2"),institution=ic.querySelector(".m-kurum"),deadline="",startDate="";
+ Array.prototype.forEach.call(ic.querySelectorAll(".m-satir"),function(row){var label=row.querySelector("span"),b=row.querySelector("b");if(!label||!b)return;var v=b.textContent.trim().split(" (")[0];if(label.textContent.trim()==="Son başvuru")deadline=v;if(label.textContent.trim()==="Başvuru başlangıcı")startDate=v;});
  var link=ic.querySelector("a.btn-ana");
  var wrap=document.createElement("div");wrap.className="kh-track-modal";
  var label=document.createElement("label");label.textContent="Başvurularımda takip et";label.htmlFor="khTrackStatus";
@@ -32,15 +32,16 @@ function attachModal(){
  select.addEventListener("change",function(){
   var d=read();
   if(!select.value)delete d[id];
-  else d[id]={status:select.value,title:title?title.textContent:"Kamu ilanı",institution:institution?institution.textContent:"",deadline:deadline,link:link?link.href:"",updated:Date.now()};
+  else d[id]={status:select.value,title:title?title.textContent:"Kamu ilanı",institution:institution?institution.textContent:"",deadline:deadline,startDate:startDate,link:link?link.href:"",updated:Date.now()};
   write(d);render();
  });
 }
 function exportCalendar(){
- var d=read(),items=Object.keys(d).map(function(k){return d[k]}).filter(function(x){return x&&x.deadline});
+ var d=read(),items=Object.keys(d).map(function(k){return d[k]}).filter(function(x){return x&&(x.deadline||x.startDate)});
  if(!items.length){alert("Takvime aktarılabilecek tarihli takip ilanı yok.");return}
  function clean(s){return String(s||"").replace(/\\/g,"\\\\").replace(/,/g,"\\,").replace(/;/g,"\\;").replace(/\r?\n/g,"\\n")}
- var events=items.map(function(x){var m=String(x.deadline).match(/(\d{2})\.(\d{2})\.(\d{4})/);if(!m)return "";var date=m[3]+m[2]+m[1];return "BEGIN:VEVENT\r\nUID:"+encodeURIComponent(x.link||x.title)+"@kamuhavuzu\r\nDTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"")+"\r\nDTSTART;VALUE=DATE:"+date+"\r\nSUMMARY:"+clean("Son başvuru: "+x.title)+"\r\nDESCRIPTION:"+clean(x.institution+" · KamuHavuzu başvuru takibi")+"\r\nEND:VEVENT"}).filter(Boolean);
+ var stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,""),events=[];
+ items.forEach(function(x){[[x.startDate,"Başvuru açılıyor: "],[x.deadline,"Son başvuru: "]].forEach(function(pair,n){var m=String(pair[0]||"").match(/(\d{2})\.(\d{2})\.(\d{4})/);if(!m)return;var date=m[3]+m[2]+m[1];events.push("BEGIN:VEVENT\r\nUID:"+encodeURIComponent((x.link||x.title)+"-"+n)+"@kamuhavuzu\r\nDTSTAMP:"+stamp+"\r\nDTSTART;VALUE=DATE:"+date+"\r\nSUMMARY:"+clean(pair[1]+x.title)+"\r\nDESCRIPTION:"+clean(x.institution+" · KamuHavuzu başvuru takibi")+"\r\nBEGIN:VALARM\r\nTRIGGER:-P1D\r\nACTION:DISPLAY\r\nDESCRIPTION:"+clean(pair[1]+x.title)+"\r\nEND:VALARM\r\nEND:VEVENT")})});
  if(!events.length){alert("Son başvuru tarihleri takvim biçimine dönüştürülemedi.");return}
  var blob=new Blob(["BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//KamuHavuzu//TR\r\n"+events.join("\r\n")+"\r\nEND:VCALENDAR"],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
  a.href=url;a.download="kamuhavuzu-basvuru-takvimi.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},1000);
