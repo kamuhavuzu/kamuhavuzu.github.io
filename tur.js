@@ -6,6 +6,7 @@ function ss(){try{localStorage.setItem(K,"1")}catch(e){}}
 var STEPS=[
  {s:"#mnHesap",top:1,t:"Giriş yap / üye ol",d:"Favorilerin ve bildirim ayarların hesabına kaydolur, telefonda ve bilgisayarda aynı kalır."},
  {s:"#btnZil",top:1,t:"Bildirimleri aç",d:"Yeni ilan çıkınca ya da son başvuru günü yaklaşınca sana haber verelim."},
+ {s:"header details > summary",top:1,t:"Uygulama gibi yükle",d:"Menüden “Uygulamayı yükle”ye dokun (ya da tarayıcı menüsünden “Ana ekrana ekle”). Site telefonunda uygulama gibi açılır."},
  {s:"#khVideoBtn",top:1,t:"Günün ilanı videosu",d:"Öne çıkan ilanı kısa bir videoyla öğrenebilirsin."},
  {s:"#q",t:"İlan ara",d:"Kurum, unvan veya şehir yaz; örneğin “zabıta” ya da “Ankara”."},
  {s:".kr-stats",t:"Hızlı filtreler",d:"Son günü yaklaşan, yakında açılacak ve yeni eklenen ilanlara buradan tek dokunuşla ulaş."},
