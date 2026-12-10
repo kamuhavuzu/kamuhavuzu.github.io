@@ -15,7 +15,7 @@ section{background:var(--c);border:1px solid var(--l);border-radius:14px;padding
 h1{font-size:22px}h2{margin:0 0 8px;font-size:19px}a{color:var(--p)}
 ul{padding-left:20px}li{margin-bottom:6px}.k{color:var(--m);font-size:13px}
 nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}nav a{font-size:14px}
-</style><script src="cerez.js"></script>
+</style>
 </head><body>
 <header><a href="./">← KamuHavuzu</a></header>
 <main>
@@ -38,67 +38,26 @@ nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}nav a{font-size:14px}
 <li>Sitenin kodu ve tasarımı otomatik toplama ve kopyalama yoluyla kötüye kullanılmamalıdır.</li>
 </ul></section>
 
-<section id="gizlilik"><h2>Kişisel Verilerin Korunması ve KVKK Aydınlatma Metni</h2>
-<p><b>Veri sorumlusu:</b> Yunus Akçiçek KamuHavuzu bağımsız bir internet platformudur. <b>İletişim:</b> <a href="mailto:kamuhavuzu@gmail.com">kamuhavuzu@gmail.com</a>.</p>
-<p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesi uyarınca bilgilendirme amacıyla hazırlanmıştır. KamuHavuzu'nda hesap açmak isteğe bağlıdır; hesap açmadan tüm özellikler kullanılabilir. Site, hiçbir durumda kullanıcıdan ad, soyad, T.C. kimlik numarası, doğum tarihi ya da telefon numarası talep etmez. Bununla birlikte, bazı teknik hizmetler ve isteğe bağlı özellikler kapsamında kişisel veri niteliği taşıyabilecek sınırlı veriler işlenebilir.</p>
-
-<h3>1. İşlenen veri kategorileri, amaçları ve hukuki sebepleri</h3>
-<ul>
-<li><b>Cihazda saklanan kullanıcı tercihleri:</b> KPSS puanı/türü, eğitim seviyesi, bölüm, şehir, filtreler, favoriler, kayıtlı aramalar, karşılaştırmalar, kontrol listeleri ve tema tercihi tarayıcının yerel depolamasında tutulur. Bu bilgiler ilanları cihazında filtrelemek ve kişiselleştirmek için kullanılır; hesap açmadığın sürece KamuHavuzu sunucusuna gönderilmez ve hiçbir durumda yapay zekâ sağlayıcılarına gönderilmez. Tarayıcı verilerini silerek kaldırabilirsin. Bu yerel özellikler, kullanıcı tarafından talep edilen hizmetin sunulması kapsamında çalışır.</li>
-<li><b>İsteğe bağlı kullanıcı hesabı:</b> Hesap açmayı seçersen e-posta adresin, şifren (yalnızca geri döndürülemez karma olarak), siteyi sana göre hazırlamak için tuttuğun tercihler (eğitim düzeyi, bölüm, KPSS türü ve puanı, şehir, yaş, ehliyet, kurum ve çalışma türü tercihleri, filtreler, favoriler, karşılaştırmalar, görüntülenen ilanlar), giriş yaptığında oturumunun açık kalmasını sağlayan oturum anahtarı ile rızanın verildiği zaman ve metin sürümü KamuHavuzu'nun Cloudflare Worker ve D1 veritabanında saklanır. Tercihler ve favoriler sunucuda şifreli tutulur ve site işletmecisi tarafından rutin olarak görüntülenmez; bunları gösteren bir yönetim ekranı bulunmaz. E-posta adresi giriş ve şifre sıfırlama için okunabilir biçimde saklanır. Ad, soyad, T.C. kimlik numarası, doğum tarihi ve telefon numarası istenmez ve saklanmaz. Amaç; hesabı oluşturmak, giriş yapmanı sağlamak, şifre sıfırlama e-postası göndermek ve bilgilerini her girişte yeniden girmeni önlemektir. Hukuki sebep, kayıt sırasında verdiğin açık rıza (KVKK m.5/1) ve hesabın kurulması/yürütülmesi için işlemenin gerekli olmasıdır (m.5/2-c). Yurt dışına aktarım için ayrı bir açık rıza kutusu işaretlenir. Rızanı, hesabını silerek dilediğin zaman geri alabilirsin.</li>
-<li><b>İsteğe bağlı web bildirimleri:</b> Bildirimleri açmayı seçersen tarayıcının oluşturduğu Push abonelik bilgileri (abonelik uç noktası ve şifreleme anahtarları) ile seçtiğin bildirim tercihleri (yeni ilan, son başvuru hatırlatması, günün öne çıkan ilanları, eğitim düzeyi; "bana uygun ilanlar" seçeneğini açarsan KPSS puanın ve puan türün; "favorilerimin son günü" seçeneğini açarsan favori ilanlarının numaraları) KamuHavuzu'nun Cloudflare Worker bildirim hizmetine gönderilir. Amaç yalnızca seçtiğin bildirimleri iletmektir. Bu özellik kullanıcı tarafından başlatılır ve tarayıcı izni gerektirir; hukuki sebep, ilgili bildirim işlemi için verilen açık rızadır (KVKK m.5/1). Bildirimleri kapattığında site abonelik uç noktasını silme isteğiyle bildirim hizmetine gönderir ve tarayıcı aboneliğini iptal etmeye çalışır. Cloudflare altyapısı, bu isteklerin IP adresi ve bağlantı bilgileri gibi teknik verilerini de kendi hizmet güvenliği kapsamında işleyebilir.</li>
-<li><b>Teknik erişim ve güvenlik verileri:</b> Site GitHub Pages üzerinde barındırılır. Barındırma ve güvenlik altyapısı kapsamında IP adresi, tarayıcı/cihaz bilgisi, erişim zamanı ve teknik günlükler GitHub tarafından işlenebilir. Site işletmecisinin bu barındırma günlüklerine doğrudan erişimi bulunmaz. Bu işlemler hizmetin güvenli ve çalışır tutulması için sağlayıcının kendi gizlilik ve güvenlik süreçleri kapsamında yürütülür.</li>
-<li><b>Reklam ve çerez verileri:</b> Google AdSense reklam kodu, yalnızca çerez tercih penceresinde “Kabul et” seçeneğini seçtiğinde yüklenir. Bu durumda Google ve reklam ortakları; çerez veya reklam tanımlayıcıları, IP adresi, cihaz/tarayıcı bilgisi ve reklam görüntüleme ya da etkileşim bilgilerini reklam sunma, ölçüm ve kötüye kullanımı önleme amaçlarıyla işleyebilir. Bu işlem, isteğe bağlı reklam teknolojileri için verdiğin açık rızaya dayanır (KVKK m.5/1). “Yalnızca gerekli” seçeneğini seçersen AdSense kodu yüklenmez. Tercihini Çerez Politikası bölümünden değiştirebilirsin.</li>
-<li><b>İletişim kayıtları:</b> Kamuhavuzu@gmail.com adresine kendin e-posta gönderirsen e-posta adresin, mesaj içeriğin ve yazışma bilgileri talebini yanıtlamak, hata/şikâyetleri değerlendirmek ve gerektiğinde hukuki yükümlülükleri yerine getirmek için işlenir. Hukuki sebep, talebinin yanıtlanması için gerekli olduğu ölçüde KVKK m.5/2(c), hakların tesisi/kullanılması/korunması için m.5/2(e) ve meşru menfaatin bulunduğu ölçüde m.5/2(f) hükümleridir.</li>
-<li><b>İlanların yapay zekâ ile analizi:</b> Otomatik ilan güncelleme sürecinde herkese açık ilanların başlığı, kurum adı, şehir bilgisi ve ilan açıklamasının bir bölümü; ilan şartlarını çıkarmak ve özetlemek amacıyla yapılandırılmış API hizmetlerine gönderilebilir. Yapılandırmada etkin olan sağlayıcıya göre Google Gemini, Groq, OpenRouter, Cloudflare Workers AI, OpenAI veya Mistral kullanılabilir. İlan metninde yayımlanmış kişi adı veya iletişim bilgisi bulunuyorsa bu bilgi de ilan metniyle birlikte sağlayıcıya iletilebilir. Kullanıcının KPSS puanı, eğitim/bölüm tercihi, favorileri veya cihazındaki profili bu analiz hizmetlerine gönderilmez. Sağlayıcıların kendi veri işleme ve saklama koşulları geçerlidir; ilgili hizmet sağlayıcıların gizlilik belgeleri ayrıca incelenmelidir.</li>
-</ul>
-
-<h3>2. Kişisel verilerin elde edilme yöntemi</h3>
-<p>Veriler; kullanıcının tarayıcısındaki yerel depolama alanı, isteğe bağlı hesap kaydı sırasında kullanıcının girdiği bilgiler, isteğe bağlı bildirim aboneliği sırasında tarayıcının oluşturduğu teknik bilgiler, kullanıcının kendi gönderdiği e-postalar, site barındırma ve reklam hizmetlerinin teknik altyapısı ve kamuya açık ilan kaynakları aracılığıyla elektronik ortamda elde edilebilir. Hesap açmak zorunlu değildir; hesap açman hâlinde e-posta adresin ve tercihlerin senin girişinle elde edilir.</p>
-
-<h3>3. Verilerin aktarılabileceği alıcı grupları</h3>
-<ul>
-<li><b>GitHub:</b> GitHub Pages barındırma ve teknik güvenlik altyapısı kapsamında.</li>
-<li><b>Cloudflare:</b> Kullanıcı isteğiyle açılan Web Push bildirimlerinin iletilmesi, isteğe bağlı hesapların ve şifreli tercihlerin saklanması ve bu hizmetlerin güvenliği kapsamında.</li>
-<li><b>Google ve reklam ortakları:</b> Yalnızca reklam çerezlerine izin verilmesi hâlinde AdSense reklamlarının sunulması ve ölçülmesi kapsamında.</li>
-<li><b>Yapay zekâ/API sağlayıcıları:</b> Yalnızca herkese açık ilan metinlerinin otomatik analiz edilmesi kapsamında; yapılandırmada etkin olan sağlayıcıya göre Gemini, Groq, OpenRouter, Cloudflare Workers AI, OpenAI veya Mistral.</li>
-<li><b>E-posta hizmet sağlayıcısı:</b> Kullanıcının kendi isteğiyle e-posta göndermesi hâlinde iletişimin alınması ve yanıtlanması, ayrıca hesap sahiplerine şifre sıfırlama e-postasının gönderilmesi kapsamında.</li>
-</ul>
-
-<h3>4. Yurt dışına aktarım hakkında</h3>
-<p>GitHub, Cloudflare, Google ve yapay zekâ/API sağlayıcılarının altyapıları Türkiye dışında bulunabilir veya verileri yurt dışındaki sistemlerde işleyebilir. Bu nedenle ilgili hizmetler kapsamında yurt dışına veri aktarımı söz konusu olabilir. Yurt dışına aktarım, KVKK'nın 9. maddesinde öngörülen yeterlilik kararı veya uygun güvenceler ve gerekli usul şartları sağlanarak yürütülmelidir. Veri sorumlusu, kullanılan her sağlayıcı için geçerli aktarım mekanizmasını ve sözleşmesel şartları ayrıca doğrulamalıdır. Bu hukuki mekanizma doğrulanamayan bir aktarım veya hizmet, gerekli şartlar sağlanana kadar devre dışı bırakılmalıdır.</p>
-
-<h3>5. Saklama süreleri ve silme</h3>
-<ul>
-<li>Tarayıcıda tutulan tercihler, kullanıcı tarayıcı verilerini temizleyene veya site içindeki “Bu cihazdaki verilerimi sil” işlevini kullanana kadar cihazda kalır.</li>
-<li>Hesap bilgileri, hesabı kendin silene kadar saklanır. “Hesabımı ve verilerimi sil” işlemiyle e-posta, şifre karması, tercihler, favoriler ve oturum kayıtları sunucudan silinir. Kullanılmayan oturum anahtarları bir yıl sonra geçersiz olur.</li>
-<li>Bildirim aboneliği, kullanıcı bildirimleri kapatana veya tarayıcı aboneliğini iptal edene kadar etkin kalır. Kapatma sırasında abonelik uç noktası bildirim hizmetine silme isteğiyle iletilir. Cloudflare Worker tarafındaki kayıt ve teknik günlüklerin kesin saklama süresi, kullanılan Worker yapılandırması ve sağlayıcı kayıt politikalarına bağlıdır.</li>
-<li>E-posta yazışmaları, talep sonuçlandırılana ve varsa ilgili hukuki zamanaşımı/saklama yükümlülükleri sona erene kadar saklanabilir.</li>
-<li>GitHub, Google, Cloudflare ve yapay zekâ sağlayıcılarının kendi sistemlerindeki teknik kayıtların saklama süreleri ilgili sağlayıcıların politikalarına tabidir.</li>
-</ul>
-
-<h3>6. Güvenlik</h3>
-<p>KamuHavuzu, kendi kontrolünde bulunan sistemlerde kişisel verilerin hukuka aykırı işlenmesini ve erişilmesini önlemek için makul teknik ve idari tedbirleri almaya çalışır. Şifreler geri döndürülemez PBKDF2 karması olarak, hesap tercihleri ve favoriler AES-256-GCM ile şifreli saklanır; giriş ve şifre sıfırlama denemeleri sınırlandırılır. Üçüncü taraf hizmet sağlayıcıların kendi sistemlerindeki güvenlik ve saklama uygulamaları ilgili sağlayıcıların sorumluluğundadır.</p>
-
-<h3>7. KVKK kapsamındaki hakların</h3>
-<p>KVKK'nın 11. maddesi uyarınca veri sorumlusuna başvurarak kişisel verilerinin işlenip işlenmediğini öğrenme; işlenmişse bilgi talep etme; işleme amacını ve amaca uygun kullanımı öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik/yanlış verilerin düzeltilmesini isteme; kanundaki şartlar çerçevesinde silme veya yok etme talebinde bulunma; bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme; münhasıran otomatik sistemlerle analiz edilmesi sonucunda aleyhine bir sonuç doğmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme haklarına sahipsin.</p>
-
-<h3>8. Başvuru yöntemi</h3>
-<p>KVKK kapsamındaki taleplerini <a href="mailto:kamuhavuzu@gmail.com?subject=KVKK%20Basvurusu">kamuhavuzu@gmail.com</a> adresine “KVKK Başvurusu” konu başlığıyla iletebilirsin. Başvurunun değerlendirilmesi için kimliğinin doğrulanması gerekebilir; talebinle ilgisi olmayan hassas bilgileri veya T.C. kimlik numaranı e-posta içinde paylaşma. Başvurular, KVKK ve ilgili mevzuatta öngörülen usule göre en kısa sürede ve en geç 30 gün içinde yanıtlanır.</p>
-<p>Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde cevap verilmemesi hâlinde KVKK'nın 14. maddesinde belirtilen süre ve usuller çerçevesinde Kişisel Verileri Koruma Kuruluna şikâyet hakkın saklıdır.</p>
-
-<h3>9. Aydınlatma metnindeki değişiklikler</h3>
-<p>Hizmetlerde, veri işleme faaliyetlerinde veya mevzuatta değişiklik olması hâlinde bu metin güncellenir. Güncel metin bu sayfada yayımlanır.</p>
+<section id="gizlilik"><h2>Kişisel Verilerin Korunması ve Gizlilik Bilgilendirmesi</h2>
+<p><b>İşletmeci / iletişim:</b> KamuHavuzu bağımsız bir ilan derleme platformudur. İletişim: <a href="mailto:kamuhavuzu@gmail.com">kamuhavuzu@gmail.com</a>.</p>
+<p><b>Önemli gizlilik tercihi:</b> KamuHavuzu'nda üyelik, hesap eşitlemesi, uzaktan profil saklama, kullanıcı davranışı takibi ve uzaktan Web Push aboneliği şu anda kapalıdır. Kişisel ilan eşleştirme bilgileri kullanıcının kendi tarayıcısında işlenir. SGK dökümü, sertifika veya başka bir kişisel belgeyi siteye yükleme özelliği bulunmaz.</p>
+<h3>1. Tarayıcıda kalan bilgiler</h3>
+<p>KPSS puanı/türü, eğitim seviyesi, bölüm, şehir, yaş, ehliyet, ek profil alanları, SGK günü, belgeler, favoriler, kayıtlı aramalar, karşılaştırmalar ve başvuru takibi gibi tercihler cihazındaki tarayıcının yerel depolama alanında tutulur. Bu bilgiler ilanları cihazında filtrelemek ve eşleştirmek için kullanılır; mevcut site kodu bunları hesap sunucusuna veya yapay zekâ sağlayıcılarına göndermez. Tarayıcı verilerini temizleyerek veya sitedeki veri silme işleviyle kaldırabilirsin. Cihazına erişimi olan kişiler, tarayıcı profilin açıkken bu bilgileri görebilir.</p>
+<h3>2. Belgeler ve SGK bilgileri</h3>
+<p>KamuHavuzu e-Devlet şifresi istemez ve e-Devlet hesabına bağlanmaz. SGK hizmet dökümü PDF'si veya sertifikalar için yükleme alanı şu anda bulunmaz. Bu tür belgeleri siteye, e-posta ile veya sosyal medya üzerinden göndermemelisin. İleride belge okuma özelliği eklenirse dosyanın cihaz dışına çıkıp çıkmadığı ayrıca açıklanacak ve varsayılan olarak yerel işlem tercih edilecektir.</p>
+<h3>3. Hesap ve bildirim hizmetleri</h3>
+<p>Önceden kullanılan isteğe bağlı hesap/eşitleme ve Web Push altyapıları bu sitede yeni oturumlar için devre dışı bırakılmıştır. Bu sayfadan artık hesap oluşturulmaz, profil eşitlemesi yapılmaz ve yeni bildirim aboneliği kurulmaz. Daha önce hesap oluşturmuş veya bildirimleri açmış kişilere ait eski kayıtların ilgili sağlayıcı sistemlerinden tamamen silindiği henüz doğrulanmamıştır. Bu eski kayıtların silinmesi için hizmet sağlayıcı panellerinde ayrıca işlem ve doğrulama gerekir.</p>
+<h3>4. Site barındırma ve teknik kayıtlar</h3>
+<p>Site GitHub Pages üzerinde barındırılır. Bir internet sitesini açtığında barındırma sağlayıcısı ve ağ altyapısı; IP adresi, istenen dosya/URL, erişim zamanı, tarayıcı bilgisi ve güvenlik günlükleri gibi teknik verileri kendi hizmetinin sunulması ve güvenliği kapsamında işleyebilir. Site işletmecisinin GitHub'ın iç sistem günlüklerine doğrudan erişimi bulunmaz. Bu nedenle “hiçbir teknik veri hiçbir üçüncü tarafa gitmez” veya “hiçbir veri yurt dışına çıkmaz” garantisi verilemez.</p>
+<h3>5. Reklam, analiz ve üçüncü taraf içerikler</h3>
+<p>Mevcut ana sayfada Google AdSense reklam kodu ve kullanıcı davranışını bildirim sunucusuna ileten ziyaret/ilan tıklama takibi devre dışıdır. Site içindeki ilan verileri herkese açık ilan kaynaklarından okunur. Kullanıcı kişisel profili bu kaynaklara gönderilmez. Video sayfalarında YouTube içeriği açılırsa, kullanıcı videoyu oynattığında YouTube hizmetiyle bağlantı kurulabilir ve YouTube kendi teknik verilerini işleyebilir.</p>
+<h3>6. Veri güvenliği ve cihaz sorumluluğu</h3>
+<p>Yerel saklama, profil verilerinin KamuHavuzu sunucusuna aktarılmasını azaltır; ancak cihazın, tarayıcının, işletim sisteminin veya tarayıcı uzantılarının güvenliğini garanti etmez. Ortak kullanılan cihazlarda profil bilgilerini kaydetmemeni ve işin bittiğinde cihazı kilitlemeni öneririz. Site kodu açık kaynak depoda yayımlanır; kişisel profil değerleri yayımlanan ilan veri dosyalarına eklenmez.</p>
+<h3>7. Haklar ve iletişim</h3>
+<p>Kişisel verilerinle ilgili taleplerini <a href="mailto:kamuhavuzu@gmail.com?subject=Gizlilik%20Basvurusu">kamuhavuzu@gmail.com</a> adresine iletebilirsin. Talebinle ilgisi olmayan hassas bilgileri veya T.C. kimlik numaranı e-posta içinde paylaşma. Bu bilgilendirme hukuki danışmanlık veya her bir altyapı sağlayıcısının veri işleme koşullarına ilişkin garanti değildir; yayına almadan önce kullanılan hizmetlerin sözleşmeleri ve KVKK yükümlülükleri ayrıca değerlendirilmelidir.</p>
 </section>
 
-<section id="cerez"><h2>Çerez politikası ve tercihleri</h2>
-<ul>
-<li><b>Yerel depolama:</b> Tema, favoriler, KPSS/eğitim tercihleri ve filtre ayarları gibi işlevsel tercihler tarayıcının yerel depolama alanında tutulur; hesap açmadıkça KamuHavuzu sunucusuna gönderilmez.</li>
-<li><b>Oturum anahtarı:</b> Hesap açıp giriş yaparsan oturumunun açık kalması için tarayıcının yerel depolamasında zorunlu bir oturum anahtarı tutulur. Reklam veya takip amacı yoktur; çıkış yaptığında silinir.</li>
-<li><b>Google AdSense:</b> Reklam kodu yalnızca çerez penceresinde “Kabul et” seçildiğinde yüklenir. Bu seçim, Google ve reklam ortaklarının reklam çerezleri/benzeri teknolojiler kullanmasına izin verir. “Yalnızca gerekli” seçildiğinde AdSense kodu yüklenmez ve bu site reklam isteği göndermez.</li>
-<li>Tercihini istediğin zaman değiştirebilirsin: <button type="button" id="krCerezDegis" style="background:#173e66;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer">Çerez tercihini değiştir</button></li>
-<li>Tarayıcı ayarlarından da yerel depolama verilerini ve çerezleri silebilir veya engelleyebilirsin.</li>
-</ul></section>
+<section id="cerez"><h2>Çerezler ve yerel depolama</h2><p>KamuHavuzu şu an reklam veya davranış analizi çerezleri yüklemez. Tema, profil tercihleri, favoriler ve başvuru takibi gibi işlevler için tarayıcının yerel depolama alanı kullanılabilir. Bunlar sunucu hesabına eşitlenmez. Tarayıcı ayarlarından site verilerini silebilirsin.</p></section>
 <section id="veri-silme"><h2>Verilerimi sil</h2>
 <p>Bu cihazda KamuHavuzu’nun sakladığı her şeyi (favoriler, KPSS ve eğitim bilgileri, kayıtlı aramalar, çerez tercihi, çevrimdışı önbellek) tek dokunuşla silebilirsin. Bildirimleri açtıysan sitedeki “Bildirimler” bölümünden “Kapat” dersen bildirim kaydın da silinir; başka bir silme işlemi gerekmez. Hesap açtıysan, sitedeki “Hesabım” bölümünden “Hesabımı ve verilerimi sil” diyerek sunucudaki tüm verilerini kalıcı olarak silebilirsin. Aşağıdaki “Bu cihazdaki verilerimi sil” düğmesi yalnızca bu cihazı temizler ve oturumunu kapatır; hesabını silmez. Google’ın reklam verileri için <a href="https://myaccount.google.com/data-and-privacy" rel="noopener noreferrer">Google Hesabım</a> sayfasını kullanabilirsin.</p>
 <p><button type="button" id="krVeriSil" style="background:#b3261e;color:#fff;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer">Bu cihazdaki verilerimi sil</button> <span id="krVeriSilSonuc" style="font-weight:700"></span></p></section>
