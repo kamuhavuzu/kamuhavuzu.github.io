@@ -179,9 +179,9 @@ function uygun(i,d,durumHaric){
   if(d.yas>0&&i.yasMax&&d.yas>i.yasMax) return false;
   if(d.ehliyet==='Yok'&&i.ehlZorunlu) return false;
   const metin=i.metinN||norm((i.title||'')+' '+(i.description||''));
-  if(d.ehliyetSiniflari.length){const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase()))return false;}
+  {const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase()))return false;}
   if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
-  if(d.engelli&&!/(engelli|ekpss)/i.test(metin))return false;
+  if(/(?:engelli kadro|engelli aday|ekpss|engelli raporu)/i.test(metin)&&!d.engelli)return false;
   if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
   if(/(?:öğrenci olmak|öğrencisi olmak|öğrenci statüsünde)/i.test(metin)&&!d.ogrenci)return false;
   if(d.hicCalismadi&&/(en az \d+ gün|\d+ gün sigortalı|sigortalı çalışma süresi)/i.test(metin))return false;
