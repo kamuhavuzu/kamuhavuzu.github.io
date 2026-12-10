@@ -1,0 +1,13 @@
+# Private signing material - NEVER commit these files
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+# Build outputs
+/build/
+/app/build/
+app-release-signed.apk
+app-release-bundle.aab
+*.aab
+*.apk
