@@ -1,4 +1,4 @@
-/* KamuHavuzu - kişisel başvuru takibi. Hesap eşitlemesi varsa k_basvuru alanı AES-GCM ile şifrelenir. */
+/* KamuHavuzu - kişisel başvuru takibi. Kayıtlar yalnızca bu cihazın tarayıcısında tutulur. */
 (function(){
 "use strict";
 var STATES=[["plan","Başvuracağım"],["applied","Başvurdum"],["exam","Sınav / değerlendirme bekliyorum"],["result","Sonuçlandı"]];
