@@ -24,9 +24,13 @@ export class StatsCounter {
  async fetch(request) {
   if (request.method === "GET") { const data = await this.state.storage.get("totals") || { favorites: 0, scores: {} }; const scores = {}; for (const [bucket, count] of Object.entries(data.scores || {})) if (count >= 5) scores[bucket] = count; return Response.json({ favorites: Math.max(0, data.favorites || 0), scores }); }
   if (request.method !== "POST") return Response.json({ error: "method_not_allowed" }, { status: 405 });
-  const event = await request.json(); const data = await this.state.storage.get("totals") || { favorites: 0, scores: {} };
-  if (event.type === "favorite") data.favorites = Math.max(0, (data.favorites || 0) + event.delta);
-  else if (event.type === "score") { const key = String(event.bucket); data.scores[key] = Math.max(0, (data.scores[key] || 0) + event.delta); if (data.scores[key] === 0) delete data.scores[key]; }
-  await this.state.storage.put("totals", data); return Response.json({ ok: true });
+  const event = await request.json();
+  await this.state.storage.transaction(async tx => {
+   const data = await tx.get("totals") || { favorites: 0, scores: {} };
+   if (event.type === "favorite") data.favorites = Math.max(0, (data.favorites || 0) + event.delta);
+   else if (event.type === "score") { const key = String(event.bucket); data.scores[key] = Math.max(0, (data.scores[key] || 0) + event.delta); if (data.scores[key] === 0) delete data.scores[key]; }
+   await tx.put("totals", data);
+  });
+  return Response.json({ ok: true });
  }
 }
