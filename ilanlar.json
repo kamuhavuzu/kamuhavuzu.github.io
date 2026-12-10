@@ -1,51 +1,50 @@
 {
- "guncelleme": "2026-12-10T07:26:59+00:00",
- "son_kontrol": "2026-12-10T07:26:59+00:00",
+ "guncelleme": "2026-12-10T07:41:12+00:00",
+ "son_kontrol": "2026-12-10T07:41:12+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-10T07:16:41+00:00",
-   "sayi": 329
+   "yeni": 15,
+   "son_basari": "2026-12-10T07:31:44+00:00",
+   "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:16:52+00:00",
+   "son_basari": "2026-12-10T07:31:56+00:00",
    "sayi": 68
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:16:55+00:00",
+   "son_basari": "2026-12-10T07:32:00+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Resmî Gazete İlanlar": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Max retries exceeded with url: /ilanlar (Caused by ConnectTimeoutError(<HTTPSConne",
    "son_basari": "2026-12-10T07:16:57+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:16:59+00:00",
+   "son_basari": "2026-12-10T07:32:35+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:26:11+00:00",
+   "son_basari": "2026-12-10T07:40:30+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:26:17+00:00",
+   "son_basari": "2026-12-10T07:40:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
@@ -58,21 +57,21 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:26:31+00:00",
+   "son_basari": "2026-12-10T07:40:50+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 5
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:26:35+00:00",
+   "son_basari": "2026-12-10T07:40:53+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T07:26:40+00:00",
+   "son_basari": "2026-12-10T07:40:55+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
@@ -3032,8 +3031,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://kariyerkapisi.gov.tr",
-   "basvuru_tur": "genel",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -3062,7 +3059,9 @@
     ],
     "belge_zorunlu": [],
     "belge_avantaj": []
-   }
+   },
+   "basvuru_link": "https://kariyerkapisi.gov.tr",
+   "basvuru_tur": "genel"
   },
   {
    "id": 508468475,
@@ -5452,7 +5451,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T03:23:20+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:10+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -5799,7 +5798,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2309962/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alinacaktir",
-   "puan_kontrol_at": "2026-12-10T03:23:18+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:08+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -6461,8 +6460,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://www.kocaelisaglik.edu.tr",
-   "basvuru_tur": "ana",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320969/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "puan_kontrol_at": "2026-12-10T07:26:46+00:00",
@@ -6494,7 +6491,9 @@
     ],
     "belge_zorunlu": [],
     "belge_avantaj": []
-   }
+   },
+   "basvuru_link": "https://www.kocaelisaglik.edu.tr",
+   "basvuru_tur": "ana"
   },
   {
    "id": 1147734015,
@@ -7341,7 +7340,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T03:23:19+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:09+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -7417,7 +7416,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-10T03:09:11+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:06+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2293740/kamu-akademik-personel-akademik-personel-alimlari-fenerbahce-universitesi-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Fenerbahçe Üniversitesi Rektörlüğü çeşitli fakültelere 2547 sayılı Kanun uyarınca öğretim üyesi alacaktır.",
@@ -7750,7 +7749,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir-ili-mucur-belediye-baskanligindan-memur-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T03:23:19+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:09+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -7817,7 +7816,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312490/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medeniyet-universitesi-rektorlugunden-akademik-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T03:23:21+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:11+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -8034,7 +8033,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317722/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T03:23:23+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:11+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -8149,7 +8148,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/egm-sozlesmeli-destek-personeli-hizmetli-alimi-sozluuygulamali-sinav-sonucu-2025---5-donem",
-   "puan_kontrol_at": "2026-12-10T03:09:08+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:05+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -8470,7 +8469,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-10T03:23:20+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:10+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2293884/kamu-akademik-personel-akademik-personel-alimlari-suleyman-demirel-universitesi-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Süleyman Demirel Üniversitesi, 657 sayılı Kanun ve ilgili mevzuat hükümlerine göre çeşitli birimlerine öğretim üyesi alımı yapacağını duyurdu.",
@@ -8566,7 +8565,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-10T03:23:21+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:11+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2288341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-savunma-sanayii-baskanligindan-sozlesmeli-personel-alim-ilani",
    "ai": {
     "ozet": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı, projelerde istihdam edilmek üzere 26 mühendislik alanında sözleşmeli personel alımı yapacağını duyurdu.",
@@ -17338,6 +17337,72 @@
    "basvuru_tur": "ana"
   },
   {
+   "id": 3152760583,
+   "institution": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
+   "city": "KOCAELİ",
+   "department": "Herhangi",
+   "education_level": "Lisans",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2027-01-04",
+   "application_start": "2026-12-24",
+   "link": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+   "source_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+   "source_name": "ilan.gov.tr",
+   "employment_type": "Sözleşmeli personel",
+   "description": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak.",
+   "checked_at": "2026-12-10T07:31:08+00:00",
+   "puanlar": {},
+   "akademik": true,
+   "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2777fbe682aa4aacaf8.png",
+   "basvuru_adresleri": [
+    "https://www.kocaelisaglik.edu.tr"
+   ],
+   "basvuru_oneri": "",
+   "basvuru_eposta": "",
+   "egitimler": [
+    "Ön Lisans",
+    "Lisans"
+   ],
+   "egitim_tahmin": false,
+   "basvuru_link": "https://www.kocaelisaglik.edu.tr",
+   "basvuru_tur": "ana",
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+   "puan_kontrol_at": "2026-12-10T07:40:59+00:00",
+   "durum": "aktif",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "ilan.gov.tr",
+     "link": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
+     "source_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani"
+    }
+   ],
+   "diger_kaynaklar": [],
+   "ai": {
+    "ozet": "Kocaeli Sağlık ve Teknoloji Üniversitesi, bünyesinde istihdam edilmek üzere ALES ve yabancı dil şartlarıyla çeşitli fakülte ve meslek yüksekokullarına öğretim elemanı alacaktır.",
+    "bolum": "Bilgisayar Programcılığı, Hibrid ve Elektrikli Taşıtlar Teknolojisi, Diş Protez Teknolojisi, Elektrik, Protetik Diş Tedavisi, Diş Hastalıkları ve Tedavisi",
+    "egitim": "Lisans",
+    "kpss_turu": "ALES",
+    "taban_puan": "70",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "7",
+    "ozel_sartlar": [
+     "İlgili lisans programından mezun olmak",
+     "İlgili alanda tezli yüksek lisans yapmış olmak",
+     "Yükseköğretim kurumlarında en az bir yıl çalışmış olmak"
+    ],
+    "belge_zorunlu": [
+     "yabanci dil belgesi"
+    ],
+    "belge_avantaj": []
+   }
+  },
+  {
    "id": 3153111171,
    "institution": "KARAMANOĞLU MEHMETBEY ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İptal İlanı (Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü)",
@@ -18870,8 +18935,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://bozkoy.bel.tr",
-   "basvuru_tur": "ana",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde-ili-bozkoy-belediye-baskanligindan-zabita-memuru-alim-ilani",
    "puan_kontrol_at": "2026-12-10T07:26:46+00:00",
@@ -18903,7 +18966,9 @@
     ],
     "belge_zorunlu": [],
     "belge_avantaj": []
-   }
+   },
+   "basvuru_link": "https://bozkoy.bel.tr",
+   "basvuru_tur": "ana"
   },
   {
    "id": 3467094297,
@@ -20276,7 +20341,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "puan_kontrol_at": "2026-12-10T07:26:44+00:00",
+   "puan_kontrol_at": "2026-12-10T07:40:58+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -20287,9 +20352,9 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı bünyesinde 2026 yılı 3. dönem sözleşmeli er temini yapılacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026 yılı 3. dönem sözleşmeli er temini için başvurular e-Devlet üzerinden çevrimiçi olarak yapılmaktadır.",
     "bolum": "belirtilmemis",
-    "egitim": "En az ilköğretim mezunu",
+    "egitim": "En az ilköğretim mezunu olmak",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
     "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak",
@@ -20300,12 +20365,12 @@
      "Türk vatandaşı ve erkek olmak",
      "Askerlik hizmetini erbaş/er olarak tamamlayanlarda 25 yaşını bitirmemiş olmak",
      "Askerlik hizmetine başlamamış veya tamamlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
-     "Sınav ücretini belirtilen sürede yatırmak",
-     "MSB Personel Temin sistemi üzerinden başvuru yapmak"
+     "Sınav ücretini belirtilen süre içinde yatırmak",
+     "Seçim aşaması sınavlarını başarıyla tamamlamak"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [
-     "millî sporcu belgesi",
+     "milli sporcu belgesi",
      "başarı belgesi",
      "bonservis",
      "mesleki eğitim belgesi",
@@ -21904,7 +21969,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.sg.gov.tr/sahil-guvenlik-komutanligi-2026-yili-ikinci-donem-uzman-erbas-temini-basvuru-kilavuzu",
-   "puan_kontrol_at": "2026-12-10T03:09:11+00:00",
+   "puan_kontrol_at": "2026-12-10T07:41:08+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/35684aab-92b3-4736-bd34-715c409e728f.png",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
