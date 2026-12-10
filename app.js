@@ -365,6 +365,15 @@ function modalAc(id){
       bilinmiyor:['','⚪ Taban puan henüz okunamadı','Sistem resmî ilanı ve PDF eklerini yeniden tarıyor. İlanda puan belirtilmemişse tahmin edilmez.']}[i.durum];
     fit=`<div class="mfit ${m[0]}"><b>${m[1]}</b><br>${m[2]}</div>`;
   } else fit='<div class="mfit"><b>Sana göre değerlendirme</b><br>Soldaki filtrelerden eğitim durumunu ve KPSS puanını girersen burada uygun olup olmadığını görürsün.</div>';
+  const analizKart=(()=>{
+    const puan=Number(d.puan)||0, taban=Number(i.minP)||0;
+    const puanMetni=puan>0?virg(puan):'Profil puanın girilmemiş';
+    const tabanMetni=taban>0?virg(taban):'Resmî taban puan belirtilmemiş';
+    let sonuc='Puan karşılaştırması yapılamıyor.';
+    if(puan>0&&taban>0) sonuc=puan>=taban?'Girilen puanın ilandaki taban puanı karşılıyor.':'Girilen puanın ilandaki taban puanının altında.';
+    else if(puan>0&&i.kpssVar===false) sonuc='İlan verisinde KPSS şartı görünmüyor; resmî metni kontrol et.';
+    return '<section class="kh-rakip-analiz" aria-label="Analiz ve rakipler"><div class="kh-ra-head"><span>▥</span><div><b>Analiz &amp; Rakipler</b><small>Kişisel ve cihazında yapılan değerlendirme</small></div></div><div class="kh-ra-grid"><div><small>Senin KPSS puanın</small><strong>'+esc(puanMetni)+'</strong></div><div><small>İlan taban puanı</small><strong>'+esc(tabanMetni)+'</strong></div></div><p class="kh-ra-result">'+esc(sonuc)+'</p><div class="kh-ra-note"><b>Rakip sıralaması neden görünmüyor?</b><br>Diğer kullanıcıların puanlarını veya favorilerini toplamıyoruz. Bu nedenle “önünde 55 kişi”, “56. sıradasın” gibi doğrulanamayan sayılar üretmiyoruz. Kişisel bilgilerin ve puanın başka kullanıcılara gönderilmez.</div><div class="kh-ra-foot">Bu değerlendirme resmî başvuru sırası veya atanma olasılığı değildir. Son karar ve şartlar için kurumun resmî ilanını esas al.</div></section>';
+  })();
   const giris=(i.durum==='bilinmiyor')?`<div class="puan-giris"><input type="number" step="0.01" min="40" max="100" placeholder="Taban puanı biliyorsan yaz" data-id="${esc(i.id)}"><button type="button" data-kaydet="${esc(i.id)}">Kaydet</button></div>`:'';
   const f=favoriler.has(id), kopya=String(i.link).includes('#');
   let bv=null; try{const u=new URL(String(i.basvuru_link||'')); if(u.protocol==='https:') bv={url:u.href,host:u.hostname,genel:i.basvuru_tur==='genel',ana:i.basvuru_tur==='ana'};
@@ -372,7 +381,7 @@ function modalAc(id){
   $('modalIc').innerHTML=`<button type="button" class="m-kapat" data-mkapat aria-label="Kapat">✕</button>
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
    <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
-   <div class="m-yan">${fit}${giris}
+   <div class="m-yan">${fit}${analizKart}${giris}
      ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${esc(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
@@ -956,3 +965,5 @@ window.addEventListener('online',()=>veriYenile(false));
     location.href='intent://'+gec.replace(/^https?:\/\//,'')+'#Intent;scheme='+u.protocol.replace(':','')+';action=android.intent.action.VIEW;S.browser_fallback_url='+encodeURIComponent(gec)+';end';
   },true);
 })();
+(function(){var st=document.createElement('style');st.textContent=".kh-rakip-analiz{margin:14px 0;padding:15px;border:1px solid #d8c9f4;border-radius:16px;background:linear-gradient(145deg,#fbf9ff,#f2effb);color:#202338}.kh-ra-head{display:flex;gap:10px;align-items:center;color:#7040bd;font-size:16px}.kh-ra-head>span{font-size:25px}.kh-ra-head small{display:block;color:#687084;font-size:12px;margin-top:2px}.kh-ra-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0}.kh-ra-grid>div{background:#fff;border:1px solid #e4def0;border-radius:11px;padding:10px}.kh-ra-grid small{display:block;color:#697184;font-size:11px}.kh-ra-grid strong{display:block;font-size:17px;margin-top:4px}.kh-ra-result{font-weight:700;margin:8px 0;color:#26334a}.kh-ra-note{font-size:12px;line-height:1.55;background:#fff;border-left:3px solid #8050c5;border-radius:8px;padding:10px;color:#4d5669}.kh-ra-foot{font-size:11px;color:#70798b;margin-top:9px;line-height:1.45}";document.head.appendChild(st)})();
+
