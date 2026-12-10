@@ -179,7 +179,7 @@ function uygun(i,d,durumHaric){
   if(d.yas>0&&i.yasMax&&d.yas>i.yasMax) return false;
   if(d.ehliyet==='Yok'&&i.ehlZorunlu) return false;
   const metin=i.metinN||norm((i.title||'')+' '+(i.description||''));
-  {const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase()))return false;}
+  {const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b|\b([abcdeftgm]{1,2})\s*sınıfı\s*(?:ehliyet|sürücü belgesi)/i);const sinif=req&&(req[1]||req[2]);if(sinif&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===sinif.toLowerCase()))return false;}
   if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
   if(/(?:engelli kadro|engelli aday|ekpss|engelli raporu)/i.test(metin)&&!d.engelli)return false;
   if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
@@ -227,7 +227,7 @@ function profilUyumu(i,d){
  if(d.yas>0&&i.yasMax>0)kriter.push(d.yas<=i.yasMax?1:0);
  if(d.ehliyet&&i.ehlZorunlu)kriter.push(d.ehliyet==="Var"?1:0);
  if(d.ehliyetSiniflari.length){const m=i.metinN||'';const req=m.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req)kriter.push(d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase())?1:0)}
- if(d.sgkGun>0){const m=i.metinN||'';const req=m.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet)/i);if(req)kriter.push(d.sgkGun>=Number(req[1])?1:0)}
+ if(d.sgkGun>0){const m=i.metinN||'';const req=m.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet|prim|sgk)/i);if(req)kriter.push(d.sgkGun>=Number(req[1])?1:0)}
  if(d.engelli&&/(engelli|ekpss)/i.test(i.metinN||''))kriter.push(1);
  if(d.guvenlik&&/(özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(i.metinN||''))kriter.push(1);
  if(d.ogrenci&&/(öğrenci olmak|öğrencisi olmak|öğrenci statüsünde)/i.test(i.metinN||''))kriter.push(1);
