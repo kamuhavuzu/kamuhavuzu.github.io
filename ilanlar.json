@@ -1,93 +1,91 @@
 {
- "guncelleme": "2026-12-10T04:21:49+00:00",
- "son_kontrol": "2026-12-10T04:21:49+00:00",
+ "guncelleme": "2026-12-10T04:38:49+00:00",
+ "son_kontrol": "2026-12-10T04:38:49+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 13,
-   "son_basari": "2026-12-10T04:16:22+00:00",
+   "son_basari": "2026-12-10T04:31:42+00:00",
    "sayi": 318
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:16:24+00:00",
+   "son_basari": "2026-12-10T04:31:46+00:00",
    "sayi": 66
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:16:27+00:00",
+   "son_basari": "2026-12-10T04:31:48+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
-  },
-  "Kamu İlan (SBB)": {
-   "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:16:29+00:00",
+   "son_basari": "2026-12-10T04:31:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
-  },
-  "İŞKUR Kamu İşçi Alımı": {
-   "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-10T04:16:32+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:16:33+00:00",
+   "son_basari": "2026-12-10T04:31:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:20:56+00:00",
+   "son_basari": "2026-12-10T04:37:03+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:21:02+00:00",
+   "son_basari": "2026-12-10T04:37:08+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:21:17+00:00",
+   "son_basari": "2026-12-10T04:37:28+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:21:21+00:00",
+   "son_basari": "2026-12-10T04:37:32+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 5
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:21:24+00:00",
+   "son_basari": "2026-12-10T04:37:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-10T04:21:29+00:00",
+   "son_basari": "2026-12-10T04:37:39+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
+  },
+  "Kamu İlan (SBB)": {
+   "durum": "pasif",
+   "mesaj": "Kaynak taramasi ayarlardan kapali; eski ilanlar korunuyor.",
+   "sayi": 0
+  },
+  "İŞKUR Kamu İşçi Alımı": {
+   "durum": "pasif",
+   "mesaj": "Kaynak taramasi ayarlardan kapali; eski ilanlar korunuyor.",
+   "sayi": 0
   }
  },
  "bolumler": {
@@ -2417,7 +2415,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2311902/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-et-ve-sut-kurumu-genel-mudurlugunden-eski-hukumlu-isci-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T00:21:55+00:00",
+   "puan_kontrol_at": "2026-12-10T04:38:48+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -3779,7 +3777,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f82ad1a8-39b9-4732-acb4-be6cbe8f772e",
-   "puan_kontrol_at": "2026-12-10T00:07:21+00:00"
+   "puan_kontrol_at": "2026-12-10T04:37:53+00:00"
   },
   {
    "id": 720859559,
@@ -3973,7 +3971,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-   "puan_kontrol_at": "2026-12-10T00:07:21+00:00",
+   "puan_kontrol_at": "2026-12-10T04:37:54+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -4612,7 +4610,7 @@
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
-   "puan_kontrol_at": "2026-12-10T00:07:21+00:00",
+   "puan_kontrol_at": "2026-12-10T04:37:54+00:00",
    "ai": {
     "ozet": "Türk-Alman Üniversitesi Rektörlüğü sözleşmeli bilişim personeli alım ilanı yayınlamıştır.",
     "bolum": "belirtilmemis",
@@ -4870,7 +4868,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf",
-   "puan_kontrol_at": "2026-12-10T00:08:13+00:00",
+   "puan_kontrol_at": "2026-12-10T04:38:46+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -5499,7 +5497,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
-   "puan_kontrol_at": "2026-12-10T00:08:13+00:00"
+   "puan_kontrol_at": "2026-12-10T04:38:46+00:00"
   },
   {
    "id": 1001806090,
@@ -5935,7 +5933,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802",
-   "puan_kontrol_at": "2026-12-10T00:21:53+00:00"
+   "puan_kontrol_at": "2026-12-10T04:38:47+00:00"
   },
   {
    "id": 1048996718,
@@ -6745,7 +6743,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=bf7a4a08-46c9-4643-a8c4-6ccf9c8c6d1b",
-   "puan_kontrol_at": "2026-12-10T00:21:54+00:00"
+   "puan_kontrol_at": "2026-12-10T04:38:47+00:00"
   },
   {
    "id": 1252114584,
@@ -7327,7 +7325,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=31b4b404-05cb-4298-9460-1ab3b13b33e8",
-   "puan_kontrol_at": "2026-12-10T00:21:54+00:00"
+   "puan_kontrol_at": "2026-12-10T04:38:47+00:00"
   },
   {
    "id": 1330583618,
@@ -7429,7 +7427,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2308001/kamu-akademik-personel-akademik-personel-alimlari-istiklal-bilim-ve-teknoloji-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T00:21:55+00:00",
+   "puan_kontrol_at": "2026-12-10T04:38:48+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -8831,7 +8829,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2305879/kamu-akademik-personel-akademik-personel-alimlari-istanbul-medipol-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-10T00:07:22+00:00",
+   "puan_kontrol_at": "2026-12-10T04:37:55+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -13862,54 +13860,6 @@
    }
   },
   {
-   "id": 2631923636,
-   "institution": "İŞKUR Kamu İşçi Alımı",
-   "title": "Kurumdışı Kamu İşçi Alım ...",
-   "city": "Ankara",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": null,
-   "application_start": null,
-   "link": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/#16e60b195b",
-   "source_url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/",
-   "source_name": "İŞKUR Kamu İşçi Alımı",
-   "employment_type": "İşçi",
-   "description": "Kurumdışı Kamu İşçi Alım ... | Kamu Memur Alım İlanları - Türkiye İş Kurumu (İŞKUR) Erişilebilirlik Menüsü Ekran Okuyucu Seçili Alan Okuyucu Bağlantı Vurgula İkonu Bağlantı Vurgula Metni Büyüt İkonu Büyük Metin Metni Sola Hizala İmleç Okuma Kılavuzu Okuma Maskesi Kontrast Solgunlaştırma Düşük Doygunluk Yüksek Doygunluk Erişilebilirlik Ayarlarını Temizle Web sitemizde sunulan ve açıkça talep etmiş olduğunuz hizmetler için kesinlikle gerekli, birinci taraf oturum çerezleri ve kalıcı çerezler kullanılmaktadır. Daha fazla bilgi için Çerez Aydınlatma Metni Kabul Ediyorum Çerez Ayarları Kabul Etmiyorum × Çerez Ayarları Zorunlu Çerezler Zorunlu Çerezler Ayarı Web sitemizin çalışması için gerekli çerezler. Bu çerezler kapatılamaz. Analitik Çerezler Analitik Çerezler Ayarı Web sitesi kullanımını analiz etmemizi sağlar ve performans iyileştirmeleri yapmamıza yardımcı olur. Kaydet TR EN İnternet Şubesi KURUMSAL Bakan Genel Müdür Teşkilat Şeması Yönetim Kurulu Mevzuat Hakkında Tarihçe Etik Komisyonu Kurumsal Kimlik İhaleler Raporlar Faaliyetler İstatistikler Protokol Yayınlar İç Kontrol Uluslararası İlişkiler ve Projeler Bilgi Sayfaları Aktif İşgücü Dökümanları Bilgi Güvenliği Yönetim Sistemi Temiz Masa Temiz Ekran Politikası ISO 27001 Sertifikası Hizmet Standartları Bilgi Güvenliği Farkındalık Dokümanlarımız KVKK Zorunlu Arabuluculuk Komisyonu Bilgi Edinme Türkiye İş Kurumu Çerez Politikası Sıkça Sorulan Sorular Görüş & Öneri İl Müdürlükleri İŞ ARAYAN Kayıt İş Arama Aktif İşgücü Programları Mesleki Eğitim Kursları İşbaşı Eğitim Programları Engelli ve Eski Hükümlü Projeleri Çalışanların Mesleki Eğitimi Toplum Yararına Programlar (TYP) İşgücü Uyum Programı İŞKUR Gençlik Programı Engelsiz İşgücü Uyum Programı Nitelikli İşgücü Yetiştirme Programı Üretim Sürecine Katılma Programı İşsizlik Sigortası İşsizlik Ödeneği İş Kaybı Tazminatı Ücret Garanti Fonu Yarım Çalışma Ödeneği Nakdi Ücret Desteği (Pandemi) Nakdi Ücret Desteği (OHAL) İş ve Meslek Danışmanlığı İş Arayan Danışmanlığı Meslek Danışmanlığı İş Kulüpleri Engelli İş Koçluğu İŞVEREN Kayıt İşveren Danışmanlığı Eleman Arama Kısa Çalışma Ödeneği Genel Bilgiler Başvuru İçin Gerekli Belgeler Yurtdışı İstihdam İşgücü Çizelgesi Kurslar ve Programlar Mesleki Eğitim Kursları İşbaşı Eğitim Programları Nitelikli İşgücü Yetiştirme Programı Kadın İstihdamı İçin Pozitif Ayrımcılık Projesi Üretim Sürecine Katılma Programı Teşvikler Kadın, Genç ve Mesleki Yeterlilik Belgesi Olanların Teşviki İşsizlik Ödeneği Alanlara Yönelik Teşvik Asgari Ücret Desteği Engelli İstihdamı ÖZEL İSTİHDAM BÜROLARI Başvuru Bilgileri Büro Liste İstihdam Bürosu Listesi Geçici İş İlişkisi İzni Alan Büro Listesi Tarım Aracıları İLETİŞİM İL MÜDÜRLÜKLERİ Aradığınız Şehri Giriniz: Adana Adıyaman Afyonkarahisar Ağrı Amasya Ankara Antalya Artvin Aydın Balıkesir Bilecik Bingöl Bitlis Bolu Burdur Bursa Çanakkale Çankırı Çorum Denizli Diyarbakır Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun Gümüşhane Hakkari Hatay Isparta Mersin İstanbul İzmir Kars Kastamonu Kayseri Kırklareli Kırşehir Kocaeli Konya Kütahya Malatya Manisa Kahramanmaraş Mardin Muğla Muş Nevşehir Niğde Ordu Rize Sakarya Samsun Siirt Sinop Sivas Tekirdağ Tokat Trabzon Tunceli Şanlıurfa Uşak Van Yozgat Zonguldak Aksaray Bayburt Karaman Kırıkkale Batman Şırnak Bartın Ardahan Iğdır Yalova Karabük Kilis Osmaniye Düzce Font Awesome fontawesome.com --> ANA SAYFA KURUMSAL İŞ ARAYA.. İŞVEREN ÖZEL İST.. İLETİŞİM KURUMSAL Bakan Genel Müdür Teşkilat Şeması Yönetim Kurulu Mevzuat Hakkında Tarihçe Etik Komisyonu Kurumsal Kimlik İhaleler Raporlar Faaliyetler İstatistikler Protokol Yayınlar İç Kontrol Uluslararası İlişkiler ve Projeler Bilgi Sayfaları Aktif İşgücü Dökümanları Bilgi Güvenliği Yönetim Sistemi Temiz Masa Temiz Ekran Politikası ISO 27001 Sertifikası Hizmet Standartları Bilgi Güvenliği Farkındalık Dokümanlarımız KVKK Zorunlu Arabuluculuk Komisyonu Bilgi Edinme Türkiye İş Kurumu Çerez Politikası Sıkça Sorulan Sorular Görüş & Öneri İl Müdürlükleri İŞ ARAYAN Kayıt İş Arama Aktif İşgücü Programları Mesleki Eğitim Kursları İşbaşı Eğitim Programları Engelli ve Eski Hükümlü Projeleri Çalışanların Mesleki Eğitimi Toplum Yararına Programlar (TYP) İşgücü Uyum Programı İŞKUR Gençlik Programı Engelsiz İşgücü Uyum Programı Nitelikli İşgücü Yetiştirme Programı Üretim Sürecine Katılma Programı İşsizlik Sigortası İşsizlik Ödeneği İş Kaybı Tazminatı Ücret Garanti Fonu Yarım Çalışma Ödeneği Nakdi Ücret Desteği (Pandemi) Nakdi Ücret Desteği (OHAL) İş ve Meslek Danışmanlığı İş Arayan Danışmanlığı Meslek Danışmanlığı İş Kulüpleri Engelli İş Koçluğu İŞVEREN Kayıt İşveren Danışmanlığı Eleman Arama Kısa Çalışma Ödeneği Genel Bilgiler Başvuru İçin Gerekli Belgeler Yurtdışı İstihdam İşgücü Çizelgesi Kurslar ve Programlar Mesleki Eğitim Kursları İşbaşı Eğitim Programları Nitelikli İşgücü Yetiştirme Programı Kadın İstihdamı İçin Pozitif Ayrımcılık Projesi Üretim Sürecine Katılma Programı Teşvikler Kadın, Genç ve Mesleki Yeterlilik Belgesi Olanların Teşviki İşsizlik Ödeneği Alanlara Yönelik Teşvik Asgari Ücret Desteği Engelli İstihdamı ÖZEL İSTİHDAM BÜROLARI Başvuru Bilgileri Büro Liste İstihdam Bürosu Listesi Geçici İş İlişkisi İzni Alan Büro Listesi Tarım Aracıları Ana Sayfa İlanlar Kamu Memur Alım İlanları Kamu Memur Alım İlanları İl Seçiniz: Tüm İller Adana Adıyaman Afyonkarahisar Ağrı (1) Aksaray Amasya Ankara (19) Antalya (2) Ardahan Artvin Aydın Balıkesir Bartın Batman Bayburt Bilecik Bingöl Bitlis Bolu (2) Burdur Bursa (1) Çanakkale Çankırı Çorum Denizli Diyarbakır Düzce Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun Gümüşhane Hakkari Hatay Iğdır Isparta İstanbul (3) İzmir Kahramanmaraş Karabük Karaman (1) Kars Kastamonu (1) Kayseri Kırıkkale Kırklareli Kırşehir (1) Kilis Kocaeli Konya (1) Kütahya (1) Malatya Manisa (1) Mardin (1) Mersin Muğla (1) Muş Nevşehir Niğde Ordu Osmaniye Rize Sakarya Samsun Siirt Sinop Sivas Şanlıurfa (1) Şırnak Tekirdağ Tokat (1) Trabzon Tunceli Uşak Van Yalova Yozgat Zonguldak Türkiye İl Haritası İllere tık",
-   "checked_at": "2026-12-10T04:16:32+00:00",
-   "kontrol_gerekli": true,
-   "akademik": false,
-   "puanlar": {},
-   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/#16e60b195b",
-   "puan_kontrol_at": "2026-12-10T04:21:42+00:00",
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "İŞKUR Kamu İşçi Alımı",
-     "link": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/#16e60b195b",
-     "source_url": "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/"
-    }
-   ],
-   "diger_kaynaklar": [],
-   "ai": {
-    "ozet": "İŞKUR üzerinden yayınlanan kurumdışı kamu işçi alımı ilan metninde başvuru şartları ve detaylar yer almaktadır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
-    "yas_siniri": "belirtilmemis",
-    "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
-    "kontenjan": "belirtilmemis",
-    "ozel_sartlar": [],
-    "belge_zorunlu": [],
-    "belge_avantaj": []
-   }
-  },
-  {
    "id": 2663254066,
    "institution": "YILDIZ TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "YILDIZ TEKNİK ÜNİVERSİTESİ SÖZLEŞMELİ BİLİŞİM PERSONELİ İLANI (2026/2)",
@@ -18668,7 +18618,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
-   "puan_kontrol_at": "2026-12-10T00:07:30+00:00",
+   "puan_kontrol_at": "2026-12-10T04:38:02+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -19713,7 +19663,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "puan_kontrol_at": "2026-12-10T04:21:34+00:00",
+   "puan_kontrol_at": "2026-12-10T04:37:45+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -19724,9 +19674,9 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı 2026 yılı 3. dönem sözleşmeli er temini başvuruları 28 Aralık 2026 tarihine kadar e-Devlet üzerinden yapılacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er temini yapıyor; başvurular MSB Personel Temin sistemi üzerinden çevrimiçi olarak gerçekleştirilmektedir.",
     "bolum": "belirtilmemis",
-    "egitim": "En az ilköğretim",
+    "egitim": "En az ilköğretim mezunu",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
     "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak",
@@ -19736,15 +19686,16 @@
     "ozel_sartlar": [
      "Türk vatandaşı ve erkek olmak",
      "Askerlik hizmetini erbaş/er olarak tamamlayanlarda 25 yaşını bitirmemiş olmak",
-     "Askerlik hizmetine başlamamış veya tamamlamamış olanlarda 20 yaşından gün almış olmak",
-     "Sınav ücretini belirtilen sürede yatırmak"
+     "Askerlik hizmetine başlamamış veya tamamlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
+     "Sınav ücretini süresi içinde yatırmak",
+     "MSB Personel Temin sistemi üzerinden başvuru yapmak"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [
-     "milli sporcu belgesi",
-     "basari belgesi",
+     "millî sporcu belgesi",
+     "başarı belgesi",
      "bonservis",
-     "mesleki egitim belgesi",
+     "mesleki eğitim belgesi",
      "kurs belgesi"
     ]
    }
