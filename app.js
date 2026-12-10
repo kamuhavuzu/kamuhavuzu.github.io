@@ -211,6 +211,8 @@ function profilUyumu(i,d){
  if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(i.city===d.sehir?1:0);
  if(d.puan>0&&d.tur){const taban=i.puanlar[d.tur]||((i.kpss_type===d.tur)?i.minP:0);if(taban>0)kriter.push(d.puan>=taban?1:0)}
  if(d.bolumYaz){const b=norm(d.bolumYaz);if(i.ai&&i.ai.bolum)kriter.push(norm(i.ai.bolum).includes(b)?1:0);else if(i.description||i.title)kriter.push(norm((i.title||"")+" "+(i.description||"")).includes(b)?1:0)}
+ if(d.yas>0&&i.yasMax>0)kriter.push(d.yas<=i.yasMax?1:0);
+ if(d.ehliyet&&i.ehlZorunlu)kriter.push(d.ehliyet==="Var"?1:0);
  return kriter.length?Math.round(kriter.reduce((a,b)=>a+b,0)/kriter.length*100):null;
 }
 function fitRozet(i){
