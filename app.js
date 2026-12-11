@@ -918,6 +918,7 @@ window.addEventListener('load',function(){
  setTimeout(()=>{const e=$('krEkle');if(document.getElementById('krCerez'))e.style.bottom='230px';e.hidden=false},8000);
  $('krEkleKapat').addEventListener('click',()=>{$('krEkle').hidden=true;yaz('k_ekle_gizle','1')});
 });
+(function(){var a=$('krApk');if(!a)return;var st=matchMedia('(display-mode: standalone)').matches||navigator.standalone||/^android-app:/.test(document.referrer);if(st||!/Android/i.test(navigator.userAgent))return;fetch('KamuHavuzu.apk',{method:'HEAD',cache:'no-cache'}).then(function(r){if(r.ok)a.hidden=false}).catch(function(){})})();
 window.addEventListener('appinstalled',()=>{$('krInstallApp').hidden=true;krInstallPrompt=null});
 window.addEventListener('offline',()=>{$('canli').textContent='Çevrimdışısın. Son önbelleğe alınan ilan verileri görüntülenebilir; güncel başvuru için bağlantını kontrol et.'});
 window.addEventListener('online',()=>veriYenile(false));
