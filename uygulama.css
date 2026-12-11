@@ -89,3 +89,8 @@ html.uyg .kr-stats{background:transparent!important;border:0!important;box-shado
 html.uyg details.kr-analytics,html.uyg details.kr-advanced,html.uyg .kr-filter-card,html.uyg .kr-filter-card .panel.filtre{background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0;padding-right:0}
 html.uyg .kr-filter-card{padding:0!important;margin:0 0 4px}
 html.uyg .kr-stats{scroll-padding-left:14px}
+
+/* Kaydirma duzeltmesi: body'nin kendi kaydirma kabi olmasini engelle, turu uygulamada gizle */
+html.uyg{overflow-x:clip!important;overflow-y:auto!important;height:auto!important;-webkit-overflow-scrolling:touch}
+html.uyg body{overflow-x:clip!important;overflow-y:visible!important;height:auto!important;min-height:100%;touch-action:pan-y pinch-zoom}
+html.uyg .kt-ov,html.uyg .kt-tip{display:none!important;pointer-events:none!important}

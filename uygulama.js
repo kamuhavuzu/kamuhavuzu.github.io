@@ -11,7 +11,7 @@ var acik=ss("kh_uyg_test")==="1"
  ||(d.referrer||"").indexOf("android-app://")===0;
 if(ss("kh_uyg_test")==="0")acik=false;
 if(!acik)return;
-de.classList.add("uyg");
+de.classList.add("uyg");try{localStorage.setItem("kh_tur_v1","1")}catch(e){}
 var VIEWS=["ilan","uygun","takip","daha","sss"];
 var ICON={
  ilan:'<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/>',
