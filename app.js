@@ -387,7 +387,7 @@ function modalAc(id){
   $('modalIc').innerHTML=`<button type="button" class="m-kapat" data-mkapat aria-label="Kapat">✕</button>
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
    <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
-   <div class="m-yan">${fit}${analizKart}${giris}
+   <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${fit}${analizKart}${giris}
      ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${esc(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}

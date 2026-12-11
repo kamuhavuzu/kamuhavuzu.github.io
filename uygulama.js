@@ -12,13 +12,14 @@ var acik=ss("kh_uyg_test")==="1"
 if(ss("kh_uyg_test")==="0")acik=false;
 if(!acik)return;
 de.classList.add("uyg");try{localStorage.setItem("kh_tur_v1","1")}catch(e){}
-var VIEWS=["ilan","uygun","takip","profil","daha","sss"];
+var VIEWS=["ilan","uygun","takip","profil","kurs","daha","sss"];
 var ICON={
  ilan:'<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/>',
  uygun:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>',
  takip:'<rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1"/><path d="m9 13 2 2 4-4.5"/>',
  fav:'<path d="M12 20.5s-7.5-4.6-7.5-10.3A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.5 2.2c0 5.7-7.5 10.3-7.5 10.3Z"/>',
  profil:'<circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 20c.9-3.6 3.8-5.6 7.2-5.6s6.3 2 7.2 5.6"/>',
+ kurs:'<path d="M4 5.5C6.5 4.5 9.5 4.5 12 6.5c2.5-2 5.5-2 8-1v13c-2.5-1-5.5-1-8 1-2.5-2-5.5-2-8-1Z"/><path d="M12 6.5v13"/>',
  daha:'<circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/>'
 };
 function svg(k){return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICON[k]+'</svg>'}
@@ -31,7 +32,7 @@ function gor(v,o){
  var onceki=simdi;simdi=v;
  de.setAttribute("data-gor",v);
  ss("kh_uyg_gor",v);
- var an=v==="sss"?"daha":v;
+ var an=(v==="sss"||v==="kurs")?"daha":v;
  [].forEach.call(d.querySelectorAll("#uygNav [data-t]"),function(b){
   var on=b.getAttribute("data-t")===an;
   b.classList.toggle("on",on);
@@ -80,6 +81,7 @@ function kur(){
  daha.appendChild(grup("Kısayollar",[
   satir("Şehirlere göre","İlanları şehre göre filtrele",E("📍"),"b",function(){gor("ilan");tikla("mnIller")}),
   satir("Favorilerim","Kaydettiğin ilanlar",E("❤️"),"b",function(){gor("ilan");setTimeout(function(){tikla("mnFav")},80)}),
+  satir("Ücretsiz kurslar","Halk eğitimi merkezi kursları",E("🎓"),"b",function(){gor("kurs");if(window.khUygKursAc)window.khUygKursAc()}),
   satir("Takvime ekle","Son başvuru tarihlerini kaydet",E("📅"),"b",function(){tikla("mnTakvim")}),
   satir("Günün ilanı videosu","Kısa video özeti",E("▶️"),"a","videolar.html")
  ]));
@@ -237,6 +239,64 @@ function kur(){
  pDoldur();
  window.khUygProfilAc=function(){pDoldur();pOzel()};
 
+
+ /* ===== Ilan sayfasinda sart-sart uygunluk karti ===== */
+ window.khUygUygunluk=function(i){
+  try{
+   var dd=durum(),R=[],bos=0;
+   function ekle(ad,ok,not){R.push({ad:ad,ok:ok,not:not||""})}
+   var egs=(i.egitimler&&i.egitimler.length)?i.egitimler:(i.education_level?[i.education_level]:[]);
+   if(egs.length){ekle("Eğitim: "+egs.join(" / "),dd.egitim?egs.indexOf(dd.egitim)>=0:null,dd.egitim?"":"Profilde eğitim seçilmedi")}
+   var taban=0;if(dd.tur&&i.puanlar&&i.puanlar[dd.tur])taban=i.puanlar[dd.tur];else if(i.minP>0)taban=i.minP;
+   if(taban>0){ekle("KPSS en az "+String(taban).replace(".",","),dd.puan>0?dd.puan>=taban:null,dd.puan>0?"":"KPSS puanı girilmedi")}
+   if(i.yasMax>0)ekle("Yaş: en fazla "+i.yasMax,dd.yas>0?dd.yas<=i.yasMax:null,dd.yas>0?"":"Yaş girilmedi");
+   if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
+   var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
+   if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
+   if(!R.length)return "";
+   var ok=R.filter(function(x){return x.ok===true}).length,no=R.filter(function(x){return x.ok===false}).length,bl=R.length-ok-no;
+   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Başvurabilirsin: "+R.length+" şartın tamamı uygun"));
+   return '<div class="uyg-sart '+cls+'"><div class="uyg-sart-b"><span>'+(no?"⚠️":bl?"ℹ️":"✅")+'</span><b>'+bas+'</b></div><ul>'+R.map(function(x){
+    return '<li class="'+(x.ok===true?"y":x.ok===false?"k":"b")+'"><span>'+(x.ok===true?"✓":x.ok===false?"✕":"?")+'</span>'+esc(x.ad)+(x.not?' <small>'+esc(x.not)+'</small>':'')+'</li>'}).join("")+'</ul>'+
+    (bl?'<button type="button" class="uyg-btn" data-uyg-profil>Profilini tamamla</button>':'')+'<small class="uyg-sart-n">Bu değerlendirme ilan metninden otomatik çıkarılır; resmî ilanı mutlaka kontrol et.</small></div>';
+  }catch(e){return ""}
+ };
+ d.addEventListener("click",function(e){
+  if(!e.target.closest||!e.target.closest("[data-uyg-profil]"))return;
+  if(typeof modalKapat==="function")modalKapat();
+  gor("profil");if(window.khUygProfilAc)window.khUygProfilAc();
+ });
+
+ /* ===== Halk egitimi kurslari (kurslar.json) ===== */
+ var kv=d.createElement("section");kv.id="uygKurs";
+ kv.innerHTML='<div class="uyg-form"><h3>Ücretsiz kurslar</h3><p class="uyg-not" style="text-align:left;margin:0 0 10px">Halk eğitimi merkezlerinde açılan kurslar. Kontenjan ve tarihleri kurumun sayfasından teyit et.</p>'+
+  '<div class="uyg-iki"><label>Şehir<select id="kuSehir">'+opts("krQuickCity")+'</select></label><label>Ara<input id="kuAra" placeholder="Kurs adı"></label></div></div><div id="kuLst" class="uyg-ozel"></div><div id="kuDet" class="uyg-kd" hidden></div>';
+ if(main)main.insertBefore(kv,main.firstChild);
+ var KU=null;
+ function kuYukle(cb){if(KU)return cb();fetch("kurslar.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():{kurslar:[]}}).catch(function(){return{kurslar:[]}}).then(function(j){KU=(j&&j.kurslar)||[];cb()})}
+ function tr(t){return t?String(t).split("-").reverse().join("."):""}
+ function kuCiz(){
+  var sh=Q("kuSehir").value,q=nz(Q("kuAra").value.trim()),L=(KU||[]).filter(function(k){return(!sh||k.il===sh)&&(!q||nz(k.baslik+" "+(k.kurum||"")).indexOf(q)>=0)});
+  Q("kuLst").innerHTML=L.length?L.slice(0,80).map(function(k){return'<button type="button" class="uyg-oz" data-k="'+esc(k.id)+'"><b>'+esc(k.baslik)+'</b><small>'+esc(k.kurum||"")+(k.il?' · '+esc(k.il)+(k.ilce?' / '+esc(k.ilce):''):'')+(k.kontenjan?' · '+Math.max(0,k.kontenjan-(k.kayitli||0))+' boş yer':'')+'</small></button>'}).join(""):'<p class="uyg-not">Bu filtrede kurs bulunamadı ya da kurs verisi henüz eklenmedi.</p>';
+ }
+ window.khUygKursAc=function(){var s=Q("kuSehir");if(s&&!s.value){var c=Q("krQuickCity");if(c)s.value=c.value}kuYukle(kuCiz)};
+ kv.addEventListener("input",function(e){if(e.target.id==="kuAra")kuCiz()});
+ kv.addEventListener("change",function(e){if(e.target.id==="kuSehir")kuCiz()});
+ kv.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  var det=Q("kuDet");
+  if(b.hasAttribute("data-kapat")){det.hidden=true;return}
+  var id=b.getAttribute("data-k");if(!id)return;
+  var k=(KU||[]).filter(function(x){return String(x.id)===id})[0];if(!k)return;
+  var S=[["📍",[k.il,k.ilce].filter(Boolean).join(" / ")],["🏫",k.bina||k.kurum],["🎓","Öğrenim: "+(k.ogrenim||"Belirtilmemiş")],["🧑","Yaş: "+(k.yas_min||18)+" – "+(k.yas_max||"Üst sınır yok")],
+   ["📅","Başlangıç: "+tr(k.baslangic)],["🏁","Bitiş: "+tr(k.bitis)],["🗓️","Ders günleri: "+(k.gunler||"-")],["👥",(k.kontenjan||"?")+" kişilik · "+(k.kayitli||0)+" kayıtlı · "+Math.max(0,(k.kontenjan||0)-(k.kayitli||0))+" boş yer"]];
+  if(k.sure_saat)S.push(["⏱️",k.sure_saat+" saat"]);
+  det.innerHTML='<div class="uyg-kd-i"><button type="button" class="uyg-btn uyg-btn-s" data-kapat>← Geri</button><h2>'+esc(k.baslik)+'</h2><p class="uyg-not" style="text-align:left">'+esc(k.kurum||"")+'</p>'+
+   '<div class="uyg-lst"><span class="uyg-ch on">'+(k.ucretsiz===false?"Ücretli":"Ücretsiz")+'</span>'+(k.yuzyuze===false?'<span class="uyg-ch">Uzaktan</span>':'<span class="uyg-ch">Yüz yüze</span>')+'</div>'+
+   '<ul class="uyg-kl">'+S.map(function(x){return'<li><span>'+x[0]+'</span>'+esc(x[1])+'</li>'}).join("")+'</ul>'+(k.aciklama?'<p>'+esc(k.aciklama)+'</p>':'')+
+   (/^https:\/\//.test(k.basvuru_link||"")?'<a class="uyg-ana" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener noreferrer" href="'+esc(k.basvuru_link)+'">Kurumun başvuru sayfasını aç</a>':'')+'</div>';
+  det.hidden=false;det.scrollTop=0;
+ });
  /* Ic baglantilar: hash'e gore gorunum sec */
  function hashtan(h){
   if(!h||h==="#"||h==="#ilanlar")return "ilan";
@@ -244,6 +304,7 @@ function kur(){
   if(h==="#khTrack"||h==="#khTrackTitle")return "takip";
   if(h==="#sss")return "sss";
   if(h==="#profil")return "profil";
+  if(h==="#kurs")return "kurs";
   return null;
  }
  d.addEventListener("click",function(e){

@@ -133,3 +133,19 @@ html.uyg[data-gor="profil"] main.kr-main>#uygProfil{display:block}
 .uyg-ozel{display:flex;flex-direction:column;gap:8px}
 .uyg-oz{display:block;text-align:left;width:100%;border:1px solid var(--cizgi);background:var(--bg);color:var(--yazi);border-radius:14px;padding:11px 13px;font:inherit;cursor:pointer}
 .uyg-oz b{display:block;font-size:14px;line-height:1.3}.uyg-oz small{color:var(--soluk);font-size:12px}
+
+/* Uygunluk karti */
+html.uyg .mfit{display:none}
+.uyg-sart{border-radius:18px;padding:14px;margin:0 0 12px;border:1px solid var(--cizgi);background:var(--kart)}
+.uyg-sart.y{background:#e9f6ee;border-color:#bfe3cc;color:#14532d}.uyg-sart.k{background:#fdeceb;border-color:#f3c3bf;color:#7f1d1d}.uyg-sart.b{background:#eef3fb;border-color:#cbd9ef;color:#1e3a5f}
+:root[data-tema="koyu"] .uyg-sart.y,:root[data-tema="koyu"] .uyg-sart.k,:root[data-tema="koyu"] .uyg-sart.b{background:#16263a;color:#e6edf6;border-color:#2b3f58}
+.uyg-sart-b{display:flex;gap:10px;align-items:center;font-size:15px}.uyg-sart ul{list-style:none;margin:10px 0 0;padding:0}
+.uyg-sart li{display:flex;gap:8px;align-items:baseline;padding:4px 0;font-size:14px}.uyg-sart li span{font-weight:800;width:16px}.uyg-sart li.y span{color:#16a34a}.uyg-sart li.k span{color:#dc2626}.uyg-sart li small{opacity:.7}
+.uyg-sart .uyg-btn{margin-top:8px}.uyg-sart-n{display:block;margin-top:8px;opacity:.7;font-size:11.5px}
+
+/* Kurslar */
+html.uyg[data-gor="kurs"] .hero,html.uyg[data-gor="kurs"] .kh-vstrip{display:none}
+#uygKurs{display:none}html.uyg[data-gor="kurs"] main.kr-main>#uygKurs{display:block}
+.uyg-kd{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;padding:16px 16px 40px;box-sizing:border-box}.uyg-kd[hidden]{display:none}
+.uyg-kd-i{max-width:680px;margin:0 auto;color:var(--yazi)}.uyg-kd h2{font-size:24px;line-height:1.25;margin:14px 0 4px}
+.uyg-kl{list-style:none;padding:0;margin:14px 0}.uyg-kl li{display:flex;gap:12px;padding:9px 0;font-size:15px;border-bottom:1px solid var(--cizgi)}
