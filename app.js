@@ -201,6 +201,7 @@ function uygun(i,d,durumHaric){
   if(cip.has('belediye')&&i.tur!=='Belediye / İl Özel İdaresi') return false;
   if(cip.has('universite')&&i.tur!=='Üniversite') return false;
   if(cip.has('fav')&&!favoriler.has(String(i.id))) return false;
+  if(i.sonuc_ilani&&!(window.khUygSonuc&&window.khUygSonuc())) return false;
   if(window.khUygEk&&!window.khUygEk(i)) return false;
   return true;
 }

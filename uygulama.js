@@ -120,7 +120,8 @@ function kur(){
   if(i.basvuru_tur==="eposta"||i.basvuru_eposta||/E-?POSTA|@/.test(t))r.push("eposta");
   return(i._bs=r);
  }
- function sonucMu(i){return i._sn!==undefined?i._sn:(i._sn=/SONUC|YEDEK ADAY|KESIN KAYIT|ASIL VE YEDEK|KAZANAN|BASARILI OLAN/.test(nz(i.title||"")))}
+ function sonucMu(i){if(i.sonuc_ilani)return true;return i._sn!==undefined?i._sn:(i._sn=/SONUC|YEDEK ADAY|YEDEK SIRADAN|KAZANAN|BASARILI OLAN|YERLES/.test(nz(i.title||"")))}
+ window.khUygSonuc=function(){return F.s};
  window.khUygEk=function(i){
   if(F.s&&!sonucMu(i))return false;
   if(F.b.length){var b=bsek(i);if(!F.b.some(function(k){return b.indexOf(k)>=0}))return false}
