@@ -3,7 +3,7 @@
 
 /* KamuHavuzu uygulama arayuzu: yalnizca html.uyg (ana ekrandan acilinca) iken gecerli. Web sitesini etkilemez. */
 html.uyg{--uyg-nav:64px;--uyg-ak:#2563eb}
-html.uyg body{background:var(--bg);padding-bottom:calc(var(--uyg-nav) + env(safe-area-inset-bottom,0px) + 14px);-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
+html.uyg body{background:var(--bg);padding-bottom:calc(var(--uyg-nav) + env(safe-area-inset-bottom,0px) + 14px);-webkit-tap-highlight-color:transparent}
 html.uyg .duyuru,html.uyg .menu-katalog,html.uyg .sosyal,html.uyg footer,html.uyg #krInstallApp,html.uyg .kr-eyebrow,html.uyg .hero h1,html.uyg .hero p,html.uyg .kr-hero-cta,html.uyg .kr-trust,html.uyg .kr-search-hint,html.uyg .kr-quick-copy>p,html.uyg .mobil-filtre{display:none!important}
 
 /* Ust cubuk */
