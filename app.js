@@ -450,7 +450,7 @@ function listele(){
     $('durumAlani').innerHTML='<div class="durumlar">'+B.map(([k,a,n])=>`<button type="button" class="durum-btn d-${k} ${durumFiltre===k?'aktif':''}" data-durum="${k}">${a}<b>${n}</b></button>`).join('')+'</div>';
   } else {
     durumFiltre='hepsi';
-    $('durumAlani').innerHTML='<div class="ipucu">💡 Soldan <b>eğitim durumunu</b> seçip <b>KPSS puanını</b> yaz; ilanlar 🟢 uygun / 🟡 yakın / 🔴 düşük diye renklenir.</div>';
+    $('durumAlani').innerHTML='<div class="ipucu">💡 <b>Eğitim durumunu</b> seçip <b>KPSS puanını</b> yaz; ilanlar 🟢 uygun / 🟡 yakın / 🔴 düşük diye renklenir.</div>';
   }
   let sonuc=durumFiltre==='hepsi'||!(d.puan>0)?aday:aday.filter(i=>i.durum===durumFiltre);
 
