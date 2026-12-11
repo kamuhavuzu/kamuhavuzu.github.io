@@ -277,7 +277,7 @@ function kur(){
  function tr(t){return t?String(t).split("-").reverse().join("."):""}
  function kuCiz(){
   var sh=Q("kuSehir").value,q=nz(Q("kuAra").value.trim()),L=(KU||[]).filter(function(k){return(!sh||k.il===sh)&&(!q||nz(k.baslik+" "+(k.kurum||"")).indexOf(q)>=0)});
-  Q("kuLst").innerHTML=L.length?L.slice(0,80).map(function(k){return'<button type="button" class="uyg-oz" data-k="'+esc(k.id)+'"><b>'+esc(k.baslik)+'</b><small>'+esc(k.kurum||"")+(k.il?' · '+esc(k.il)+(k.ilce?' / '+esc(k.ilce):''):'')+(k.kontenjan?' · '+Math.max(0,k.kontenjan-(k.kayitli||0))+' boş yer':'')+'</small></button>'}).join(""):'<p class="uyg-not">Bu filtrede kurs bulunamadı ya da kurs verisi henüz eklenmedi.</p>';
+  Q("kuLst").innerHTML=L.length?L.slice(0,80).map(function(k){return'<button type="button" class="uyg-oz" data-k="'+esc(k.id)+'"><b>'+esc(k.baslik)+'</b><small>'+esc(k.kurum||"")+(k.il?' · '+esc(k.il)+(k.ilce?' / '+esc(k.ilce):''):'')+(k.kontenjan?(k.kayitli!=null?' · '+Math.max(0,k.kontenjan-k.kayitli)+' boş yer':' · '+k.kontenjan+' kişilik'):'')+'</small></button>'}).join(""):'<p class="uyg-not">Bu filtrede kurs bulunamadı ya da kurs verisi henüz eklenmedi.</p>';
  }
  window.khUygKursAc=function(){var s=Q("kuSehir");if(s&&!s.value){var c=Q("krQuickCity");if(c)s.value=c.value}kuYukle(kuCiz)};
  kv.addEventListener("input",function(e){if(e.target.id==="kuAra")kuCiz()});
@@ -289,7 +289,7 @@ function kur(){
   var id=b.getAttribute("data-k");if(!id)return;
   var k=(KU||[]).filter(function(x){return String(x.id)===id})[0];if(!k)return;
   var S=[["📍",[k.il,k.ilce].filter(Boolean).join(" / ")],["🏫",k.bina||k.kurum],["🎓","Öğrenim: "+(k.ogrenim||"Belirtilmemiş")],["🧑","Yaş: "+(k.yas_min||18)+" – "+(k.yas_max||"Üst sınır yok")],
-   ["📅","Başlangıç: "+tr(k.baslangic)],["🏁","Bitiş: "+tr(k.bitis)],["🗓️","Ders günleri: "+(k.gunler||"-")],["👥",(k.kontenjan||"?")+" kişilik · "+(k.kayitli||0)+" kayıtlı · "+Math.max(0,(k.kontenjan||0)-(k.kayitli||0))+" boş yer"]];
+   ["📅","Başlangıç: "+tr(k.baslangic)],["🏁","Bitiş: "+tr(k.bitis)],["🗓️","Ders günleri: "+(k.gunler||"-")],["👥",(k.kontenjan||"?")+" kişilik"+(k.kayitli!=null?" · "+k.kayitli+" kayıtlı · "+Math.max(0,(k.kontenjan||0)-k.kayitli)+" boş yer":"")]];
   if(k.sure_saat)S.push(["⏱️",k.sure_saat+" saat"]);
   det.innerHTML='<div class="uyg-kd-i"><button type="button" class="uyg-btn uyg-btn-s" data-kapat>← Geri</button><h2>'+esc(k.baslik)+'</h2><p class="uyg-not" style="text-align:left">'+esc(k.kurum||"")+'</p>'+
    '<div class="uyg-lst"><span class="uyg-ch on">'+(k.ucretsiz===false?"Ücretli":"Ücretsiz")+'</span>'+(k.yuzyuze===false?'<span class="uyg-ch">Uzaktan</span>':'<span class="uyg-ch">Yüz yüze</span>')+'</div>'+
