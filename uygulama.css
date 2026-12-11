@@ -94,3 +94,42 @@ html.uyg .kr-stats{scroll-padding-left:14px}
 html.uyg{overflow-x:clip!important;overflow-y:auto!important;height:auto!important;-webkit-overflow-scrolling:touch}
 html.uyg body{overflow-x:clip!important;overflow-y:visible!important;height:auto!important;min-height:100%;touch-action:pan-y pinch-zoom}
 html.uyg .kt-ov,html.uyg .kt-tip{display:none!important;pointer-events:none!important}
+
+/* Gelismis filtreler uygulamada profil sekmesine tasindi */
+html.uyg .kr-advanced,html.uyg .kr-filter-card{display:none!important}
+html.uyg[data-gor="profil"] .hero,html.uyg[data-gor="profil"] .kh-vstrip{display:none}
+#uygProfil{display:none}
+html.uyg[data-gor="profil"] main.kr-main>#uygProfil{display:block}
+
+/* Basvuru sekli / sonuc filtreleri */
+#uygFiltre{margin:0 0 12px}
+.uyg-fe{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 2px 6px}
+.uyg-fc{display:flex;flex-wrap:wrap;gap:8px}
+.uyg-ch{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:999px;padding:8px 13px;font:600 13.5px/1.2 inherit;font-family:inherit;cursor:pointer}
+.uyg-ch b{font-size:12px;opacity:.7}
+.uyg-ch.on{background:var(--uyg-ak);border-color:var(--uyg-ak);color:#fff}
+.uyg-ch button{background:none;border:0;color:inherit;font-size:16px;line-height:1;padding:0 0 0 2px;cursor:pointer}
+
+/* Profil */
+#uygProfil .uyg-pk{display:flex;gap:14px;align-items:center;background:var(--kart);border:1px solid var(--cizgi);border-radius:22px;padding:16px;margin-bottom:14px}
+.uyg-av{flex:none;width:76px;height:76px;border-radius:50%;overflow:hidden;background:var(--uyg-ak);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800}
+.uyg-av img{width:100%;height:100%;object-fit:cover}
+.uyg-pk-m{min-width:0;flex:1}.uyg-pk-m b{display:block;font-size:19px;color:var(--yazi)}.uyg-pk-m small{color:var(--soluk);font-size:12.5px}
+.uyg-pk-b{display:flex;gap:8px;margin-top:8px}
+.uyg-btn{display:inline-flex;align-items:center;border:0;background:var(--uyg-ak);color:#fff;border-radius:12px;padding:8px 14px;font:700 13px/1 inherit;font-family:inherit;cursor:pointer}
+.uyg-btn-s{background:var(--bg);color:var(--yazi);border:1px solid var(--cizgi)}
+#uygProfil .uyg-form{background:var(--kart);border:1px solid var(--cizgi);border-radius:22px;padding:16px;margin-bottom:14px;color:var(--yazi)}
+#uygProfil h3{margin:14px 0 8px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soluk)}
+#uygProfil h3:first-child{margin-top:0}
+#uygProfil label{display:block;font-size:12.5px;font-weight:700;color:var(--soluk);margin:0 0 10px;flex:1;min-width:0}
+#uygProfil input,#uygProfil select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:11px 12px;border-radius:12px;border:1px solid var(--cizgi);background:var(--bg);color:var(--yazi);font:500 15px/1.2 inherit;font-family:inherit}
+.uyg-iki{display:flex;gap:10px}
+.uyg-ekle{display:flex;gap:8px;align-items:stretch}.uyg-ekle input{margin:0!important}
+.uyg-lst{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+#uygProfil .uyg-bel{display:flex;align-items:center;width:100%;box-sizing:border-box;margin:12px 0;padding:12px 14px;border:1px solid var(--cizgi);border-radius:14px;background:var(--bg);color:var(--yazi);font:inherit;text-align:left;cursor:pointer}
+#uygProfil .uyg-satir-m{flex:1;display:flex;flex-direction:column}#uygProfil .uyg-satir-m small{color:var(--soluk);font-size:12px}
+.uyg-ana{width:100%;border:0;border-radius:16px;padding:14px;background:var(--uyg-ak);color:#fff;font:800 15px/1 inherit;font-family:inherit;cursor:pointer}
+#uygProfil .uyg-not{margin:10px 4px 0;font-size:12px;color:var(--soluk);text-align:center}
+.uyg-ozel{display:flex;flex-direction:column;gap:8px}
+.uyg-oz{display:block;text-align:left;width:100%;border:1px solid var(--cizgi);background:var(--bg);color:var(--yazi);border-radius:14px;padding:11px 13px;font:inherit;cursor:pointer}
+.uyg-oz b{display:block;font-size:14px;line-height:1.3}.uyg-oz small{color:var(--soluk);font-size:12px}
