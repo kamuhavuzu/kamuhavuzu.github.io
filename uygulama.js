@@ -80,6 +80,7 @@ function kur(){
  var E=function(s){return '<span style="font-size:19px;line-height:1">'+s+'</span>'};
  daha.appendChild(grup("Kısayollar",[
   satir("Şehirlere göre","İlanları şehre göre filtrele",E("📍"),"b",function(){gor("ilan");tikla("mnIller")}),
+  satir("KPSS şartı görünmüyor","KPSS aramayan ilanlar",E("🆓"),"b",function(){gor("ilan");setTimeout(function(){if(typeof sekmeAc==="function")sekmeAc("sartsiz")},80)}),
   satir("Favorilerim","Kaydettiğin ilanlar",E("❤️"),"b",function(){gor("ilan");setTimeout(function(){tikla("mnFav")},80)}),
   satir("Ücretsiz kurslar","Halk eğitimi merkezi kursları",E("🎓"),"b",function(){gor("kurs");if(window.khUygKursAc)window.khUygKursAc()}),
   satir("Takvime ekle","Son başvuru tarihlerini kaydet",E("📅"),"b",function(){tikla("mnTakvim")}),
@@ -88,7 +89,9 @@ function kur(){
  daha.appendChild(grup("Keşfet ve öğren",[
   satir("Keşfet","Kurum ve şehir sayfaları",E("🧭"),"a","kesfet/"),
   satir("Rehber","KPSS, başvuru ve ilan rehberleri",E("📘"),"a","rehber/"),
-  satir("Nasıl çalışır?","Sık sorulan sorular",E("💡"),"b",function(){gor("sss")})
+  satir("Nasıl çalışır?","Sık sorulan sorular",E("💡"),"b",function(){gor("sss")}),
+  satir("Sık sorulan 22 soru","KPSS süresi, yaş sınırı, 4/B hakları",E("❓"),"a","rehber/kamu-alimi-merak-edilenler.html"),
+  satir("Sözleşmeliden geçiş","4/B personel kurum değiştirme",E("🔁"),"a","rehber/sozlesmeliden-sozlesmeliye-gecis.html")
  ]));
  var oge=[
   satir("Bildirimler","Yeni ilan ve son gün hatırlatmaları",E("🔔"),"b",function(){tikla("btnZil")}),
