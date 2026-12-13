@@ -1,79 +1,79 @@
 {
- "guncelleme": "2026-12-13T11:30:34+00:00",
- "son_kontrol": "2026-12-13T11:30:34+00:00",
+ "guncelleme": "2026-12-13T11:48:53+00:00",
+ "son_kontrol": "2026-12-13T11:48:53+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 14,
-   "son_basari": "2026-12-13T11:17:54+00:00",
+   "son_basari": "2026-12-13T11:32:00+00:00",
    "sayi": 340
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:17:56+00:00",
+   "son_basari": "2026-12-13T11:32:02+00:00",
    "sayi": 74
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:17:56+00:00",
+   "son_basari": "2026-12-13T11:32:04+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:17:58+00:00",
+   "son_basari": "2026-12-13T11:32:06+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:17:59+00:00",
+   "son_basari": "2026-12-13T11:32:08+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:29:20+00:00",
+   "son_basari": "2026-12-13T11:47:33+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:29:57+00:00",
+   "son_basari": "2026-12-13T11:48:07+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:30:03+00:00",
+   "son_basari": "2026-12-13T11:48:15+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-13T11:30:07+00:00",
+   "son_basari": "2026-12-13T11:48:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:30:11+00:00",
+   "son_basari": "2026-12-13T11:48:23+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T11:30:16+00:00",
+   "son_basari": "2026-12-13T11:48:31+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
@@ -1584,8 +1584,6 @@
    "akademik": false,
    "puanlar": {},
    "basvuru_adresleri": [],
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
    "logo": "https://kariyerkapisi.gov.tr/UPS/ac2eda6c-56fb-4362-a63a-4fdea86a15c3.png",
    "durum": "aktif",
    "kaynak_baglantilari": [
@@ -1618,7 +1616,9 @@
     ],
     "belge_zorunlu": [],
     "belge_avantaj": []
-   }
+   },
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 200732221,
@@ -2935,9 +2935,9 @@
     "belge_zorunlu": [],
     "belge_avantaj": []
    },
+   "kpss_var": true,
    "basvuru_link": "https://basvuru.btu.edu.tr",
-   "basvuru_tur": "ana",
-   "kpss_var": true
+   "basvuru_tur": "ana"
   },
   {
    "id": 407966721,
@@ -4436,9 +4436,9 @@
     ],
     "belge_avantaj": []
    },
+   "kpss_var": false,
    "basvuru_link": "mailto:akademik.basvuru@istinye.edu.tr",
-   "basvuru_tur": "eposta",
-   "kpss_var": false
+   "basvuru_tur": "eposta"
   },
   {
    "id": 697159691,
@@ -11838,7 +11838,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:27+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:45+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2283277/kamu-akademik-personel-akademik-personel-alimlari-ted-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "TED Üniversitesi Rektörlüğü, İş Kanunu hükümlerine tabi tam zamanlı öğretim üyesi alacak olup adayların ilgili mevzuat şartlarını sağlaması gerekmektedir.",
@@ -11932,7 +11932,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:27+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:45+00:00",
    "ai": {
     "ozet": "Ankara Sosyal Bilimler Üniversitesi Rektörlüğü, 2547 sayılı Kanun hükümleri doğrultusunda profesör, doçent ve doktor öğretim üyesi alacaktır.",
     "bolum": "belirtilmemis",
@@ -12503,7 +12503,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:28+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:46+00:00",
    "ai": {
     "ozet": "Sakarya Universitesi Rektörlügü cesitli birimlere Profesör, Docent ve Doktor Ögretim Üyesi alacaktir.",
     "bolum": "belirtilmemis",
@@ -13235,7 +13235,7 @@
     "belge_avantaj": []
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:28+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:46+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2298117/kamu-akademik-personel-akademik-personel-alimlari-ataturk-universitesi-ogretim-uyesi-alim-ilani"
   },
   {
@@ -13827,7 +13827,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:28+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:47+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2289991/kamu-akademik-personel-akademik-personel-alimlari-istanbul-okan-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "İstanbul Okan Üniversitesi Rektörlüğü çeşitli fakülte ve ana bilim dallarına 2547 sayılı Kanun uyarınca öğretim üyeleri alacaktır.",
@@ -14054,7 +14054,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:29+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:47+00:00",
    "ai": {
     "ozet": "Bezmiâlem Vakıf Üniversitesi çeşitli fakülte ve bölümlere 2547 sayılı kanun uyarınca öğretim üyesi alacaktır.",
     "bolum": "Çeşitli Anabilim Dalları",
@@ -14137,7 +14137,7 @@
     "belge_avantaj": []
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T11:30:29+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:47+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2304203/kamu-akademik-personel-akademik-personel-alimlari-afyonkarahisar-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
   },
   {
@@ -15504,7 +15504,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317750/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T11:30:31+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:49+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -15567,8 +15567,6 @@
    "basvuru_adresleri": [
     "https://kariyerkapisi.gov.tr/isealim"
    ],
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
    "logo": "https://kariyerkapisi.gov.tr/UPS/1aa20c9b-d0d2-4aca-8409-ee7533c07cfe.png",
    "durum": "arsiv",
    "kaynak_baglantilari": [
@@ -15610,7 +15608,9 @@
     ]
    },
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-11-28T00:09:18+00:00"
+   "archived_at": "2026-11-28T00:09:18+00:00",
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 2545219581,
@@ -16960,8 +16960,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -16992,7 +16990,9 @@
      "Sağlık Bakanlığı tarafından Klinik Psikolog olarak tescilli belgesi"
     ],
     "belge_avantaj": []
-   }
+   },
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 2794421524,
@@ -17664,7 +17664,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligindan-sozlesmeli-restorator-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T11:30:31+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:50+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18368,7 +18368,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T11:30:32+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:50+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18740,7 +18740,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317763/kamu-akademik-personel-akademik-personel-alimlari-piri-reis-universitesi-rektorlugu-akademik-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T11:30:33+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:52+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -20359,9 +20359,9 @@
     "belge_zorunlu": [],
     "belge_avantaj": []
    },
+   "kpss_var": false,
    "basvuru_link": "https://absis.cu.edu.tr/",
-   "basvuru_tur": "ana",
-   "kpss_var": false
+   "basvuru_tur": "ana"
   },
   {
    "id": 3331030616,
@@ -21149,9 +21149,9 @@
     "belge_zorunlu": [],
     "belge_avantaj": []
    },
+   "kpss_var": true,
    "basvuru_link": "https://www.gerede.bel.tr",
-   "basvuru_tur": "ana",
-   "kpss_var": true
+   "basvuru_tur": "ana"
   },
   {
    "id": 3446972257,
@@ -22294,7 +22294,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T11:30:32+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:51+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -22534,9 +22534,9 @@
    "puan_kontrol_at": "2026-12-11T11:45:01+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-11T11:45:47+00:00",
+   "logo": "https://kariyerkapisi.gov.tr/UPS/ac2eda6c-56fb-4362-a63a-4fdea86a15c3.png",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "logo": "https://kariyerkapisi.gov.tr/UPS/ac2eda6c-56fb-4362-a63a-4fdea86a15c3.png"
+   "basvuru_tur": "genel"
   },
   {
    "id": 3692411521,
@@ -22951,7 +22951,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "puan_kontrol_at": "2026-12-13T11:30:20+00:00",
+   "puan_kontrol_at": "2026-12-13T11:48:37+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -22962,21 +22962,21 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı 2026 yılı 3. dönem sözleşmeli er temini başvuruları 28 Aralık 2026 tarihine kadar e-Devlet üzerinden yapılacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er temini yapıyor; başvurular MSB Personel Temin sistemi üzerinden çevrimiçi olarak gerçekleştirilmektedir.",
     "bolum": "belirtilmemis",
-    "egitim": "En az ilköğretim",
+    "egitim": "En az ilköğretim mezunu",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
-    "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak (askerlik hizmetini yapmayanlar için ayrıca 20 yaşından gün almış olmak)",
+    "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "belirtilmemis",
     "ozel_sartlar": [
      "Türk vatandaşı ve erkek olmak",
-     "Sınav ücretini belirtilen sürede yatırmak",
      "Askerlik hizmetini erbaş/er olarak tamamlayanlarda 25 yaşını bitirmemiş olmak",
-     "Askerlik hizmetine başlamamış/tamamlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
-     "Seçim aşaması sınavlarında başarılı olmak"
+     "Askerlik hizmetine başlamamış veya tamamlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
+     "Sınav ücretini süresi içinde yatırmak",
+     "Seçim aşamalarından başarıyla geçmek"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [
@@ -23583,9 +23583,9 @@
     ],
     "belge_avantaj": []
    },
+   "kpss_var": false,
    "basvuru_link": "https://www.ankarabilim.edu.tr",
-   "basvuru_tur": "ana",
-   "kpss_var": false
+   "basvuru_tur": "ana"
   },
   {
    "id": 3856592342,
@@ -23942,9 +23942,9 @@
     ],
     "belge_avantaj": []
    },
+   "kpss_var": false,
    "basvuru_link": "https://pdb.itu.edu.tr",
-   "basvuru_tur": "ana",
-   "kpss_var": false
+   "basvuru_tur": "ana"
   },
   {
    "id": 3928169889,
