@@ -981,3 +981,15 @@ window.addEventListener('online',()=>veriYenile(false));
 })();
 (function(){var st=document.createElement('style');st.textContent=".kh-ra-shared{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}.kh-ra-shared>div{background:#fff;border:1px solid #e4def0;border-radius:11px;padding:10px}.kh-ra-shared small{display:block;color:#697184;font-size:11px}.kh-ra-shared strong{display:block;font-size:15px;margin-top:4px;line-height:1.5}.kh-ra-consent{display:flex;gap:9px;align-items:flex-start;background:#fff;border:1px solid #d8c9f4;border-radius:11px;padding:11px;margin:10px 0}.kh-ra-consent input{width:19px;height:19px;flex:0 0 auto;margin-top:2px;accent-color:#7040bd}.kh-ra-consent b,.kh-ra-consent small{display:block}.kh-ra-consent b{font-size:13px}.kh-ra-consent small{font-size:11px;line-height:1.5;color:#697184;margin-top:4px}";document.head.appendChild(st)})();
 
+
+/* Sadeleştirme: "Sana uygun ilanları bul" kutusu varsayılan kapalı; başlığa veya üst düğmeye basınca açılır */
+(function(){
+ var qm=document.querySelector('.kr-quick-match');if(!qm)return;
+ var kayitli=false;try{kayitli=!!(localStorage.getItem('k_puan')||localStorage.getItem('kh_profile_v1'))}catch(e){}
+ qm.classList.add('kr-kapali');
+ qm.addEventListener('click',function(e){if(qm.classList.contains('kr-kapali')){qm.classList.remove('kr-kapali');e.preventDefault()}});
+ var cta=document.querySelector('.kr-hero-cta');
+ if(cta)cta.addEventListener('click',function(){qm.classList.remove('kr-kapali')});
+ var t=document.getElementById('krQuickTitle');
+ if(t)t.addEventListener('click',function(e){if(!qm.classList.contains('kr-kapali')&&e.detail>1)qm.classList.add('kr-kapali')});
+})();
