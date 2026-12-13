@@ -134,8 +134,9 @@ function hazirla(i,bugun){
   const bitis=tarihCoz(i.deadline), bas_=tarihCoz(i.application_start);
   const kalan=bitis?Math.round((bitis-bugun)/864e5):null;
   const metin=norm((i.title||'')+' '+(i.description||''));
-  const kpssVar=metin.includes('KPSS')?true:((i.description||'').length>400?false:null);
   const puanlar=(i.puanlar&&typeof i.puanlar==='object'&&!Array.isArray(i.puanlar))?i.puanlar:{};
+  const kpssIzi=minP>0||Object.keys(puanlar).length>0||!!i.kpss_type||/KPSS|KAMU PERSONEL SECME|\bP\s?(3|93|94|[0-9]{2})\b|PUAN TURU|TABAN PUAN|KPSS PUAN/.test(metin);
+  const kpssVar=kpssIzi?true:((i.description||'').length>400?false:null);
   const egitimler=Array.isArray(i.egitimler)?i.egitimler:[];
   if(Object.keys(puanlar).length){minP=Math.min(...Object.values(puanlar));pk='ilan'}
   const siralama=!(minP>0)&&/PUAN SIRALAMA|BASARI SIRALAMA|SIRALAMASINA GORE|PUANA GORE SIRALAMA/.test(metin);
@@ -497,7 +498,7 @@ function sekmeGecer(i,d,bugun,s){
   if(s==='yakin') return !!(i.bas&&i.bas>bugun&&!i.akademik);
   if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
-  if(s==='sartsiz') return !i.akademik&&!i.iptal&&i.kpssVar===false&&basladiMi(i,bugun);
+  if(s==='sartsiz') return !i.akademik&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
   if(s==='uygun') return d.puan>0&&(i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false);
   return true;
 }
