@@ -701,11 +701,11 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 </style>
 <style id="sade">
 /* Sadeleştirme (web ana ekranı): tek bakışta arama + hızlı süzgeçler + ilanlar */
-html:not(.uyg) .kr-stats .kr-stat:nth-of-type(2),html:not(.uyg) .kr-stats .kr-stat:nth-of-type(3),html:not(.uyg) .kr-stats [data-arsiv]{display:none}
+.kr-stats .kr-stat:nth-of-type(2),.kr-stats .kr-stat:nth-of-type(3),.kr-stats [data-arsiv]{display:none}
 html:not(.uyg) .kr-stats{grid-template-columns:1.35fr repeat(3,1fr)}
 @media(max-width:900px){html:not(.uyg) .kr-stats{grid-template-columns:repeat(3,minmax(0,1fr))}html:not(.uyg) .kr-stats .kr-stat-primary{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--cizgi)}html:not(.uyg) .kr-stats .kr-stat{border-top:0!important;border-right:1px solid var(--cizgi)}html:not(.uyg) .kr-stats .kr-stat:nth-of-type(6){border-right:0}}
 html:not(.uyg) .kh-track-panel:has(.kh-track-empty){display:none}
-html:not(.uyg) .kr-analytics,html:not(.uyg) .kr-kurum-rehberi{display:none}
+.kr-analytics,.kr-kurum-rehberi{display:none}
 .kr-quick-match.kr-kapali .kr-quick-grid,.kr-quick-match.kr-kapali .kr-quick-actions,.kr-quick-match.kr-kapali .kr-quick-copy p,.kr-quick-match.kr-kapali .kr-kicker{display:none}
 .kr-quick-match.kr-kapali{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;cursor:pointer}
 .kr-quick-match.kr-kapali h2{margin:0;font-size:16px}
