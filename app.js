@@ -467,6 +467,7 @@ function listele(){
     return (a.kalan??99999)-(b.kalan??99999);});
 
   $('ozet').textContent=`${sonuc.length} ilan listeleniyor · toplam havuz ${tum.length}`;
+  if(sekme==='sartsiz')$('ozet').textContent+=' · İlan metninde KPSS geçmeyen ilanlar. Başvurmadan önce resmî ilandan şartları doğrula.';
   $('liste').innerHTML=sonuc.length?sonuc.slice(0,gorunen).map(kart).join(''):
     `<div class="bos" style="grid-column:1/-1">${sekme==='uygun'&&!(d.puan>0)?'"Bana uygun" listesi için soldan (telefonda ⚙ Filtreleri aç) eğitim durumunu ve KPSS puanını gir.':tum.length?'Bu filtrelere uygun ilan yok. Şehri veya eğitimi "Hepsi" yapıp ya da filtreleri temizleyip tekrar dene.':'Henüz ilan yok. Aşağıdaki "Veri kaynakları" bölümünde hangi kaynağın hata verdiğini görebilirsin.'}</div>`;
   karsilastirmaCubugu();
@@ -496,11 +497,12 @@ function sekmeGecer(i,d,bugun,s){
   if(s==='yakin') return !!(i.bas&&i.bas>bugun&&!i.akademik);
   if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
+  if(s==='sartsiz') return !i.akademik&&!i.iptal&&i.kpssVar===false&&basladiMi(i,bugun);
   if(s==='uygun') return d.puan>0&&(i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false);
   return true;
 }
 function sekmeCiz(d,bugun){
-  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde']];
+  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartsız'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
     const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
@@ -941,7 +943,7 @@ window.addEventListener('online',()=>veriYenile(false));
   if(P.get('sehir')) $('fSehir').value=P.get('sehir');
   if(P.get('calisma')) $('fCalisma').value=P.get('calisma');
   if(P.get('q')) $('q').value=P.get('q').slice(0,80);
-  if(['uygun','yakin','yeni7','son'].includes(P.get('sekme'))) sekme=P.get('sekme');
+  if(['uygun','yakin','yeni7','son','sartsiz'].includes(P.get('sekme'))) sekme=P.get('sekme');
   try{JSON.parse(oku('k_cip')||'[]').forEach(k=>CIP_LISTE.some(c=>c[0]===k)&&cip.add(k))}catch(x){}
   cipCiz();
   kayitliAramaCiz();
