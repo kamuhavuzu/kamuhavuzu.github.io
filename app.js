@@ -137,7 +137,7 @@ function hazirla(i,bugun){
   const puanlar=(i.puanlar&&typeof i.puanlar==='object'&&!Array.isArray(i.puanlar))?i.puanlar:{};
   const kpssIzi=minP>0||Object.keys(puanlar).length>0||!!i.kpss_type||/KPSS|KAMU PERSONEL SECME|\bP\s?(3|93|94|[0-9]{2})\b|PUAN TURU|TABAN PUAN|KPSS PUAN/.test(metin);
   const alesAkd=/ALES/.test(norm(i.kpss_type||''))||/OGRETIM (ELEMANI|GOREVLISI|UYESI)|ARASTIRMA GOREVLISI|DOKTOR OGRETIM/.test(norm(i.title||''));
-  const dl=(i.description||'').length;const kpssVar=kpssIzi?true:((!alesAkd&&dl>400&&dl<1490)?false:null); /* açıklama 1500 karakterde kesiliyor; kesik metinde KPSS yokluğu kanıt değil */
+  const dl=(i.description||'').length;const kpssVar=kpssIzi?true:(typeof i.kpss_var==='boolean'?(alesAkd?null:i.kpss_var):((!alesAkd&&dl>400&&dl<1490)?false:null)); /* açıklama 1500 karakterde kesiliyor; kesik metinde KPSS yokluğu kanıt değil */
   const egitimler=Array.isArray(i.egitimler)?i.egitimler:[];
   if(Object.keys(puanlar).length){minP=Math.min(...Object.values(puanlar));pk='ilan'}
   const siralama=!(minP>0)&&/PUAN SIRALAMA|BASARI SIRALAMA|SIRALAMASINA GORE|PUANA GORE SIRALAMA/.test(metin);
