@@ -136,7 +136,8 @@ function hazirla(i,bugun){
   const metin=norm((i.title||'')+' '+(i.description||''));
   const puanlar=(i.puanlar&&typeof i.puanlar==='object'&&!Array.isArray(i.puanlar))?i.puanlar:{};
   const kpssIzi=minP>0||Object.keys(puanlar).length>0||!!i.kpss_type||/KPSS|KAMU PERSONEL SECME|\bP\s?(3|93|94|[0-9]{2})\b|PUAN TURU|TABAN PUAN|KPSS PUAN/.test(metin);
-  const dl=(i.description||'').length;const kpssVar=kpssIzi?true:((dl>400&&dl<1490)?false:null); /* açıklama 1500 karakterde kesiliyor; kesik metinde KPSS yokluğu kanıt değil */
+  const alesAkd=/ALES/.test(norm(i.kpss_type||''))||/OGRETIM (ELEMANI|GOREVLISI|UYESI)|ARASTIRMA GOREVLISI|DOKTOR OGRETIM/.test(norm(i.title||''));
+  const dl=(i.description||'').length;const kpssVar=kpssIzi?true:((!alesAkd&&dl>400&&dl<1490)?false:null); /* açıklama 1500 karakterde kesiliyor; kesik metinde KPSS yokluğu kanıt değil */
   const egitimler=Array.isArray(i.egitimler)?i.egitimler:[];
   if(Object.keys(puanlar).length){minP=Math.min(...Object.values(puanlar));pk='ilan'}
   const siralama=!(minP>0)&&/PUAN SIRALAMA|BASARI SIRALAMA|SIRALAMASINA GORE|PUANA GORE SIRALAMA/.test(metin);
@@ -146,7 +147,7 @@ function hazirla(i,bugun){
   const ehlSinif=(metin.match(/\b([A-E]\d?) SINIFI SURUCU/)||[])[1]||'';
   const yds=/\bYDS\b|\bKPDS\b|YABANCI DIL (?:SINAV|PUAN|BELGE)/.test(metin);
   const deney=/(?:\d+|BIR|IKI|UC|DORT|BES) *(?:\(\d+\))? *YIL[^.]{0,60}(?:DENEYIM|TECRUBE|CALISMIS)|DENEYIM SAHIBI|FIILEN[^.]{0,30}CALISMIS/.test(metin);
-  return {...i,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')),fark:0,durum:'notr'};
+  return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')),fark:0,durum:'notr'};
 }
 function durumHesapla(i,puan,tur){
   const k=Object.keys(i.puanlar);
@@ -249,7 +250,8 @@ function kart(i,idx){
   const pk_=Object.keys(i.puanlar);
   if(pk_.length) rz.push(...pk_.slice(0,2).map(t=>`<span class="rozet r-mavi">${esc(t)} ≥ ${virg(i.puanlar[t])}</span>`));
   else if(i.minP>0) rz.push(`<span class="rozet r-mavi">Taban ${virg(i.minP)}${i.pk==='tahmin'?' (tahmin)':i.pk==='manuel'?' (elle)':''}</span>`);
-  if(i.kpssVar===false) rz.push('<span class="rozet r-yesil">KPSS şartsız</span>');
+  if(i.alesAkd) rz.push('<span class="rozet">ALES / akademik</span>');
+  else if(i.kpssVar===false) rz.push('<span class="rozet r-yesil">KPSS şartı görünmüyor</span>');
   if(i.egitimler.length) rz.push(`<span class="rozet">🎓 ${esc(i.egitimler.join(' / '))}</span>`);
   else if(i.education_level) rz.push(`<span class="rozet">${esc(i.education_level)}</span>`);
   rz.push(`<span class="rozet">${esc(i.employment_type||'Diğer')}</span>`);
@@ -498,12 +500,12 @@ function sekmeGecer(i,d,bugun,s){
   if(s==='yakin') return !!(i.bas&&i.bas>bugun&&!i.akademik);
   if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
-  if(s==='sartsiz') return !i.akademik&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
+  if(s==='sartsiz') return !i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
   if(s==='uygun') return d.puan>0&&(i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false);
   return true;
 }
 function sekmeCiz(d,bugun){
-  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartsız'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde']];
+  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
     const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
@@ -548,7 +550,7 @@ function yaklasanCiz(aday){
   $('yaklasan').innerHTML=y.length?`<div class="serit-baslik"><h2>⏰ Son başvurusu yaklaşanlar</h2></div><div class="serit">${y.map(i=>`<a class="mini" target="_blank" rel="noopener" href="${esc(i.link)}"><b>${esc(i.title)}</b><span>${esc(i.institution)} <em class="mini-deadline">· ${i.kalan===0?'bugün':i.kalan+' gün'}</em></span></a>`).join('')}</div>`:'';
 }
 
-const CIP_LISTE=[['sartsiz','KPSS şartsız'],['lise','Lise'],['onlisans','Ön lisans'],['lisans','Lisans'],['akademik','Akademik'],['hafta','Bu hafta'],['sozlesmeli','Sözleşmeli (4/B)'],['isci','Kamu işçi'],['belediye','Belediye'],['universite','Üniversite'],['fav','⭐ Favoriler']];
+const CIP_LISTE=[['sartsiz','KPSS şartı görünmüyor'],['lise','Lise'],['onlisans','Ön lisans'],['lisans','Lisans'],['akademik','Akademik'],['hafta','Bu hafta'],['sozlesmeli','Sözleşmeli (4/B)'],['isci','Kamu işçi'],['belediye','Belediye'],['universite','Üniversite'],['fav','⭐ Favoriler']];
 const EG={lise:'Ortaöğretim',onlisans:'Ön Lisans',lisans:'Lisans'};
 function cipCiz(){
   $('cipler').innerHTML=CIP_LISTE.map(([k,a])=>{
