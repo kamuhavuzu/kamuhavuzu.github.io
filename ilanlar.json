@@ -1,77 +1,80 @@
 {
- "guncelleme": "2026-12-13T22:37:00+00:00",
- "son_kontrol": "2026-12-13T22:37:00+00:00",
+ "guncelleme": "2026-12-13T22:56:40+00:00",
+ "son_kontrol": "2026-12-13T22:56:40+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 14,
-   "son_basari": "2026-12-13T22:17:07+00:00",
+   "son_basari": "2026-12-13T22:39:14+00:00",
    "sayi": 340
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:17:09+00:00",
+   "son_basari": "2026-12-13T22:39:21+00:00",
    "sayi": 76
   },
   "MSB Personel Temin": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='personeltemin.msb.gov.tr', port=443): Max retries exceeded with url: /AnaSayfa/Duyurular (Caused by ConnectTimeoutErro",
-   "son_basari": "2026-12-13T21:42:37+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-13T22:39:24+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:19:15+00:00",
+   "son_basari": "2026-12-13T22:39:35+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:19:17+00:00",
+   "son_basari": "2026-12-13T22:39:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:33:03+00:00",
+   "son_basari": "2026-12-13T22:55:01+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-13T22:01:39+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-13T22:55:32+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:33:42+00:00",
+   "son_basari": "2026-12-13T22:55:41+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-13T22:33:47+00:00",
+   "son_basari": "2026-12-13T22:55:45+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-13T22:33:52+00:00",
+   "son_basari": "2026-12-13T22:55:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=30)",
-   "son_basari": "2026-12-13T22:02:12+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-13T22:56:02+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
   "Adalet Bakanlığı": {
@@ -10833,7 +10836,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4b28a5a-fae9-4d90-8073-82410b8838fc",
-   "puan_kontrol_at": "2026-12-13T22:35:01+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:22+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -10981,7 +10984,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=202535e6-f485-414e-a477-7bd164896437",
-   "puan_kontrol_at": "2026-12-13T22:35:01+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:22+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -14755,7 +14758,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312500/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:36:59+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:39+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -14971,7 +14974,7 @@
     "belge_avantaj": []
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-13T22:36:59+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:39+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2298161/kamu-akademik-personel-akademik-personel-alimlari-bartin-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
   },
   {
@@ -15601,7 +15604,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317750/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:55+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:17+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -17765,7 +17768,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligindan-sozlesmeli-restorator-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:56+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:18+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18470,7 +18473,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:56+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:18+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18630,7 +18633,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3a37b8a5-7fa3-4c6b-9e9d-20664c9c22d9",
-   "puan_kontrol_at": "2026-12-13T22:35:01+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:23+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -18843,7 +18846,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317763/kamu-akademik-personel-akademik-personel-alimlari-piri-reis-universitesi-rektorlugu-akademik-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:58+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:19+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -22044,7 +22047,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:59+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:20+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -22457,7 +22460,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:57+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:19+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -23112,8 +23115,10 @@
    "checked_at": "2026-12-09T18:25:00+00:00",
    "kontrol_gerekli": false,
    "puanlar": {},
-   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
-   "puan_kontrol_at": "2026-12-13T22:34:45+00:00",
+   "kpss_var": false,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+   "puan_kontrol_at": "2026-12-13T22:56:08+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -23124,9 +23129,9 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı tarafından 2026/3 dönemi için Türkiye genelinde sözleşmeli er temini yapılacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026 yılı 3. dönem sözleşmeli er temini başvuruları MSB Personel Temin sistemi üzerinden yapılmaktadır.",
     "bolum": "belirtilmemis",
-    "egitim": "en az ilköğretim",
+    "egitim": "En az ilköğretim mezunu",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
     "yas_siniri": "1 Ocak 2026 itibarıyla 25 yaşını bitirmemiş olmak",
@@ -23135,12 +23140,19 @@
     "kontenjan": "belirtilmemis",
     "ozel_sartlar": [
      "Türk vatandaşı ve erkek olmak",
-     "Askerliğini erbaş/er olarak tamamlayanlar için 25 yaşını bitirmemiş olmak",
-     "Askerliğe başlamamışlar için 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
-     "Sınav ücretini belirtilen süre içinde yatırmak"
+     "Askerlik hizmetini erbaş/er olarak tamamlayanlarda 25 yaşını bitirmemiş olmak",
+     "Askerlik hizmetine başlamamış olanlarda 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
+     "Sınav ücretini belirtilen süre içinde yatırmak",
+     "Seçim aşaması sınavlarında başarılı olmak"
     ],
     "belge_zorunlu": [],
-    "belge_avantaj": []
+    "belge_avantaj": [
+     "millî sporcu belgesi",
+     "başarı belgesi",
+     "bonservis",
+     "mesleki eğitim belgesi",
+     "kurs belgesi"
+    ]
    }
   },
   {
@@ -24135,7 +24147,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2309338/kamu-akademik-personel-akademik-personel-alimlari-istanbul-bilgi-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-13T22:34:58+00:00",
+   "puan_kontrol_at": "2026-12-13T22:56:20+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
