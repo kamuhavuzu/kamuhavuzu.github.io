@@ -92,6 +92,7 @@ function kur(){
   satir("Nasıl çalışır?","Sık sorulan sorular",E("💡"),"b",function(){gor("sss")}),
   satir("Sık sorulan 22 soru","KPSS süresi, yaş sınırı, 4/B hakları",E("❓"),"a","rehber/kamu-alimi-merak-edilenler.html"),
   satir("Sınav takvimi 2027","KPSS, ALES, MEB-AGS tarihleri",E("🗓️"),"a","rehber/sinav-takvimi-2027.html"),
+      satir("Memuriyet şartları","26 soru: mülakat, bekçi, infaz",E("📋"),"a","rehber/memuriyet-sartlari-sorular.html"),
   satir("Sözleşmeliden geçiş","4/B personel kurum değiştirme",E("🔁"),"a","rehber/sozlesmeliden-sozlesmeliye-gecis.html")
  ]));
  var oge=[
