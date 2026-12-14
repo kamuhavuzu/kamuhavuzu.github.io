@@ -273,7 +273,7 @@ function pozisyonDurumlari(i,d){
    }else ekle('Mezuniyet bölümü',null,'Profilinde bölüm bilgisi girilmedi');
   }else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
   const kpssMetin=temiz(p.kpss_turu);
-  const kpssYok=/^(YOK|ISTENMIYOR|GEREKMIYOR|ARANMIYOR|KPSSSARTIYOK)$/.test(kpssMetin)||/KPSS.*(ARANMAZ|ISTENMEZ)/.test(kpssMetin);
+  const kpssYok=/^(YOK|ISTENMIYOR|GEREKMIYOR|ARANMIYOR|KPSSSARTIYOK)$/.test(kpssMetin)||/KPSS.*(ARANMAZ|ISTENMEZ|YOKTUR|GEREKMEZ|YOK)/.test(kpssMetin);
   const puanTurleri=[...String(p.kpss_turu||'').toUpperCase().matchAll(/P\s*(\d{1,3})/g)].map(x=>'P'+x[1]);
   if(kpssYok){
    ekle('KPSS şartı',true,'Bu pozisyon için KPSS şartı aranmadığı belirtilmiş');
