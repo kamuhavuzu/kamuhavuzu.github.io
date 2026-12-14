@@ -40,6 +40,7 @@ button{font:inherit;cursor:pointer}
 .seg button{border:0;background:var(--kart);color:var(--soluk);padding:6px 10px;font-size:13px;font-weight:600}
 .seg button.on.zor{background:var(--zor);color:#fff}.seg button.on.orta{background:var(--orta);color:#fff}.seg button.on.kesin{background:var(--kesin);color:#fff}
 .satir{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:10px 12px;border-top:1px solid var(--cizgi)}
+.satir-icerik{min-width:0}.satir-icerik input,.satir-icerik select{width:100%;min-width:0}
 .no{font-weight:800;color:var(--soluk);padding-top:8px}
 .satir .alt{font-size:13px;color:var(--soluk);margin-top:4px}
 .rozet{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}
@@ -98,7 +99,7 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
     <div><label for="bolum">Mezuniyet programın</label><input id="bolum" placeholder="Diplomadaki tam program adı"></div>
     <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Biliyorsan kodları virgülle yaz"></div>
     <div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
-    <div><label for="limit">En fazla tercih sayısı</label><input id="limit" inputmode="numeric" value="30"></div>
+    <div><label for="limit">En fazla tercih sayısı</label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
   <label>Sertifika / belgelerin</label>
   <div class="chips" id="sert"></div>
