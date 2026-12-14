@@ -44,7 +44,10 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
         run: |
-          if ! SITE_DIR="$GITHUB_WORKSPACE/site" bash motor/calistir.sh > /dev/null 2>&1; then
-            echo "Guncelleme basarisiz. Ayrinti gizli depoda."
+          LOG_FILE="$RUNNER_TEMP/kamuhavuzu-motor.log"
+          if ! SITE_DIR="$GITHUB_WORKSPACE/site" bash motor/calistir.sh > "$LOG_FILE" 2>&1; then
+            echo "Motor calismasi basarisiz. Hata kaydi:"
+            cat "$LOG_FILE"
             exit 1
           fi
+          cat "$LOG_FILE"
