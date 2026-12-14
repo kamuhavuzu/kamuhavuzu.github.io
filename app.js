@@ -306,6 +306,11 @@ function pozisyonOzet(i,d){
  const uygunDegil=r.filter(x=>x.durum==='uygun-degil').length;
  return '<span class="kr-fit-score">Pozisyon: '+uygun+' uygun · '+kontrol+' kontrol · '+uygunDegil+' uygun değil</span>';
 }
+window.khPozisyonOzetText=function(i){
+ const r=pozisyonDurumlari(i,durum());if(!r)return '';
+ const a=r.filter(x=>x.durum==='uygun').length,k=r.filter(x=>x.durum==='kontrol').length,b=r.filter(x=>x.durum==='uygun-degil').length;
+ return a+' kadro şartları eşleşiyor · '+k+' kontrol gerekli · '+b+' uygun değil';
+};
 function pozisyonAnalizHtml(i,d){
  const r=pozisyonDurumlari(i,d);
  const tablo=/POZISYON\s+KPSS|POZISYON SAYISI|HER BIR POZISYON|KADRO UNVANI/.test(i.metinN||'');
