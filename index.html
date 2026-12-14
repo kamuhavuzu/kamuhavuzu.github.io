@@ -715,46 +715,30 @@ html:not(.uyg) .kr-quick-match + .kh-track-panel + .kr-stats + .kr-analytics + .
 </style><link rel="stylesheet" href="uygulama.css">
 <script src="uygulama.js"></script>
 <style id="kh-mobile-theme-fix">
-/* Mobil üst alan: logo + menü ilk satır, bildirim + Analiz + tema ikinci satır. */
-@media(max-width:700px){
-  header.ust .kap{
-    display:grid;
-    grid-template-columns:minmax(0,1fr) auto;
-    align-items:center;
-    gap:8px 10px;
-    height:auto;
-    padding-top:8px;
-    padding-bottom:8px;
-  }
-  header.ust .logo{min-width:0;font-size:18px}
-  header.ust .menu-katalog{justify-self:end}
-  header.ust .sag{
-    grid-column:1 / -1;
-    width:100%;
-    min-width:0;
-    margin:0;
-    display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:8px;
-    align-items:center;
-  }
-  header.ust .sosyal{display:none!important}
-  header.ust #btnZil,
-  header.ust #btnTema,
-  header.ust #btnRehber{
-    width:100%;
-    min-width:0;
-    height:36px;
-    margin:0;
-    justify-content:center;
-    white-space:nowrap;
-  }
-  header.ust #btnRehber{
-    display:inline-flex;
-    padding:0 8px;
-    font-size:12px;
-    line-height:1;
-  }
+/* Üst çubuk: logo, menü ve hemen yanında çift sembollü tema düğmesi. */
+header.ust .kap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;height:auto!important;min-height:60px;padding-top:7px;padding-bottom:7px}
+header.ust .logo{flex:1 1 auto;min-width:0;white-space:nowrap}
+header.ust .menu-katalog{order:0!important;flex:0 0 auto!important;width:auto!important;margin:0!important}
+header.ust .menu-katalog>summary{width:auto!important;min-height:40px;justify-content:center;padding:9px 12px}
+header.ust .kh-theme-toggle{order:0!important;flex:0 0 62px!important;width:62px!important;height:40px!important;min-width:62px!important;margin:0!important;padding:4px!important;display:flex!important;align-items:center;justify-content:space-between;gap:2px;border-radius:12px;background:#edf2f7!important;border:1px solid #d6deea!important;color:#173b63!important}
+header.ust .kh-theme-half{width:25px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:8px}
+header.ust .kh-theme-half svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+header.ust .kh-theme-sun{background:#fff0b8;color:#9a6500}
+header.ust .kh-theme-moon{background:#253b59;color:#fff}
+header.ust .sag{display:none!important}
+header.ust .menu-katalog .menu{z-index:1000}
+header.ust .menu-katalog .menu .kh-menu-action{grid-column:auto;min-height:48px}
+header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;padding:10px}
+:root[data-tema="koyu"] header.ust .kh-theme-toggle{background:#172b45!important;border-color:#365273!important;color:#fff!important}
+:root[data-tema="koyu"] header.ust .kh-theme-sun{background:#5b4b25;color:#ffe08a}
+:root[data-tema="koyu"] header.ust .kh-theme-moon{background:#dce8f7;color:#1d3553}
+@media(max-width:380px){
+ header.ust .kap{gap:6px!important}
+ header.ust .logo{font-size:16px!important}
+ header.ust .logo img{width:31px;height:31px}
+ header.ust .menu-katalog>summary{padding:8px 9px;font-size:12px}
+ header.ust .kh-theme-toggle{flex-basis:56px!important;width:56px!important;min-width:56px!important}
+ header.ust .kh-theme-half{width:23px}
 }
 </style>
 </head>
@@ -778,9 +762,15 @@ html:not(.uyg) .kr-quick-match + .kh-track-panel + .kr-stats + .kr-analytics + .
         <button type="button" id="mnTakvim">Takvime ekle</button>
         <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
         <a id="krApk" href="KamuHavuzu.apk" download="KamuHavuzu.apk" hidden>📲 Android uygulamasını indir (APK)</a>
+        <button type="button" id="btnZil" class="kh-menu-action" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false">🔔 Bildirimler <span class="zil-sayi" id="zilSayi" hidden>0</span></button>
+        <a class="kh-menu-action" id="btnRehber" href="tercih/" title="KPSS Tercih Analizi" aria-label="KPSS Tercih Analizi">📊 KPSS Tercih Analizi</a>
+        <div class="sosyal kh-menu-social" id="sosyal"></div>
       </nav>
     </details>
-    <div class="sag"><div class="sosyal" id="sosyal"></div><button class="ikon-btn" id="btnZil" type="button" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="zil-sayi" id="zilSayi" hidden>0</span></button><a class="rehber-analiz-btn" id="btnRehber" href="tercih/" title="KPSS Tercih Analizi" aria-label="KPSS Tercih Analizi">📊 Analiz</a><button class="ikon-btn" id="btnTema" title="Açık / koyu tema" aria-label="Temayı değiştir"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
+    <button class="ikon-btn kh-theme-toggle" id="btnTema" type="button" title="Açık / koyu tema" aria-label="Açık ve koyu tema arasında geçiş yap">
+      <span class="kh-theme-half kh-theme-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></span>
+      <span class="kh-theme-half kh-theme-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></span>
+    </button>
   </div>
 </header>
 <div class="kh-vstrip"><a class="kh-vbtn" id="khVideoBtn" href="videolar.html" hidden>▶ Günün ilanı videosu</a></div>
