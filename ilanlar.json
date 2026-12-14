@@ -1,77 +1,80 @@
 {
- "guncelleme": "2026-12-14T08:02:05+00:00",
- "son_kontrol": "2026-12-14T08:02:05+00:00",
+ "guncelleme": "2026-12-14T08:21:56+00:00",
+ "son_kontrol": "2026-12-14T08:21:56+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 18,
-   "son_basari": "2026-12-14T07:35:29+00:00",
+   "yeni": 17,
+   "son_basari": "2026-12-14T08:04:49+00:00",
    "sayi": 357
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T07:35:31+00:00",
+   "son_basari": "2026-12-14T08:04:51+00:00",
    "sayi": 79
   },
   "MSB Personel Temin": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='personeltemin.msb.gov.tr', port=443): Max retries exceeded with url: /AnaSayfa/Duyurular (Caused by ConnectTimeoutErro",
-   "son_basari": "2026-12-14T06:55:00+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-14T08:04:53+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T07:37:33+00:00",
+   "son_basari": "2026-12-14T08:04:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T07:37:34+00:00",
+   "son_basari": "2026-12-14T08:04:56+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T07:59:39+00:00",
+   "son_basari": "2026-12-14T08:19:40+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-14T07:10:38+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-14T08:20:20+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-14T08:00:23+00:00",
+   "son_basari": "2026-12-14T08:20:29+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-14T08:00:28+00:00",
+   "son_basari": "2026-12-14T08:20:33+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T08:00:33+00:00",
+   "son_basari": "2026-12-14T08:20:37+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=30)",
-   "son_basari": "2026-12-14T07:10:57+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-14T08:20:59+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
   "Adalet Bakanlığı": {
@@ -954,7 +957,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/egm-merkez-ve-tasra-teskilatinda-istihdam-edilmek-uzere-38-surekli-isci-alimi-yedek-aday-sozluuygulamali-sinav-sonucu",
-   "puan_kontrol_at": "2026-12-14T08:02:03+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:53+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -7859,7 +7862,7 @@
    "source_name": "Ulaştırma ve Altyapı Bakanlığı",
    "employment_type": "İşçi",
    "description": "TCDD İşletmesi Genel Müdürlüğü Engelli - Eski Hükümlü İşçi Alımı 14 Aralık 2026 | TCDD İşletmesi Genel Müdürlüğü Engelli - Eski Hükümlü İşçi Alımı Ana Sayfa Bakanlık Bakanlık Bakan Abdulkadir URALOĞLU 1966 yılında Trabzon’da doğdu. Karadeniz Teknik Üniversitesi İnşaat Mühendisliği Bölümünden 1988 yılında mezun olan URALOĞLU, aynı yıl özel sektörde Saha Mühendisi olarak görev yaptı... Bakan Yardımcısı Enver İSKURT Bakan Yardımcısı Durmuş ÜNÜVAR Bakan Yardımcısı Osman BOYRAZ Bakan Yardımcısı Ahmet Hamdi ATALAY Kurumsal Kurumsal Tarihçe Kurum Hakkında Birimler Organizasyon Şeması Stratejik Yönetim Hizmet Standartları Kurumsal Kimlik Kılavuzu Kurum Politikalarımız EFQM Mükemmellik Modeli Entegre Yönetim Sistemleri Faaliyetler Faaliyetler Haberleşme Denizcilik Demiryolu Havacılık Karayolu E-Hizmetler Şehirler Projeler Bilgi Merkezi Bilgi Merkezi Mevzuat Arabuluculuk Siber Güvenlik Bakanlık Yayınları UAB Bulut Kütüphane Etik Komisyonu Akıllı Ulaşım Sistemleri İstatistikler Bütçe ve Yatırım KVKK Basın Basın Haberler Duyurular Basın Açıklamaları Videolar Ulaştırma ve Altyapı Dergisi Bilgi Edinme Menü Ana Sayfa Bakanlık Bakan Abdulkadir URALOĞLU Bakan Yardımcısı Enver İSKURT Bakan Yardımcısı Durmuş ÜNÜVAR Bakan Yardımcısı Osman BOYRAZ Bakan Yardımcısı Ahmet Hamdi ATALAY Kurumsal Tarihçe Kurum Hakkında Birimler Organizasyon Şeması Stratejik Yönetim Hizmet Standartları Kurumsal Kimlik Kılavuzu Kurum Politikalarımız EFQM Mükemmellik Modeli Entegre Yönetim Sistemleri Faaliyetler Haberleşme Denizcilik Demiryolu Havacılık Karayolu E-Hizmetler Şehirler Projeler Bilgi Merkezi Mevzuat Arabuluculuk Siber Güvenlik Bakanlık Yayınları UAB Bulut Kütüphane Etik Komisyonu Akıllı Ulaşım Sistemleri İstatistikler Bütçe ve Yatırım KVKK Basın Haberler Duyurular Basın Açıklamaları Videolar Ulaştırma ve Altyapı Dergisi Bilgi Edinme Haberler Duyurular Basın Açıklamaları Videolar Ulaştırma ve Altyapı Dergisi Bilgi Edinme DUYURU 14 Aralık 2026 TCDD İşletmesi Genel Müdürlüğü Engelli - Eski Hükümlü İşçi Alımı 4857 Sayılı İş Kanununun 30. maddesi kapsamında, Teşekkülümüz işyerlerinin bulunduğu il sınırlarında meydana gelen 47 engelli ve 20 eski hükümlü/TMY açığı nedeniyle İŞKUR aracılığıyla noter huzurunda kurayla 67 işçi alınacaktır. İş gücü taleplerimiz il/ülke düzeyinde, 14.12.2026-18.12.2026 tarihleri arasında çalışma adresine göre İŞKUR’da ( https://esube.iskur.gov.tr/ ) yayımlanacaktır. İş gücü taleplerimize başvuru yapmak isteyen adaylar, başvurularını ( https://esube.iskur.gov.tr/ ) adresinden yapabilecektir. Başvuru yapacak adayların bilmesi gereken hususlar, özel şartlar, istenilen belgeler, işyerleri ve okul bölümleri ( http://www.tcdd.gov.tr/ ) adresinde yayımlanacaktır. İş gücü talebi ile ilgili İŞKUR tarafından belirlenen aday listesi ve diğer tüm duyurular (aranan şartlar, evrak teslim tarihi/yeri, noter huzurunda kura çekimi tarihi/yeri ve kura sonucu) TCDD web sitesi ( http://www.tcdd.gov.tr/ ) duyurular bölümünde yayımlanacaktır. TCDD Engelli-Eski Hükümlü Alım İlanı İndir Paylaş © 2026 T.C. Ulaştırma ve Altyapı Bakanlığı, Tüm hakları saklıdır. KVKK Yol Tarifi Al 0312 203 10 00 İletişim © 2026 T.C. Ulaştırma ve Altyapı Bakanlığı, Tüm hakları saklıdır. T.C. Ulaştırma ve Altyapı Bakanlığı Çerez Politikası Web sitemizde sizlere daha etkin, güvenli ve kişiselleştirilmiş bir deneyim sunabilmek için gizliliğe uygun şekilde çerezler kullanılmaktadır. Çerez kullanımına ilişkin tüm detaylara Çerez Politikamızdan ulaşabilirsiniz. Çerez Politikamızı İnceleyin Tümüne İzin Ver Zorunlulara İzin Ver\n\n[PDF EKI: https://www.uab.gov.tr/media/eq4bomga/tcdd-engelli-eski-hukumlu-alim-ilani.pdf]\n \nTCDD İşletmesi Genel Müdürlüğünden: \n \n 4857 Sayılı İş Kanununun 30. maddesi kapsamında, Teşekkülümüz işyerlerinin \nbulunduğu il sınırlarında meydana gelen 47 engelli ve 20 eski hükümlü/TMY açığı nedeniyle \nİŞKUR aracılığıyla noter huzurunda kurayla 67 işçi alınacaktır. \n \nİş gücü taleplerimiz il/ülke düzeyinde,  14.12.2026-18.12.2026 tarihleri arasında çalışma \nadresine göre İŞKUR’da (https://esube.iskur.gov.tr/) yayımlanacaktır. İş gücü taleplerimize \nbaşvuru yapmak isteyen adaylar, başvurularını (https://esube.iskur.gov.tr/) adresinden \nyapabilecektir. \nBaşvuru yapacak adayların bilmesi gereken hususlar, özel şartlar, istenilen belgeler, \nişyerleri ve okul bölümleri (http://www.tcdd.gov.tr/) adresinde yayımlanacaktır. \n \nİş gücü talebi ile ilgili İŞKUR tarafından belirlenen aday listesi ve diğer tüm duyurular \n(aranan şartlar, evrak teslim tarihi/yeri, noter huzurunda kura çekimi tarihi/yeri ve kura sonucu) \nTCDD web sitesi (http://www.tcdd.gov.tr/) duyurular bölümünde yayımlanacaktır. \n \n \nEngelli İşgücü Talebimize Başvuru Yapacak Adaylardan İstenen Özel \nŞartlar \n- İlan tarihi itibarıyla, belirtilen ortaöğretim bölümleri veya meslek yüksekokulu \nprogramlarının herhangi birinden mezun olması gerekmektedir. Bu adaylardan üst öğrenimi \nbitirenler de işgücü taleplerimize başvuru yapabilecektir. Ancak, işe başlama işlemlerinde \nöğrenim durumu değerlendirilirken ortaöğretim veya meslek yüksekokulu dikkate alınacaktır. \n \n- İlan tarihi itibarıyla 46 yaşından gün almamış olması gerekmektedir. \n- İşgücü talebimiz il düzeyinde ilan edilmiş olup, adayların başvuru yapabilmeleri için \nilan tarihinden önce ilan edilen il sınırlarında ikamet ediyor olması gerekmektedir. \n \n \n \n \n \n \n \n \n \n \n \nENGELLİ ALIMI İŞYERLERİ VE OKUL BÖLÜMLERİ \nİŞYERİ İLİ İŞ YERİ Sanat kolu / Unvan Alınacak Sayı Okul Bölümleri \nİstanbul \n(12) \nHalkalı 134 Yol Bakım Şefliği \nSanatsız İşçi  \n(9622.02 Beden \nİşçisi) \n2 \nMeslek Lisesi Bölümleri \nElektrik \nElektronik \nElektrik Elektronik \nEndüstriyel Otomasyon \nTeknolojileri \nRaylı Sistemler Elektrik Elektronik \nMakine Teknolojisi \nRaylı Sistemler Makine Teknolojisi \nMekatronik \nMotorlu Araçlar Teknolojisi \nRaylı Sistemler Mekatronik \nMetal Teknolojisi \nRaylı Sistemler İnşaat \nRaylı Sistemler \nRaylı sistemler Yol \nRaylı Sistemler İşletme \n \nMYO Programları \nRaylı Sistemler İşletme \nRaylı Sistemler Yol Teknolojisi \nİnşaat Tekno",
-   "checked_at": "2026-12-14T08:00:14+00:00",
+   "checked_at": "2026-12-14T08:20:22+00:00",
    "kontrol_gerekli": true,
    "akademik": false,
    "puanlar": {},
@@ -7873,7 +7876,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.uab.gov.tr/duyurular/tcdd-isletmesi-genel-mudurlugu-engelli-eski-hukumlu-isci-alimi/",
-   "puan_kontrol_at": "2026-12-14T08:01:40+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:15+00:00",
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22b7fbe682aa4aab82b.png",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
@@ -7885,18 +7888,18 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "TCDD İşletmesi Genel Müdürlüğü İŞKUR üzerinden engelli ve eski hükümlü olmak üzere toplam 67 işçi alımı yapacaktır.",
-    "bolum": "Elektrik, Elektronik, Endüstriyel Otomasyon Teknolojileri, Raylı Sistemler Elektrik Elektronik, Makine Teknolojisi, Raylı Sistemler Makine Teknolojisi, Mekatronik, Motorlu Araçlar Teknolojisi, Raylı Sistemler Mekatronik, Metal Teknolojisi, Raylı Sistemler İnşaat, Raylı Sistemler, Raylı Sistemler Yol, Raylı Sistemler İşletme, İnşaat Teknoloji",
+    "ozet": "TCDD İşletmesi Genel Müdürlüğü, İŞKUR üzerinden noter kurasıyla 47 engelli ve 20 eski hükümlü olmak üzere toplam 67 işçi alacaktır.",
+    "bolum": "belirtilmemis",
     "egitim": "Ortaöğretim veya meslek yüksekokulu",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
-    "yas_siniri": "46 yaşından gün almamış olması gerekmektedir",
+    "yas_siniri": "46 yaşından gün almamış olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "67",
     "ozel_sartlar": [
-     "İlan tarihi itibarıyla belirtilen ortaöğretim bölümleri veya meslek yüksekokulu programlarının herhangi birinden mezun olmak",
-     "İlan tarihi itibarıyla 46 yaşından gün almamış olmak",
+     "Belirtilen ortaöğretim veya meslek yüksekokulu programlarından mezun olmak",
+     "46 yaşından gün almamış olmak",
      "İlan tarihinden önce ilan edilen il sınırlarında ikamet ediyor olmak"
     ],
     "belge_zorunlu": [],
@@ -8153,7 +8156,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-12.htm",
-   "puan_kontrol_at": "2026-12-14T08:02:01+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:52+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -8499,7 +8502,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-14T08:02:03+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:53+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2294004/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danismanlik-hizmeti-alinacak",
    "ai": {
     "ozet": "Devlet Su İşleri Genel Müdürlüğü, projeler kapsamında baraj güvenliği denetleme ve değerlendirme raporları hazırlamak üzere bağımsız uzman danışmanlık hizmeti alacaktır.",
@@ -8618,7 +8621,7 @@
     "belge_avantaj": []
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-14T08:02:04+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:53+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2302666/kamu-akademik-personel-akademik-personel-alimlari-cag-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "basvuru_link": "https://İlan.gov.tr",
    "basvuru_tur": "ana"
@@ -8662,7 +8665,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-14T08:02:04+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:54+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2295227/kamu-akademik-personel-akademik-personel-alimlari-mehmet-akif-ersoy-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Burdur Mehmet Akif Ersoy Üniversitesi çeşitli birimlerine 2547 sayılı Kanun ve ilgili yönetmelikler kapsamında öğretim üyesi alacaktır.",
@@ -8938,7 +8941,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/2026-1-donem-sozlesmeli-destek-personeli-hizmetli-alimi",
-   "puan_kontrol_at": "2026-12-13T21:08:58+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:55+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -9400,7 +9403,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
-   "puan_kontrol_at": "2026-12-14T08:01:44+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:19+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -16017,7 +16020,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi-turkler-ve-akraba-topluluklar-baskanligindan-alan-uzmani-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T08:01:42+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:17+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18595,7 +18598,7 @@
    "source_name": "ilan.gov.tr",
    "employment_type": "İşçi",
    "description": "TCDD İşletmesi Genel Müdürlüğünden: 4857 Sayılı İş Kanununun 30. maddesi kapsamında, Teşekkülümüz işyerlerinin bulunduğu il sınırlarında meydana gelen 47 engelli ve 20 eski hükümlü/TMY açığı nedeniyle İŞKUR aracılığıyla noter huzurunda kurayla 67 işçi alınacaktır. İş gücü taleplerimiz il/ülke düzeyinde, 14.12.2026-18.12.2026 tarihleri arasında çalışma adresine göre İŞKUR’da ( https://esube.iskur.gov.tr/ ) yayımlanacaktır. İş gücü taleplerimize başvuru yapmak isteyen adaylar, başvurularını (https://esube.iskur.gov.tr/) adresinden yapabilecektir. Başvuru yapacak adayların bilmesi gereken hususlar, özel şartlar, istenilen belgeler, işyerleri ve okul bölümleri ( http://www.tcdd.gov.tr/ ) adresinde yayımlanacaktır. İş gücü talebi ile ilgili İŞKUR tarafından belirlenen aday listesi ve diğer tüm duyurular (aranan şartlar, evrak teslim tarihi/yeri, noter huzurunda kura çekimi tarihi/yeri ve kura sonucu) TCDD web sitesi (http://www.tcdd.gov.tr/) duyurular bölümünde yayımlanacaktır. Engelli İşgücü Talebimize Başvuru Yapacak Adaylardan İstenen Özel Şartlar - İlan tarihi itibarıyla, belirtilen ortaöğretim bölümleri veya meslek yüksekokulu programlarının herhangi birinden mezun olması gerekmektedir. Bu adaylardan üst öğrenimi bitirenler de işgücü taleplerimize başvuru yapabilecektir. Ancak, işe başlama işlemlerinde öğrenim durumu değerlendirilirken ortaöğretim veya meslek yüksekokulu dikkate alınacaktır. - İlan tarihi itibarıyla 46 yaşından gün almamış olması gerekmektedir. - İşgücü talebimiz il düzeyinde ilan edilmiş olup, adayların başvuru yapabilmeleri için ilan tarihinden önce ilan edilen il sınırlarında ikamet ediyor olması gerekmektedir. ENGELLİ ALIMI İŞYERLERİ VE OKUL BÖLÜMLERİ İŞYERİ İLİ İŞ YERİ Sanat kolu / Unvan Alınacak Sayı Okul Bölümleri İstanbul (12) Halkalı 134 Yol Bakım Şefliği Sanatsız İşçi (9622.02 Beden İşçisi) 2 Meslek Lisesi Bölümleri Elektrik Elektronik Elektrik Elektronik Endüstriyel Otomasyon Teknolojileri Raylı Sistemler Elektrik Elektronik Makine Teknolojisi Raylı Sistemler Makine Teknolojisi Mekatronik Motorlu Araçlar Teknolojisi Raylı Sistemler Mekatronik Metal Teknolojisi Raylı Sistemler İnşaat Raylı Sistemler Raylı sistemler Yol Raylı Sistemler İşletme MYO Programları Raylı Sistemler İşletme Raylı Sistemler Yol Teknolojisi İnşaat Teknolojisi Elektrik Elektronik Teknolojisi Elektrik Elektronik Raylı Sistemler Elektrik Elektronik Teknolojisi Makine Raylı Sistemler Makine Teknolojisi İş Makineleri Operatörlüğü Mekatronik Otomotiv Teknolojisi Kontrol ve Otomasyon Teknolojisi Metal İşleri (Metalurji) Kaynak Teknolojisi Elektrik Enerjisi Üretim İletim ve Dağıtımı Elektronik Haberleşme Teknolojisi Raylı Sistemler Teknolojisi Raylı Sistemler Makinistlik Haydarpaşa 131 Yol Bakım Şefliği 2 Sirkeci 135 Yol Bakım Şefliği 3 Maltepe 132 Yol Bakım Şefliği 3 Halkalı 141 Yol Bakım Şefliği 2 Kocaeli (3) Derince 112 Yol Bakım Şefliği 1 Gebze 111 Yol Bakım Şefliği 1 İzmit (YHT) 113 Yol Bakım Şefliği 1 Edirne (2) Edirne 153 Yol Bakım Şefliği 1 Edirne 173 Yol Bakım Şefliği 1 Ankara (4) Eryaman 211 Yol Bakım Şefliği 1 Ankara 213 Yol Bakım Şefliği 1 Etimesgut 214 Yol Bakım Şefliği 1 Sincan 274 Yol Bakım Şefliği 1 Eskişehir (3) Eskişehir 822 Yol Bakım Şefliği 1 Eskişehir 841 Yol Bakım Şefliği 1 Eskişehir 821 Yol Bakım Şefliği 1 Karabük (1) Karabük 241 Yol Bakım Şefliği 1 Kayseri (2) Kayseri 254 Yol Bakım Şefliği 1 Kayseri 461 Yol Bakım Şefliği 1 Aydın (3) Aydın 321 Yol Bakım Şefliği 2 Nazilli 322 Yol Bakım Şefliği 1 Balıkesir (1) Balıkesir 343 Yol Bakım Şefliği 1 Manisa (3) Manisa 334 Yol Bakım Şefliği 1 Alaşehir 352 Yol Bakım Şefliği 1 Manisa 341 Yol Bakım Şefliği 1 Erzincan (1) Erzincan 913 Yol Bakım Şefliği 1 Elazığ (1) Elazığ 542 Yol Bakım Şefliği 1 Konya (1) Konya 831 Yol Bakım Şefliği 1 Niğde (1) Niğde 262 Yol Bakım Şefliği 1 Mersin (1) Mersin 631 Yol Bakım Şefliği 1 Adana (3) Adana 634 Yol Bakım Şefliği 2 Pozantı 623 Yol Bakım Şefliği 1 Afyon (5) Afyonkarahisar A.Ç. 731 Yol Bakım Şefliği 1 Afyonkarahisar A.Ç. 724 Yol Bakım Şefliği 1 Afyonkarahisar A.Ç. 722 Yol Bakım Şefliği 1 Afyonkarahisar A.Ç 721 Yol Bakım Şefliği 2 Eski Hükümlü/TMY İşgücü Talebimize Başvuru Yapacak Adaylardan İstenen Özel Şartlar - İlan tarihi itibarıyla, aşağıda belirtilen meslek yüksekokulu programlarının herhangi birinden mezun olması gerekmektedir. Bu adaylardan belirtilen programlardan mezun olup üst öğrenimi bitirenler de işgücü taleplerimize başvuru yapabilecektir. Ancak, işe başlama işlemlerinde öğrenim durumu değerlendirilirken ilan edilen meslek yüksekokulu programı dikkate alınacaktır. - İlan tarihi itibarıyla 36 yaşından gün almamış olması gerekmektedir. - TCDD İşletmesi Genel Müdürlüğü işyerlerinde yapılan işlerin tehlikeli ve çok tehlikeli işler kapsamında olması ve işin niteliği gereği ilan edilen işgücü talebine sadece erkek adaylar başvuru yapabilecektir. Uyuşturucu ve Uyarıcı Madde Testi Raporu Adaylardan, Sağlık Bakanlığı tarafından yetkilendirilmiş laboratuvar veya hastanelerden alınmış Uyuşturucu ve Uyarıcı Madde Testi Raporu istenecektir. Uyuşturucu ve uyarıcı madde testinin negatif sonuçlandığına ilişkin değerlendirmenin, sağlık kurulu raporunun psikiyatri muayene bulguları bölümünde açıkça belirtilmesi veya Sağlık Bakanlığı tarafından yetkilendirilmiş laboratuvardan alınan negatif sonuçlu test raporunun sağlık kurulu raporuna eklenmesi gerekmektedir. Sağlık Kurulu Raporu ve İşe Başlama Süreci Adaylardan, Sağlık Bakanlığı tarafından yetkilendirilmiş hastanelerin herhangi birinden alınmış Sağlık Kurulu Raporu istenecektir. 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında, aday tarafından sunulan sağlık kurulu raporu işyeri hekimi tarafından değerlendirilecektir. Değerlendirme sonucunda, adayın çok tehlikeli sınıfta yer alan işlerde çalışmasının sağlık açısından uygun görülmesi hâlinde işe başlama işlemleri gerçekleştirilecektir. İşyeri hekimi tarafından adayın çok tehlikeli sınıfta yer alan işlerde çalışmasının uygun olmadığına karar verilmesi veya uyuşturucu ve uyarıcı madde test sonucunun n",
-   "checked_at": "2026-12-14T07:34:48+00:00",
+   "checked_at": "2026-12-14T08:04:11+00:00",
    "puanlar": {},
    "akademik": false,
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22b7fbe682aa4aab82b.png",
@@ -18616,7 +18619,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2324612/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd-isletmesi-genel-mudurlugu-engelli-ve-eski-hukumlu-isci-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T08:01:28+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:05+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -18639,9 +18642,9 @@
     "ozel_sartlar": [
      "İlan tarihi itibarıyla belirtilen ortaöğretim veya meslek yüksekokulu programlarından mezun olmak",
      "İlan tarihinden önce ilan edilen il sınırlarında ikamet ediyor olmak",
-     "Eski hükümlü talebi için işin niteliği gereği sadece erkek adayların başvuru yapabilmesi",
-     "Sağlık Bakanlığı yetkili hastanelerinden Sağlık Kurulu Raporu alabilmek",
-     "Uyuşturucu ve uyarıcı madde test raporu sunmak"
+     "Eski hükümlü ve TMY alımı için sadece erkek adayların başvurması",
+     "Sağlık kurulu raporu ile tehlikeli ve çok tehlikeli işlerde çalışmaya uygun olmak",
+     "Uyuşturucu ve uyarıcı madde test sonucunun negatif olması"
     ],
     "belge_zorunlu": [
      "Uyuşturucu ve Uyarıcı Madde Testi Raporu",
@@ -20259,8 +20262,13 @@
     "belge_zorunlu": [
      "Yabancı Dil Seviye Belirleme Sınavı (YDS/E-YDS) C düzeyi belgesi"
     ],
-    "belge_avantaj": []
-   }
+    "belge_avantaj": [
+     "İkinci yabancı dil belgesi",
+     "Yüksek lisans veya doktora diploması"
+    ]
+   },
+   "basvuru_link": "https://kariyerkapisi.gov.tr",
+   "basvuru_tur": "genel"
   },
   {
    "id": 3093268089,
@@ -22697,7 +22705,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde-ili-bozkoy-belediye-baskanligindan-zabita-memuru-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T08:01:42+00:00",
+   "puan_kontrol_at": "2026-12-14T08:21:17+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -24287,8 +24295,10 @@
    "checked_at": "2026-12-09T18:25:00+00:00",
    "kontrol_gerekli": false,
    "puanlar": {},
-   "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
-   "puan_kontrol_at": "2026-12-14T08:01:26+00:00",
+   "kpss_var": false,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
+   "puan_kontrol_at": "2026-12-14T08:21:04+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -24299,20 +24309,21 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Kara Kuvvetleri Komutanlığı en az ilköğretim mezunu sözleşmeli er alımı yapacaktır.",
+    "ozet": "Kara Kuvvetleri Komutanlığı 2026/3 dönem sözleşmeli er temini için başvurular 28 Aralık 2026 tarihine kadar MSB Personel Temin sistemi üzerinden çevrimiçi yapılacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "Ilkogretim",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
-    "yas_siniri": "25 yaşını bitirmemiş olmak",
+    "yas_siniri": "1 Ocak 2026 itibarıyla 20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "belirtilmemis",
     "ozel_sartlar": [
      "Türk vatandaşı ve erkek olmak",
-     "En az ilköğretim mezunu olmak",
-     "25 yaşını bitirmemiş olmak",
-     "MSB Personel Temin sistemi üzerinden başvuru yapmak"
+     "Askerlik hizmetini tamamlamış veya tamamlamamış olmak",
+     "Sınav ücretini belirtilen sürede yatırmak",
+     "Sağlık kurulu raporu işlemlerini tamamlamak",
+     "Adli ve idari şartları taşımak"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": []
