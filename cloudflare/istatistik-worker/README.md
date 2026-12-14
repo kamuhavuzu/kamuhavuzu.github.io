@@ -1,20 +1,18 @@
-# KamuHavuzu anonim ilan istatistikleri
+# KamuHavuzu ilan bazlı toplu sayaç prototipi
 
-Bu Worker yalnızca ilan bazında toplu sayaç saklar. Kullanıcı adı, e-posta, tam KPSS puanı, profil alanları veya kalıcı kullanıcı kimliği saklamaz. KPSS puanı istemcide 5 puanlık aralığa dönüştürülür; sunucuya yalnızca aralık kodu gider. Bir puan aralığı 5 katılımcının altındaysa API yanıtında gösterilmez.
+Bu klasör, ilan başına favori hareketlerini ve 5 puanlık KPSS aralıklarını toplu sayaç olarak göstermek için hazırlanmış bir Cloudflare Worker + Durable Object prototipidir.
 
-## Uç noktalar
-- GET /stats/{ilanId}
-- POST /event/{ilanId} — JSON: type=favorite|score, delta=1|-1, bucket=70 (score için)
+**Mevcut durum:** Worker Cloudflare hesabında dağıtılı değil ve ana sitenin ön yüzü bu prototipe istek göndermiyor. İlan bazlı sayaç özelliği şu anda kapalıdır. Gizlilik sayfası da bu durumu açıkça belirtir.
 
-Favori sayısı, tarayıcının yerel favori durumundaki değişikliklerden hesaplanan yaklaşık aktif sayaçtır; benzersiz kişi sayısı garantisi değildir. Tarayıcı verileri silinirse eski sayaç hareketleri geri alınamayabilir. Kötüye kullanım/otomatik istekler de sayacı etkileyebilir. Bu yüzden sonuçlar resmî veya kesin sayı olarak sunulmamalıdır.
+## Uç noktalar (prototip)
+- `GET /stats/{ilanId}`
+- `POST /event/{ilanId}` — JSON: `type=favorite|score`, `delta=1|-1`, `bucket=70` (score için)
 
-## Dağıtım
-Bu kaynak, Cloudflare Worker + SQLite-backed Durable Object gerektirir. Bu sohbetten Cloudflare hesabına erişim olmadığı için Worker otomatik dağıtılamadı.
+## Yeniden etkinleştirme ön koşulları
+1. İlan detayına açık ve anlaşılır bir katılım kontrolü ekle.
+2. Kullanıcı onayı, favori/puan katkılarının eklenmesi ve geri alınması için yerel durum yönetimini test et.
+3. Worker'ı `wrangler.toml` içindeki `STATS_COUNTER` Durable Object binding'i ve `v1` migration ile dağıt.
+4. API'yi gerçek cihazlarda, CORS, kötüye kullanım sınırı ve veri silme senaryolarıyla test et.
+5. Gizlilik metnini ve arayüzdeki açıklamayı tekrar gözden geçir.
 
-1. Cloudflare hesabında Workers & Pages bölümünden bu klasörü Worker projesi olarak dağıt veya Wrangler ile bu klasörden wrangler deploy çalıştır.
-2. Durable Object binding adı STATS_COUNTER, class adı StatsCounter olmalı. wrangler.toml içindeki v1 migration ilk dağıtımda uygulanmalı.
-3. Worker adı kamuhavuzu-istatistik ve workers.dev alan adı etkin olmalı. Hesap alt alan adın farklıysa app.js içindeki KH_STATS_API adresini güncelle.
-4. Dağıtımdan sonra https://kamuhavuzu.github.io/ adresinden CORS ve GET /stats/test kontrolü yap.
-
-## Gizlilik notu
-Kod, kullanıcı IP adresini, çerezini veya hesabını uygulama verisi olarak kaydetmez. Ancak Cloudflare, hizmetin çalışması ve güvenliği kapsamında bağlantı/IP gibi teknik verileri kendi altyapısında işleyebilir. Bu nedenle hiçbir teknik veri işlenmez vaadi verilmemelidir.
+Bu prototip yeniden etkinleştirilene kadar kullanıcı favorileri veya KPSS puan aralıkları bu servise gönderilmez. Ziyaret ve ilan görüntüleme istatistikleri, ayrı olarak `kamuhavuzu-push` Worker'ının D1 tabanlı anonimleştirilmiş günlük istatistik uç noktalarında tutulur.
