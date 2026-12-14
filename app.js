@@ -425,17 +425,6 @@ function analitikCiz(){
 
 /* ---------- ilan ayrıntı penceresi ---------- */
 
-const KH_STATS_API=window.KH_STATS_API||'https://kamuhavuzu-istatistik.nazanamk.workers.dev';
-function khStatsRead(key,fallback){try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback))}catch(e){return fallback}}
-function khStatsWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
-function khStatsBucket(score){const n=Number(score);if(!(n>=40&&n<=100))return null;const lo=Math.floor(n/5)*5;return lo>=100?'100':String(lo)}
-function khStatsBucketLabel(code){return code==='100'?'100':code+'–'+(Number(code)+4)+',99'}
-async function khStatsSend(id,body){try{const r=await fetch(KH_STATS_API+'/event/'+encodeURIComponent(String(id)),{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return r.ok}catch(e){return false}}
-async function khStatsLoad(id){const box=document.getElementById('khRaShared');if(!box)return;try{const r=await fetch(KH_STATS_API+'/stats/'+encodeURIComponent(String(id)),{mode:'cors',credentials:'omit',cache:'no-store'});if(!r.ok)throw new Error('unavailable');const d=await r.json();if(!box.isConnected)return;const bands=Object.entries(d.scores||{}).filter(([k,v])=>Number(v)>=5).sort((a,b)=>Number(a[0])-Number(b[0]));box.innerHTML='<div><small>⭐ Tahmini aktif favori</small><strong>'+Math.max(0,Number(d.favorites)||0).toLocaleString('tr-TR')+'</strong></div><div><small>📊 Puan aralıkları</small><strong>'+(bands.length?bands.map(([k,v])=>khStatsBucketLabel(k)+': '+v+' kişi').join(' · '):'Henüz yeterli anonim katılım yok')+'</strong></div>'}catch(e){if(box.isConnected)box.innerHTML='<div><small>⭐ Tahmini aktif favori</small><strong>Şu an alınamıyor</strong></div><div><small>📊 Puan aralıkları</small><strong>İstatistik hizmeti henüz etkin değil</strong></div>'}}
-async function khStatsFav(id,added){return false}
-async function khStatsScore(id,score){return false}
-async function khStatsSetConsent(enabled,currentId,currentScore){return false}
-
 function modalAc(id){
   const i=tum.find(x=>String(x.id)===String(id)); if(!i) return;
   id=String(i.id);
@@ -502,7 +491,7 @@ function modalAc(id){
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
      <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
      <div class="m-not">Bilgiler ilan metninden otomatik okunur ve hatalı olabilir. Başvuru her zaman resmî ilandaki yöntemle yapılır.</div></div></div>`;
-  khStatsLoad(id); if(oku('k_stats_consent')==='1')khStatsScore(id,d.puan);
+  
   $('modal').hidden=false; document.body.classList.add('modal-acik'); modalId=id; katmanAc();
   $('modalIc').scrollTop=0; const k=$('modalIc').querySelector('[data-mkapat]'); if(k) k.focus();
 }
@@ -514,7 +503,7 @@ function katmanBirak(){ setTimeout(()=>{ if(katman&&$('modal').hidden&&$('zilPan
 function videoKapaliMi(){const k=document.getElementById('khVideo');return !k||k.hidden}
 window.addEventListener('popstate',()=>{ if(katman){ katman=false; const m=!$('modal').hidden, z=!$('zilPanel').hidden;
   if(m) modalKapat(); if(z) zilKapat(); } });
-$('modalIc').addEventListener('change',e=>{const c=e.target.closest('[data-kh-consent]');if(!c)return;const panel=c.closest('.kh-rakip-analiz'),id=panel&&panel.dataset.khIlan;khStatsSetConsent(c.checked,id,Number(durum().puan)||0).then(()=>khStatsLoad(id))});
+
 function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null;katmanBirak()}
 
 function ozetCiz(d,bugun){
@@ -843,7 +832,7 @@ const listeTik=e=>{
     t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#0b2a4a;color:#fff;padding:12px 18px;border-radius:12px;z-index:99;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:90vw';
     document.body.appendChild(t);setTimeout(()=>t.remove(),4500)}
   const f=e.target.closest('[data-fav]');
-  if(f){const id=f.dataset.fav, eklendi=!favoriler.has(id);favoriler.has(id)?favoriler.delete(id):favoriler.add(id);khStatsFav(id,eklendi);yaz('k_fav',JSON.stringify([...favoriler]));try{window.khSenkron&&khSenkron()}catch(x){}listele();if(modalId)modalAc(modalId);if(eklendi)favoriHesapHatirlat();return}
+  if(f){const id=f.dataset.fav, eklendi=!favoriler.has(id);favoriler.has(id)?favoriler.delete(id):favoriler.add(id);yaz('k_fav',JSON.stringify([...favoriler]));try{window.khSenkron&&khSenkron()}catch(x){}listele();if(modalId)modalAc(modalId);if(eklendi)favoriHesapHatirlat();return}
   const k=e.target.closest('[data-kaydet]');
   if(k){const id=k.dataset.kaydet,g=e.currentTarget.querySelector(`input[data-id="${CSS.escape(id)}"]`),v=parseFloat(String(g.value).replace(',','.'));
     if(!(v>=40&&v<=100)){g.style.borderColor='var(--kirmizi)';return}
