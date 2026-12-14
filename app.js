@@ -287,20 +287,33 @@ function pozisyonDurumlari(i,d){
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
+  const taninan=[];
   if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
    ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
+   taninan.push(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/);
   }
   if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
-   if(d.ehliyet==='Var')ekle('Sürücü belgesi',true,'Profilinde ehliyetin olduğunu belirttin');
-   else if(d.ehliyet==='Yok')ekle('Sürücü belgesi',false,'Profilinde ehliyetin olmadığını belirttin');
-   else ekle('Sürücü belgesi',null,'Ehliyet bilgisi girilmedi');
+   const sinif=ozelMetin.match(/\\b([ABCDE]) SINIFI\\b/);
+   if(d.ehliyet==='Yok')ekle('Sürücü belgesi',false,'Profilinde ehliyetin olmadığını belirttin');
+   else if(d.ehliyet==='Var'&&!sinif)ekle('Sürücü belgesi',true,'Profilinde ehliyetin olduğunu belirttin');
+   else if(d.ehliyet==='Var'&&sinif&&Array.isArray(d.ehliyetSiniflari)&&d.ehliyetSiniflari.length){
+    const varMi=d.ehliyetSiniflari.some(x=>temiz(x).startsWith(sinif[1]));
+    ekle('Sürücü belgesi',varMi,varMi?sinif[1]+' sınıfı profilinde seçili':'İstenen '+sinif[1]+' sınıfı profilinde seçili değil');
+   }else ekle('Sürücü belgesi',null,sinif?'Ehliyet sınıfı profilinde doğrulanmadı':'Ehliyet bilgisi girilmedi');
+   taninan.push(/EHLIYET|SURUCU BELGESI/);
   }
   if(/CINSIYETI KADIN|CINSIYETI ERKEK/.test(ozelMetin)){
    ekle('Cinsiyet şartı',null,'Bu pozisyon cinsiyet şartı içeriyor; profilinde cinsiyet bilgisi bulunmuyor');
+   taninan.push(/CINSIYETI KADIN|CINSIYETI ERKEK/);
   }
   if(/CM BOY|BOY KILO ORANI|BOY-KILO ORANI/.test(ozelMetin)){
    ekle('Boy ve kilo şartı',null,'İlanın boy-kilo koşulu profil bilgileriyle doğrulanmadı');
+   taninan.push(/CM BOY|BOY KILO ORANI|BOY-KILO ORANI/);
   }
+  // Modelin çıkardığı diğer zorunlu şartlar profil alanlarıyla doğrulanmıyorsa pozisyonu yeşil gösterme.
+  const kontrol=ozel.flatMap(x=>String(x).split(/[;,\\n]+|\\s+ve\\s+/i)).map(x=>x.trim()).filter(Boolean)
+   .filter(x=>!taninan.some(re=>re.test(temiz(x))));
+  if(kontrol.length)ekle('Diğer zorunlu şartlar',null,'Profilde otomatik doğrulanmayan koşullar: '+kontrol.join(' · ').slice(0,260));
   const hatali=C.some(x=>x.ok===false),eksik=C.some(x=>x.ok===null);
   return {p,C,durum:hatali?'uygun-degil':eksik?'kontrol':'uygun'};
  });
