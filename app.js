@@ -253,6 +253,15 @@ function profilUyumu(i,d){
  return kriter.length?Math.round(kriter.reduce((a,b)=>a+b,0)/kriter.length*100):null;
 }
 
+function profilSiralamaPuani(i,d){
+ const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
+ if(ps.length){
+  const durumlar=pozisyonDurumlari(i,d)||[];
+  if(!durumlar.length)return null;
+  return Math.max(...durumlar.map(x=>x.durum==='uygun'?100:x.durum==='kontrol'?50:0));
+ }
+ return profilUyumu(i,d);
+}
 function pozisyonDurumlari(i,d){
  const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
  if(!ps.length)return null;
@@ -593,7 +602,7 @@ function listele(){
     if(sekme==='son') return (a.kalan??99999)-(b.kalan??99999);
     if(sekme==='yeni7'){const x=yeniAnahtar(a),y=yeniAnahtar(b);return (y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])}
     if(sira==='uygun'&&oncelik[a.durum]!==oncelik[b.durum]) return oncelik[a.durum]-oncelik[b.durum];
-    if(sira==='uygun'){const x=profilUyumu(a,d),y=profilUyumu(b,d);if(x!==null&&y!==null&&x!==y)return y-x;}
+    if(sira==='uygun'){const x=profilSiralamaPuani(a,d),y=profilSiralamaPuani(b,d);if(x!==null&&y!==null&&x!==y)return y-x;}
     if(sekme==='yakin') return (a.bas||0)-(b.bas||0);
     if(sekme==='yeni7'){const x=yeniAnahtar(a),y=yeniAnahtar(b);return (y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])}
     if(sira==='yeni') return (b.bas||0)-(a.bas||0);
