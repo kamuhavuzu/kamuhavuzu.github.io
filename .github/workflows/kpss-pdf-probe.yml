@@ -1,0 +1,32 @@
+name: KPSS ÖSYM PDF Veri Kontrolü
+
+on:
+  push:
+    paths:
+      - "scripts/kpss_pdf_probe.py"
+      - ".github/workflows/kpss-pdf-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+      - name: Python hazırla
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: PDF aracı kur
+        run: python -m pip install --upgrade pymupdf
+      - name: ÖSYM PDF dosyalarını indir ve metni kontrol et
+        run: python scripts/kpss_pdf_probe.py
+      - name: Çıktıları sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: kpss-2025-2-pdf-probe
+          path: kpss-pdf-probe/
+          retention-days: 7
