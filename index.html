@@ -714,6 +714,15 @@ html:not(.uyg) .kh-track-panel:has(.kh-track-empty){display:none}
 html:not(.uyg) .kr-quick-match + .kh-track-panel + .kr-stats + .kr-analytics + .yeniler + * .kr-kicker{display:none}
 </style><link rel="stylesheet" href="uygulama.css">
 <script src="uygulama.js"></script>
+<style id="kh-mobile-theme-fix">
+/* Mobilde üst çubuk: tema düğmesi her zaman görünür alanda kalsın. */
+@media(max-width:700px){
+  header.ust .sag{margin-left:auto;flex:0 0 auto;min-width:0;gap:6px}
+  header.ust .sosyal,
+  header.ust #btnRehber{display:none!important}
+  header.ust #btnTema{flex:0 0 36px;display:inline-grid;place-items:center}
+}
+</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
