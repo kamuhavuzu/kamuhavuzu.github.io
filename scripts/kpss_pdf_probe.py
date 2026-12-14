@@ -18,7 +18,7 @@ SOURCES = {
 EDUCATION = {
     "ortaogretim": {"table":"tercih_ortaogretim","result":"sonuc_ortaogretim","columns":{
         "institution":(102,307.2),"employment_type":(307.2,392.8),"title":(392.8,491.0),
-        "city":(491.0,552.5),"district":(552.5,603.7),"organization":(603.7,684.0),
+        "city":(491.0,552.5),"district":(552.5,603.7),"organization":(603.7,635.0),
         "class":(635,657),"grade":(657,684),"quota":(684,704),"qualifications":(704,900)}},
     "onlisans": {"table":"tercih_onlisans","result":"sonuc_onlisans","columns":{
         "institution":(102,277),"employment_type":(277,352),"title":(352,467),
