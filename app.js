@@ -287,7 +287,7 @@ function pozisyonDurumlari(i,d){
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
-  if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHsiz GUVENLIK.*KART/.test(ozelMetin)){
+  if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
    ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
   }
   if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
@@ -303,7 +303,8 @@ function pozisyonDurumlari(i,d){
 function pozisyonOzet(i,d){
  const r=pozisyonDurumlari(i,d);if(!r)return '';
  const uygun=r.filter(x=>x.durum==='uygun').length, kontrol=r.filter(x=>x.durum==='kontrol').length;
- return '<span class="kr-fit-score">Pozisyon: '+uygun+' uygun · '+kontrol+' kontrol</span>';
+ const uygunDegil=r.filter(x=>x.durum==='uygun-degil').length;
+ return '<span class="kr-fit-score">Pozisyon: '+uygun+' uygun · '+kontrol+' kontrol · '+uygunDegil+' uygun değil</span>';
 }
 function pozisyonAnalizHtml(i,d){
  const r=pozisyonDurumlari(i,d);
