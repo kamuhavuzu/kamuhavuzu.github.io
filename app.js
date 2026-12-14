@@ -295,6 +295,12 @@ function pozisyonDurumlari(i,d){
    else if(d.ehliyet==='Yok')ekle('Sürücü belgesi',false,'Profilinde ehliyetin olmadığını belirttin');
    else ekle('Sürücü belgesi',null,'Ehliyet bilgisi girilmedi');
   }
+  if(/CINSIYETI KADIN|CINSIYETI ERKEK/.test(ozelMetin)){
+   ekle('Cinsiyet şartı',null,'Bu pozisyon cinsiyet şartı içeriyor; profilinde cinsiyet bilgisi bulunmuyor');
+  }
+  if(/CM BOY|BOY KILO ORANI|BOY-KILO ORANI/.test(ozelMetin)){
+   ekle('Boy ve kilo şartı',null,'İlanın boy-kilo koşulu profil bilgileriyle doğrulanmadı');
+  }
   const hatali=C.some(x=>x.ok===false),eksik=C.some(x=>x.ok===null);
   return {p,C,durum:hatali?'uygun-degil':eksik?'kontrol':'uygun'};
  });
