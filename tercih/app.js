@@ -93,7 +93,7 @@ function build(){
 }
 document.addEventListener("input",function(e){
  var t=e.target,fields={ogr:"ogr",puan:"puan",sira:"sira",bolum:"bolum",nitelik:"nitelik",il:"il",limit:"limit",not:"not"};
- if(fields[t.id]){ST.p[fields[t.id]]=t.value;if(t.id==="ogr"){ST.l=[];profile();plan()}if(t.id==="limit")plan();if(t.id==="puan")t.setCustomValidity(score(t.value)===null&&t.value.trim()?"0 ile 100 arasında geçerli puan gir.":"");save();if(t.id!=="puan")renderList();return}
+ if(fields[t.id]){ST.p[fields[t.id]]=t.value;if(t.id==="ogr"){ST.l=[];profile();plan()}if(t.id==="limit")plan();if(t.id==="puan")t.setCustomValidity(score(t.value)===null&&t.value.trim()?"0 ile 100 arasında geçerli puan gir.":"");save();renderList();return}
  if(t.dataset&&t.dataset.s){var at=ST.p.sert.indexOf(t.dataset.s);if(t.checked&&at<0)ST.p.sert.push(t.dataset.s);if(!t.checked&&at>=0)ST.p.sert.splice(at,1);save();return}
  if(t.dataset&&t.dataset.i!==undefined){var row=ST.l[Number(t.dataset.i)];if(!row)return;var key=t.dataset.a==="x"?"x":t.dataset.a==="kod"?"kod":t.dataset.a==="nit"?"nit":t.dataset.a==="k"?"k":"";if(key){row[key]=t.value;save()}}
 });
