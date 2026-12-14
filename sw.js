@@ -1,5 +1,5 @@
-const CACHE_NAME="kamuhavuzu-shell-v58";
-const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./tur.js","./uygulama.css","./uygulama.js"];
+const CACHE_NAME="kamuhavuzu-shell-v59";
+const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./tur.js","./uygulama.css","./uygulama.js","./tercih/index.html"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
 });
@@ -32,10 +32,14 @@ self.addEventListener("fetch",event=>{
   return;
  }
  if(req.mode==="navigate"){
+  const sayfa=url.pathname.endsWith("/")?url.pathname+"index.html":url.pathname;
+  const anahtar="."+sayfa;
   event.respondWith(fetch(req).then(res=>{
-   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put("./index.html",copy));}
+   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(anahtar,copy));}
    return res;
-  }).catch(()=>caches.match("./index.html")));
+  }).catch(async()=>{
+   return (await caches.match(req))||(await caches.match(anahtar))||(await caches.match("./index.html"))||new Response("Bu sayfa çevrimdışı kullanılamıyor.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+  }));
   return;
  }
  event.respondWith(caches.match(req).then(cached=>cached||fetch(req).then(res=>{
