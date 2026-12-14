@@ -255,7 +255,9 @@ function pozisyonDurumlari(i,d){
   const C=[];
   const ekle=(ad,ok,detay)=>C.push({ad,ok,detay:detay||''});
   const eg=temiz(p.egitim);
-  if(eg&&eg!=='BELIRTILMEMIS'){
+  if(/^(HERHANGI|TUM EGITIM DUZEYLERI|YOK|ISTENMIYOR)$/.test(eg)){
+   ekle('Öğrenim düzeyi',true,'Pozisyon için belirli bir öğrenim düzeyi kısıtı görünmüyor');
+  }else if(eg&&eg!=='BELIRTILMEMIS'){
    if(d.egitim)ekle('Öğrenim düzeyi',eg.includes(temiz(d.egitim))||temiz(d.egitim).includes(eg),p.egitim);
    else ekle('Öğrenim düzeyi',null,'Profilinde eğitim düzeyi seçilmedi');
   }else ekle('Öğrenim düzeyi',null,'Pozisyona özel eğitim şartı net çıkarılamadı');
@@ -270,20 +272,24 @@ function pozisyonDurumlari(i,d){
     ekle('Mezuniyet bölümü',uy,uy?'Bölümün ilan şartlarıyla eşleşiyor':'Bölümün aranan programlar arasında görünmüyor');
    }else ekle('Mezuniyet bölümü',null,'Profilinde bölüm bilgisi girilmedi');
   }else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
+  const kpssMetin=temiz(p.kpss_turu);
+  const kpssYok=/^(YOK|ISTENMIYOR|GEREKMIYOR|ARANMIYOR|KPSSSARTIYOK)$/.test(kpssMetin)||/KPSS.*(ARANMAZ|ISTENMEZ)/.test(kpssMetin);
   const pt=String(p.kpss_turu||'').toUpperCase().match(/P\s*(\d{1,3})/);
-  if(pt){
+  if(kpssYok){
+   ekle('KPSS şartı',true,'Bu pozisyon için KPSS şartı aranmadığı belirtilmiş');
+   ekle('KPSS taban puanı',true,'KPSS şartı aranmadığı için taban puan uygulanmıyor');
+  }else if(pt){
    const istenen='P'+pt[1],secili=String(d.tur||'').toUpperCase().replace(/\s/g,'');
    if(secili&&secili!=='TÜMÜ'&&secili!=='TUMU')ekle('KPSS puan türü',secili===istenen,istenen+' isteniyor');
    else ekle('KPSS puan türü',null,'Profilinde KPSS puan türü seçilmedi');
-  }else ekle('KPSS puan türü',null,'Pozisyona özel puan türü okunamadı');
-  const taban=sayi(p.taban_puan);
-  if(taban>0){
-   if(d.puan>0)ekle('KPSS taban puanı',d.puan>=taban,'En az '+taban+' · senin puanın '+String(d.puan).replace('.',','));
-   else ekle('KPSS taban puanı',null,'Profilinde KPSS puanı girilmedi');
-  }else ekle('KPSS taban puanı',null,'Pozisyona özel taban puan okunamadı');
-  if(i.yasMax>0){
-   if(d.yas>0)ekle('Yaş şartı',d.yas<=i.yasMax,'İlan genelinde üst sınır '+i.yasMax);
-   else ekle('Yaş şartı',null,'Yaş bilgisi girilmedi');
+   const taban=sayi(p.taban_puan);
+   if(taban>0){
+    if(d.puan>0)ekle('KPSS taban puanı',d.puan>=taban,'En az '+taban+' · senin puanın '+String(d.puan).replace('.',','));
+    else ekle('KPSS taban puanı',null,'Profilinde KPSS puanı girilmedi');
+   }else ekle('KPSS taban puanı',null,'Pozisyona özel sabit taban puan belirtilmemiş; resmî ilanı kontrol et');
+  }else{
+   ekle('KPSS puan türü',null,'Pozisyona özel KPSS şartı okunamadı');
+   ekle('KPSS taban puanı',null,'Pozisyona özel taban puan okunamadı');
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
@@ -375,7 +381,7 @@ function kart(i,idx){
   if(i.bas&&i.bas>new Date()) rz.push(`<span class="rozet r-mavi">📅 ${gunFmt(i.bas)} başlıyor</span>`);
   rz.push(kaynakDurumRozeti(i));
   const profilSkor=profilUyumu(i,durum());
-  if(profilSkor!==null) rz.push('<span class="kr-fit-score">Profil eşleşmesi %'+profilSkor+'</span>');
+  if(profilSkor!==null) rz.push('<span class="kr-fit-score">İlan genel eşleşmesi %'+profilSkor+'</span>');
   const pozOzet=pozisyonOzet(i,durum());if(pozOzet)rz.push(pozOzet);
   const f=favoriler.has(String(i.id)), secili=karsilastirma.has(String(i.id));
   return `<article class="ilan ${i.durum}${gorulen.has(String(i.id))?' gorulmus':''}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(idx,12)*30}ms">
