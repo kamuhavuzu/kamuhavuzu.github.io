@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KamuHavuzu Tercih Rehberi – KPSS merkezi atama tercih listesi</title>
+<meta name="description" content="KPSS merkezi atama tercih listeni hazırla: puanına göre her tercihin zor, orta ya da kesin olduğunu gör, sıralamandaki riskleri yakala. Resmî değildir.">
+<meta name="robots" content="index,follow">
+<style>
+:root{--bg:#f6f7fb;--kart:#fff;--yazi:#14213d;--soluk:#5b667a;--cizgi:#e3e7ef;--ana:#1f4fd8;--ana2:#e8eeff;--zor:#d93a4a;--orta:#e08a00;--kesin:#16a34a;--zor-bg:#fdeaec;--orta-bg:#fff3de;--kesin-bg:#e3f6ea;--yok:#8a93a6}
+@media(prefers-color-scheme:dark){:root:not([data-tema="acik"]){--bg:#0e1524;--kart:#172036;--yazi:#eef2fb;--soluk:#a3aec5;--cizgi:#27324d;--ana:#6c92ff;--ana2:#1e2c52;--zor-bg:#3a1d26;--orta-bg:#3a2d14;--kesin-bg:#14301f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ana)}
+.ust{position:sticky;top:0;z-index:5;background:var(--kart);border-bottom:1px solid var(--cizgi)}
+.ust div{max-width:880px;margin:auto;padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.ust b{font-size:16px}
+.ana-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--ana2);color:var(--ana);white-space:nowrap}
+main{max-width:880px;margin:auto;padding:16px}
+h1{font-size:26px;line-height:1.2;margin:8px 0}
+h2{font-size:19px;margin:0 0 10px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:16px;margin:14px 0}
+.soluk{color:var(--soluk);font-size:14px}
+.uyari{background:var(--orta-bg);border:1px solid var(--orta);border-radius:12px;padding:12px;font-size:14px}
+label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;font:inherit;color:var(--yazi);background:var(--bg);border:1px solid var(--cizgi);border-radius:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips label{display:inline-flex;align-items:center;gap:6px;margin:0;font-weight:500;padding:6px 10px;border:1px solid var(--cizgi);border-radius:999px;background:var(--bg)}
+.chips input{width:auto}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--ana);color:#fff;border:0;border-radius:12px;padding:12px 18px;font-weight:700}
+.btn.ikinci{background:var(--ana2);color:var(--ana)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.blok{border:1px solid var(--cizgi);border-radius:14px;margin:12px 0;overflow:hidden}
+.blok-bas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;background:var(--ana2)}
+.seg{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--kart);color:var(--soluk);padding:6px 10px;font-size:13px;font-weight:600}
+.seg button.on.zor{background:var(--zor);color:#fff}.seg button.on.orta{background:var(--orta);color:#fff}.seg button.on.kesin{background:var(--kesin);color:#fff}
+.satir{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:10px 12px;border-top:1px solid var(--cizgi)}
+.no{font-weight:800;color:var(--soluk);padding-top:8px}
+.satir .alt{font-size:13px;color:var(--soluk);margin-top:4px}
+.rozet{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.r-zor{background:var(--zor-bg);color:var(--zor)}.r-orta{background:var(--orta-bg);color:var(--orta)}.r-kesin{background:var(--kesin-bg);color:var(--kesin)}.r-yok{background:var(--cizgi);color:var(--yok)}
+.ok{display:flex;flex-direction:column;gap:4px}
+.ok button{border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);border-radius:8px;width:32px;height:28px;padding:0}
+.bar{display:flex;height:14px;border-radius:8px;overflow:hidden;background:var(--cizgi);margin:6px 0}
+.bar i{display:block;height:100%}
+.sorun{border-left:4px solid var(--zor);background:var(--zor-bg);padding:10px 12px;border-radius:8px;margin:8px 0;font-size:15px}
+.sorun.u{border-color:var(--orta);background:var(--orta-bg)}.sorun.iyi{border-color:var(--kesin);background:var(--kesin-bg)}
+.ibre{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--zor);border-radius:12px;padding:12px;background:var(--zor-bg)}
+.ibre input{width:22px;height:22px;margin-top:2px;flex:none}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);border-radius:10px;padding:12px;font-size:13px;max-height:260px;overflow:auto}
+footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font-size:13px}
+.say{display:flex;gap:10px;flex-wrap:wrap}.say div{flex:1 1 140px;background:var(--bg);border-radius:12px;padding:10px;text-align:center}.say b{display:block;font-size:22px}
+@media print{.ust,.noprint,.ok{display:none!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="ust"><div>
+  <b>🧭 KamuHavuzu Tercih Rehberi</b>
+  <a class="ana-link" href="https://kamuhavuzu.github.io/">← KamuHavuzu ana sayfa</a>
+</div></div>
+
+<main>
+<h1>Merkezi atama tercih listeni birlikte kuralım</h1>
+<p class="soluk">Puanını ve bölümünü gir, tercihlerini ekle. Her tercihin geçen dönemlerdeki ÖSYM verisine göre <b>zor / orta / kesin</b> görünüp görünmediğini, listendeki sıra hatalarını ve boşa gidebilecek tercihleri gör.</p>
+<div class="uyari"><b>Önemli:</b> Bu araç resmî değildir; ÖSYM, kurum ya da herhangi bir kamu kuruluşuyla bağı yoktur. Sonuçlar, geçmiş dönem özet verisine dayanan <b>tahmindir</b>, yerleşme garantisi vermez. Tercih listesinin son sorumluluğu tamamen sana aittir. Tercihlerini mutlaka güncel ÖSYM kılavuzundan ve <a href="https://ais.osym.gov.tr" rel="noopener" target="_blank">ais.osym.gov.tr</a> üzerinden kontrol et.</div>
+
+<section class="kart" id="s1">
+  <h2>1) Profilin</h2>
+  <div class="grid">
+    <div><label for="ogr">Öğrenim düzeyi</label>
+      <select id="ogr"><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
+    <div><label for="puan">KPSS puanın (ilgili puan türü)</label>
+      <input id="puan" inputmode="decimal" placeholder="örn. 82,45"></div>
+    <div><label for="sira">Genel sıralaman (isteğe bağlı)</label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
+    <div><label for="bolum">Bölüm / program</label><input id="bolum" placeholder="örn. İnşaat Mühendisliği, Çocuk Gelişimi"></div>
+    <div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
+    <div><label for="limit">En fazla tercih sayısı</label><input id="limit" inputmode="numeric" value="30"></div>
+  </div>
+  <label>Sertifika / belgelerin</label>
+  <div class="chips" id="sert"></div>
+  <label for="not">Dikkat etmem gereken özel şart (askerlik, boy-kilo, engel durumu vb.)</label>
+  <input id="not" placeholder="İstersen yaz; kılavuzdaki şartları senin kontrol etmen gerekir.">
+  <p class="soluk" id="rekabet"></p>
+</section>
+
+<section class="kart" id="s2">
+  <h2>2) Tercih listen</h2>
+  <p class="soluk">Liste, <b>istediğin sıraya</b> göre işler: ÖSYM seni yukarıdan aşağı tarar ve puanın yettiği <u>ilk</u> tercihe yerleştirir. Her 5'lik grup için kendi tahminini de seç; araç veriyle karşılaştırsın.</p>
+  <div id="liste"></div>
+  <p><button class="btn ikinci" id="ekle">+ Tercih ekle</button> <button class="btn ikinci" id="ornek">Örnek liste doldur</button> <button class="btn ikinci" id="temizle">Temizle</button></p>
+</section>
+
+<section class="kart" id="s3">
+  <h2>3) Analiz</h2>
+  <div id="analiz" class="soluk">Puanını ve en az bir tercih ekle.</div>
+</section>
+
+<section class="kart noprint" id="s4">
+  <h2>4) Rapor ve yapay zekâ yorumu</h2>
+  <div class="ibre"><input type="checkbox" id="onay"><label for="onay" style="margin:0;font-weight:600">Bu aracın tahmin olduğunu, hiçbir sonucun yerleşme garantisi vermediğini ve tercih listemin tüm sorumluluğunun bana ait olduğunu kabul ediyorum.</label></div>
+  <p><button class="btn" id="rapor" disabled>Raporu kopyala</button> <button class="btn ikinci" id="yaz" disabled>Yazdır / PDF</button> <button class="btn ikinci" id="ai" disabled>Yapay zekâ için istem oluştur</button></p>
+  <pre id="cikti" hidden></pre>
+  <p class="soluk" id="aiNot" hidden>Bu istemi ChatGPT, Claude, Gemini gibi bir yapay zekâya yapıştır. Yapay zekâ da hata yapabilir; yorumunu resmî kılavuzla doğrula.</p>
+</section>
+</main>
+
+<footer>
+<p>Veri kaynağı: <span id="kaynak"></span>. Veriler kadro <b>unvanı</b> düzeyindedir (kurum/il bazlı taban puan değildir). 2026/2 kılavuzu ve kadro tabloları yayımlandıkça veri güncellenecektir. Listen yalnızca bu cihazda, tarayıcında saklanır; sunucuya gönderilmez.</p>
+<p><a href="https://kamuhavuzu.github.io/">KamuHavuzu</a> · Bağımsız bir yardımcı araçtır.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
