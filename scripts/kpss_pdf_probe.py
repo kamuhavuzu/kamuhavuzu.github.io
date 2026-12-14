@@ -72,6 +72,7 @@ def parse_results(path):
 
 all_records=[]
 counts={}
+title_mismatches=[]
 for education,cfg in EDUCATION.items():
     prefs=parse_preferences(OUT/f"{cfg['table']}.pdf",cfg["columns"])
     results=parse_results(OUT/f"{cfg['result']}.txt")
@@ -84,16 +85,17 @@ for education,cfg in EDUCATION.items():
         rec.update(results[rec["program_code"]])
         rec.update({"education":education,"period":"2025/2","source":"ÖSYM"})
         if not rec["qualification_codes"]: raise RuntimeError(f"No qualification codes: {rec['program_code']}")
-        if rec["title"]!=rec["result_title"]: raise RuntimeError(f"Title mismatch: {rec['program_code']}")
+        if " ".join(rec["title"].upper().split()) != " ".join(rec["result_title"].upper().split()):
+            title_mismatches.append({"program_code":rec["program_code"],"preference_title":rec["title"],"result_title":rec["result_title"]})
         all_records.append(rec)
     counts[education]=len(prefs)
 
 if len({r["program_code"] for r in all_records})!=len(all_records):
     raise RuntimeError("Duplicate program codes across education levels")
 output={"period":"2025/2","source":"ÖSYM resmi tercih tabloları ve yerleştirme sonuçları",
-    "source_urls":SOURCES,"counts":counts,"record_count":len(all_records),"records":all_records}
+    "source_urls":SOURCES,"counts":counts,"record_count":len(all_records),"title_mismatches":title_mismatches,"records":all_records}
 DATA_OUT.parent.mkdir(parents=True,exist_ok=True)
 DATA_OUT.write_text(json.dumps(output,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-report.update({"counts":counts,"record_count":len(all_records),"validation":"passed"})
+report.update({"counts":counts,"record_count":len(all_records),"title_mismatches":title_mismatches,"validation":"passed" if not title_mismatches else "needs_review"})
 (OUT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False,indent=2))
