@@ -2,14 +2,16 @@
 (function(){
 "use strict";
 var STATES=[["notInterested","Bana uygun değil"],["plan","Başvuracağım"],["applied","Başvurdum"],["exam","Sınav / değerlendirme bekliyorum"],["result","Sonuçlandı"]];
+var activeView="tracked";
 function read(){try{var v=JSON.parse(localStorage.getItem("k_basvuru")||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return{}}}
 function write(v){try{localStorage.setItem("k_basvuru",JSON.stringify(v))}catch(e){}}
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function render(){
  var root=document.getElementById("khTrackList"),counts=document.getElementById("khTrackCounts");if(!root||!counts)return;
- var d=read(),items=Object.keys(d).map(function(k){return [k,d[k]]}).filter(function(x){return x[1]&&typeof x[1]==="object"}),c={plan:0,applied:0,exam:0,result:0};
+ var d=read(),items=Object.keys(d).map(function(k){return [k,d[k]]}).filter(function(x){return x[1]&&typeof x[1]==="object"}),c={notInterested:0,plan:0,applied:0,exam:0,result:0};
  items.forEach(function(x){if(c[x[1].status]!==undefined)c[x[1].status]++});
- counts.innerHTML=items.length?'<span>Takip edilen: '+items.length+'</span>'+STATES.map(function(x){return '<span>'+esc(x[1])+': '+c[x[0]]+'</span>'}).join(""):'<span>Henüz takip edilen ilan yok.</span>';
+ counts.innerHTML='<span>Takip edilen: '+(items.length-c.notInterested)+'</span><span>Bana uygun değil: '+c.notInterested+'</span>';
+ items=items.filter(function(x){return activeView==="unsuitable" ? x[1].status==="notInterested" : x[1].status!=="notInterested"});
  if(!items.length){root.innerHTML='<p class="kh-track-empty">Bir ilanın detayını açıp “Başvurularımda takip et” alanından takip etmeye başlayabilirsin.</p>';return}
  items.sort(function(a,b){return (b[1].updated||0)-(a[1].updated||0)});
  root.innerHTML=items.map(function(x){return '<div class="kh-track-item"><div><b>'+esc(x[1].title||"Kamu ilanı")+'</b><small>'+esc(x[1].institution||"")+(x[1].deadline?' · Son başvuru: '+esc(x[1].deadline):"")+'</small></div><div class="kh-track-controls"><select aria-label="Başvuru durumu" data-kh-status="'+esc(x[0])+'">'+STATES.map(function(y){return '<option value="'+y[0]+'" '+(x[1].status===y[0]?"selected":"")+'>'+esc(y[1])+'</option>'}).join("")+'</select><button type="button" class="kh-track-remove" data-kh-remove="'+esc(x[0])+'">Kaldır</button></div></div>'}).join("");
@@ -52,6 +54,7 @@ document.addEventListener("DOMContentLoaded",function(){
  if(ic){new MutationObserver(function(){attachModal()}).observe(ic,{childList:true,subtree:true});}
  var list=document.getElementById("khTrackList");
  if(list){list.addEventListener("change",function(e){var s=e.target.closest("[data-kh-status]");if(!s)return;var d=read();if(d[s.dataset.khStatus]){d[s.dataset.khStatus].status=s.value;d[s.dataset.khStatus].updated=Date.now();write(d);render()}});list.addEventListener("click",function(e){var b=e.target.closest("[data-kh-remove]");if(!b)return;var d=read();delete d[b.dataset.khRemove];write(d);render()})}
+ var t1=document.getElementById("khTrackShowTracked"),t2=document.getElementById("khTrackShowUnsuitable");function setView(v){activeView=v;if(t1)t1.setAttribute("aria-pressed",String(v==="tracked"));if(t2)t2.setAttribute("aria-pressed",String(v==="unsuitable"));render()}if(t1)t1.addEventListener("click",function(){setView("tracked")});if(t2)t2.addEventListener("click",function(){setView("unsuitable")});
  var cal=document.getElementById("khTrackCalendar");if(cal)cal.addEventListener("click",exportCalendar);
 });
 })();
