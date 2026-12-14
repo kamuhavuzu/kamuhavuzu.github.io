@@ -139,6 +139,7 @@ html.uyg[data-gor="profil"] main.kr-main>#uygProfil{display:block}
 .uyg-ozel{display:flex;flex-direction:column;gap:8px}
 .uyg-oz{display:block;text-align:left;width:100%;border:1px solid var(--cizgi);background:var(--bg);color:var(--yazi);border-radius:14px;padding:11px 13px;font:inherit;cursor:pointer}
 .uyg-oz b{display:block;font-size:14px;line-height:1.3}.uyg-oz small{color:var(--soluk);font-size:12px}
+.uyg-oz .uyg-pos-summary{display:block;margin-top:5px;color:var(--uyg-ak);font-size:11px;font-weight:750;line-height:1.35}
 
 /* Uygunluk karti */
 html.uyg .mfit{display:none}
