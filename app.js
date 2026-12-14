@@ -171,6 +171,13 @@ function durum(){return{
 function kaydet(){const d=durum();['egitim','bolum','tur','puan','sehir','kurum','calisma','kaynak','yas','ehliyet'].forEach(k=>yaz('k_'+k,d[k]));yaz('k_cip',JSON.stringify([...cip]));yaz('k_aday_ek',JSON.stringify({sgkGun:d.sgkGun,stajGun:d.stajGun,ehliyetSiniflari:d.ehliyetSiniflari,belgeler:d.belgeler,engelli:d.engelli,guvenlik:d.guvenlik,ogrenci:d.ogrenci,sigortali:d.sigortali,hicCalismadi:d.hicCalismadi}));try{window.khSenkron&&khSenkron()}catch(x){}}
 
 function uygun(i,d,durumHaric){
+  // Kullanıcının "Bana uygun değil" olarak işaretlediği ilanları ana listeden gizle.
+  try {
+    const takip=JSON.parse(localStorage.getItem('k_basvuru')||'{}');
+    const kayit=takip[String(i.id)];
+    const durum=String(kayit&&kayit.status||'').toLowerCase().replace(/[ _-]/g,'');
+    if(['notinterested','banauygundegil','uygundegil','uninterested'].includes(durum)) return false;
+  } catch(e) {}
   if(d.sehir&&d.sehir!=='Tümü'&&i.city!==d.sehir) return false;
   if(i.iptal) return false;
   if(!d.liste&&String(i.link).includes('#')) return false;
