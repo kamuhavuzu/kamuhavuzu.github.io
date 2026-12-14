@@ -293,7 +293,7 @@ function pozisyonDurumlari(i,d){
    taninan.push(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/);
   }
   if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
-   const sinif=ozelMetin.match(/\\b([ABCDE]) SINIFI\\b/);
+   const sinif=ozelMetin.match(/\b([ABCDE]) SINIFI\b/);
    if(d.ehliyet==='Yok')ekle('Sürücü belgesi',false,'Profilinde ehliyetin olmadığını belirttin');
    else if(d.ehliyet==='Var'&&!sinif)ekle('Sürücü belgesi',true,'Profilinde ehliyetin olduğunu belirttin');
    else if(d.ehliyet==='Var'&&sinif&&Array.isArray(d.ehliyetSiniflari)&&d.ehliyetSiniflari.length){
@@ -311,7 +311,7 @@ function pozisyonDurumlari(i,d){
    taninan.push(/CM BOY|BOY KILO ORANI|BOY-KILO ORANI/);
   }
   // Modelin çıkardığı diğer zorunlu şartlar profil alanlarıyla doğrulanmıyorsa pozisyonu yeşil gösterme.
-  const kontrol=ozel.flatMap(x=>String(x).split(/[;,\\n]+|\\s+ve\\s+/i)).map(x=>x.trim()).filter(Boolean)
+  const kontrol=ozel.flatMap(x=>String(x).split(/[;,\n]+|\s+ve\s+/i)).map(x=>x.trim()).filter(Boolean)
    .filter(x=>!taninan.some(re=>re.test(temiz(x))));
   if(kontrol.length)ekle('Diğer zorunlu şartlar',null,'Profilde otomatik doğrulanmayan koşullar: '+kontrol.join(' · ').slice(0,260));
   const hatali=C.some(x=>x.ok===false),eksik=C.some(x=>x.ok===null);
