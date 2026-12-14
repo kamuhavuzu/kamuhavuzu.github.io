@@ -1,7 +1,7 @@
 /* KamuHavuzu - kişisel başvuru takibi. Kayıtlar yalnızca bu cihazın tarayıcısında tutulur. */
 (function(){
 "use strict";
-var STATES=[["plan","Başvuracağım"],["applied","Başvurdum"],["exam","Sınav / değerlendirme bekliyorum"],["result","Sonuçlandı"]];
+var STATES=[["notInterested","Bana uygun değil"],["plan","Başvuracağım"],["applied","Başvurdum"],["exam","Sınav / değerlendirme bekliyorum"],["result","Sonuçlandı"]];
 function read(){try{var v=JSON.parse(localStorage.getItem("k_basvuru")||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return{}}}
 function write(v){try{localStorage.setItem("k_basvuru",JSON.stringify(v))}catch(e){}}
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
