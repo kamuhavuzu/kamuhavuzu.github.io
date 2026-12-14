@@ -1,93 +1,91 @@
 {
- "guncelleme": "2026-12-14T21:33:48+00:00",
- "son_kontrol": "2026-12-14T21:33:48+00:00",
+ "guncelleme": "2026-12-14T21:40:32+00:00",
+ "son_kontrol": "2026-12-14T21:40:32+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 13,
-   "son_basari": "2026-12-14T21:29:46+00:00",
+   "son_basari": "2026-12-14T21:36:29+00:00",
    "sayi": 354
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:29:48+00:00",
+   "son_basari": "2026-12-14T21:36:30+00:00",
    "sayi": 83
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:29:49+00:00",
+   "son_basari": "2026-12-14T21:36:31+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Resmî Gazete İlanlar": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-14T21:29:50+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=18)",
+   "son_basari": "2026-12-14T21:16:57+00:00",
    "sayi": 3
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:29:51+00:00",
+   "son_basari": "2026-12-14T21:36:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:32:49+00:00",
+   "son_basari": "2026-12-14T21:39:23+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:32:50+00:00",
+   "son_basari": "2026-12-14T21:39:24+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:32:52+00:00",
+   "son_basari": "2026-12-14T21:39:27+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-14T21:32:54+00:00",
+   "son_basari": "2026-12-14T21:39:28+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:32:55+00:00",
+   "son_basari": "2026-12-14T21:39:29+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-14T21:32:58+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
+   "son_basari": "2026-12-14T21:20:41+00:00",
    "sayi": 4
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-14T21:33:00+00:00",
+   "son_basari": "2026-12-14T21:39:48+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-14T21:33:01+00:00",
+   "son_basari": "2026-12-14T21:39:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
@@ -859,7 +857,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2321025/kamu-akademik-personel-akademik-personel-alimlari-sinop-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:43+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:28+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -3011,7 +3009,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:44+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:28+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -5177,7 +5175,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317749/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:44+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:28+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -11915,7 +11913,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-   "puan_kontrol_at": "2026-12-14T21:33:46+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:30+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -12306,7 +12304,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312495/kamu-akademik-personel-akademik-personel-alimlari-mersin-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:47+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:31+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -13071,7 +13069,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-14T21:33:47+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:31+00:00",
    "ai": {
     "ozet": "Necmettin Erbakan Universitesi, cesitli fakulte ve birimlerine 2547 sayili Kanun ve yonetmelikler kapsaminda ogretim uyeleri alacaktir.",
     "bolum": "Cesitli Bolumler",
@@ -15272,11 +15270,13 @@
     "ozel_sartlar": [
      "Türk vatandaşı olmak",
      "Görev yapmasına engel akıl hastalığı bulunmamak",
-     "Belirli suçlardan mahkum olmamak",
+     "Belirli suçlardan mahkûm olmamak",
      "Kamu haklarından mahrum bulunmamak",
-     "Askerlik durumu ile ilgili şartları taşımak"
+     "Askerlik ile ilişiği bulunmamak"
     ],
-    "belge_zorunlu": [],
+    "belge_zorunlu": [
+     "denklik belgesi"
+    ],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
@@ -15294,9 +15294,8 @@
        "Adalet Meslek Eğitimi Ön Lisans Programı"
       ],
       "zorunlu_sartlar": [
-       "Hukuk fakültesi, adalet meslek yüksekokulu veya adalet bölümü mezunu olmak",
-       "Yabancı ülkeden mezun olanlar için denklik belgesi sahibi olmak",
-       "01/01/1991 ve sonrası doğumlu olmak"
+       "01/01/1991 ve sonrası doğumlu olmak",
+       "Hukuk fakültesi, adalet meslek yüksekokulu veya adalet ön lisans programı mezunu olmak"
       ]
      }
     ],
@@ -15938,7 +15937,7 @@
     "ilan.gov.tr"
    ],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-14T21:33:40+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:25+00:00",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2289992/kamu-akademik-personel-akademik-personel-alimlari-karamanoglu-mehmetbey-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "ai": {
     "ozet": "Karamanoğlu Mehmetbey Üniversitesi Rektörlüğü çeşitli fakültelere 2547 sayılı Kanun gereğince Doktor Öğretim Üyesi alacaktır.",
@@ -16113,7 +16112,7 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Adalet Bakanlığı Personel Genel Müdürlüğü tarafından sözleşmeli zabıt kâtibi uygulamalı sınavına ilişkin değerlendirme kriterleri ve sınav metinleri hakkında bilgilendirme duyurusu yayımlanmıştır.",
+    "ozet": "Adalet Bakanlığı Personel Genel Müdürlüğü, sözleşmeli zabıt kâtibi alımı kapsamında yapılacak uygulamalı sınavın metinlerini ve değerlendirme kriterlerini yayımlamıştır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -16125,9 +16124,9 @@
     "ozel_sartlar": [
      "Sınav süresi 3 dakikadır.",
      "Onparmak klavye programı kullanılacaktır.",
-     "Metinler sistem tarafından otomatik seçilir.",
-     "Fiziki metin çıktısı verilmeyecektir.",
-     "Metinler küçük harfle, noktalama işaretsizdir."
+     "Metinler noktalama işareti ve paragraf içermez.",
+     "Metne sadık kalınarak yazım yapılmalıdır.",
+     "Sınav sonuçları otomatik kaydedilecektir."
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [],
@@ -16446,25 +16445,25 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Mudanya Üniversitesi, çeşitli fakülte ve meslek yüksekokulu birimlerine profesör, doçent, doktor öğretim üyesi, öğretim görevlisi ve araştırma görevlisi unvanlarında akademik personel alımı yapacaktır.",
+    "ozet": "Mudanya Üniversitesi Rektörlüğü, çeşitli fakülte ve meslek yüksekokullarında görevlendirilmek üzere profesör, doçent, doktor öğretim üyesi, öğretim görevlisi ve araştırma görevlisi kadrolarına akademik personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
-    "yas_siniri": "Araştırma görevlisi kadroları için 35 yaşını doldurmamış olmak.",
+    "yas_siniri": "Araştırma görevlisi kadrosu için 35 yaşını doldurmamış olmak.",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
-    "kontenjan": "21",
+    "kontenjan": "20",
     "ozel_sartlar": [
-     "Başvurular ilanın yayımlandığı tarihten itibaren 15 gün içinde şahsen veya posta yoluyla yapılmalıdır.",
+     "Başvurular ilanın yayımlandığı tarihten itibaren 15 gün içinde şahsen veya posta ile yapılmalıdır.",
      "Eksik belgeli veya süresi içinde yapılmayan başvurular değerlendirmeye alınmayacaktır.",
      "İngilizce eğitim veren bölümler için YDS'den en az 85 puan veya eşdeğeri gereklidir.",
-     "Araştırma görevlisi kadroları için ALES puanı şartı aranmaktadır.",
-     "Öğretim üyesi kadroları için YÖK nitelikli yayın şartı kriterleri uygulanacaktır."
+     "Araştırma görevlisi kadroları için ALES şartı aranmaktadır.",
+     "Tüm duyurular üniversitenin web sayfasından yapılacak olup kişilere ayrıca tebligat yapılmayacaktır."
     ],
     "belge_zorunlu": [
-     "Yabancı dil yeterlilik belgesi",
      "ALES belgesi",
+     "Yabancı dil yeterlilik belgesi",
      "YÖK/ÜAK denklik belgesi"
     ],
     "belge_avantaj": [],
@@ -16474,7 +16473,7 @@
       "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
-      "taban_puan": "85",
+      "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Mühendislik, Mimarlık ve Tasarım Fakültesi",
       "bolumler": [
@@ -16569,14 +16568,15 @@
       "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
-      "taban_puan": "85",
+      "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Mühendislik, Mimarlık ve Tasarım Fakültesi",
       "bolumler": [
        "Matematik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Yükseköğretim kurumlarında en az iki yıl ders verme deneyimine sahip olmak."
+       "En az iki yıl ders verme deneyimine sahip olmak.",
+       "İngilizce eğitim veren programlarda ders verebilecek yeterlilikte olmak."
       ]
      },
      {
@@ -16631,14 +16631,14 @@
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
-      "taban_puan": "85",
+      "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Sanat ve Sosyal Bilimler Fakültesi",
       "bolumler": [
        "Psikoloji"
       ],
       "zorunlu_sartlar": [
-       "Adli Bilimler alanında yüksek lisans ve doktora derecelerine sahip olmak.",
+       "Adli Bilimler alanında yüksek lisans ve doktora derecesine sahip olmak.",
        "Uygulamalı Psikoloji alanında doçentlik unvanı almış olmak."
       ]
      },
@@ -16692,7 +16692,7 @@
        "Bilişim Teknolojileri"
       ],
       "zorunlu_sartlar": [
-       "Tezli yüksek lisans yapmış olmak."
+       "İlgili alanların birinde tezli yüksek lisans yapmış olmak."
       ]
      },
      {
@@ -16753,7 +16753,7 @@
        "Tıp"
       ],
       "zorunlu_sartlar": [
-       "Anestiyoloji ve Reanimasyon alanında doçent unvanını almış olmak."
+       "Anesteziyoloji ve Reanimasyon alanında doçent unvanını almış olmak."
       ]
      },
      {
@@ -16808,10 +16808,10 @@
       "kontenjan": "1",
       "yer": "Meslek Yüksekokulu",
       "bolumler": [
-       "İşletme"
+       "Uluslararası Ekonomi Politikası"
       ],
       "zorunlu_sartlar": [
-       "Uluslararası Ekonomi Politikası alanında tezli yüksek lisans mezunu olmak.",
+       "Doktora derecesini işletme alanında almış olmak.",
        "Yükseköğretim kurumlarında çalışma deneyimine sahip olmak."
       ]
      },
@@ -16850,7 +16850,7 @@
        "Bilişim Teknolojileri"
       ],
       "zorunlu_sartlar": [
-       "Tezli yüksek lisans yapmış olmak."
+       "İlgili alanların birinde tezli yüksek lisans yapmış olmak."
       ]
      }
     ],
@@ -20123,7 +20123,7 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Çanakkale Onsekiz Mart Üniversitesi, 2026 KPSS puanı ile 2 adet sözleşmeli psikolog alımı yapacaktır.",
+    "ozet": "Çanakkale Onsekiz Mart Üniversitesi, 657 sayılı kanunun 4/B maddesi kapsamında KPSS puan sıralaması ile 2 adet psikolog alımı yapacaktır.",
     "bolum": "Psikoloji",
     "egitim": "Lisans",
     "kpss_turu": "KPSS P3",
@@ -20134,7 +20134,7 @@
     "kontenjan": "2",
     "ozel_sartlar": [
      "Emeklilik veya yaşlılık aylığı almıyor olmak.",
-     "Nöbet usulü çalışmaya engel durumun bulunmaması.",
+     "Nöbet usulü çalışmaya engel durum bulunmaması.",
      "Kamu görevinden çıkarılmamış olmak.",
      "Askerlikle ilişiği bulunmamak.",
      "Görevini yapmaya engel sağlık sorunu bulunmamak."
@@ -22140,7 +22140,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2307888/kamu-akademik-personel-akademik-personel-alimlari-kutahya-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
-   "description": "Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI 02 Kasım 2018 tarihli ve 30583 sayılı Resmî Gazete’de yayımlanan “Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik” kapsamında Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyeliğine Yükseltilme Ve Atanma Yönergesi uyarınca öğretim üyeleri alınacaktır. - İlanda belirtilen kadroya müracaat eden adayların 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde yer alan şartları taşıyor olmaları gerekmektedir. - Öğretim üyesi kadrolarına müracaat edecek adayların 2547 sayılı Kanun'un 23, 24 ve 26. maddelerinde belirtilen asgari koşulları sağlamış olmaları gerekmektedir. - Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atama Ölçütleri Yönergesinde yer alan 12/3 maddesi, tıp fakültesi ve diş hekimliği fakültesi öğretim üyeleri kadroları için gerekli görüldüğü takdirde Rektörlüğümüzce uygulanabilecektir. - Öğretim üyesi kadrolarına müracaat edecek adaylar, başvuru formlarına ve ayrıntılı bilgilere https://ksbu.edu.tr/ adresindeki duyurular kısmından ulaşabilir. - Adaylar, 30.11.2026 - 14.12.2026 tarihleri arasında Üniversitemiz Personel Daire Başkanlığı’na şahsen veya posta yolu ile başvuruda bulunacaklardır. - İdare uygun gördüğü takdirde ilanın ve öğretim üyeliğine alım sürecinin her aşamasını iptal edebilir. S. No. Birimi Bölümü Anabilim Dalı / Program Ünvanı Adet Derece Açıklamalar 1 Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Periodontoloji Profesör 1 1 Periodontoloji alanında doçentlik ünvanı almış olmak. Derin öğrenme ve peri-implant marjinal kemik kayıpları ile ilgili çalışmalar yapmış olmak. 2 Tıp Fakültesi Cerrahi Tıp Bilimleri Kadın Hastalıkları ve Doğum Profesör 1 1 Kadın hastalıkları ve doğum alanında doçentlik ünvanı almış olmak. İleri düzey jinekolojik endoskopi ve endometriozis konularında eğitim almış olmak ve bunu belgelendirmek. 3 Tıp Fakültesi Temel Tıp Bilimleri Biyofizik Doçent 1 3 Biyofizik alanında doçentlik ünvanı almış olmak. Tıp eğitimi kapsamında eğiticilerin eğitimi ve probleme dayalı öğrenim (PDÖ) eğitimleri sertifikalarına sahip olmak. Metabolik, kardiyovasküler hastalıklar ve gen polimorfizmleri üzerine çalışmalar yapmış olmak. 4 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Doçent 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Tıbbi onkoloji alanında doçentlik ünvanı almış olmak. İmmünoterapi ile ilgili çalışmalar yapmış olmak. 5 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Hematoloji alanında yandal uzmanlığı olmak. Kök hücre nakilli hastalarla ilgili çalışma yapmış olmak. Avrupa Hematoloji Derneği yeterlilik sınavını tamamlamış olmak. 6 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Yoğun bakım hastalarında enteral beslenme farklarını karşılaştıran çalışmalar yapmış olmak. 7 Tıp Fakültesi Dahili Tıp Bilimleri Çocuk Sağlığı ve Hastalıkları Dr.Öğr.Üyesi 1 1 Çocuk sağlığı ve hastalıkları alanında tıpta uzmanlığını almış olmak. Sağlıklı çocuk izlemi, çocukluk çağı ve özel risk gruplarında bağışıklama konunlarında çalışmaları olmak. 8 Tıp Fakültesi Cerrahi Tıp Bilimleri Ortopedi ve Travmatoloji Dr.Öğr.Üyesi 1 1 Ortopedi ve travmatoloji alanında tıpta uzmanlığını almış olmak. Gelişimsel kalça displazisinde (GKÇ) pelvik osteotomi tekniklerinin karşılaştırılmaları ile ilgili çalışmaları olmak. Eğiticinin eğitimi sertifikasına sahip olmak. 9 Tıp Fakültesi Dahili Tıp Bilimleri Kardiyoloji Dr.Öğr.Üyesi 1 1 Kardiyoloji alanında tıpta uzmanlığını almış olmak. Koroner sinus ile ilgili kardiyak MR çalışmaları olmak. 10 Tıp Fakültesi Cerrahi Tıp Bilimleri Kulak, Burun ve Boğaz Hastalıkları Dr.Öğr.Üyesi 1 4 Kulak, burun ve boğaz hastalıkları alanında tıpta uzmanlığını almış olmak. Malign melanom ve nazal polip konuları ile ilgili çalışma yapmış olmak. KBB ulusal yeterlilik sınavından başarılı olmak. 11 Sağlık Bilimleri Fakültesi Hemşirelik İç Hastalıkları Hemşireliği Doçent 1 1 İç hastalıkları hemşireliği alanında doktora yapmış olmak. Dahili hastalıklar hemşireliği alanında doçentlik ünvanı almış olmak. Kronik hastalıklarda dijital sağlık uygulamaları ve semptom yönetimi konularında çalışmalar yapmış olmak. 12 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve Hemşireliği Doçent 1 1 Çocuk sağlığı ve hastalıkları hemşireliği alanında doktora yapmış olmak. Çocuk sağlığı ve hastalıkları hemşireliği alanında doçentlik ünvanı almış olmak. Yenidoğanlarda ağrı ve konforun değerlendirilmesi, hemşirelikte yapay zekâ ve makine öğrenmesi uygulamaları konularında çalışmalar yapmış olmak. Eğiticinin eğitimi sertifikasına sahip olmak. Yapay zeka ilgili patent çalışmaları olmak. 13 Sağlık Bilimleri Fakültesi Ergoterapi Ergoterapi Dr.Öğr.Üyesi 1 5 Ergoterapi bölümü lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Şizofrenili bireylerle ilgili çalışmaları olmak. Kronik bel ağrılı bireyler ile ilgili çalışmaları olmak. 14 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Sanal gerçeklik ve travmatik doğum konularında çalışmalar yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 15 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Sanal gerçeklik, emzirme konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 16 Sağlık Bilimleri Fakültesi Hemşirelik Psikiyatri Hemşireliği  | Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI 02 Kasım 2018 tarihli ve 30583 sayılı Resmî Gazete’de yayımlanan “Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik” kapsamında Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyeliğine Yükseltilme Ve Atanma Yönergesi uyarınca öğretim üyeleri alınacaktır. - İlanda belirtilen kadroya müracaat eden adayların 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde yer alan şartları taşıyor olmaları gerekmektedir. - Öğretim üyesi kadrolarına müracaat edecek adayların 2547 sayılı Kanun'un 23, 24 ve 26. maddelerinde belirtilen asgari koşulları sağlamış olmaları gerekmektedir. - Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atama Ölçütleri Yönergesinde yer alan 12/3 maddesi, tıp fakültesi ve diş hekimliği fakültesi öğretim üyeleri kadroları için gerekli görüldüğü takdirde Rektörlüğümüzce uygulanabilecektir. - Öğretim üyesi kadrolarına müracaat edecek adaylar, başvuru formlarına ve ayrıntılı bilgilere https://ksbu.edu.tr/ adresindeki duyurular kısmından ulaşabilir. - Adaylar, 30.11.2026 - 14.12.2026 tarihleri arasında Üniversitemiz Personel Daire Başkanlığı’na şahsen veya posta yolu ile başvuruda bulunacaklardır. - İdare uygun gördüğü takdirde ilanın ve öğretim üyeliğine alım sürecinin her aşamasını iptal edebilir. S. No. Birimi Bölümü Anabilim Dalı / Program Ünvanı Adet Derece Açıklamalar 1 Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Periodontoloji Profesör 1 1 Periodontoloji alanında doçentlik ünvanı almış olmak. Derin öğrenme ve peri-implant marjinal kemik kayıpları ile ilgili çalışmalar yapmış olmak. 2 Tıp Fakültesi Cerrahi Tıp Bilimleri Kadın Hastalıkları ve Doğum Profesör 1 1 Kadın hastalıkları ve doğum alanında doçentlik ünvanı almış olmak. İleri düzey jinekolojik endoskopi ve endometriozis konularında eğitim almış olmak ve bunu belgelendirmek. 3 Tıp Fakültesi Temel Tıp Bilimleri Biyofizik Doçent 1 3 Biyofizik alanında doçentlik ünvanı almış olmak. Tıp eğitimi kapsamında eğiticilerin eğitimi ve probleme dayalı öğrenim (PDÖ) eğitimleri sertifikalarına sahip olmak. Metabolik, kardiyovasküler hastalıklar ve gen polimorfizmleri üzerine çalışmalar yapmış olmak. 4 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Doçent 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Tıbbi onkoloji alanında doçentlik ünvanı almış olmak. İmmünoterapi ile ilgili çalışmalar yapmış olmak. 5 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Hematoloji alanında yandal uzmanlığı olmak. Kök hücre nakilli hastalarla ilgili çalışma yapmış olmak. Avrupa Hematoloji Derneği yeterlilik sınavını tamamlamış olmak. 6 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Yoğun bakım hastalarında enteral beslenme farklarını karşılaştıran çalışmalar yapmış olmak. 7 Tıp Fakültesi Dahili Tıp Bilimleri Çocuk Sağlığı ve Hastalıkları Dr.Öğr.Üyesi 1 1 Çocuk sağlığı ve hastalıkları alanında tıpta uzmanlığını almış olmak. Sağlıklı çocuk izlemi, çocukluk çağı ve özel risk gruplarında bağışıklama konunlarında çalışmaları olmak. 8 Tıp Fakültesi Cerrahi Tıp Bilimleri Ortopedi ve Travmatoloji Dr.Öğr.Üyesi 1 1 Ortopedi ve travmatoloji alanında tıpta uzmanlığını almış olmak. Gelişimsel kalça displazisinde (GKÇ) pelvik osteotomi tekniklerinin karşılaştırılmaları ile ilgili çalışmaları olmak. Eğiticinin eğitimi sertifikasına sahip olmak. 9 Tıp Fakültesi Dahili Tıp Bilimleri Kardiyoloji Dr.Öğr.Üyesi 1 1 Kardiyoloji alanında tıpta uzmanlığını almış olmak. Koroner sinus ile ilgili kardiyak MR çalışmaları olmak. 10 Tıp Fakültesi Cerrahi Tıp Bilimleri Kulak, Burun ve Boğaz Hastalıkları Dr.Öğr.Üyesi 1 4 Kulak, burun ve boğaz hastalıkları alanında tıpta uzmanlığını almış olmak. Malign melanom ve nazal polip konuları ile ilgili çalışma yapmış olmak. KBB ulusal yeterlilik sınavından başarılı olmak. 11 Sağlık Bilimleri Fakültesi Hemşirelik İç Hastalıkları Hemşireliği Doçent 1 1 İç hastalıkları hemşireliği alanında doktora yapmış olmak. Dahili hastalıklar hemşireliği alanında doçentlik ünvanı almış olmak. Kronik hastalıklarda dijital sağlık uygulamaları ve semptom yönetimi konularında çalışmalar yapmış olmak. 12 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve Hemşireliği Doçent 1 1 Çocuk sağlığı ve hastalıkları hemşireliği alanında doktora yapmış olmak. Çocuk sağlığı ve hastalıkları hemşireliği alanında doçentlik ünvanı almış olmak. Yenidoğanlarda ağrı ve konforun değerlendirilmesi, hemşirelikte yapay zekâ ve makine öğrenmesi uygulamaları konularında çalışmalar yapmış olmak. Eğiticinin eğitimi sertifikasına sahip olmak. Yapay zeka ilgili patent çalışmaları olmak. 13 Sağlık Bilimleri Fakültesi Ergoterapi Ergoterapi Dr.Öğr.Üyesi 1 5 Ergoterapi bölümü lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Şizofrenili bireylerle ilgili çalışmaları olmak. Kronik bel ağrılı bireyler ile ilgili çalışmaları olmak. 14 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Sanal gerçeklik ve travmatik doğum konularında çalışmalar yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 15 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Sanal gerçeklik, emzirme konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 16 Sağlık Bilimleri Fakültesi Hemşirelik Psikiyatri Hemşireliği Dr.Öğr.Üyesi 1 5 Hemşirelik alanında doktora yapmış olmak. Şizofreni alanında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 2 (iki) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 17 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve Hastalıkları Hemşireliği Dr.Öğr.Üyesi 1 5 Çocuk sağlığı ve hastalıkları hemşireliği alanında doktora yapmış olmak. Tip 1 diyabetes mellituslu adölesanlarda diyabet yönetimi ile ilgili çalışmalar yapmış olmak. Okul öncesi çocuklara oyun temelli öğrenme müdahaleleriyle ilgili çalışmalar yapmış olmak. 18 Mühendislik ve Doğa Bilimleri Fakültesi Moleküler Biyoloji ve Genetik Moleküler Biyoloji ve Genetik Doçent 1 3 Biyoteknoloji alanında doktora yapmış olmak. Tıbbi biyoloji alanında doçentlik ünvanı almış olmak. Lösemi kök hücreleri ve kanser biyobelirteçleri konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 19 Kütahya Meslek Yüksekokulu Sağlık Bakım Hizmetleri Hasta Bakımı Dr.Öğr.Üyesi 1 5 Cerrahi hastalıklar hemşireliği alanında yüksek lisans ve doktora yapmış olmak Hasta güvenliği, hemşirelik bakım uygulamaları ve hasta mobilizasyonu konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 20 Kütahya Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Anestezi Dr.Öğr.Üyesi 1 5 Hemşirelik alanında yüksek lisans ve doktora yapmış olmak. Gastrointestinal cerrahi geçiren hastalarda beslenme ve mobilizasyona yönelik çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 21 Kütahya Meslek Yüksekokulu Elektronik ve Otomasyon Yapay Zeka Operatörlüğü Dr.Öğr.Üyesi 1 5 Bilgisayar mühendisliği lisans mezunu olmak. Bilgisayar mühendisliği alanında yüksek lisans ve doktora yapmış olmak. Derin öğrenme modellerinin görüntü analizi, nesne tespiti ve sınıflandırma uygulamalarındaki performanslarının değerlendirilmesi üzerine çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 22 Tavşanlı Sağlık Hizmetleri Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Tele-Sağlık Teknikerliği Dr.Öğr.Üyesi 1 5 Hemşirelik lisans mezunu olmak. Hemşirelik alanında yüksek lisans ve doktora yapmış olmak. Hemodiyaliz, sepsis ve akut lösemi konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 1 (bir) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 23 Tavşanlı Sağlık Hizmetleri Meslek Yüksekokulu İstatistik Tıbbi Veri İşleme Teknikerliği Dr.Öğr.Üyesi 1 5 Bilgisayar ve Öğretim Teknolojileri Eğitimi alanında lisans, yüksek lisans ve doktora yapmış olmak. Uzaktan eğitim yönetimi konusunda tecrübe sahibi olmak ve bunu belgelendirmek. Yükseköğretim kurumlarında en az 2 (iki) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 24 Gediz Sağlık Hizmetleri Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Tıbbi Dokümantasyon ve Sekreterlik Dr.Öğr.Üyesi 1 5 Hemşirelik lisans mezunu olup, aynı alanda yüksek lisans yapmış olmak. İç hastalıkları hemşireliği alanında doktora yapmış olmak. Kanser hastalarında hasta bakım vericileri ve palyatif bakım konularında çalışması olmak. Yükseköğretim kurumlarında en az 5 (beş) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 25 Gediz Sağlık Hizmetleri Meslek Yüksekokulu Çocuk Bakımı ve Gençlik Hizmetleri Çocuk Gelişimi Dr.Öğr.Üyesi 1 3 Lisans, yüksek lisans ve doktora eğitimini okul öncesi eğitimi alanında yapmış olmak. Erken çocukluk döneminde sürdürülebilirlik eğitimi ve çocukların bilim insanı imajları konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 5 (beş) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 26 Simav Sağlık Hizmetleri Meslek Yüksekokulu Kimya ve Kimyasal İşleme Teknolojileri Kozmetik Teknolojisi Dr.Öğr.Üyesi 1 5 Kimya Bölümü lisans mezunu olmak. Kimya alanında yüksek lisans ve doktora yapmış olmak. Yeni nesil kozmetik aktifler, kozmetikte sürdürülebilirlik ve enzimkarakterizasyonu alanlarında çalışmalar yapmış olmak. 27 Simav Sağlık Hizmetleri Meslek Yüksekokulu Terapi ve Rehabilitasyon Fizyoterapi Dr.Öğr.Üyesi 1 3 Hemşirelik bölümü lisans mezunu olmak. Hemşirelik alanında yüksek lisans ve doktora yapmış olmak. Koruyucu sağlık hizmetleri, sağlıkta dijitalleşme, yapay zekâya yönelik çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 5 (beş) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 28 Simav Sağlık Hizmetleri Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Tıbbı Laboratuvar Teknikleri Dr.Öğr.Üyesi 1 1 Biyoloji lisans mezunu olup adli bilimler alanında doktora yapmış olmak. Biyolojik İnceleme Uzmanlığı Sertifikasına sahip olmak. Yükseköğretim kurumlarında en az 5 (beş) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek.\n",
+   "description": "Kütahya Sağlık Bilimleri Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI 02 Kasım 2018 tarihli ve 30583 sayılı Resmî Gazete’de yayımlanan “Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik” kapsamında Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Kütahya Sağlık Bilimleri Üniversitesi Öğretim Üyeliğine Yükseltilme Ve Atanma Yönergesi uyarınca öğretim üyeleri alınacaktır. - İlanda belirtilen kadroya müracaat eden adayların 657 sayılı Devlet Memurları Kanunu'nun 48 inci maddesinde yer alan şartları taşıyor olmaları gerekmektedir. - Öğretim üyesi kadrolarına müracaat edecek adayların 2547 sayılı Kanun'un 23, 24 ve 26. maddelerinde belirtilen asgari koşulları sağlamış olmaları gerekmektedir. - Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atama Ölçütleri Yönergesinde yer alan 12/3 maddesi, tıp fakültesi ve diş hekimliği fakültesi öğretim üyeleri kadroları için gerekli görüldüğü takdirde Rektörlüğümüzce uygulanabilecektir. - Öğretim üyesi kadrolarına müracaat edecek adaylar, başvuru formlarına ve ayrıntılı bilgilere https://ksbu.edu.tr/ adresindeki duyurular kısmından ulaşabilir. - Adaylar, 30.11.2026 - 14.12.2026 tarihleri arasında Üniversitemiz Personel Daire Başkanlığı’na şahsen veya posta yolu ile başvuruda bulunacaklardır. - İdare uygun gördüğü takdirde ilanın ve öğretim üyeliğine alım sürecinin her aşamasını iptal edebilir. S. No. Birimi Bölümü Anabilim Dalı / Program Ünvanı Adet Derece Açıklamalar 1 Diş Hekimliği Fakültesi Klinik Bilimler Bölümü Periodontoloji Profesör 1 1 Periodontoloji alanında doçentlik ünvanı almış olmak. Derin öğrenme ve peri-implant marjinal kemik kayıpları ile ilgili çalışmalar yapmış olmak. 2 Tıp Fakültesi Cerrahi Tıp Bilimleri Kadın Hastalıkları ve Doğum Profesör 1 1 Kadın hastalıkları ve doğum alanında doçentlik ünvanı almış olmak. İleri düzey jinekolojik endoskopi ve endometriozis konularında eğitim almış olmak ve bunu belgelendirmek. 3 Tıp Fakültesi Temel Tıp Bilimleri Biyofizik Doçent 1 3 Biyofizik alanında doçentlik ünvanı almış olmak. Tıp eğitimi kapsamında eğiticilerin eğitimi ve probleme dayalı öğrenim (PDÖ) eğitimleri sertifikalarına sahip olmak. Metabolik, kardiyovasküler hastalıklar ve gen polimorfizmleri üzerine çalışmalar yapmış olmak. 4 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Doçent 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Tıbbi onkoloji alanında doçentlik ünvanı almış olmak. İmmünoterapi ile ilgili çalışmalar yapmış olmak. 5 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Hematoloji alanında yandal uzmanlığı olmak. Kök hücre nakilli hastalarla ilgili çalışma yapmış olmak. Avrupa Hematoloji Derneği yeterlilik sınavını tamamlamış olmak. 6 Tıp Fakültesi Dahili Tıp Bilimleri İç Hastalıkları Dr.Öğr.Üyesi 1 1 İç hastalıkları alanında tıpta uzmanlığını almış olmak. Yoğun bakım hastalarında enteral beslenme farklarını karşılaştıran çalışmalar yapmış olmak. 7 Tıp Fakültesi Dahili Tıp Bilimleri Çocuk Sağlığı ve Hastalıkları Dr.Öğr.Üyesi 1 1 Çocuk sağlığı ve hastalıkları alanında tıpta uzmanlığını almış olmak. Sağlıklı çocuk izlemi, çocukluk çağı ve özel risk gruplarında bağışıklama konunlarında çalışmaları olmak. 8 Tıp Fakültesi Cerrahi Tıp Bilimleri Ortopedi ve Travmatoloji Dr.Öğr.Üyesi 1 1 Ortopedi ve travmatoloji alanında tıpta uzmanlığını almış olmak. Gelişimsel kalça displazisinde (GKÇ) pelvik osteotomi tekniklerinin karşılaştırılmaları ile ilgili çalışmaları olmak. Eğiticinin eğitimi sertifikasına sahip olmak. 9 Tıp Fakültesi Dahili Tıp Bilimleri Kardiyoloji Dr.Öğr.Üyesi 1 1 Kardiyoloji alanında tıpta uzmanlığını almış olmak. Koroner sinus ile ilgili kardiyak MR çalışmaları olmak. 10 Tıp Fakültesi Cerrahi Tıp Bilimleri Kulak, Burun ve Boğaz Hastalıkları Dr.Öğr.Üyesi 1 4 Kulak, burun ve boğaz hastalıkları alanında tıpta uzmanlığını almış olmak. Malign melanom ve nazal polip konuları ile ilgili çalışma yapmış olmak. KBB ulusal yeterlilik sınavından başarılı olmak. 11 Sağlık Bilimleri Fakültesi Hemşirelik İç Hastalıkları Hemşireliği Doçent 1 1 İç hastalıkları hemşireliği alanında doktora yapmış olmak. Dahili hastalıklar hemşireliği alanında doçentlik ünvanı almış olmak. Kronik hastalıklarda dijital sağlık uygulamaları ve semptom yönetimi konularında çalışmalar yapmış olmak. 12 Sağlık Bilimleri Fakültesi Hemşirelik Çocuk Sağlığı ve Hemşireliği Doçent 1 1 Çocuk sağlığı ve hastalıkları hemşireliği alanında doktora yapmış olmak. Çocuk sağlığı ve hastalıkları hemşireliği alanında doçentlik ünvanı almış olmak. Yenidoğanlarda ağrı ve konforun değerlendirilmesi, hemşirelikte yapay zekâ ve makine öğrenmesi uygulamaları konularında çalışmalar yapmış olmak. Eğiticinin eğitimi sertifikasına sahip olmak. Yapay zeka ilgili patent çalışmaları olmak. 13 Sağlık Bilimleri Fakültesi Ergoterapi Ergoterapi Dr.Öğr.Üyesi 1 5 Ergoterapi bölümü lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Şizofrenili bireylerle ilgili çalışmaları olmak. Kronik bel ağrılı bireyler ile ilgili çalışmaları olmak. 14 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Sanal gerçeklik ve travmatik doğum konularında çalışmalar yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 15 Sağlık Bilimleri Fakültesi Ebelik Ebelik Dr.Öğr.Üyesi 1 5 Ebelik lisans mezunu olup, aynı alanda yüksek lisans ve doktora yapmış olmak. Deney hayvanları kullanımı sertifikasına sahip olmak. Sanal gerçeklik, emzirme konularında çalışmalar yapmış olmak. Yükseköğretim kurumlarında en az 3 (üç) yıl süre ile ders verme tecrübesine sahip olmak ve bunu belgelendirmek. 16 Sağlık Bilimleri Fakültesi Hemşirelik Psikiyatri Hemşireliği  | \n",
    "checked_at": "2026-11-30T07:31:11+00:00",
    "puanlar": {},
    "akademik": true,
@@ -22156,7 +22156,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2307888/kamu-akademik-personel-akademik-personel-alimlari-kutahya-saglik-bilimleri-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:39+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:24+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -23912,7 +23912,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310997/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:40+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:25+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -25206,7 +25206,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:41+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:26+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -25986,7 +25986,7 @@
     ],
     "belge_zorunlu": [
      "Sağlık kurulu raporu",
-     "Hastalığın görev yapılan yerde tedavisinin mümkün olmadığına dair belge"
+     "Hastalığın görev yerinde tedavisinin mümkün olmadığına dair belge"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [],
@@ -27092,7 +27092,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba",
-   "puan_kontrol_at": "2026-12-14T21:33:28+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:13+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -27326,7 +27326,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:41+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:26+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -27670,7 +27670,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312461/kamu-akademik-personel-akademik-personel-alimlari-ankara-bilim-universitesi-rektorlugu-akademik-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:45+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:29+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -28031,7 +28031,7 @@
    "basvuru_eposta": "",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2307887/kamu-akademik-personel-akademik-personel-alimlari-istanbul-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-14T21:33:45+00:00",
+   "puan_kontrol_at": "2026-12-14T21:40:29+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -30439,11 +30439,11 @@
     "deneyim": "Pozisyon grubuna göre 1, 3 veya 5 yıl mesleki tecrübe şartı aranmaktadır.",
     "kontenjan": "20",
     "ozel_sartlar": [
+     "Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahibi olmak.",
      "Yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılabilmek.",
      "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak.",
-     "Adaylar yalnızca bir pozisyon grubu, bir mezuniyet ve bir yabancı dil seçebilir.",
-     "Yabancı dildeki belgeler yeminli tercüman onaylı Türkçe çevirisiyle sunulmalıdır.",
-     "Mesleki tecrübe onaylı çalışma belgesi ve SGK hizmet dökümü ile tevsik edilmelidir."
+     "İlanda belirtilen yabancı dil puan şartını sağlamak.",
+     "657 sayılı Kanunun 48. maddesindeki genel şartları taşımak."
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [],
@@ -30467,9 +30467,8 @@
        "Ekonomi",
        "Uluslararası İlişkiler",
        "Ekonometri",
-       "Çalışma Ekonomisi ve Endüstri İlişkileri",
        "Maliye",
-       "Siyaset Bilimi ve Kamu Yönetimi"
+       "Çalışma Ekonomisi ve Endüstri İlişkileri"
       ],
       "zorunlu_sartlar": [
        "İlgili alanlarda en az 3 yıl mesleki tecrübe",
@@ -30494,8 +30493,7 @@
        "Rus Dili ve Edebiyatı",
        "Rusça Mütercim ve Tercümanlık",
        "Mütercim-Tercümanlık",
-       "Çeviribilim",
-       "Çeviribilimi"
+       "Çeviribilim"
       ],
       "zorunlu_sartlar": [
        "İlgili alanlarda en az 1 yıl mesleki tecrübe",
@@ -30521,14 +30519,10 @@
        "Yeni Medya",
        "Basın ve Yayın",
        "Sinema ve Dijital Medya",
-       "İletişim ve Tasarımı",
-       "İletişim ve Tasarım",
        "Sinema ve Televizyon",
        "Televizyon Haberciliği ve Programcılığı",
        "Gazetecilik",
-       "Yeni Medya ve İletişim",
-       "Radyo, Televizyon ve Sinema",
-       "İletişim Tasarımı ve Yönetimi"
+       "Radyo, Televizyon ve Sinema"
       ],
       "zorunlu_sartlar": [
        "İlgili alanlarda en az 3 yıl mesleki tecrübe",
@@ -30548,7 +30542,6 @@
        "Bilişim Sistemleri Mühendisliği",
        "Kültür Varlıklarını Koruma ve Onarım",
        "Elektrik ve Elektronik Mühendisliği",
-       "Elektrik-Elektronik Mühendisliği",
        "Siber Güvenlik Mühendisliği",
        "Bilgisayar ve Yazılım Mühendisliği",
        "İç Mimarlık",
