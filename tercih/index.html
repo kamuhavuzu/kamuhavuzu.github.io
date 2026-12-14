@@ -35,7 +35,7 @@ button{font:inherit;cursor:pointer}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .blok{border:1px solid var(--cizgi);border-radius:14px;margin:12px 0;overflow:hidden}
 .blok-bas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;background:var(--ana2)}
-.seg{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+.hazir{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.plan-sat{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--cizgi);border-radius:12px;padding:8px 12px;margin:8px 0}.seg{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--kart);color:var(--soluk);padding:6px 10px;font-size:13px;font-weight:600}
 .seg button.on.zor{background:var(--zor);color:#fff}.seg button.on.orta{background:var(--orta);color:#fff}.seg button.on.kesin{background:var(--kesin);color:#fff}
 .satir{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:10px 12px;border-top:1px solid var(--cizgi)}
@@ -65,6 +65,8 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
 
 <main>
 <h1>Merkezi atama tercih listeni birlikte kuralım</h1>
+<div class="kart" style="margin-top:8px"><b>Nasıl çalışır? (3 adım)</b>
+<ol style="margin:6px 0 0;padding-left:20px"><li><b>Profilini gir:</b> puanın ve bölümün.</li><li><b>Planını seç:</b> her 5 tercih için zor / orta / kesin.</li><li><b>Listeyi oluştur:</b> araç puanına uygun unvanları dizer, hataları gösterir.</li></ol></div>
 <p class="soluk">Puanını ve bölümünü gir, tercihlerini ekle. Her tercihin geçen dönemlerdeki ÖSYM verisine göre <b>zor / orta / kesin</b> görünüp görünmediğini, listendeki sıra hatalarını ve boşa gidebilecek tercihleri gör.</p>
 <div class="uyari"><b>Önemli:</b> Bu araç resmî değildir; ÖSYM, kurum ya da herhangi bir kamu kuruluşuyla bağı yoktur. Sonuçlar, geçmiş dönem özet verisine dayanan <b>tahmindir</b>, yerleşme garantisi vermez. Tercih listesinin son sorumluluğu tamamen sana aittir. Tercihlerini mutlaka güncel ÖSYM kılavuzundan ve <a href="https://ais.osym.gov.tr" rel="noopener" target="_blank">ais.osym.gov.tr</a> üzerinden kontrol et.</div>
 
@@ -88,19 +90,28 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
 </section>
 
 <section class="kart" id="s2">
-  <h2>2) Tercih listen</h2>
-  <p class="soluk">Liste, <b>istediğin sıraya</b> göre işler: ÖSYM seni yukarıdan aşağı tarar ve puanın yettiği <u>ilk</u> tercihe yerleştirir. Her 5'lik grup için kendi tahminini de seç; araç veriyle karşılaştırsın.</p>
+  <h2>2) Planını seç: kaç tercih zor, orta, kesin olsun?</h2>
+  <p class="soluk">Her 5 tercihlik grup için bir zorluk seç. Araç, puanına ve bölümüne uygun tercihleri <b>senin için dizer</b>. Ne seçeceğini bilmiyorsan hazır planlardan birine bas.</p>
+  <div class="hazir"><button class="btn ikinci" data-hazir="dengeli">⚖️ Dengeli (önerilen)</button> <button class="btn ikinci" data-hazir="cesur">🚀 Cesur</button> <button class="btn ikinci" data-hazir="guvenli">🛡️ Güvenli</button></div>
+  <div id="plan"></div>
+  <p><button class="btn" id="olustur">Listemi bu plana göre oluştur</button></p>
+  <p class="soluk" id="olusturNot"></p>
+</section>
+
+<section class="kart" id="s2b">
+  <h2>3) Tercih listen</h2>
+  <p class="soluk">Liste, <b>yukarıdan aşağıya</b> işler: ÖSYM seni ilk puanının yettiği tercihe yerleştirir. Satırları ↑↓ ile kaydırabilir, unvanı değiştirebilir ya da kendin ekleyebilirsin.</p>
   <div id="liste"></div>
-  <p><button class="btn ikinci" id="ekle">+ Tercih ekle</button> <button class="btn ikinci" id="ornek">Örnek liste doldur</button> <button class="btn ikinci" id="temizle">Temizle</button></p>
+  <p><button class="btn ikinci" id="ekle">+ Tercih ekle</button> <button class="btn ikinci" id="temizle">Listeyi temizle</button></p>
 </section>
 
 <section class="kart" id="s3">
-  <h2>3) Analiz</h2>
+  <h2>4) Analiz</h2>
   <div id="analiz" class="soluk">Puanını ve en az bir tercih ekle.</div>
 </section>
 
 <section class="kart noprint" id="s4">
-  <h2>4) Rapor ve yapay zekâ yorumu</h2>
+  <h2>5) Rapor ve yapay zekâ yorumu</h2>
   <div class="ibre"><input type="checkbox" id="onay"><label for="onay" style="margin:0;font-weight:600">Bu aracın tahmin olduğunu, hiçbir sonucun yerleşme garantisi vermediğini ve tercih listemin tüm sorumluluğunun bana ait olduğunu kabul ediyorum.</label></div>
   <p><button class="btn" id="rapor" disabled>Raporu kopyala</button> <button class="btn ikinci" id="yaz" disabled>Yazdır / PDF</button> <button class="btn ikinci" id="ai" disabled>Yapay zekâ için istem oluştur</button></p>
   <pre id="cikti" hidden></pre>

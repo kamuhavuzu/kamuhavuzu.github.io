@@ -4,8 +4,9 @@ var V=window.VERI, $=function(i){return document.getElementById(i)};
 var OGR={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
 var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["e","E sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik sertifikası"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım / itfaiye belgesi"],["bil","Bilgisayar işletmenliği belgesi"],["yd","Yabancı dil belgesi"],["ask","Askerlik yapıldı / muaf"]];
 var IPUCU={"Şoför":["d","e","src"],"Koruma ve Güvenlik Görevlisi":["guv"],"Güvenlik Görevlisi":["guv"],"İş Makinesi Sürücüsü":["op"],"İtfaiyeci":["ilk"],"Köprü Operatörü":["op"]};
-var ST={p:{ogr:"lisans",puan:"",sira:"",bolum:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
-try{var k=JSON.parse(localStorage.getItem("khr_durum")||"null");if(k&&k.p&&k.l)ST=k;}catch(e){}
+var HAZIR={dengeli:["zor","zor","orta","orta","kesin","kesin"],cesur:["zor","zor","zor","orta","orta","kesin"],guvenli:["zor","orta","orta","kesin","kesin","kesin"]};
+var ST={plan:HAZIR.dengeli.slice(),p:{ogr:"lisans",puan:"",sira:"",bolum:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
+try{var k=JSON.parse(localStorage.getItem("khr_durum")||"null");if(k&&k.p&&k.l){ST=k;if(!ST.plan)ST.plan=HAZIR.dengeli.slice()}}catch(e){}
 function kaydet(){try{localStorage.setItem("khr_durum",JSON.stringify(ST))}catch(e){}}
 function num(s){var n=parseFloat(String(s||"").replace(",","."));return isFinite(n)?n:null}
 function f(n){return n.toFixed(2).replace(".",",")}
@@ -33,14 +34,14 @@ function profil(){
 function rekabet(){var a=V.aday[ST.p.ogr];$("rekabet").textContent="Bilgi: KPSS-2025/2'de "+OGR[ST.p.ogr]+" düzeyinde "+a[0].toLocaleString("tr")+" aday tercih yaptı, "+a[1].toLocaleString("tr")+" kontenjan vardı (kontenjan başına yaklaşık "+Math.round(a[0]/a[1])+" aday)."}
 document.addEventListener("input",function(e){
   var t=e.target,m={ogr:"ogr",puan:"puan",sira:"sira",bolum:"bolum",il:"il",limit:"limit",not:"not"};
-  if(m[t.id]){ST.p[m[t.id]]=t.value;if(t.id==="ogr"){ST.l.forEach(function(r){r.u="";r.m=""});rekabet()}kaydet();ciz();return}
+  if(m[t.id]){ST.p[m[t.id]]=t.value;if(t.id==="limit")plan();if(t.id==="ogr"){ST.l.forEach(function(r){r.u="";r.m=""});rekabet()}kaydet();ciz();return}
   if(t.dataset&&t.dataset.s){var i=ST.p.sert.indexOf(t.dataset.s);if(t.checked&&i<0)ST.p.sert.push(t.dataset.s);if(!t.checked&&i>-1)ST.p.sert.splice(i,1);kaydet();ciz();return}
   if(t.dataset&&t.dataset.i!=null){var r=ST.l[+t.dataset.i];if(t.dataset.a==="u"){r.u=t.value;kaydet();ciz()}else if(t.dataset.a==="x"){r.x=t.value;kaydet()}else if(t.dataset.a==="k"){r.k=t.value;kaydet()}}
 });
 function bos(){return{u:"",x:"",k:"",m:""}}
 $("ekle").onclick=function(){var lim=Math.max(1,parseInt(ST.p.limit)||30);if(ST.l.length>=lim){alert("Tercih sınırına ulaştın ("+lim+"). Sınırı kılavuza göre yukarıdan değiştirebilirsin.");return}ST.l.push(bos());kaydet();ciz()};
 $("temizle").onclick=function(){if(confirm("Tüm tercih listesi silinsin mi?")){ST.l=[];ST.b={};kaydet();ciz()}};
-$("ornek").onclick=function(){var u=unvanlar(ST.p.ogr);if(!u.length)return;ST.l=u.slice(0,Math.min(12,u.length)).map(function(x){return{u:x,x:"",k:"",m:""}});kaydet();ciz()};
+
 document.addEventListener("click",function(e){
   var b=e.target.closest("button[data-a]");if(!b)return;var a=b.dataset.a,i=+b.dataset.i;
   if(a==="yukari"&&i>0){var t=ST.l[i];ST.l[i]=ST.l[i-1];ST.l[i-1]=t}
@@ -128,5 +129,44 @@ $("onay").onchange=function(){["rapor","yaz","ai"].forEach(function(i){$(i).disa
 $("rapor").onclick=function(){var t=raporMetni();$("cikti").hidden=false;$("cikti").textContent=t;kopya(t,$("rapor"))};
 $("ai").onclick=function(){var t=istem();$("cikti").hidden=false;$("cikti").textContent=t;$("aiNot").hidden=false;kopya(t,$("ai"))};
 $("yaz").onclick=function(){$("cikti").hidden=false;$("cikti").textContent=raporMetni();window.print()};
-profil();ciz();
+
+var BOLUM=[[/m[üu]hendis/i,["Mühendis"]],[/mimar/i,["Mimar"]],[/hem[sş]ire/i,["Hemşire","Sağlık Memuru","Sağlık Teknikeri"]],[/ebe/i,["Ebe"]],[/sa[gğ]l[ıi]k|tıp|t[ıi]bbi|acil|anestezi|laboratuvar|radyoloji|odyoloji/i,["Sağlık Teknikeri","Sağlık Memuru","Hemşire","Odyolog","Biyolog"]],[/fizyoterapi/i,["Fizyoterapist"]],[/diyet|beslenme/i,["Diyetisyen"]],[/veteriner/i,["Veteriner","Veteriner Hekim","Veteriner Sağlık Teknisyeni"]],[/hukuk|avukat/i,["Avukat","İcra Memuru","Dava Takip Memuru"]],[/psikoloji/i,["Psikolog"]],[/kimya/i,["Kimyager"]],[/biyoloji/i,["Biyolog"]],[/[sş]ehir|b[öo]lge plan/i,["Şehir Plancısı"]],[/k[üu]t[üu]phane|bilgi ve belge/i,["Kütüphaneci"]],[/muhasebe|maliye|i[sş]letme|iktisat|ekonomi|bankac[ıi]l[ıi]k|finans|y[öo]netim/i,["Muhasebeci","Veznedar","Tahsildar","Merkezi Satınalma Uzman Yrd.","Memur","Büro Personeli"]],[/bilgisayar|yaz[ıi]l[ıi]m|bilgi[sş]im|programc[ıi]|veri/i,["Programcı","Bilgisayar İşletmeni","Veri Hazırlama ve Kontrol İşletmeni"]],[/grafik|g[öo]rsel/i,["Grafiker"]],[/mütercim|[çc]eviri|dil/i,["Mütercim"]],[/sekreter|b[üu]ro|[öo]nb[üu]ro/i,["Sekreter","Büro Personeli","Memur"]],[/teknik|elektrik|elektronik|makine|in[sş]aat|harita|otomotiv|mekatronik/i,["Tekniker","Teknisyen","Diğer Teknik Hizmet Personeli","Mühendis"]],[/itfaiye/i,["İtfaiyeci"]],[/g[üu]venlik/i,["Koruma ve Güvenlik Görevlisi","Güvenlik Görevlisi"]]];
+var GENEL=["Memur","Büro Personeli","Destek Personeli","Koruma ve Güvenlik Görevlisi","Hizmetli","Bilgisayar İşletmeni","Veri Hazırlama ve Kontrol İşletmeni","Şoför"];
+function ilgi(u){var b=ST.p.bolum||"",sk=0;BOLUM.forEach(function(x){if(x[0].test(b)&&x[1].indexOf(u)>-1)sk=Math.max(sk,3)});if(sk===0&&GENEL.indexOf(u)>-1)sk=1;if(sk===0&&!b.trim())sk=1;return sk}
+function plan(){
+  var n=Math.max(1,Math.ceil((parseInt(ST.p.limit)||30)/5));while(ST.plan.length<n)ST.plan.push("kesin");ST.plan.length=n;
+  $("plan").innerHTML=ST.plan.map(function(v,i){var a=i*5+1,z=Math.min((parseInt(ST.p.limit)||30),i*5+5);return '<div class="plan-sat"><b>Tercih '+a+" – "+z+'</b><span class="seg">'+["zor","orta","kesin"].map(function(t){return '<button data-a="plan" data-n="'+i+'" data-v="'+t+'" class="'+(v===t?"on "+t:"")+'">'+AD[t]+'</button>'}).join("")+'</span></div>'}).join("");
+}
+function olustur(){
+  var puan=num(ST.p.puan),not=$("olusturNot");
+  if(puan==null){not.textContent="Önce 1. adımda KPSS puanını yaz.";return}
+  var lim=Math.max(1,parseInt(ST.p.limit)||30),us=unvanlar(ST.p.ogr),hav={zor:[],orta:[],kesin:[]};
+  us.forEach(function(u){var t=tahmin({u:u});if(!t)return;var sk=ilgi(u);if(sk===0)return;
+    if(t.lv==="zor"&&puan<t.min-6)return;
+    hav[t.lv].push({u:u,sk:sk,reach:puan-t.min,kont:t.kont})});
+  hav.zor.sort(function(a,b){return b.sk-a.sk||b.reach-a.reach});
+  hav.orta.sort(function(a,b){return b.sk-a.sk||b.kont-a.kont});
+  hav.kesin.sort(function(a,b){return b.sk-a.sk||b.kont-a.kont});
+  var yeni=[],kul={},tekrar=0,yedek=0,sira={zor:["zor","orta","kesin"],orta:["orta","kesin","zor"],kesin:["kesin","orta","zor"]};
+  for(var bl=0;bl*5<lim;bl++){
+    var lv=ST.plan[bl]||"kesin",havuz=[];
+    sira[lv].some(function(k){if(hav[k].length){havuz=hav[k];if(k!==lv)yedek++;return true}});
+    if(!havuz.length)break;
+    var adet=Math.min(5,lim-bl*5),blk={};
+    var adaylar=havuz.slice().sort(function(a,b){return (kul[a.u]||0)-(kul[b.u]||0)||b.sk-a.sk});
+    if(adaylar.length<adet){sira[lv].forEach(function(k){hav[k].forEach(function(c){if(!adaylar.some(function(z){return z.u===c.u})&&adaylar.length<adet*2){adaylar.push(c);yedek++}})})}
+    for(var s=0;s<adet;s++){
+      var c=adaylar.filter(function(x){return !blk[x.u]})[0],x2="";
+      if(!c){c=adaylar[s%adaylar.length]}
+      if(kul[c.u]){tekrar++;x2="Farklı kurum/il seç ("+(kul[c.u]+1)+")"}
+      kul[c.u]=(kul[c.u]||0)+1;blk[c.u]=1;yeni.push({u:c.u,x:x2,k:"",m:""})}}
+  ST.l=yeni;ST.b={};ST.plan.forEach(function(v,i){ST.b[i]=v});
+  kaydet();ciz();
+  not.textContent=ST.l.length+" tercih oluşturuldu."+(tekrar?" Aynı unvan farklı kurum/il için tekrar yazıldı; her satırda kılavuzdan kurum/il seçmen gerekir (kurum/il bazlı taban puanımız henüz yok)."+"":"")+(yedek?" Bazı gruplarda istediğin zorlukta unvan çıkmadı, en yakın zorluktan dolduruldu.":"")+" Aşağıda inceleyip ↑↓ ile değiştirebilirsin.";
+  var el=$("s2b");if(el.scrollIntoView)el.scrollIntoView({behavior:"smooth"});
+}
+$("olustur").onclick=olustur;
+document.addEventListener("click",function(e){var h=e.target.closest("[data-hazir]");if(h){ST.plan=HAZIR[h.dataset.hazir].slice();kaydet();plan();return}
+  var b=e.target.closest('button[data-a="plan"]');if(b){ST.plan[+b.dataset.n]=b.dataset.v;kaydet();plan()}});
+profil();plan();ciz();
 })();
