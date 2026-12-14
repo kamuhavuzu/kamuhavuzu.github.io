@@ -35,7 +35,7 @@ button{font:inherit;cursor:pointer}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .blok{border:1px solid var(--cizgi);border-radius:14px;margin:12px 0;overflow:hidden}
 .blok-bas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;background:var(--ana2)}
-.hazir{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.plan-sat{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--cizgi);border-radius:12px;padding:8px 12px;margin:8px 0}.seg{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
+.kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0}@media(max-width:640px){.kartlar{grid-template-columns:1fr}}.mk{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:12px}.mk span{font-size:24px}.mk b{display:block;margin:2px 0}.mk p{margin:0;font-size:14px;color:var(--soluk)}.mk.z{border-color:var(--zor)}.mk.o{border-color:var(--orta)}.mk.k{border-color:var(--kesin)}.hazir{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.plan-sat{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--cizgi);border-radius:12px;padding:8px 12px;margin:8px 0}.seg{display:inline-flex;border:1px solid var(--cizgi);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--kart);color:var(--soluk);padding:6px 10px;font-size:13px;font-weight:600}
 .seg button.on.zor{background:var(--zor);color:#fff}.seg button.on.orta{background:var(--orta);color:#fff}.seg button.on.kesin{background:var(--kesin);color:#fff}
 .satir{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start;padding:10px 12px;border-top:1px solid var(--cizgi)}
@@ -65,8 +65,24 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
 
 <main>
 <h1>Merkezi atama tercih listeni birlikte kuralım</h1>
-<div class="kart" style="margin-top:8px"><b>Nasıl çalışır? (3 adım)</b>
-<ol style="margin:6px 0 0;padding-left:20px"><li><b>Profilini gir:</b> puanın ve bölümün.</li><li><b>Planını seç:</b> her 5 tercih için zor / orta / kesin.</li><li><b>Listeyi oluştur:</b> araç puanına uygun unvanları dizer, hataları gösterir.</li></ol></div>
+<h2 style="margin-top:14px">Bu araç ne işe yarar?</h2>
+<div class="kartlar">
+ <div class="mk"><span>🎯</span><b>Tercih sıranı düzeltir</b><p>KPSS merkezi atamada tercihler sıraya göre işler. Yanlış sıra, istediğin yeri kaçırtabilir ya da hiçbir yere yerleşememene yol açabilir. Araç bunu yakalar.</p></div>
+ <div class="mk"><span>📊</span><b>Gerçek veriye bakar</b><p>Her tercihin, geçen dönemlerde (ÖSYM KPSS-2025/1 ve 2025/2) hangi puanlarla dolduğuna bakıp senin puanına göre <i>zor / orta / kesin</i> der.</p></div>
+ <div class="mk"><span>🧩</span><b>Listeyi senin için kurar</b><p>Her 5 tercih için zorluğu seçersin, araç puanına ve bölümüne uygun 30 tercihi dizer. Sonra sen değiştirirsin.</p></div>
+</div>
+<h2 style="margin-top:14px">Nasıl kullanılır?</h2>
+<div class="kartlar">
+ <div class="mk"><span>1️⃣</span><b>Profilini gir</b><p>Puanın, bölümün, sertifikaların. Bunlar sadece bu cihazda kalır.</p></div>
+ <div class="mk"><span>2️⃣</span><b>Planını seç</b><p>“Dengeli”ye basabilir ya da her 5’lik grup için kendin zor / orta / kesin seçebilirsin.</p></div>
+ <div class="mk"><span>3️⃣</span><b>Oluştur ve kontrol et</b><p>Listeni incele, ↑↓ ile sırala. Analiz kutusu hataları uyarır. İstersen raporu ya da yapay zekâ istemini kopyala.</p></div>
+</div>
+<div class="kartlar">
+ <div class="mk z"><span>🔴</span><b>Zor</b><p>Puanın sınırda ya da altında. Şansın var ama düşük; hayalin buraya koy.</p></div>
+ <div class="mk o"><span>🟠</span><b>Orta</b><p>Puanın geçen yılki aralığın ortasında. Olabilir de, olmayabilir de.</p></div>
+ <div class="mk k"><span>🟢</span><b>Kesin</b><p>Puanın geçen yılki üst düzeyde. Güvenli liman; listenin sonuna koy.</p></div>
+</div>
+<p class="soluk"><b>Yapmadığı şeyler:</b> Resmî başvuru yapmaz, yerleşme garantisi vermez, kurum ve il bazlı taban puan göstermez. Son kontrol ve sorumluluk sende.</p>
 <p class="soluk">Puanını ve bölümünü gir, tercihlerini ekle. Her tercihin geçen dönemlerdeki ÖSYM verisine göre <b>zor / orta / kesin</b> görünüp görünmediğini, listendeki sıra hatalarını ve boşa gidebilecek tercihleri gör.</p>
 <div class="uyari"><b>Önemli:</b> Bu araç resmî değildir; ÖSYM, kurum ya da herhangi bir kamu kuruluşuyla bağı yoktur. Sonuçlar, geçmiş dönem özet verisine dayanan <b>tahmindir</b>, yerleşme garantisi vermez. Tercih listesinin son sorumluluğu tamamen sana aittir. Tercihlerini mutlaka güncel ÖSYM kılavuzundan ve <a href="https://ais.osym.gov.tr" rel="noopener" target="_blank">ais.osym.gov.tr</a> üzerinden kontrol et.</div>
 
