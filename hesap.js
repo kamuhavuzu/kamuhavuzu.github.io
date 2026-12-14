@@ -152,9 +152,10 @@ function hesapEkrani(){
 var btn=null;
 function dugme(){if(btn)btn.textContent=ls("kh_oturum")?"Hesabım":"Giriş yap"}
 function kur(){
- var sag=document.querySelector("header .sag");
- if(sag){btn=document.createElement("button");btn.type="button";btn.id="mnHesap";sag.insertBefore(btn,document.getElementById("btnZil")||sag.firstChild);
-  btn.onclick=function(){ls("kh_oturum")?hesapEkrani():girisEkrani("giris")};dugme()}
+ // Hesap düğmesini mevcut katalog menüsüne ekle; masaüstü ve mobilde aynı yerden erişilsin.
+ var menu=document.querySelector("header .menu-katalog .menu");
+ if(menu){btn=document.createElement("button");btn.type="button";btn.id="mnHesap";menu.insertBefore(btn,document.getElementById("sosyal")||null);
+  btn.onclick=function(){menu.closest("details").open=false;ls("kh_oturum")?hesapEkrani():girisEkrani("giris")};dugme()}
  var m=location.search.match(/[?&]sifirla=([^&]+)/);
  if(m)sifirlaEkrani(decodeURIComponent(m[1]));
  yukle();
