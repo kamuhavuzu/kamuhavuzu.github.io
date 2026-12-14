@@ -40,6 +40,7 @@ jobs:
             git push
           fi
       - name: PDF ve kontrol raporunu sakla
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: kpss-2025-2-pdf-probe
