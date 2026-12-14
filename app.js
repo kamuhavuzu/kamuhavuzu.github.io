@@ -240,7 +240,7 @@ function profilUyumu(i,d){
  if(d.ehliyetSiniflari.length){const m=i.metinN||'';const req=m.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req)kriter.push(d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase())?1:0)}
  if(d.sgkGun>0){const m=i.metinN||'';const req=m.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet|prim|sgk)/i);if(req)kriter.push(d.sgkGun>=Number(req[1])?1:0)}
  if(d.engelli&&/(engelli|ekpss)/i.test(i.metinN||''))kriter.push(1);
- if(d.guvenlik&&/(özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(i.metinN||''))kriter.push(1);
+ if(d.guvenlik&&/özel güvenlik kimlik kartı/i.test(i.metinN||'')&&!/(silahlı|silahsız)/i.test(i.metinN||''))kriter.push(1);
  if(d.ogrenci&&/(öğrenci olmak|öğrencisi olmak|öğrenci statüsünde)/i.test(i.metinN||''))kriter.push(1);
  if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length)kriter.push(i.ai.belge_zorunlu.every(x=>d.belgeler.some(y=>norm(y).includes(norm(x))||norm(x).includes(norm(y))))?1:0);
  return kriter.length?Math.round(kriter.reduce((a,b)=>a+b,0)/kriter.length*100):null;
@@ -295,7 +295,9 @@ function pozisyonDurumlari(i,d){
   const ozelMetin=temiz(ozel.join(' '));
   const taninan=[];
   if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
-   ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
+   const turIsteniyor=/SILAHLI|SILAHSIZ/.test(ozelMetin);
+   if(turIsteniyor)ekle('Güvenlik kartı türü',null,d.guvenlik?'Kartın olduğunu belirttin; silahlı/silahsız türü profilinde kayıtlı değil':'Kart ve tür bilgisi profilinde doğrulanmadı');
+   else ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
    taninan.push(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/);
   }
   if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
