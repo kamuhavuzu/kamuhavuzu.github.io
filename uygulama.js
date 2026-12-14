@@ -215,7 +215,7 @@ function kur(){
    if(i.kalan!==null&&i.kalan!==undefined&&i.kalan<=7)p+=1;
    return{i:i,p:p}}).sort(function(a,b){return b.p-a.p}).slice(0,12);
   if(!L.length){box.innerHTML='<p class="uyg-not">Şimdilik uygun ilan bulunamadı. Bilgilerini genişletmeyi dene.</p>';return}
-  box.innerHTML=L.map(function(x){var i=x.i;return'<button type="button" class="uyg-oz" data-id="'+esc(i.id)+'"><b>'+esc(i.title)+'</b><small>'+esc(i.institution)+(i.city?' · '+esc(i.city):'')+(i.kalan!=null?' · '+i.kalan+' gün kaldı':'')+'</small></button>'}).join("");
+  box.innerHTML=L.map(function(x){var i=x.i,oz=window.khPozisyonOzetText?window.khPozisyonOzetText(i):"";return'<button type="button" class="uyg-oz" data-id="'+esc(i.id)+'"><b>'+esc(i.title)+'</b><small>'+esc(i.institution)+(i.city?' · '+esc(i.city):'')+(i.kalan!=null?' · '+i.kalan+' gün kaldı':'')+'</small>'+(oz?'<small class="uyg-pos-summary">'+esc(oz)+'</small>':'')+'</button>'}).join("");
  }
  pv.addEventListener("input",function(e){
   var id=e.target.id;
