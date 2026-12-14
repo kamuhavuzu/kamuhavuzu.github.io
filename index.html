@@ -731,6 +731,34 @@ header.ust .kh-theme-moon{color:#253b59!important}
 header.ust .kh-header-notify{position:relative!important;display:flex!important;flex:0 0 40px!important;width:40px!important;min-width:40px!important;height:40px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:10px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;font-size:18px!important}
 header.ust .kh-header-notify .zil-sayi{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:#ef4444;color:#fff;font-size:10px;font-weight:800;line-height:17px;text-align:center;border:1px solid #fff}
 header.ust .sag{display:none!important}
+/* Açılır menüyü sayfa akışından çıkar; yalnızca menü panelini konumlandır. */
+header.ust,header.ust .kap{overflow:visible!important}
+header.ust details.menu-katalog{position:relative!important}
+header.ust details.menu-katalog .menu{
+ position:absolute!important;
+ top:calc(100% + 9px)!important;
+ left:auto!important;
+ right:0!important;
+ width:min(360px,calc(100vw - 20px))!important;
+ max-width:calc(100vw - 20px)!important;
+ max-height:min(70vh,560px)!important;
+ overflow-y:auto!important;
+ overscroll-behavior:contain;
+ margin:0!important;
+ padding:12px!important;
+ display:none;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ align-content:start;
+ border-radius:18px!important;
+ box-shadow:0 18px 46px rgba(0,0,0,.28)!important;
+ z-index:1100!important;
+}
+header.ust details.menu-katalog[open] .menu{display:grid!important}
+header.ust details.menu-katalog .menu .kh-menu-social{grid-column:1/-1!important}
+:root[data-tema="koyu"] header.ust details.menu-katalog .menu{background:#14263d!important;border-color:#24405f!important}
+@media(max-width:380px){
+ header.ust details.menu-katalog .menu{width:calc(100vw - 20px)!important;max-width:calc(100vw - 20px)!important}
+}
 header.ust .menu-katalog .menu{z-index:1000}
 header.ust .menu-katalog .menu .kh-menu-action{grid-column:auto;min-height:48px}
 header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;padding:10px}
