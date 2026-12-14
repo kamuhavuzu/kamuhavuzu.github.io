@@ -178,23 +178,29 @@ function uygun(i,d,durumHaric){
     const durum=String(kayit&&kayit.status||'').toLowerCase().replace(/[ _-]/g,'');
     if(['notinterested','banauygundegil','uygundegil','uninterested'].includes(durum)) return false;
   } catch(e) {}
-  if(d.sehir&&d.sehir!=='Tümü'&&i.city!==d.sehir) return false;
   if(i.iptal) return false;
   if(!d.liste&&String(i.link).includes('#')) return false;
-  if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
-  if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
-  if(d.bolumYaz&&!i.metinN.includes(d.bolumYaz)) return false;
-  if(d.puan>0&&d.tur){ if(Object.keys(i.puanlar).length){ if(!i.puanlar[d.tur]) return false } else if(i.kpss_type&&i.kpss_type!==d.tur) return false }
-  if(d.yas>0&&i.yasMax&&d.yas>i.yasMax) return false;
-  if(d.ehliyet==='Yok'&&i.ehlZorunlu) return false;
   const metin=i.metinN||norm((i.title||'')+' '+(i.description||''));
-  {const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b|\b([abcdeftgm]{1,2})\s*sınıfı\s*(?:ehliyet|sürücü belgesi)/i);const sinif=req&&(req[1]||req[2]);if(sinif&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===sinif.toLowerCase()))return false;}
-  if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
-  if(/(?:engelli kadro|engelli aday|ekpss|engelli raporu)/i.test(metin)&&!d.engelli)return false;
-  if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
-  if(/(?:öğrenci olmak|öğrencisi olmak|öğrenci statüsünde)/i.test(metin)&&!d.ogrenci)return false;
-  if(d.hicCalismadi&&/(en az \d+ gün|\d+ gün sigortalı|sigortalı çalışma süresi)/i.test(metin))return false;
-  if(d.sgkGun>0){const req=metin.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet)/i);if(req&&d.sgkGun<Number(req[1]))return false;}
+  const pozisyonlu=!!(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length);
+  if(pozisyonlu){
+    const eslesmeler=pozisyonDurumlari(i,d)||[];
+    if(eslesmeler.length&&eslesmeler.every(x=>x.durum==='uygun-degil'))return false;
+  }else{
+    if(d.sehir&&d.sehir!=='Tümü'&&i.city!==d.sehir) return false;
+    if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
+    if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
+    if(d.bolumYaz&&!i.metinN.includes(d.bolumYaz)) return false;
+    if(d.puan>0&&d.tur){ if(Object.keys(i.puanlar).length){ if(!i.puanlar[d.tur]) return false } else if(i.kpss_type&&i.kpss_type!==d.tur) return false }
+    if(d.yas>0&&i.yasMax&&d.yas>i.yasMax) return false;
+    if(d.ehliyet==='Yok'&&i.ehlZorunlu) return false;
+    {const req=metin.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b|\b([abcdeftgm]{1,2})\s*sınıfı\s*(?:ehliyet|sürücü belgesi)/i);const sinif=req&&(req[1]||req[2]);if(sinif&&!d.ehliyetSiniflari.some(x=>x.toLowerCase()===sinif.toLowerCase()))return false;}
+    if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
+    if(/(?:engelli kadro|engelli aday|ekpss|engelli raporu)/i.test(metin)&&!d.engelli)return false;
+    if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
+    if(/(?:öğrenci olmak|öğrencisi olmak|öğrenci statüsünde)/i.test(metin)&&!d.ogrenci)return false;
+    if(d.hicCalismadi&&/(en az \d+ gün|\d+ gün sigortalı|sigortalı çalışma süresi)/i.test(metin))return false;
+    if(d.sgkGun>0){const req=metin.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet)/i);if(req&&d.sgkGun<Number(req[1]))return false;}
+  }
   if(d.belge){const b=i.ai&&typeof i.ai==='object'?[].concat(i.ai.belge_zorunlu||[],i.ai.belge_avantaj||[]).join(' '):'';if(!norm(b).includes(d.belge)) return false}
   if(d.kurum&&d.kurum!=='Tümü'&&i.tur!==d.kurum) return false;
   if(d.calisma&&i.employment_type!==d.calisma) return false;
@@ -230,6 +236,7 @@ function son(i){
 }
 const virg=n=>String(n).replace('.',',');
 function profilUyumu(i,d){
+ if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length)return null;
  const kriter=[];
  if(d.egitim){if(i.egitimler.length)kriter.push(i.egitimler.includes(d.egitim)?1:0);else if(i.education_level)kriter.push(i.education_level===d.egitim?1:0)}
  if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(i.city===d.sehir?1:0);
@@ -266,8 +273,9 @@ function pozisyonDurumlari(i,d){
   if(bk==='HERHANGIBIRBOLUM'){
    ekle('Bölüm şartı',true,'İlanda herhangi bir bölüm kabul ediliyor');
   }else if(bl.length){
-   if(d.bolumYaz){
-    const aranan=temiz(d.bolumYaz);
+   const seciliBolum=d.bolumYaz||(d.bolum&&d.bolum!=='Tümü'?d.bolum:'');
+   if(seciliBolum){
+    const aranan=temiz(seciliBolum);
     const uy=bl.some(x=>temiz(x).includes(aranan)||aranan.includes(temiz(x)));
     ekle('Mezuniyet bölümü',uy,uy?'Bölümün ilan şartlarıyla eşleşiyor':'Bölümün aranan programlar arasında görünmüyor');
    }else ekle('Mezuniyet bölümü',null,'Profilinde bölüm bilgisi girilmedi');
@@ -291,8 +299,15 @@ function pozisyonDurumlari(i,d){
    ekle('KPSS puan türü',null,'Pozisyona özel KPSS şartı okunamadı');
    ekle('KPSS taban puanı',null,'Pozisyona özel taban puan okunamadı');
   }
+  if(d.sehir&&d.sehir!=='Tümü'){
+   const yer=temiz(p.yer||''),secili=temiz(d.sehir);
+   if(/TURKIYE(?: GENELI)?|81 IL|ULKE GENELI|YURT GENELI|HER IL/.test(yer))ekle('Şehir',true,p.yer||'Türkiye geneli');
+   else if(yer)ekle('Şehir',yer.includes(secili)||secili.includes(yer),p.yer);
+   else ekle('Şehir',null,'Pozisyona özel şehir bilgisi bulunamadı');
+  }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
+  if(i.yasMax>0&&!ozel.some(x=>/YAS/.test(temiz(x))))ekle('İlan genel yaş sınırı',null,'İlanda '+i.yasMax+' yaş sınırı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
   const taninan=[];
   if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
    const turIsteniyor=/SILAHLI|SILAHSIZ/.test(ozelMetin);
