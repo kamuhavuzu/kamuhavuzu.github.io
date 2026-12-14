@@ -1,0 +1,61 @@
+name: Site JavaScript kontrolü
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.js"
+      - "**/*.html"
+      - ".github/workflows/site-kod-kontrol.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/*.js"
+      - "**/*.html"
+      - ".github/workflows/site-kod-kontrol.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: JavaScript ve HTML içi script sözdizimi
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import pathlib, re, subprocess, sys
+          root = pathlib.Path(".")
+          count = 0
+          for path in sorted(root.rglob("*.js")):
+              if ".git" in path.parts:
+                  continue
+              source = path.read_text(encoding="utf-8")
+              subprocess.run(["node", "--check", "--input-type=module"], input=source, text=True, check=True)
+              print(f"OK JS: {path}")
+              count += 1
+          for path in sorted(root.rglob("*.html")):
+              if ".git" in path.parts:
+                  continue
+              source = path.read_text(encoding="utf-8")
+              for i, match in enumerate(re.finditer(r"<script\\b([^>]*)>(.*?)</script\\s*>", source, re.I | re.S), 1):
+                  attrs, body = match.group(1), match.group(2)
+                  if re.search(r"\\bsrc\\s*=", attrs, re.I):
+                      continue
+                  typ = re.search(r"""\\btype\\s*=\\s*["']([^"']+)["']""", attrs, re.I)
+                  if typ and typ.group(1).lower() not in ("text/javascript", "application/javascript", "module"):
+                      continue
+                  if not body.strip():
+                      continue
+                  subprocess.run(["node", "--check", "--input-type=module"], input=body, text=True, check=True)
+                  print(f"OK INLINE: {path} #{i}")
+                  count += 1
+          print(f"Toplam {count} JavaScript kontrolü başarılı.")
+          PY
