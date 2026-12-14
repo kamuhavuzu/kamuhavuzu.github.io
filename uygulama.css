@@ -4,7 +4,7 @@
 /* KamuHavuzu uygulama arayuzu: yalnizca html.uyg (ana ekrandan acilinca) iken gecerli. Web sitesini etkilemez. */
 html.uyg{--uyg-nav:64px;--uyg-ak:#2563eb}
 html.uyg body{background:var(--bg);padding-bottom:calc(var(--uyg-nav) + env(safe-area-inset-bottom,0px) + 14px);-webkit-tap-highlight-color:transparent}
-html.uyg .duyuru,html.uyg .menu-katalog,html.uyg .sosyal,html.uyg footer,html.uyg #krInstallApp,html.uyg .kr-eyebrow,html.uyg .hero h1,html.uyg .hero p,html.uyg .kr-hero-cta,html.uyg .kr-trust,html.uyg .kr-search-hint,html.uyg .kr-quick-copy>p,html.uyg .mobil-filtre{display:none!important}
+html.uyg .duyuru,html.uyg .sosyal,html.uyg footer,html.uyg #krInstallApp,html.uyg .kr-eyebrow,html.uyg .hero h1,html.uyg .hero p,html.uyg .kr-hero-cta,html.uyg .kr-trust,html.uyg .kr-search-hint,html.uyg .kr-quick-copy>p,html.uyg .mobil-filtre{display:none!important}
 
 /* Ust cubuk */
 html.uyg .ust{background:var(--kart);color:var(--yazi);border-bottom:1px solid var(--cizgi);box-shadow:none;padding-top:env(safe-area-inset-top,0px)}
@@ -12,6 +12,12 @@ html.uyg .ust .kap{height:54px;min-height:54px;padding:0 14px;flex-wrap:nowrap;g
 html.uyg .ust .logo{font-size:18px;font-weight:800;color:var(--yazi);gap:8px}
 html.uyg .ust .logo img{width:30px;height:30px;border-radius:9px}
 html.uyg .ust .sag{gap:6px}
+
+/* Uygulama görünümünde ana menüyü yeniden göster */
+html.uyg .menu-katalog{display:block!important;order:3;width:100%;margin:0;flex:0 0 100%}
+html.uyg .menu-katalog>summary{display:flex!important;justify-content:center;width:100%;min-height:42px;padding:8px 12px;background:#173b63;color:#fff;border:1px solid #245b91;border-radius:11px;font-size:14px;font-weight:800}
+html.uyg .menu-katalog .menu{position:static;width:100%;margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+html.uyg .ust .kap{height:auto;min-height:54px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px;row-gap:7px}
 
 /* Arama: sadece arama kutusu kalir */
 html.uyg .hero{background:var(--bg)!important;padding:12px 14px 0!important;margin:0;min-height:0!important}
