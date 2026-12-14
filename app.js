@@ -245,6 +245,87 @@ function profilUyumu(i,d){
  if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length)kriter.push(i.ai.belge_zorunlu.every(x=>d.belgeler.some(y=>norm(y).includes(norm(x))||norm(x).includes(norm(y))))?1:0);
  return kriter.length?Math.round(kriter.reduce((a,b)=>a+b,0)/kriter.length*100):null;
 }
+
+function pozisyonDurumlari(i,d){
+ const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
+ if(!ps.length)return null;
+ const sayi=v=>{const m=String(v||'').replace(',','.').match(/\d+(?:\.\d+)?/);return m?Number(m[0]):0};
+ const temiz=v=>norm(String(v||'').replace(/_/g,' '));
+ const sonuc=ps.map(p=>{
+  const C=[];
+  const ekle=(ad,ok,detay)=>C.push({ad,ok,detay:detay||''});
+  const eg=temiz(p.egitim);
+  if(eg&&eg!=='BELIRTILMEMIS'){
+   if(d.egitim)ekle('Öğrenim düzeyi',eg.includes(temiz(d.egitim))||temiz(d.egitim).includes(eg),p.egitim);
+   else ekle('Öğrenim düzeyi',null,'Profilinde eğitim düzeyi seçilmedi');
+  }else ekle('Öğrenim düzeyi',null,'Pozisyona özel eğitim şartı net çıkarılamadı');
+  const bk=temiz(p.bolum_kosulu).replace(/[^A-Z0-9]/g,'');
+  const bl=Array.isArray(p.bolumler)?p.bolumler:[];
+  if(bk==='HERHANGIBIRBOLUM'){
+   ekle('Bölüm şartı',true,'İlanda herhangi bir bölüm kabul ediliyor');
+  }else if(bl.length){
+   if(d.bolumYaz){
+    const aranan=temiz(d.bolumYaz);
+    const uy=bl.some(x=>temiz(x).includes(aranan)||aranan.includes(temiz(x)));
+    ekle('Mezuniyet bölümü',uy,uy?'Bölümün ilan şartlarıyla eşleşiyor':'Bölümün aranan programlar arasında görünmüyor');
+   }else ekle('Mezuniyet bölümü',null,'Profilinde bölüm bilgisi girilmedi');
+  }else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
+  const pt=String(p.kpss_turu||'').toUpperCase().match(/P\s*(\d{1,3})/);
+  if(pt){
+   const istenen='P'+pt[1],secili=String(d.tur||'').toUpperCase().replace(/\s/g,'');
+   if(secili&&secili!=='TÜMÜ'&&secili!=='TUMU')ekle('KPSS puan türü',secili===istenen,istenen+' isteniyor');
+   else ekle('KPSS puan türü',null,'Profilinde KPSS puan türü seçilmedi');
+  }else ekle('KPSS puan türü',null,'Pozisyona özel puan türü okunamadı');
+  const taban=sayi(p.taban_puan);
+  if(taban>0){
+   if(d.puan>0)ekle('KPSS taban puanı',d.puan>=taban,'En az '+taban+' · senin puanın '+String(d.puan).replace('.',','));
+   else ekle('KPSS taban puanı',null,'Profilinde KPSS puanı girilmedi');
+  }else ekle('KPSS taban puanı',null,'Pozisyona özel taban puan okunamadı');
+  if(i.yasMax>0){
+   if(d.yas>0)ekle('Yaş şartı',d.yas<=i.yasMax,'İlan genelinde üst sınır '+i.yasMax);
+   else ekle('Yaş şartı',null,'Yaş bilgisi girilmedi');
+  }
+  const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
+  const ozelMetin=temiz(ozel.join(' '));
+  if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHsiz GUVENLIK.*KART/.test(ozelMetin)){
+   ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
+  }
+  if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
+   if(d.ehliyet==='Var')ekle('Sürücü belgesi',true,'Profilinde ehliyetin olduğunu belirttin');
+   else if(d.ehliyet==='Yok')ekle('Sürücü belgesi',false,'Profilinde ehliyetin olmadığını belirttin');
+   else ekle('Sürücü belgesi',null,'Ehliyet bilgisi girilmedi');
+  }
+  const hatali=C.some(x=>x.ok===false),eksik=C.some(x=>x.ok===null);
+  return {p,C,durum:hatali?'uygun-degil':eksik?'kontrol':'uygun'};
+ });
+ return sonuc;
+}
+function pozisyonOzet(i,d){
+ const r=pozisyonDurumlari(i,d);if(!r)return '';
+ const uygun=r.filter(x=>x.durum==='uygun').length, kontrol=r.filter(x=>x.durum==='kontrol').length;
+ return '<span class="kr-fit-score">Pozisyon: '+uygun+' uygun · '+kontrol+' kontrol</span>';
+}
+function pozisyonAnalizHtml(i,d){
+ const r=pozisyonDurumlari(i,d);
+ const tablo=/POZISYON\s+KPSS|POZISYON SAYISI|HER BIR POZISYON|KADRO UNVANI/.test(i.metinN||'');
+ if(!r){
+  return tablo?'<section class="kh-pos-match"><b>🎯 Pozisyon bazlı uygunluk</b><p>Bu ilanda birden fazla kadro bulunuyor; ancak kadro şartları henüz ayrı ayrı okunamadı. Yanlış yönlendirmemek için uygun pozisyon tahmini gösterilmiyor. İlanın resmî metnini kontrol et.</p></section>':'';
+ }
+ return '<section class="kh-pos-match"><div class="kh-pos-head"><b>🎯 Hangi pozisyon sana uygun?</b><small>'+r.length+' kadro ayrı ayrı değerlendirildi</small></div>'+
+ r.map(x=>{
+  const p=x.p,cls=x.durum==='uygun'?'kh-pos-good':x.durum==='uygun-degil'?'kh-pos-bad':'kh-pos-warn';
+  const durum=x.durum==='uygun'?'Şartlar eşleşiyor':x.durum==='uygun-degil'?'Uygun görünmüyor':'Kontrol gerekli';
+  const detay=[p.kpss_turu&&p.kpss_turu!=='belirtilmemis'?'KPSS '+p.kpss_turu:'',p.taban_puan&&p.taban_puan!=='belirtilmemis'?'Taban '+p.taban_puan:'',p.kontenjan&&p.kontenjan!=='belirtilmemis'?p.kontenjan+' kişi':'',p.yer&&p.yer!=='belirtilmemis'?p.yer:''].filter(Boolean).join(' · ');
+  const satir=x.C.map(c=>'<li class="'+(c.ok===true?'ok':c.ok===false?'no':'maybe')+'"><span>'+(c.ok===true?'✓':c.ok===false?'✕':'?')+'</span><span><b>'+esc(c.ad)+'</b>'+(c.detay?'<small>'+esc(c.detay)+'</small>':'')+'</span></li>').join('');
+  const bolum=p.bolumler&&p.bolumler.length?'<div class="kh-pos-depts"><b>Aranan bölümler:</b> '+p.bolumler.map(esc).join(', ')+'</div>':'';
+  const ozel=Array.isArray(p.zorunlu_sartlar)&&p.zorunlu_sartlar.length?'<div class="kh-pos-depts"><b>Özel şartlar:</b> '+p.zorunlu_sartlar.map(esc).join(' · ')+'</div>':'';
+  return '<article class="kh-pos-card '+cls+'"><div class="kh-pos-top"><b>'+esc(p.unvan||'Pozisyon')+'</b><span>'+durum+'</span></div>'+
+   (detay?'<small class="kh-pos-meta">'+esc(detay)+'</small>':'')+
+   '<ul>'+satir+'</ul>'+bolum+ozel+'</article>';
+ }).join('')+
+ '<p class="kh-pos-note">Yeşil sonuç için pozisyona ait tüm zorunlu bilgiler doğrulanmalıdır. Bilinmeyen şartlar “Kontrol gerekli” gösterilir. Son karar için resmî ilan ve ekleri esastır.</p></section>';
+}
+
 function fitRozet(i){
   if(i.durum==='yesil') return '<span class="rozet r-yesil">🟢 Puanın yetiyor</span>';
   if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ${i.fark.toFixed(2).replace('.',',')} puan eksik</span>`;
@@ -266,6 +347,7 @@ function kart(i,idx){
   rz.push(kaynakDurumRozeti(i));
   const profilSkor=profilUyumu(i,durum());
   if(profilSkor!==null) rz.push('<span class="kr-fit-score">Profil eşleşmesi %'+profilSkor+'</span>');
+  const pozOzet=pozisyonOzet(i,durum());if(pozOzet)rz.push(pozOzet);
   const f=favoriler.has(String(i.id)), secili=karsilastirma.has(String(i.id));
   return `<article class="ilan ${i.durum}${gorulen.has(String(i.id))?' gorulmus':''}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(idx,12)*30}ms">
    <div class="kurum-satir">${avatarHtml(i)}
@@ -397,7 +479,7 @@ function modalAc(id){
   $('modalIc').innerHTML=`<button type="button" class="m-kapat" data-mkapat aria-label="Kapat">✕</button>
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
    <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
-   <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${fit}${analizKart}${giris}
+   <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${pozisyonAnalizHtml(i,d)}${fit}${analizKart}${giris}
      ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${esc(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
