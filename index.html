@@ -715,37 +715,38 @@ html:not(.uyg) .kr-quick-match + .kh-track-panel + .kr-stats + .kr-analytics + .
 </style><link rel="stylesheet" href="uygulama.css">
 <script src="uygulama.js"></script>
 <style id="kh-mobile-theme-fix">
-/* Üst çubuk: logo, menü ve hemen yanında çift sembollü tema düğmesi. */
-header.ust .kap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;height:auto!important;min-height:60px;padding-top:7px;padding-bottom:7px}
-header.ust .logo{flex:1 1 auto;min-width:0;white-space:nowrap}
-header.ust .menu-katalog{order:0!important;flex:0 0 auto!important;width:auto!important;margin:0!important}
-header.ust .menu-katalog>summary{width:auto!important;min-height:40px;justify-content:center;padding:9px 12px}
-header.ust details.menu-katalog{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1001}
-header.ust details.menu-katalog>summary{display:flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1002;flex:none!important;align-items:center!important;justify-content:center!important;min-width:76px!important;min-height:40px!important;padding:8px 11px!important;background:#173b63!important;color:#fff!important;border:1px solid #173b63!important;border-radius:10px!important;font-size:13px!important;font-weight:800!important;line-height:1.2!important}
+/* Mobil üst çubuk: logo | menü | tek alanlı tema | bildirim. */
+header.ust .kap{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:7px!important;height:auto!important;min-height:58px;padding-top:7px;padding-bottom:7px}
+header.ust .logo{flex:1 1 auto!important;min-width:0;white-space:nowrap;font-size:18px}
+header.ust .logo img{width:32px;height:32px}
+header.ust details.menu-katalog{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1001;flex:0 0 auto!important;width:auto!important;margin:0!important}
+header.ust details.menu-katalog>summary{display:flex!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1002;flex:none!important;align-items:center!important;justify-content:center!important;min-width:70px!important;min-height:40px!important;padding:8px 10px!important;background:#173b63!important;color:#fff!important;border:1px solid #527092!important;border-radius:10px!important;font-size:13px!important;font-weight:800!important;line-height:1.2!important;white-space:nowrap}
 header.ust details.menu-katalog>summary:after{content:"⌄";display:inline-block!important;color:#fff!important}
 header.ust details.menu-katalog>summary::-webkit-details-marker{display:none!important}
-
-header.ust .kh-theme-toggle{order:0!important;flex:0 0 62px!important;width:62px!important;height:40px!important;min-width:62px!important;margin:0!important;padding:4px!important;display:flex!important;align-items:center;justify-content:space-between;gap:2px;border-radius:12px;background:#edf2f7!important;border:1px solid #d6deea!important;color:#173b63!important}
-header.ust .kh-theme-half{width:25px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:8px}
-header.ust .kh-theme-half svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-header.ust .kh-theme-sun{background:#fff0b8;color:#9a6500}
-header.ust .kh-theme-moon{background:#253b59;color:#fff}
+header.ust .kh-theme-toggle{order:0!important;flex:0 0 48px!important;width:48px!important;min-width:48px!important;height:40px!important;margin:0!important;padding:3px!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:1px!important;border-radius:10px!important;background:#edf2f7!important;border:1px solid #d6deea!important;color:#173b63!important}
+header.ust .kh-theme-half{width:20px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:transparent!important}
+header.ust .kh-theme-half svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+header.ust .kh-theme-sun{color:#9a6500!important}
+header.ust .kh-theme-moon{color:#253b59!important}
+header.ust .kh-header-notify{position:relative!important;display:flex!important;flex:0 0 40px!important;width:40px!important;min-width:40px!important;height:40px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:10px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;font-size:18px!important}
+header.ust .kh-header-notify .zil-sayi{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:#ef4444;color:#fff;font-size:10px;font-weight:800;line-height:17px;text-align:center;border:1px solid #fff}
 header.ust .sag{display:none!important}
 header.ust .menu-katalog .menu{z-index:1000}
 header.ust .menu-katalog .menu .kh-menu-action{grid-column:auto;min-height:48px}
 header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;padding:10px}
 :root[data-tema="koyu"] header.ust .kh-theme-toggle{background:#172b45!important;border-color:#365273!important;color:#fff!important}
-:root[data-tema="koyu"] header.ust .kh-theme-sun{background:#5b4b25;color:#ffe08a}
-:root[data-tema="koyu"] header.ust .kh-theme-moon{background:#dce8f7;color:#1d3553}
+:root[data-tema="koyu"] header.ust .kh-theme-sun{color:#ffe08a!important}
+:root[data-tema="koyu"] header.ust .kh-theme-moon{color:#dce8f7!important}
 @media(max-width:380px){
- header.ust .kap{gap:6px!important}
- header.ust .logo{font-size:16px!important}
- header.ust .logo img{width:31px;height:31px}
- header.ust .menu-katalog>summary{padding:8px 9px;font-size:12px}
- header.ust .kh-theme-toggle{flex-basis:56px!important;width:56px!important;min-width:56px!important}
- header.ust .kh-theme-half{width:23px}
-}
-</style>
+ header.ust .kap{gap:5px!important;padding-left:10px;padding-right:10px}
+ header.ust .logo{font-size:15px!important;gap:5px}
+ header.ust .logo img{width:29px;height:29px}
+ header.ust details.menu-katalog>summary{min-width:64px!important;padding:8px 7px!important;font-size:12px!important}
+ header.ust .kh-theme-toggle{flex-basis:44px!important;width:44px!important;min-width:44px!important}
+ header.ust .kh-theme-half{width:18px}
+ header.ust .kh-theme-half svg{width:17px;height:17px}
+ header.ust .kh-header-notify{flex-basis:36px!important;width:36px!important;min-width:36px!important}
+}</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
@@ -767,7 +768,6 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
         <button type="button" id="mnTakvim">Takvime ekle</button>
         <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
         <a id="krApk" href="KamuHavuzu.apk" download="KamuHavuzu.apk" hidden>📲 Android uygulamasını indir (APK)</a>
-        <button type="button" id="btnZil" class="kh-menu-action" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false">🔔 Bildirimler <span class="zil-sayi" id="zilSayi" hidden>0</span></button>
         <a class="kh-menu-action" id="btnRehber" href="tercih/" title="KPSS Tercih Analizi" aria-label="KPSS Tercih Analizi">📊 KPSS Tercih Analizi</a>
         <div class="sosyal kh-menu-social" id="sosyal"></div>
       </nav>
@@ -776,6 +776,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
       <span class="kh-theme-half kh-theme-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></span>
       <span class="kh-theme-half kh-theme-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></span>
     </button>
+    <button type="button" id="btnZil" class="ikon-btn kh-header-notify" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false">🔔<span class="zil-sayi" id="zilSayi" hidden>0</span></button>
   </div>
 </header>
 <div class="kh-vstrip"><a class="kh-vbtn" id="khVideoBtn" href="videolar.html" hidden>▶ Günün ilanı videosu</a></div>
