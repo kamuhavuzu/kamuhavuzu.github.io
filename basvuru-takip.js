@@ -7,7 +7,7 @@ var STATES=[
  {id:"waiting",label:"Başvurunun açılmasını bekliyorum",short:"Açılmasını bekliyorum",cls:"waiting"}
 ];
 var KEY="k_basvuru";
-function read(){try{var v=JSON.parse(localStorage.getItem(KEY)||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return{}}}
+function read(){try{var v=JSON.parse(localStorage.getItem(KEY)||"{}");if(!v||typeof v!=="object"||Array.isArray(v))return{};var changed=false;Object.keys(v).forEach(function(k){if(!v[k]||typeof v[k]!=="object")return;if(v[k].status==="plan"){v[k].status="waiting";changed=true}else if(v[k].status==="exam"||v[k].status==="result"){v[k].status="applied";changed=true}});if(changed)try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}return v}catch(e){return{}}}
 function write(v){try{localStorage.setItem(KEY,JSON.stringify(v));return true}catch(e){return false}}
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function state(id){return STATES.find(function(x){return x.id===id})}
@@ -125,18 +125,16 @@ function exportCalendar(){
  a.href=url;a.download="kamuhavuzu-ilan-takibi.ics";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},1000);
 }
 document.addEventListener("click",function(e){
- var filter=e.target.closest("[data-kh-filter]");if(filter){activeFilter=filter.dataset.khFilter;render();return}
+ var filter=e.target.closest("[data-kh-filter]");if(filter){e.preventDefault();e.stopPropagation();activeFilter=filter.dataset.khFilter;render();return}
  var set=e.target.closest("[data-kh-card-set]");if(set){
   e.preventDefault();e.stopPropagation();var card=set.closest("article.ilan"),id=card&&card.dataset.id;if(id){setStatus(id,set.dataset.khCardSet,card);var details=set.closest("details");if(details)details.open=false}return;
  }
  var clear=e.target.closest("[data-kh-card-clear]");if(clear){e.preventDefault();e.stopPropagation();var c=clear.closest("article.ilan"),cid=c&&c.dataset.id;if(cid)setStatus(cid,"",c);var dd=clear.closest("details");if(dd)dd.open=false;return}
- var remove=e.target.closest("[data-kh-remove]");if(remove){var d=read();delete d[remove.dataset.khRemove];write(d);render();applyCards();return}
-});
+ var remove=e.target.closest("[data-kh-remove]");if(remove){e.preventDefault();e.stopPropagation();var d=read();delete d[remove.dataset.khRemove];write(d);render();applyCards();return}
+ if(e.target.closest(".kh-card-track"))e.stopPropagation();
+},true);
 document.addEventListener("change",function(e){
  var sel=e.target.closest("[data-kh-status]");if(sel){var d=read(),id=sel.dataset.khStatus;if(d[id]){d[id].status=sel.value;d[id].updated=Date.now();write(d);render();applyCards()}}
-});
-document.addEventListener("click",function(e){
- if(e.target.closest(".kh-card-track"))e.stopPropagation();
 });
 document.addEventListener("DOMContentLoaded",function(){
  style();render();applyCards();
