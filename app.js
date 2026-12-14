@@ -274,13 +274,13 @@ function pozisyonDurumlari(i,d){
   }else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
   const kpssMetin=temiz(p.kpss_turu);
   const kpssYok=/^(YOK|ISTENMIYOR|GEREKMIYOR|ARANMIYOR|KPSSSARTIYOK)$/.test(kpssMetin)||/KPSS.*(ARANMAZ|ISTENMEZ)/.test(kpssMetin);
-  const pt=String(p.kpss_turu||'').toUpperCase().match(/P\s*(\d{1,3})/);
+  const puanTurleri=[...String(p.kpss_turu||'').toUpperCase().matchAll(/P\s*(\d{1,3})/g)].map(x=>'P'+x[1]);
   if(kpssYok){
    ekle('KPSS şartı',true,'Bu pozisyon için KPSS şartı aranmadığı belirtilmiş');
    ekle('KPSS taban puanı',true,'KPSS şartı aranmadığı için taban puan uygulanmıyor');
-  }else if(pt){
-   const istenen='P'+pt[1],secili=String(d.tur||'').toUpperCase().replace(/\s/g,'');
-   if(secili&&secili!=='TÜMÜ'&&secili!=='TUMU')ekle('KPSS puan türü',secili===istenen,istenen+' isteniyor');
+  }else if(puanTurleri.length){
+   const secili=String(d.tur||'').toUpperCase().replace(/\s/g,'');
+   if(secili&&secili!=='TÜMÜ'&&secili!=='TUMU')ekle('KPSS puan türü',puanTurleri.includes(secili),puanTurleri.join(' / ')+' isteniyor');
    else ekle('KPSS puan türü',null,'Profilinde KPSS puan türü seçilmedi');
    const taban=sayi(p.taban_puan);
    if(taban>0){
