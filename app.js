@@ -321,9 +321,13 @@ function pozisyonDurumlari(i,d){
 }
 function pozisyonOzet(i,d){
  const r=pozisyonDurumlari(i,d);if(!r)return '';
- const uygun=r.filter(x=>x.durum==='uygun').length, kontrol=r.filter(x=>x.durum==='kontrol').length;
- const uygunDegil=r.filter(x=>x.durum==='uygun-degil').length;
- return '<span class="kr-fit-score">Pozisyon: '+uygun+' uygun · '+kontrol+' kontrol · '+uygunDegil+' uygun değil</span>';
+ const iyi=r.filter(x=>x.durum==='uygun').map(x=>x.p.unvan||'Pozisyon');
+ const bak=r.filter(x=>x.durum==='kontrol').map(x=>x.p.unvan||'Pozisyon');
+ const kotu=r.filter(x=>x.durum==='uygun-degil').length;
+ const kisalt=a=>a.slice(0,2).join(' · ')+(a.length>2?' +'+(a.length-2):'');
+ if(iyi.length)return '<span class="kr-fit-score" title="'+esc(iyi.join(', '))+'">🎯 Sana uygun: '+esc(kisalt(iyi))+(bak.length?' · '+bak.length+' kontrol gerekli':'')+'</span>';
+ if(bak.length)return '<span class="kr-fit-score" title="'+esc(bak.join(', '))+'">🟡 Kontrol gerekli: '+esc(kisalt(bak))+'</span>';
+ return '<span class="kr-fit-score">🔴 Bu ilanda profilinle eşleşen pozisyon yok</span>';
 }
 window.khPozisyonOzetText=function(i){
  const r=pozisyonDurumlari(i,durum());if(!r)return '';
