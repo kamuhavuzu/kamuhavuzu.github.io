@@ -308,6 +308,7 @@ function pozisyonDurumlari(i,d){
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
   if(i.yasMax>0&&!ozel.some(x=>/YAS/.test(temiz(x))))ekle('İlan genel yaş sınırı',null,'İlanda '+i.yasMax+' yaş sınırı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
+  if(i.ehlZorunlu&&!/EHLIYET|SURUCU BELGESI/.test(ozelMetin))ekle('İlan genel ehliyet şartı',null,'İlanda ehliyet şartı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
   const taninan=[];
   if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
    const turIsteniyor=/SILAHLI|SILAHSIZ/.test(ozelMetin);
