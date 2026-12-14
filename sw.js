@@ -11,7 +11,7 @@ self.addEventListener("fetch",event=>{
  if(req.method!=="GET")return;
  const url=new URL(req.url);
  if(url.origin!==self.location.origin)return;
- if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")||url.pathname.endsWith("/videolar.json")){
+ if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")||url.pathname.endsWith("/videolar.json")||url.pathname.endsWith("/kurslar.json")){
   const key="./"+url.pathname.split("/").pop();
   event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
    const cached=await cache.match(key);
