@@ -53,6 +53,17 @@ st.textContent=".khH-ov{position:fixed;inset:0;z-index:2147482000;background:rgb
 "#btnZil{color:#f5b301;background:rgba(245,179,1,.16)}#btnZil:hover{background:rgba(245,179,1,.28)}"+
 ".khH .lnk{background:none;border:0;padding:0;color:#174d7a;text-decoration:underline;font-weight:600}";
 document.head.appendChild(st);
+
+/* Masaüstü erişilebilirlik ve kontrast düzeltmeleri */
+st.textContent +=
+".khH input[type=email],.khH input[type=password]{color:#111827!important;-webkit-text-fill-color:#111827!important;background:#fff!important;caret-color:#111827!important}"+
+".khH input::placeholder{color:#667085!important;opacity:1}"+
+".khH input[type=email]:focus,.khH input[type=password]:focus{outline:3px solid rgba(37,99,235,.22);outline-offset:1px;border-color:#2563eb!important}"+
+".kr-yeni .sosyal a{color:#173e66!important;background:#edf3f9!important;border:1px solid #d9e4ef;box-shadow:0 1px 3px rgba(16,42,76,.08)}"+
+".kr-yeni .sosyal a svg{color:inherit;fill:currentColor}"+
+".kr-yeni .sosyal a:hover,.kr-yeni .sosyal a:focus-visible{color:#102a4c!important;background:#f5c84c!important;border-color:#e3b72f;transform:translateY(-2px)}"+
+".kr-yeni .sosyal a:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:3px}";
+
 var ov=null;
 function kapat(){if(ov){ov.remove();ov=null}document.removeEventListener("keydown",esc)}
 function esc(e){if(e.key==="Escape")kapat()}
