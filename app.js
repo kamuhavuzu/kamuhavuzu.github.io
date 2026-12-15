@@ -966,6 +966,7 @@ function karsilastirmaTik(e){
 /* ---------- olaylar ---------- */
 function yenidenCiz(){gorunen=SAYFA;listele()}
 $('btnTamam').addEventListener('click',()=>{
+  if(window.matchMedia('(max-width:900px)').matches){$('filtrePanel').classList.remove('acik');$('mobilFiltre').setAttribute('aria-expanded','false');$('mobilFiltre').textContent='Filtreleri aç'}
   const b=$('btnTamam'),ik=b.querySelector('.ik'),mt=b.querySelector('.mt');
   kaydet(); b.classList.remove('tamam'); b.classList.add('yukleniyor'); ik.textContent='⟳'; mt.textContent='Filtreleniyor...';
   setTimeout(()=>{gorunen=SAYFA;const n=listele();b.classList.remove('yukleniyor');b.classList.add('tamam');ik.textContent='✓';mt.textContent=`Tamam · ${n} ilan listelendi`;
