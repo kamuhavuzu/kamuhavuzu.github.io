@@ -404,15 +404,22 @@ function pozisyonDurumlari(i,d){
   if(/ENGELLI[^.]{0,60}(?:STATU|KADRO|ADAY|RAPOR|OLMAK)|EKPSS/.test(ozelMetin))
    ekle('Engelli statüsü',!!d.engelli,'Bu pozisyon engelli statüsü veya EKPSS şartı içeriyor');
   const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(ozelMetin);
-  if(sigortaSarti){
+  const sgkSarti=ozelMetin.match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
+  if(sgkSarti){
    if(d.hicCalismadi)ekle('Sigortalı çalışma',false,'Profilinde hiç sigortalı çalışmadığını belirttin');
-   else if(d.sgkGun>0||d.sigortali)ekle('Sigortalı çalışma',null,'İlanda istenen sigortalı çalışma süresini resmî şartlardan doğrula');
+   else if(d.sgkGun>0)ekle('SGK gün şartı',d.sgkGun>=Number(sgkSarti[1]),'En az '+sgkSarti[1]+' gün isteniyor · profilinde '+d.sgkGun+' gün var');
+   else ekle('SGK gün şartı',null,'SGK gün sayın profilinde belirtilmedi');
+  }else if(sigortaSarti){
+   if(d.hicCalismadi)ekle('Sigortalı çalışma',false,'Profilinde hiç sigortalı çalışmadığını belirttin');
+   else if(d.sgkGun>0||d.sigortali)ekle('Sigortalı çalışma',true,'Profilinde sigortalı çalışma olduğunu belirttin');
    else ekle('Sigortalı çalışma',null,'Sigortalı çalışma bilgisi profilinde belirtilmedi');
   }
   const stajSarti=/\bSTAJ\b[^.]{0,70}(?:YAPMIS|TAMAMLAMIS|YAPMAK|ZORUNLU)/.test(ozelMetin);
+  const stajGunSarti=ozelMetin.match(/(?:EN AZ|ASGARI)\s*(\d{1,4})\s*(?:GUN\s*)?STAJ/);
   if(stajSarti){
    if(d.hicCalismadi)ekle('Staj şartı',false,'Profilinde staj yapmadığını belirttin');
-   else if(d.stajGun>0)ekle('Staj şartı',null,'Staj süresi ilanın resmî şartlarıyla doğrulanmalı');
+   else if(stajGunSarti&&d.stajGun>0)ekle('Staj gün şartı',d.stajGun>=Number(stajGunSarti[1]),'En az '+stajGunSarti[1]+' gün staj isteniyor · profilinde '+d.stajGun+' gün var');
+   else if(d.stajGun>0)ekle('Staj şartı',true,'Profilinde staj süresi bulunduğunu belirttin');
    else ekle('Staj şartı',null,'Staj bilgisi profilinde belirtilmedi');
   }
   const belgeGerekli=Array.isArray(i.ai&&i.ai.belge_zorunlu)?i.ai.belge_zorunlu:[];
