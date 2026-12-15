@@ -1,314 +1,277 @@
 {
- "guncelleme": "2026-12-15T05:08:42+00:00",
- "son_kontrol": "2026-12-15T05:08:42+00:00",
+ "guncelleme": "2026-12-15T05:23:45+00:00",
+ "son_kontrol": "2026-12-15T05:23:45+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T05:02:15+00:00",
-   "son_deneme": "2026-12-15T05:02:15+00:00",
-   "sayi": 317
+   "son_basari": "2026-12-15T05:16:53+00:00",
+   "son_deneme": "2026-12-15T05:16:53+00:00",
+   "sayi": 316
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-15T05:02:16+00:00",
-   "son_deneme": "2026-12-15T05:02:16+00:00",
+   "yeni": 16,
+   "son_basari": "2026-12-15T05:16:55+00:00",
+   "son_deneme": "2026-12-15T05:16:55+00:00",
    "sayi": 69
   },
   "MSB Personel Temin": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='personeltemin.msb.gov.tr', port=443): Max retries exceeded with url: /AnaSayfa/Duyurular (Caused by ConnectTimeoutErro",
    "son_basari": "2026-12-15T05:02:17+00:00",
-   "son_deneme": "2026-12-15T05:02:17+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T05:18:08+00:00",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T05:02:18+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "son_deneme": "2026-12-15T05:18:26+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:02:19+00:00",
-   "son_deneme": "2026-12-15T05:02:19+00:00",
+   "son_basari": "2026-12-15T05:18:28+00:00",
+   "son_deneme": "2026-12-15T05:18:28+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:02:21+00:00",
-   "son_deneme": "2026-12-15T05:02:21+00:00",
+   "son_basari": "2026-12-15T05:18:35+00:00",
+   "son_deneme": "2026-12-15T05:18:35+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:02:22+00:00",
-   "son_deneme": "2026-12-15T05:02:22+00:00",
+   "son_basari": "2026-12-15T05:18:36+00:00",
+   "son_deneme": "2026-12-15T05:18:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
-   "yeni": 2,
-   "son_basari": "2026-12-15T05:04:49+00:00",
-   "son_deneme": "2026-12-15T05:04:49+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-15T05:19:19+00:00",
+   "son_deneme": "2026-12-15T05:19:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T05:04:50+00:00",
-   "son_deneme": "2026-12-15T05:04:50+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T05:19:38+00:00",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T05:04:52+00:00",
-   "son_deneme": "2026-12-15T05:04:52+00:00",
+   "son_basari": "2026-12-15T05:19:41+00:00",
+   "son_deneme": "2026-12-15T05:19:41+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T05:04:53+00:00",
-   "son_deneme": "2026-12-15T05:04:53+00:00",
+   "son_basari": "2026-12-15T05:19:43+00:00",
+   "son_deneme": "2026-12-15T05:19:43+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:04:54+00:00",
-   "son_deneme": "2026-12-15T05:04:54+00:00",
+   "son_basari": "2026-12-15T05:19:44+00:00",
+   "son_deneme": "2026-12-15T05:19:44+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T05:04:57+00:00",
-   "son_deneme": "2026-12-15T05:04:57+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 4
+   "son_deneme": "2026-12-15T05:20:02+00:00",
+   "sayi": 2
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T05:04:59+00:00",
-   "son_deneme": "2026-12-15T05:04:59+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T05:20:21+00:00",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
-   "son_deneme": "2026-12-15T05:05:18+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
+   "son_deneme": "2026-12-15T05:20:22+00:00",
    "sayi": 1
   },
+  "Tarım ve Orman Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:20:43+00:00",
+   "sayi": 0
+  },
+  "Orman Genel Müdürlüğü": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.ogm.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-15T04:56:28+00:00",
+   "son_deneme": "2026-12-15T05:21:04+00:00",
+   "sayi": 0
+  },
+  "Merkez Bankası": {
+   "durum": "eski",
+   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ww",
+   "son_basari": "2026-12-15T04:56:32+00:00",
+   "son_deneme": "2026-12-15T05:21:24+00:00",
+   "sayi": 0
+  },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "HTTPError: 504 Server Error: Gateway Timeout for url: https://enerji.gov.tr/",
    "son_basari": "2026-12-15T05:05:29+00:00",
-   "son_deneme": "2026-12-15T05:05:29+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T05:21:38+00:00",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 1,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.adalet.gov.tr', port=443): Max retries exceeded with url: /Duyurular (Caused by ConnectTimeoutError(<HTTPSConnecti",
    "son_basari": "2026-12-15T05:05:30+00:00",
-   "son_deneme": "2026-12-15T05:05:30+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
+   "son_deneme": "2026-12-15T05:21:58+00:00",
+   "sayi": 2
   },
   "Sosyal Güvenlik Kurumu": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.sgk.gov.tr', port=443): Max retries exceeded with url: /Duyuru (Caused by ConnectTimeoutError(<HTTPSConnection(hos",
    "son_basari": "2026-12-15T05:05:31+00:00",
-   "son_deneme": "2026-12-15T05:05:31+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T05:22:19+00:00",
    "sayi": 1
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:05:52+00:00",
    "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:05:56+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
-   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:05:57+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:06:18+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:06:39+00:00",
    "sayi": 1
   },
   "DHMİ": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:42+00:00",
-   "son_deneme": "2026-12-15T05:06:42+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TÜİK": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:45+00:00",
-   "son_deneme": "2026-12-15T05:06:45+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:46+00:00",
-   "son_deneme": "2026-12-15T05:06:46+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:53+00:00",
-   "son_deneme": "2026-12-15T05:06:53+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:54+00:00",
-   "son_deneme": "2026-12-15T05:06:54+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T05:06:58+00:00",
    "sayi": 1
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:06:59+00:00",
-   "son_deneme": "2026-12-15T05:06:59+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:00+00:00",
-   "son_deneme": "2026-12-15T05:07:00+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:06+00:00",
-   "son_deneme": "2026-12-15T05:07:06+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T05:07:27+00:00",
    "sayi": 0
   },
   "Hazine ve Maliye Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:28+00:00",
-   "son_deneme": "2026-12-15T05:07:28+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:30+00:00",
-   "son_deneme": "2026-12-15T05:07:30+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:32+00:00",
-   "son_deneme": "2026-12-15T05:07:32+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:32+00:00",
-   "son_deneme": "2026-12-15T05:07:32+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TCDD": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:07:42+00:00",
-   "son_deneme": "2026-12-15T05:07:42+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Orman Genel Müdürlüğü": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T04:56:28+00:00",
-   "sayi": 0
-  },
-  "Merkez Bankası": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T04:56:32+00:00",
-   "sayi": 0
-  },
-  "Tarım ve Orman Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -2370,8 +2333,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 192029243,
@@ -3820,27 +3783,14 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00",
-   "personel_alimi": true
+   "archived_at": "2026-12-11T12:18:44+00:00"
   },
   {
    "id": 393279329,
@@ -6018,7 +5968,7 @@
    "ai": {
     "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim",
+    "egitim": "Ortaöğretim (lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6028,8 +5978,8 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirtilen boy ve kilo kriterlerini karşılamak",
+     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
+     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
      "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
@@ -6040,7 +5990,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6048,14 +5998,15 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "En az 170 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilosunun boy uzunluğunun son iki rakamından 20 kg fazla veya az olmaması",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6063,9 +6014,10 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "En az 160 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilosunun boy uzunluğunun son iki rakamından 20 kg fazla veya az olmaması",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
     ],
@@ -7327,24 +7279,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
-    "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
+    "taban_puan": "60",
+    "yas_siniri": "01.01.1991 ve sonrası doğumlu olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
-     "Yükseköğretim Kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
-     "Yurtdışından alınan diplomalar için YÖK denklik belgesi sahibi olmak.",
-     "İlan tarihinden önce istenen sertifika ve belgeleri sağlamış olmak.",
-     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak."
+     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "24 saat esasına göre çalışmaya engel akıl veya vücut hastalığı bulunmamak",
+     "Yurtdışı diplomalar için YÖK denklik belgesi",
+     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak",
+     "Aktif örgün eğitim öğrencisi olmamak"
     ],
     "belge_zorunlu": [
-     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
+     "Özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -7359,9 +7311,9 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Erkek olmak",
-       "01.01.1991 ve sonrasında doğmuş olmak",
-       "Vardiyalı çalışmaya engel durumu olmamak",
-       "Aktif örgün eğitim öğrencisi olmamak"
+       "01.01.1991 ve sonrası doğumlu olmak",
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -7375,9 +7327,9 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Erkek olmak",
-       "01.01.1991 ve sonrasında doğmuş olmak",
-       "Vardiyalı çalışmaya engel durumu olmamak",
-       "Aktif örgün eğitim öğrencisi olmamak"
+       "01.01.1991 ve sonrası doğumlu olmak",
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -7392,7 +7344,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -7433,10 +7385,10 @@
       ],
       "zorunlu_sartlar": [
        "Erkek olmak",
-       "01.01.1991 ve sonrasında doğmuş olmak",
+       "01.01.1991 ve sonrası doğumlu olmak",
        "Boy 175 cm'den kısa olmamak",
-       "Kilo şartını sağlamak",
-       "7/24 vardiyalı çalışmaya engel durumu olmamak"
+       "Kilo boy endeksi şartını sağlamak",
+       "7/24 vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -7472,7 +7424,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      }
     ],
@@ -7990,7 +7942,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
-   "description": "Çukurova Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. SINAV TAKVİMİ İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri GENEL ŞARTLAR 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. 4-Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliğinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılır. 5-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 6-ALES puan türünün hesaplanmasında, atama yapılacak kadroya ilişkin puan türü dikkate alınacaktır. ÖZEL ŞARTLAR 1-Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. MUAFİYET *Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. **Meslek yüksekokullarının öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İLANLARDA İSTENİLEN BELGELER 1-Dilekçe (Başvuru dilekçelerinde başvurulan Birim/Bölüm/Anabilim Dalı, ünvan ve adayın iletişim bilgileri ( adres, telefon no, e-mail v.s.) açıkça belirtilecektir.) 2- Özgeçmiş, 3- 2 Adet Fotoğraf (son altı ay içinde çekilmiş olmalı), 4-Nüfus Cüzdanı Fotokopisi, 5-Lisans ve varsa Lisansüstü Diplomalarının onaylı suretleri, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 6-Devam eden öğrencilik durumları için; güncel tarihli resmi (onaylı) öğrenci belgesi, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), 7-Resmi Lisans Transkripti, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 8-Yabancı Dil Belgesi, 9-ALES Belgesi, 10-Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar getireceklerdir. e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla Hitap hizmet dökümü alınabilir), 11-Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 12-Adli Sicil Belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), AÇIKLAMALAR 1- Adaylar şahsen veya posta ile kadronun ilan edildiği birime başvurularını yapacaklardır. 2- Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. Posta ile yapılacak başvuruların son başvuru tarihine kadar ilgili birimin Dekanlığına/Müdürlüğüne/Başkanlığına ulaşması gerekmektedir. (Postadaki gecikmelerden Üniversitemiz sorumlu değildir.) 3- Müracaat edecek Adayların tek bir kadro ilanına müracaat etmeleri gerekmektedir. Birden fazla kadroya başvuran adayların başvuruları değerlendirmeye alınmayacaktır. 4- İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak ve atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi atama iptal edilecek ve hiçbir hak talep edemeyeceklerdir. 5- İlanın iptali halinde, başvuran adaylar için söz konusu ilan kazanılmış bir hak doğurmayacaktır. 6- Atama işlemleri esnasında kişilerden adli sicil belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla) tekrar talep edilecektir. 7- Atama işlemleri esnasında e-Devlet üzerinden alınan belgelerin asılları/onaylı suretleri talep edilebilir. Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. Rektörlük: 0 322 338 60 84, 85 dahili 2814 ÇUKUROVA ÜNİVERSİTESİ ÖĞRETİM ELEMANI SIRA BİRİM BÖLÜM ANABİLİM DALI/PROGRAM ÜNVANI DERECE SAYI *ALES **YDS NİTELİK 1 Abdi Sütçü Sağlık Hizmetleri MYO Dişçilik Hizmetleri Diş Protez Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Diş Hekimi olmak. 2 Abdi Sütçü Sağlık Hizmetleri MYO Sağlık Bakım Hizmetleri Yaşlı Bakım Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Hemşirelik lisans mezunu olmak, tezli yüksek lisans yapmış olmak, en az 10 yıl erişkin hasta servislerinde hemşirelik yapmış olmak. 3 Adana MYO Makine ve Metal Teknolojileri Makine Programı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Teknik Eğitim Fakültesi Makine Eğitimi Bölümü lisans mezunu olmak ve bu Anabilim Dallarının birinde Tezli Yüksek lisans yapmış olmak. Lisans mezuniyetinden sonra alanında en az 10 (On) yıl belgelemek koşuluyla mesleki çalışma deneyimine sahip olmak. 4 Adana Organize Sanayi Bölgesi Teknik Bilimler MYO Makine ve Metal Teknolojileri Kaynak Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Metalurji ve Malzeme Mühendisliği lisans mezunu olmak. Bu anabilim dallarının birinde tezli yüksek lisans yapmış olmak. Kaynak kullanımına yönelik sertifika veya tahribatsız muayene yöntemleri sertifikasına sahibi olmak. 5 Devlet Konservatuvarı Müzik Üflemeli ve Vurmalı Çalgılar Öğretim Görevlisi (Ders Verecek) 4 1 70 Muaf Üniversitelerin Devlet Konservatuvarları Müzik Bölümü, Üflemeli Vurmalı Ana Sanat Dalı Korno Sanat Dalı Lisans Mezunu Olmak. Müzik Bölümü alanında Tezli Yüksek Lisans Mezunu Olmak. Üflemeli ve Vurmalı Çalgılar Ana Sanat Dalında en az 5 yıl Korno derslerini yürütmek ve bu alanda mesleki deneyime sahip olmak. 6 İmamoğlu MYO Elektrik ve Enerji Doğalgaz ve Tesisatı Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Kimya Lisans mezunu olmak, Kimya Anabilim Dalında tezli yüksek lisans yapmış olmak. Kimya endüstrisinde belgelendirmek kaydıyla mesleki tecrübeye sahip olmak. 7 Karaisalı MYO Bilgisayar Teknolojileri Bilgisayar Programcılığı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. 8 Kozan MYO Büro Hizmetleri ve Sekretelik Ofis Teknolojileri ve Veri Yönetimi Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Yönetim Bilişim Sistemleri, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya İşletme lisans programlarının birinden mezun olmak. Bu alanların birinde veya Yönetim ve Organizasyon programında tezli yüksek lisans yapmış olmak. 9 Tıp Fakültesi Cerrahi Tıp Bilimleri Göğüs Cerrahisi Öğretim Görevlisi (Uygulamalı Birim) 3 1 70 50 Göğüs cerrahisi uzmanı olmak. 10 Yabancı Diller Yüksekokulu Yabancı Diller Yabancı Diller Öğretim Görevlisi (Ders Verecek) 4 1 70 85 Lisans, Yüksek Lisans ve Doktora Eğitimlerini Fransızca Öğretmenliği Programında tamamlamış olmak. 11 Yumurtalık MYO Dış Ticaret Dış Ticaret Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve Lojistik veya Ekonometri lisans mezunu olmak. Belgelendirmek koşuluyla en az 10 (On) yıl mesleki çalışma deneyimine sahip olmak. TOPLAM 11\n | Çukurova Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. SINAV TAKVİMİ İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri GENEL ŞARTLAR 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. 4-Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliğinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılır. 5-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 6-ALES puan türünün hesaplanmasında, atama yapılacak kadroya ilişkin puan türü dikkate alınacaktır. ÖZEL ŞARTLAR 1-Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. MUAFİYET *Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. **Meslek yüksekokullarının öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İLANLARDA İSTENİLEN BELGELER 1-Dilekçe (Başvuru dilekçelerinde başvurulan Birim/Bölüm/Anabilim Dalı, ünvan ve adayın iletişim bilgileri ( adres, telefon no, e-mail v.s.) açıkça belirtilecektir.) 2- Özgeçmiş, 3- 2 Adet Fotoğraf (son altı ay içinde çekilmiş olmalı), 4-Nüfus Cüzdanı Fotokopisi, 5-Lisans ve varsa Lisansüstü Diplomalarının onaylı suretleri, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 6-Devam eden öğrencilik durumları için; güncel tarihli resmi (onaylı) öğrenci belgesi, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), 7-Resmi Lisans Transkripti, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 8-Yabancı Dil Belgesi, 9-ALES Belgesi, 10-Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar getireceklerdir. e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla Hitap hizmet dökümü alınabilir), 11-Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 12-Adli Sicil Belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), AÇIKLAMALAR 1- Adaylar şahsen veya posta ile kadronun ilan edildiği birime başvurularını yapacaklardır. 2- Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. Posta ile yapılacak başvuruların son başvuru tarihine kadar ilgili birimin Dekanlığına/Müdürlüğüne/Başkanlığına ulaşması gerekmektedir. (Postadaki gecikmelerden Üniversitemiz sorumlu değildir.) 3- Müracaat edecek Adayların tek bir kadro ilanına müracaat etmeleri gerekmektedir. Birden fazla kadroya başvuran adayların başvuruları değerlendirmeye alınmayacaktır. 4- İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak ve atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi atama iptal edilecek ve hiçbir hak talep edemeyeceklerdir. 5- İlanın iptali halinde, başvuran adaylar için söz konusu ilan kazanılmış bir hak doğurmayacaktır. 6- Atama işlemleri esnasında kişilerden adli sicil belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla) tekrar talep edilecektir. 7- Atama işlemleri esnasında e-Devlet üzerinden alınan belgelerin asılları/onaylı suretleri talep edilebilir. Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. Rektörlük: 0 322 338 60 84, 85 dahili 2814 ÇUKUROVA ÜNİVERSİTESİ ÖĞRETİM ELEMANI SIRA BİRİM BÖLÜM ANABİLİM DALI/PROGRAM ÜNVANI DERECE SAYI *ALES **YDS NİTELİK 1 Abdi Sütçü Sağlık Hizmetleri MYO Dişçilik Hizmetleri Diş Protez Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Diş Hekimi olmak. 2 Abdi Sütçü Sağlık Hizmetleri MYO Sağlık Bakım Hizmetleri Yaşlı Bakım Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Hemşirelik lisans mezunu olmak, tezli yüksek lisans yapmış olmak, en az 10 yıl erişkin hasta servislerinde hemşirelik yapmış olmak. 3 Adana MYO Makine ve Metal Teknolojileri Makine Programı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Teknik Eğitim Fakültesi Makine Eğitimi Bölümü lisans mezunu olmak ve bu Anabilim Dallarının birinde Tezli Yüksek lisans yapmış olmak. Lisans mezuniyetinden sonra alanında en az 10 (On) yıl belgelemek koşuluyla mesleki çalışma deneyimine sahip olmak. 4 Adana Organize Sanayi Bölgesi Teknik Bilimler MYO Makine ve Metal Teknolojileri Kaynak Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Metalurji ve Malzeme Mühendisliği lisans mezunu olmak. Bu anabilim dallarının birinde tezli yüksek lisans yapmış olmak. Kaynak kullanımına yönelik sertifika veya tahribatsız muayene yöntemleri sertifikasına sahibi olmak. 5 Devlet Konservatuvarı Müzik Üflemeli ve Vurmalı Çalgılar Öğretim Görevlisi (Ders Verecek) 4 1 70 Muaf Üniversitelerin Devlet Konservatuvarları Müzik Bölümü, Üflemeli Vurmalı Ana Sanat Dalı Korno Sanat Dalı Lisans Mezunu Olmak. Müzik Bölümü alanında Tezli Yüksek Lisans Mezunu Olmak. Üflemeli ve Vurmalı Çalgılar Ana Sanat Dalında en az 5 yıl Korno derslerini yürütmek ve bu alanda mesleki deneyime sahip olmak. 6 İmamoğlu MYO Elektrik ve Enerji Doğalgaz ve Tesisatı Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Kimya Lisans mezunu olmak, Kimya Anabilim Dalında tezli yüksek lisans yapmış olmak. Kimya endüstrisinde belgelendirmek kaydıyla mesleki tecrübeye sahip olmak. 7 Karaisalı MYO Bilgisayar Teknolojileri Bilgisayar Programcılığı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. 8 Kozan MYO Büro Hizmetleri ve Sekretelik Ofis Teknolojileri ve Veri Yönetimi Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Yönetim Bilişim Sistemleri, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya İşletme lisans programlarının birinden mezun olmak. Bu alanların birinde veya Yönetim ve Organizasyon programında tezli yüksek lisans yapmış olmak. 9 Tıp Fakültesi Cerrahi Tıp Bilimleri Göğüs Cerrahisi Öğretim Görevlisi (Uygulamalı Birim) 3 1 70 50 Göğüs cerrahisi uzmanı olmak. 10 Yabancı Diller Yüksekokulu Yabancı Diller Yabancı Diller Öğretim Görevlisi (Ders Verecek) 4 1 70 85 Lisans, Yüksek Lisans ve Doktora Eğitimlerini Fransızca Öğretmenliği Programında tamamlamış olmak. 11 Yumurtalık MYO Dış Ticaret Dış Ticaret Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve Lojistik veya Ekonometri lisans mezunu olmak. Belgelendirmek koşuluyla en az 10 (On) yıl mesleki çalışma deneyimine sahip olmak. TOPLAM 11\n",
+   "description": "Çukurova Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. SINAV TAKVİMİ İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri GENEL ŞARTLAR 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. 4-Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliğinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılır. 5-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 6-ALES puan türünün hesaplanmasında, atama yapılacak kadroya ilişkin puan türü dikkate alınacaktır. ÖZEL ŞARTLAR 1-Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. MUAFİYET *Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. **Meslek yüksekokullarının öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İLANLARDA İSTENİLEN BELGELER 1-Dilekçe (Başvuru dilekçelerinde başvurulan Birim/Bölüm/Anabilim Dalı, ünvan ve adayın iletişim bilgileri ( adres, telefon no, e-mail v.s.) açıkça belirtilecektir.) 2- Özgeçmiş, 3- 2 Adet Fotoğraf (son altı ay içinde çekilmiş olmalı), 4-Nüfus Cüzdanı Fotokopisi, 5-Lisans ve varsa Lisansüstü Diplomalarının onaylı suretleri, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 6-Devam eden öğrencilik durumları için; güncel tarihli resmi (onaylı) öğrenci belgesi, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), 7-Resmi Lisans Transkripti, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 8-Yabancı Dil Belgesi, 9-ALES Belgesi, 10-Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar getireceklerdir. e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla Hitap hizmet dökümü alınabilir), 11-Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 12-Adli Sicil Belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), AÇIKLAMALAR 1- Adaylar şahsen veya posta ile kadronun ilan edildiği birime başvurularını yapacaklardır. 2- Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. Posta ile yapılacak başvuruların son başvuru tarihine kadar ilgili birimin Dekanlığına/Müdürlüğüne/Başkanlığına ulaşması gerekmektedir. (Postadaki gecikmelerden Üniversitemiz sorumlu değildir.) 3- Müracaat edecek Adayların tek bir kadro ilanına müracaat etmeleri gerekmektedir. Birden fazla kadroya başvuran adayların başvuruları değerlendirmeye alınmayacaktır. 4- İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak ve atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi atama iptal edilecek ve hiçbir hak talep edemeyeceklerdir. 5- İlanın iptali halinde, başvuran adaylar için söz konusu ilan kazanılmış bir hak doğurmayacaktır. 6- Atama işlemleri esnasında kişilerden adli sicil belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla) tekrar talep edilecektir. 7- Atama işlemleri esnasında e-Devlet üzerinden alınan belgelerin asılları/onaylı suretleri talep edilebilir. Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. Rektörlük: 0 322 338 60 84, 85 dahili 2814 ÇUKUROVA ÜNİVERSİTESİ ÖĞRETİM ELEMANI SIRA BİRİM BÖLÜM ANABİLİM DALI/PROGRAM ÜNVANI DERECE SAYI *ALES **YDS NİTELİK 1 Abdi Sütçü Sağlık Hizmetleri MYO Dişçilik Hizmetleri Diş Protez Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Diş Hekimi olmak. 2 Abdi Sütçü Sağlık Hizmetleri MYO Sağlık Bakım Hizmetleri Yaşlı Bakım Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Hemşirelik lisans mezunu olmak, tezli yüksek lisans yapmış olmak, en az 10 yıl erişkin hasta servislerinde hemşirelik yapmış olmak. 3 Adana MYO Makine ve Metal Teknolojileri Makine Programı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Teknik Eğitim Fakültesi Makine Eğitimi Bölümü lisans mezunu olmak ve bu Anabilim Dallarının birinde Tezli Yüksek lisans yapmış olmak. Lisans mezuniyetinden sonra alanında en az 10 (On) yıl belgelemek koşuluyla mesleki çalışma deneyimine sahip olmak. 4 Adana Organize Sanayi Bölgesi Teknik Bilimler MYO Makine ve Metal Teknolojileri Kaynak Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Metalurji ve Malzeme Mühendisliği lisans mezunu olmak. Bu anabilim dallarının birinde tezli yüksek lisans yapmış olmak. Kaynak kullanımına yönelik sertifika veya tahribatsız muayene yöntemleri sertifikasına sahibi olmak. 5 Devlet Konservatuvarı Müzik Üflemeli ve Vurmalı Çalgılar Öğretim Görevlisi (Ders Verecek) 4 1 70 Muaf Üniversitelerin Devlet Konservatuvarları Müzik Bölümü, Üflemeli Vurmalı Ana Sanat Dalı Korno Sanat Dalı Lisans Mezunu Olmak. Müzik Bölümü alanında Tezli Yüksek Lisans Mezunu Olmak. Üflemeli ve Vurmalı Çalgılar Ana Sanat Dalında en az 5 yıl Korno derslerini yürütmek ve bu alanda mesleki deneyime sahip olmak. 6 İmamoğlu MYO Elektrik ve Enerji Doğalgaz ve Tesisatı Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Kimya Lisans mezunu olmak, Kimya Anabilim Dalında tezli yüksek lisans yapmış olmak. Kimya endüstrisinde belgelendirmek kaydıyla mesleki tecrübeye sahip olmak. 7 Karaisalı MYO Bilgisayar Teknolojileri Bilgisayar Programcılığı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. 8 Kozan MYO Büro Hizmetleri ve Sekretelik Ofis Teknolojileri ve Veri Yönetimi Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Yönetim Bilişim Sistemleri, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya İşletme lisans programlarının birinden mezun olmak. Bu alanların birinde veya Yönetim ve Organizasyon programında tezli yüksek lisans yapmış olmak. 9 Tıp Fakültesi Cerrahi Tıp Bilimleri Göğüs Cerrahisi Öğretim Görevlisi (Uygulamalı Birim) 3 1 70 50 Göğüs cerrahisi uzmanı olmak. 10 Yabancı Diller Yüksekokulu Yabancı Diller Yabancı Diller Öğretim Görevlisi (Ders Verecek) 4 1 70 85 Lisans, Yüksek Lisans ve Doktora Eğitimlerini Fransızca Öğretmenliği Programında tamamlamış olmak. 11 Yumurtalık MYO Dış Ticaret Dış Ticaret Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve Lojistik veya Ekonometri lisans mezunu olmak. Belgelendirmek koşuluyla en az 10 (On) yıl mesleki çalışma deneyimine sahip olmak. TOPLAM 11\n | Çukurova Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. SINAV TAKVİMİ İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri GENEL ŞARTLAR 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. 4-Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliğinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılır. 5-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 6-ALES puan türünün hesaplanmasında, atama yapılacak kadroya ilişkin puan türü dikkate alınacaktır. ÖZEL ŞARTLAR 1-Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. MUAFİYET *Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. **Meslek yüksekokullarının öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İLANLARDA İSTENİLEN BELGELER 1-Dilekçe (Başvuru dilekçelerinde başvurulan Birim/Bölüm/Anabilim Dalı, ünvan ve adayın iletişim bilgileri ( adres, telefon no, e-mail v.s.) açıkça belirtilecektir.) 2- Özgeçmiş, 3- 2 Adet Fotoğraf (son altı ay içinde çekilmiş olmalı), 4-Nüfus Cüzdanı Fotokopisi, 5-Lisans ve varsa Lisansüstü Diplomalarının onaylı suretleri, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 6-Devam eden öğrencilik durumları için; güncel tarihli resmi (onaylı) öğrenci belgesi, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), 7-Resmi Lisans Transkripti, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 8-Yabancı Dil Belgesi, 9-ALES Belgesi, 10-Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar getireceklerdir. e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla Hitap hizmet dökümü alınabilir), 11-Erkek Adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge, (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir) 12-Adli Sicil Belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla alınabilir), AÇIKLAMALAR 1- Adaylar şahsen veya posta ile kadronun ilan edildiği birime başvurularını yapacaklardır. 2- Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. Posta ile yapılacak başvuruların son başvuru tarihine kadar ilgili birimin Dekanlığına/Müdürlüğüne/Başkanlığına ulaşması gerekmektedir. (Postadaki gecikmelerden Üniversitemiz sorumlu değildir.) 3- Müracaat edecek Adayların tek bir kadro ilanına müracaat etmeleri gerekmektedir. Birden fazla kadroya başvuran adayların başvuruları değerlendirmeye alınmayacaktır. 4- İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin sınavı geçersiz sayılacak ve atamaları yapılmayacaktır. Bunların atamaları yapılmış olsa dahi atama iptal edilecek ve hiçbir hak talep edemeyeceklerdir. 5- İlanın iptali halinde, başvuran adaylar için söz konusu ilan kazanılmış bir hak doğurmayacaktır. 6- Atama işlemleri esnasında kişilerden adli sicil belgesi (e-Devlet üzerinden Barkod/Karekodu okunaklı olmak kaydıyla) tekrar talep edilecektir. 7- Atama işlemleri esnasında e-Devlet üzerinden alınan belgelerin asılları/onaylı suretleri talep edilebilir. Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. Rektörlük: 0 322 338 60 84, 85 dahili 2814 ÇUKUROVA ÜNİVERSİTESİ ÖĞRETİM ELEMANI SIRA BİRİM BÖLÜM ANABİLİM DALI/PROGRAM ÜNVANI DERECE SAYI *ALES **YDS NİTELİK 1 Abdi Sütçü Sağlık Hizmetleri MYO Dişçilik Hizmetleri Diş Protez Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Diş Hekimi olmak. 2 Abdi Sütçü Sağlık Hizmetleri MYO Sağlık Bakım Hizmetleri Yaşlı Bakım Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Hemşirelik lisans mezunu olmak, tezli yüksek lisans yapmış olmak, en az 10 yıl erişkin hasta servislerinde hemşirelik yapmış olmak. 3 Adana MYO Makine ve Metal Teknolojileri Makine Programı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Teknik Eğitim Fakültesi Makine Eğitimi Bölümü lisans mezunu olmak ve bu Anabilim Dallarının birinde Tezli Yüksek lisans yapmış olmak. Lisans mezuniyetinden sonra alanında en az 10 (On) yıl belgelemek koşuluyla mesleki çalışma deneyimine sahip olmak. 4 Adana Organize Sanayi Bölgesi Teknik Bilimler MYO Makine ve Metal Teknolojileri Kaynak Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Makine Mühendisliği veya Metalurji ve Malzeme Mühendisliği lisans mezunu olmak. Bu anabilim dallarının birinde tezli yüksek lisans yapmış olmak. Kaynak kullanımına yönelik sertifika veya tahribatsız muayene yöntemleri sertifikasına sahibi olmak. 5 Devlet Konservatuvarı Müzik Üflemeli ve Vurmalı Çalgılar Öğretim Görevlisi (Ders Verecek) 4 1 70 Muaf Üniversitelerin Devlet Konservatuvarları Müzik Bölümü, Üflemeli Vurmalı Ana Sanat Dalı Korno Sanat Dalı Lisans Mezunu Olmak. Müzik Bölümü alanında Tezli Yüksek Lisans Mezunu Olmak. Üflemeli ve Vurmalı Çalgılar Ana Sanat Dalında en az 5 yıl Korno derslerini yürütmek ve bu alanda mesleki deneyime sahip olmak. 6 İmamoğlu MYO Elektrik ve Enerji Doğalgaz ve Tesisatı Teknolojisi Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Kimya Lisans mezunu olmak, Kimya Anabilim Dalında tezli yüksek lisans yapmış olmak. Kimya endüstrisinde belgelendirmek kaydıyla mesleki tecrübeye sahip olmak. 7 Karaisalı MYO Bilgisayar Teknolojileri Bilgisayar Programcılığı Öğretim Görevlisi (Ders Verecek) 3 1 70 Muaf Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinin birinden lisans mezunu olup bu alanların birinde tezli yüksek lisans yapmış olmak. 8 Kozan MYO Büro Hizmetleri ve Sekretelik Ofis Teknolojileri ve Veri Yönetimi Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Yönetim Bilişim Sistemleri, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği veya İşletme lisans programlarının birinden mezun olmak. Bu alanların birinde veya Yönetim ve Organizasyon programında tezli yüksek lisans yapmış olmak. 9 Tıp Fakültesi Cerrahi Tıp Bilimleri Göğüs Cerrahisi Öğretim Görevlisi (Uygulamalı Birim) 3 1 70 50 Göğüs cerrahisi uzmanı olmak. 10 Yabancı Diller Yüksekokulu Yabancı Diller Yabancı Diller Öğretim Görevlisi (Ders Verecek) 4 1 70 85 Lisans, Yüksek Lisans ve Doktora Eğitimlerini Fransızca Öğretmenliği Programında tamamlamış olmak. 11 Yumurtalık MYO Dış Ticaret Dış Ticaret Öğretim Görevlisi (Ders Verecek) 5 1 70 Muaf Uluslararası Ticaret, Uluslararası Ticaret ve Finansman, Uluslararası Ticaret ve Lojistik veya Ekonometri lisans mezunu olmak. Belgelendirmek koşuluyla en az 10 (On) yıl mesleki çalışma deneyimine sahip olmak. TOPLAM 11\n | Çukurova Üniversitesi Rektörlüğünden ÖĞRETİM GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. SINAV TAKVİMİ İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri GENEL ŞARTLAR 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. 4-Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliğinde Yükseköğretim Kurulunun eşdeğerlik tablosu kullanılır. 5-Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması gerekir. 6-ALES puan türünün hesaplanmasında, atama yapılacak kadroya ilişkin puan türü dikkate alınacaktır. ÖZEL ŞARTLAR 1-Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. MUAFİYET *Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. **Meslek yüksekokullarının öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İLANLARDA İSTENİLEN BELGELER 1-Dilekçe (Başvuru dilekçelerinde başvurulan Birim/Bölüm/Anabilim Dalı, ünvan ve adayın iletişim bilgileri ( adres, telefon no, e-mail v.s.) açıkça belirtilecektir.) 2- Özgeçmiş, 3- 2 ",
    "checked_at": "2026-12-02T06:46:01+00:00",
    "puanlar": {},
    "akademik": true,
@@ -8007,7 +7959,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T00:50:23+00:00",
+   "puan_kontrol_at": "2026-12-15T05:23:38+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -8826,7 +8778,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n",
+   "description": "Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n",
    "checked_at": "2026-12-07T07:01:11+00:00",
    "puanlar": {},
    "akademik": true,
@@ -8843,7 +8795,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T00:50:27+00:00",
+   "puan_kontrol_at": "2026-12-15T05:23:39+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -17330,7 +17282,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
-   "description": "Yalova Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. SINAV TAKVİMİ, BAŞVURU YERİ VE ŞEKLİ Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 Başvuru yeri ve İletişim numarası https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Tel. 0226 815 5402 - 0226 815 5406 Giriş sınav tarihi 23.12.2026 Nihai değerlendirme açıklama tarihi 25.12.2026 İLAN NO BİRİMİ BÖLÜMÜ ANABİLİM/ ANASANAT DALI VEYA PROG. ÜNVANI DER. ADEDİ GENEL ŞARTLAR İLAN ŞARTLARI ALES YAB. DİL 1 Hukuk Fakültesi Kamu Hukuku İdare Hukuku Anabilim Dalı Araştırma Görevlisi 4 1 70 55 Hukuk Fakültesi mezunu olmak. Kamu Hukuku alanında tezli yüksek lisans yapıyor olmak. 2 İlahiyat Fakültesi Temel İslam Bilimleri Hadis Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. Temel İslam Bilimleri Bölümü, Hadis Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 3 İlahiyat Fakültesi İslam Tarihi ve Sanatları İslam Tarihi Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. İslam Tarihi ve Sanatları Bölümü, İslam Tarihi Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 4 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlisi 4 1 70 85 Bilgisayar Mühendisliği veya Yazılım Mühendisliğinden lisans mezunu olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. 5 Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Elektrik-Elektronik Mühendisliği lisans mezunu olmak. Elektrik-Elektronik Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 6 Mühendislik Fakültesi Enerji Sistemleri Mühendisliği Enerji Sistemleri Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Enerji Sistemleri Mühendisliği lisans mezunu olmak. Enerji Sistemleri Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 7 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Antrenörlük Eğitimi veya Beden Eğitimi ve Spor Öğretmenliği lisans programlarının birinden mezun olmak ve Hareket ve Antrenman veya Beden Eğitimi ve Spor Anabilim Dallarından birinde tezli yüksek lisans yapıyor olmak. 8 Çınarcık Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Kurumsal Bilişim Uzmanlığı Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Yönetim Bilişim Sistemleri veya Bilgisayar Mühendisliği Bölümü lisans mezunu olmak ve bu bölümlerin birinde tezli yüksek lisans yapmış olmak. Yapay zekâ mühendisliği alanında mesleki deneyime sahip olmak ve bu alanda akademik çalışmalar yapmış olmak. 9 Çınarcık Meslek Yüksekokulu Malzeme ve Malzeme İşleme Teknolojileri Fiber Tekne İmalatı ve Kompozit Kalıp Teknolojileri Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Gemi İnşaatı ve Gemi Makinaları Mühendisliği, Gemi ve Yat Tasarımı, Gemi ve Deniz Teknolojileri Mühendisliği, Denizcilik Teknolojileri Mühendisliği veya Makine Mühendisliği lisans mezunu olmak ve bu alanlarının birinde tezli yüksek lisans yapmış olmak. 10 Yalova Meslek Yüksekokulu Malzeme ve Malzeme Teknolojileri Polimer Teknolojisi Programı Öğretim Görevlisi (Ders verecek) 1 1 70 Muaf Kimya ve Süreç Mühendisliği, Kimya Mühendisliği veya Polimer Malzeme Mühendisliği bölümlerinin birinden lisans mezunu olmak. Bu alanların birinde doktora yapmış olmak. Doktora sonrası bu alanda en az 5 (beş) yıl çalışmış olmak. GENEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 (Fakültelere alınacak Araştırma Görevlileri İçin 55 puan, Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlileri için ise 85 puandır.), veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. 4- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. ÖZEL ŞARTLAR 1- Araştırma görevlisi kadrosuna başvurabilmek için 01.01.2026 tarihi itibarıyla otuz beş yaşını doldurmamış olmak ve tezli yüksek lisans öğrencisi olmak. MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. 2- Meslek yüksekokulların, öğretim görevlisi kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İSTENEN BELGELER 1- Öğretim Elemanları Başvuru Formu (İlgili Forma; https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu adresinden ulaşılabilir.) Başvuru formu imzalı şekilde sisteme yüklenecektir. 2- Lisans Diploma veya geçici mezuniyet belgesi noter yada Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu mezuniyet belgesi (yabancı yükseköğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belge). 3- Fotoğraf 4- ALES Belgesi.(ALES sonuçları açıklandığı tarihten itibaren 5 (beş) yıl geçerlidir.) 5- Lisans Transkripti (Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu transkript belgesi) 6- Özgeçmiş 7- Yabancı Dil belgesi (MYO'lara başvuranlar için zorunlu değil.) 8- Arş. Gör. kadrolarına başvuranlar için yüksek lisans yapıyor olduğunu belirten öğrenci belgesi. 9- Öğr. Gör. kadrosuna başvuranlar için tezli yüksek lisans bitirme belgesi. 10- Öğr .Gör. kadrosuna başvuranlar için yükseköğretim kurumlarında istenilen alanda ders verdiğini belirten tecrübe belgesi. (İlan şartlarında alanında tecrübe şartı isteniyorsa çalışılan iş yerlerinden alanları ve görev yaptığı tarihleri gösterir imzalı belge ve SGK hizmet dökümü, Kamuda çalışmış yada çalışanlar için ise hizmet belgesi.) 11- Nüfus cüzdanı sureti. Not: 1- Adaylar sadece bir alana ilişkin başvuruda bulunabilecektir. 2- Başvurular on-line olarak https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris web sayfası üzerinden alınacaktır. Kişisel beyana dayalı olarak sisteme yüklenen belgelerin aslı kurumumuz tarafından istenildiğinden sunamayanların başvuruları geçersiz sayılacaktır. 3- On-line başvuru haricinde posta veya şahsen başvurular kabul edilmeyecektir. 4- Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. 5- Üniversite, sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar. 6- Araştırma görevlisi kadrosuna başvuranların atamaları 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır. 7- İdare gerekli gördüğü takdirde İlanın her aşamasını iptal etme hakkına sahiptir. 12331/1-1\n | Yalova Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. SINAV TAKVİMİ, BAŞVURU YERİ VE ŞEKLİ Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 Başvuru yeri ve İletişim numarası https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Tel. 0226 815 5402 - 0226 815 5406 Giriş sınav tarihi 23.12.2026 Nihai değerlendirme açıklama tarihi 25.12.2026 İLAN NO BİRİMİ BÖLÜMÜ ANABİLİM/ ANASANAT DALI VEYA PROG. ÜNVANI DER. ADEDİ GENEL ŞARTLAR İLAN ŞARTLARI ALES YAB. DİL 1 Hukuk Fakültesi Kamu Hukuku İdare Hukuku Anabilim Dalı Araştırma Görevlisi 4 1 70 55 Hukuk Fakültesi mezunu olmak. Kamu Hukuku alanında tezli yüksek lisans yapıyor olmak. 2 İlahiyat Fakültesi Temel İslam Bilimleri Hadis Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. Temel İslam Bilimleri Bölümü, Hadis Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 3 İlahiyat Fakültesi İslam Tarihi ve Sanatları İslam Tarihi Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. İslam Tarihi ve Sanatları Bölümü, İslam Tarihi Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 4 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlisi 4 1 70 85 Bilgisayar Mühendisliği veya Yazılım Mühendisliğinden lisans mezunu olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. 5 Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Elektrik-Elektronik Mühendisliği lisans mezunu olmak. Elektrik-Elektronik Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 6 Mühendislik Fakültesi Enerji Sistemleri Mühendisliği Enerji Sistemleri Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Enerji Sistemleri Mühendisliği lisans mezunu olmak. Enerji Sistemleri Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 7 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Antrenörlük Eğitimi veya Beden Eğitimi ve Spor Öğretmenliği lisans programlarının birinden mezun olmak ve Hareket ve Antrenman veya Beden Eğitimi ve Spor Anabilim Dallarından birinde tezli yüksek lisans yapıyor olmak. 8 Çınarcık Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Kurumsal Bilişim Uzmanlığı Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Yönetim Bilişim Sistemleri veya Bilgisayar Mühendisliği Bölümü lisans mezunu olmak ve bu bölümlerin birinde tezli yüksek lisans yapmış olmak. Yapay zekâ mühendisliği alanında mesleki deneyime sahip olmak ve bu alanda akademik çalışmalar yapmış olmak. 9 Çınarcık Meslek Yüksekokulu Malzeme ve Malzeme İşleme Teknolojileri Fiber Tekne İmalatı ve Kompozit Kalıp Teknolojileri Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Gemi İnşaatı ve Gemi Makinaları Mühendisliği, Gemi ve Yat Tasarımı, Gemi ve Deniz Teknolojileri Mühendisliği, Denizcilik Teknolojileri Mühendisliği veya Makine Mühendisliği lisans mezunu olmak ve bu alanlarının birinde tezli yüksek lisans yapmış olmak. 10 Yalova Meslek Yüksekokulu Malzeme ve Malzeme Teknolojileri Polimer Teknolojisi Programı Öğretim Görevlisi (Ders verecek) 1 1 70 Muaf Kimya ve Süreç Mühendisliği, Kimya Mühendisliği veya Polimer Malzeme Mühendisliği bölümlerinin birinden lisans mezunu olmak. Bu alanların birinde doktora yapmış olmak. Doktora sonrası bu alanda en az 5 (beş) yıl çalışmış olmak. GENEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 (Fakültelere alınacak Araştırma Görevlileri İçin 55 puan, Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlileri için ise 85 puandır.), veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. 4- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. ÖZEL ŞARTLAR 1- Araştırma görevlisi kadrosuna başvurabilmek için 01.01.2026 tarihi itibarıyla otuz beş yaşını doldurmamış olmak ve tezli yüksek lisans öğrencisi olmak. MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. 2- Meslek yüksekokulların, öğretim görevlisi kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İSTENEN BELGELER 1- Öğretim Elemanları Başvuru Formu (İlgili Forma; https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu adresinden ulaşılabilir.) Başvuru formu imzalı şekilde sisteme yüklenecektir. 2- Lisans Diploma veya geçici mezuniyet belgesi noter yada Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu mezuniyet belgesi (yabancı yükseköğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belge). 3- Fotoğraf 4- ALES Belgesi.(ALES sonuçları açıklandığı tarihten itibaren 5 (beş) yıl geçerlidir.) 5- Lisans Transkripti (Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu transkript belgesi) 6- Özgeçmiş 7- Yabancı Dil belgesi (MYO'lara başvuranlar için zorunlu değil.) 8- Arş. Gör. kadrolarına başvuranlar için yüksek lisans yapıyor olduğunu belirten öğrenci belgesi. 9- Öğr. Gör. kadrosuna başvuranlar için tezli yüksek lisans bitirme belgesi. 10- Öğr .Gör. kadrosuna başvuranlar için yükseköğretim kurumlarında istenilen alanda ders verdiğini belirten tecrübe belgesi. (İlan şartlarında alanında tecrübe şartı isteniyorsa çalışılan iş yerlerinden alanları ve görev yaptığı tarihleri gösterir imzalı belge ve SGK hizmet dökümü, Kamuda çalışmış yada çalışanlar için ise hizmet belgesi.) 11- Nüfus cüzdanı sureti. Not: 1- Adaylar sadece bir alana ilişkin başvuruda bulunabilecektir. 2- Başvurular on-line olarak https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris web sayfası üzerinden alınacaktır. Kişisel beyana dayalı olarak sisteme yüklenen belgelerin aslı kurumumuz tarafından istenildiğinden sunamayanların başvuruları geçersiz sayılacaktır. 3- On-line başvuru haricinde posta veya şahsen başvurular kabul edilmeyecektir. 4- Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. 5- Üniversite, sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar. 6- Araştırma görevlisi kadrosuna başvuranların atamaları 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır. 7- İdare gerekli gördüğü takdirde İlanın her aşamasını iptal etme hakkına sahiptir. 12331/1-1\n",
+   "description": "Yalova Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. SINAV TAKVİMİ, BAŞVURU YERİ VE ŞEKLİ Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 Başvuru yeri ve İletişim numarası https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Tel. 0226 815 5402 - 0226 815 5406 Giriş sınav tarihi 23.12.2026 Nihai değerlendirme açıklama tarihi 25.12.2026 İLAN NO BİRİMİ BÖLÜMÜ ANABİLİM/ ANASANAT DALI VEYA PROG. ÜNVANI DER. ADEDİ GENEL ŞARTLAR İLAN ŞARTLARI ALES YAB. DİL 1 Hukuk Fakültesi Kamu Hukuku İdare Hukuku Anabilim Dalı Araştırma Görevlisi 4 1 70 55 Hukuk Fakültesi mezunu olmak. Kamu Hukuku alanında tezli yüksek lisans yapıyor olmak. 2 İlahiyat Fakültesi Temel İslam Bilimleri Hadis Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. Temel İslam Bilimleri Bölümü, Hadis Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 3 İlahiyat Fakültesi İslam Tarihi ve Sanatları İslam Tarihi Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. İslam Tarihi ve Sanatları Bölümü, İslam Tarihi Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 4 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlisi 4 1 70 85 Bilgisayar Mühendisliği veya Yazılım Mühendisliğinden lisans mezunu olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. 5 Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Elektrik-Elektronik Mühendisliği lisans mezunu olmak. Elektrik-Elektronik Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 6 Mühendislik Fakültesi Enerji Sistemleri Mühendisliği Enerji Sistemleri Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Enerji Sistemleri Mühendisliği lisans mezunu olmak. Enerji Sistemleri Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 7 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Antrenörlük Eğitimi veya Beden Eğitimi ve Spor Öğretmenliği lisans programlarının birinden mezun olmak ve Hareket ve Antrenman veya Beden Eğitimi ve Spor Anabilim Dallarından birinde tezli yüksek lisans yapıyor olmak. 8 Çınarcık Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Kurumsal Bilişim Uzmanlığı Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Yönetim Bilişim Sistemleri veya Bilgisayar Mühendisliği Bölümü lisans mezunu olmak ve bu bölümlerin birinde tezli yüksek lisans yapmış olmak. Yapay zekâ mühendisliği alanında mesleki deneyime sahip olmak ve bu alanda akademik çalışmalar yapmış olmak. 9 Çınarcık Meslek Yüksekokulu Malzeme ve Malzeme İşleme Teknolojileri Fiber Tekne İmalatı ve Kompozit Kalıp Teknolojileri Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Gemi İnşaatı ve Gemi Makinaları Mühendisliği, Gemi ve Yat Tasarımı, Gemi ve Deniz Teknolojileri Mühendisliği, Denizcilik Teknolojileri Mühendisliği veya Makine Mühendisliği lisans mezunu olmak ve bu alanlarının birinde tezli yüksek lisans yapmış olmak. 10 Yalova Meslek Yüksekokulu Malzeme ve Malzeme Teknolojileri Polimer Teknolojisi Programı Öğretim Görevlisi (Ders verecek) 1 1 70 Muaf Kimya ve Süreç Mühendisliği, Kimya Mühendisliği veya Polimer Malzeme Mühendisliği bölümlerinin birinden lisans mezunu olmak. Bu alanların birinde doktora yapmış olmak. Doktora sonrası bu alanda en az 5 (beş) yıl çalışmış olmak. GENEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 (Fakültelere alınacak Araştırma Görevlileri İçin 55 puan, Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlileri için ise 85 puandır.), veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. 4- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. ÖZEL ŞARTLAR 1- Araştırma görevlisi kadrosuna başvurabilmek için 01.01.2026 tarihi itibarıyla otuz beş yaşını doldurmamış olmak ve tezli yüksek lisans öğrencisi olmak. MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. 2- Meslek yüksekokulların, öğretim görevlisi kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İSTENEN BELGELER 1- Öğretim Elemanları Başvuru Formu (İlgili Forma; https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu adresinden ulaşılabilir.) Başvuru formu imzalı şekilde sisteme yüklenecektir. 2- Lisans Diploma veya geçici mezuniyet belgesi noter yada Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu mezuniyet belgesi (yabancı yükseköğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belge). 3- Fotoğraf 4- ALES Belgesi.(ALES sonuçları açıklandığı tarihten itibaren 5 (beş) yıl geçerlidir.) 5- Lisans Transkripti (Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu transkript belgesi) 6- Özgeçmiş 7- Yabancı Dil belgesi (MYO'lara başvuranlar için zorunlu değil.) 8- Arş. Gör. kadrolarına başvuranlar için yüksek lisans yapıyor olduğunu belirten öğrenci belgesi. 9- Öğr. Gör. kadrosuna başvuranlar için tezli yüksek lisans bitirme belgesi. 10- Öğr .Gör. kadrosuna başvuranlar için yükseköğretim kurumlarında istenilen alanda ders verdiğini belirten tecrübe belgesi. (İlan şartlarında alanında tecrübe şartı isteniyorsa çalışılan iş yerlerinden alanları ve görev yaptığı tarihleri gösterir imzalı belge ve SGK hizmet dökümü, Kamuda çalışmış yada çalışanlar için ise hizmet belgesi.) 11- Nüfus cüzdanı sureti. Not: 1- Adaylar sadece bir alana ilişkin başvuruda bulunabilecektir. 2- Başvurular on-line olarak https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris web sayfası üzerinden alınacaktır. Kişisel beyana dayalı olarak sisteme yüklenen belgelerin aslı kurumumuz tarafından istenildiğinden sunamayanların başvuruları geçersiz sayılacaktır. 3- On-line başvuru haricinde posta veya şahsen başvurular kabul edilmeyecektir. 4- Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. 5- Üniversite, sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar. 6- Araştırma görevlisi kadrosuna başvuranların atamaları 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır. 7- İdare gerekli gördüğü takdirde İlanın her aşamasını iptal etme hakkına sahiptir. 12331/1-1\n | Yalova Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. SINAV TAKVİMİ, BAŞVURU YERİ VE ŞEKLİ Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 Başvuru yeri ve İletişim numarası https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Tel. 0226 815 5402 - 0226 815 5406 Giriş sınav tarihi 23.12.2026 Nihai değerlendirme açıklama tarihi 25.12.2026 İLAN NO BİRİMİ BÖLÜMÜ ANABİLİM/ ANASANAT DALI VEYA PROG. ÜNVANI DER. ADEDİ GENEL ŞARTLAR İLAN ŞARTLARI ALES YAB. DİL 1 Hukuk Fakültesi Kamu Hukuku İdare Hukuku Anabilim Dalı Araştırma Görevlisi 4 1 70 55 Hukuk Fakültesi mezunu olmak. Kamu Hukuku alanında tezli yüksek lisans yapıyor olmak. 2 İlahiyat Fakültesi Temel İslam Bilimleri Hadis Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. Temel İslam Bilimleri Bölümü, Hadis Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 3 İlahiyat Fakültesi İslam Tarihi ve Sanatları İslam Tarihi Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. İslam Tarihi ve Sanatları Bölümü, İslam Tarihi Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 4 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlisi 4 1 70 85 Bilgisayar Mühendisliği veya Yazılım Mühendisliğinden lisans mezunu olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. 5 Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Elektrik-Elektronik Mühendisliği lisans mezunu olmak. Elektrik-Elektronik Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 6 Mühendislik Fakültesi Enerji Sistemleri Mühendisliği Enerji Sistemleri Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Enerji Sistemleri Mühendisliği lisans mezunu olmak. Enerji Sistemleri Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 7 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Antrenörlük Eğitimi veya Beden Eğitimi ve Spor Öğretmenliği lisans programlarının birinden mezun olmak ve Hareket ve Antrenman veya Beden Eğitimi ve Spor Anabilim Dallarından birinde tezli yüksek lisans yapıyor olmak. 8 Çınarcık Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Kurumsal Bilişim Uzmanlığı Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Yönetim Bilişim Sistemleri veya Bilgisayar Mühendisliği Bölümü lisans mezunu olmak ve bu bölümlerin birinde tezli yüksek lisans yapmış olmak. Yapay zekâ mühendisliği alanında mesleki deneyime sahip olmak ve bu alanda akademik çalışmalar yapmış olmak. 9 Çınarcık Meslek Yüksekokulu Malzeme ve Malzeme İşleme Teknolojileri Fiber Tekne İmalatı ve Kompozit Kalıp Teknolojileri Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Gemi İnşaatı ve Gemi Makinaları Mühendisliği, Gemi ve Yat Tasarımı, Gemi ve Deniz Teknolojileri Mühendisliği, Denizcilik Teknolojileri Mühendisliği veya Makine Mühendisliği lisans mezunu olmak ve bu alanlarının birinde tezli yüksek lisans yapmış olmak. 10 Yalova Meslek Yüksekokulu Malzeme ve Malzeme Teknolojileri Polimer Teknolojisi Programı Öğretim Görevlisi (Ders verecek) 1 1 70 Muaf Kimya ve Süreç Mühendisliği, Kimya Mühendisliği veya Polimer Malzeme Mühendisliği bölümlerinin birinden lisans mezunu olmak. Bu alanların birinde doktora yapmış olmak. Doktora sonrası bu alanda en az 5 (beş) yıl çalışmış olmak. GENEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 (Fakültelere alınacak Araştırma Görevlileri İçin 55 puan, Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlileri için ise 85 puandır.), veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3- Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. 4- Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. ÖZEL ŞARTLAR 1- Araştırma görevlisi kadrosuna başvurabilmek için 01.01.2026 tarihi itibarıyla otuz beş yaşını doldurmamış olmak ve tezli yüksek lisans öğrencisi olmak. MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. 2- Meslek yüksekokulların, öğretim görevlisi kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. İSTENEN BELGELER 1- Öğretim Elemanları Başvuru Formu (İlgili Forma; https://personel.yalova.edu.tr/tr/Icerik/Detay/ogretim-elemani-basvuru-formu adresinden ulaşılabilir.) Başvuru formu imzalı şekilde sisteme yüklenecektir. 2- Lisans Diploma veya geçici mezuniyet belgesi noter yada Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu mezuniyet belgesi (yabancı yükseköğretim kurumu mezunlarının diplomalarının Yükseköğretim Kurulu Başkanlığınca denkliğini gösteren onaylı belge). 3- Fotoğraf 4- ALES Belgesi.(ALES sonuçları açıklandığı tarihten itibaren 5 (beş) yıl geçerlidir.) 5- Lisans Transkripti (Resmi Kurum onaylı sureti yada e-Devletten alınan karekodlu transkript belgesi) 6- Özgeçmiş 7- Yabancı Dil belgesi (MYO'lara başvuranlar için zorunlu değil.) 8- Arş. Gör. kadrolarına başvuranlar için yüksek lisans yapıyor olduğunu belirten öğrenci belgesi. 9- Öğr. Gör. kadrosuna başvuranlar için tezli yüksek lisans bitirme belgesi. 10- Öğr .Gör. kadrosuna başvuranlar için yükseköğretim kurumlarında istenilen alanda ders verdiğini belirten tecrübe belgesi. (İlan şartlarında alanında tecrübe şartı isteniyorsa çalışılan iş yerlerinden alanları ve görev yaptığı tarihleri gösterir imzalı belge ve SGK hizmet dökümü, Kamuda çalışmış yada çalışanlar için ise hizmet belgesi.) 11- Nüfus cüzdanı sureti. Not: 1- Adaylar sadece bir alana ilişkin başvuruda bulunabilecektir. 2- Başvurular on-line olarak https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris web sayfası üzerinden alınacaktır. Kişisel beyana dayalı olarak sisteme yüklenen belgelerin aslı kurumumuz tarafından istenildiğinden sunamayanların başvuruları geçersiz sayılacaktır. 3- On-line başvuru haricinde posta veya şahsen başvurular kabul edilmeyecektir. 4- Üniversitemiz web adresinde yayınlanacak duyurular tebligat niteliğinde olup, ayrıca bir tebligat yapılmayacaktır. 5- Üniversite, sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar. 6- Araştırma görevlisi kadrosuna başvuranların atamaları 2547 sayılı Kanun'un 50/d maddesi uyarınca yapılacaktır. 7- İdare gerekli gördüğü takdirde İlanın her aşamasını iptal etme hakkına sahiptir. 12331/1-1\n | Yalova Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. SINAV TAKVİMİ, BAŞVURU YERİ VE ŞEKLİ Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 Başvuru yeri ve İletişim numarası https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Tel. 0226 815 5402 - 0226 815 5406 Giriş sınav tarihi 23.12.2026 Nihai değerlendirme açıklama tarihi 25.12.2026 İLAN NO BİRİMİ BÖLÜMÜ ANABİLİM/ ANASANAT DALI VEYA PROG. ÜNVANI DER. ADEDİ GENEL ŞARTLAR İLAN ŞARTLARI ALES YAB. DİL 1 Hukuk Fakültesi Kamu Hukuku İdare Hukuku Anabilim Dalı Araştırma Görevlisi 4 1 70 55 Hukuk Fakültesi mezunu olmak. Kamu Hukuku alanında tezli yüksek lisans yapıyor olmak. 2 İlahiyat Fakültesi Temel İslam Bilimleri Hadis Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. Temel İslam Bilimleri Bölümü, Hadis Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 3 İlahiyat Fakültesi İslam Tarihi ve Sanatları İslam Tarihi Anabilim Dalı Araştırma Görevlisi 5 1 70 55 İlahiyat Fakültesi mezunu olmak. İslam Tarihi ve Sanatları Bölümü, İslam Tarihi Ana Bilim Dalında tezli yüksek lisans yapıyor olmak. 4 Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Donanımı Anabilim Dalı Araştırma Görevlisi 4 1 70 85 Bilgisayar Mühendisliği veya Yazılım Mühendisliğinden lisans mezunu olmak. Bilgisayar Mühendisliği Anabilim Dalında tezli yüksek lisans yapıyor olmak. 5 Mühendislik Fakültesi Elektrik-Elektronik Mühendisliği Elektrik-Elektronik Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Elektrik-Elektronik Mühendisliği lisans mezunu olmak. Elektrik-Elektronik Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 6 Mühendislik Fakültesi Enerji Sistemleri Mühendisliği Enerji Sistemleri Mühendisliği Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Enerji Sistemleri Mühendisliği lisans mezunu olmak. Enerji Sistemleri Mühendisliği alanında tezli yüksek lisans yapıyor olmak. 7 Spor Bilimleri Fakültesi Antrenörlük Eğitimi Hareket ve Antrenman Bilimleri Anabilim Dalı Araştırma Görevlisi 5 1 70 55 Antrenörlük Eğitimi veya Beden Eğitimi ve Spor Öğretmenliği lisans programlarının birinden mezun olmak ve Hareket ve Antrenman veya Beden Eğitimi ve Spor Anabilim Dallarından birinde tezli yüksek lisans yapıyor olmak. 8 Çınarcık Meslek Yüksekokulu Veri Tabanı, Ağ Tasarımı ve Yönetimi Kurumsal Bilişim Uzmanlığı Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Yönetim Bilişim Sistemleri veya Bilgisayar Mühendisliği Bölümü lisans mezunu olmak ve bu bölümlerin birinde tezli yüksek lisans yapmış olmak. Yapay zekâ mühendisliği alanında mesleki deneyime sahip olmak ve bu alanda akademik çalışmalar yapmış olmak. 9 Çınarcık Meslek Yüksekokulu Malzeme ve Malzeme İşleme Teknolojileri Fiber Tekne İmalatı ve Kompozit Kalıp Teknolojileri Programı Öğretim Görevlisi (Ders verecek) 2 1 70 Muaf Gemi İnşaatı ve Gemi Makinaları Mühendisliği, Gemi ve Yat Tasarımı, Gemi ve Deniz Teknolojileri Mühendisliği, Denizcilik Teknolojileri Mühendisliği veya Makine Mühendisliği lisans mezunu olmak ve bu alanlarının birinde tezli yüksek lisans yapmış olmak. 10 Yalova Meslek Yüksekokulu Malzeme ve Malzeme Teknolojileri Polimer Teknolojisi Programı Öğretim Görevlisi (Ders verecek) 1 1 70 Muaf Kimya ve Süreç Mühendisliği, Kimya Mühendisliği veya Polimer Malzeme Mühendisliği bölümlerinin birinden lisans mezunu olmak. Bu alanların birinde doktora yapmış olmak. Doktora sonrası bu alanda en az 5 (beş) yıl çalışmış olmak. GENEL ŞARTLAR 1- 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 (Fakültelere alın",
    "checked_at": "2026-12-02T06:46:00+00:00",
    "puanlar": {},
    "akademik": true,
@@ -17351,7 +17303,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310993/kamu-akademik-personel-akademik-personel-alimlari-yalova-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T00:50:26+00:00",
+   "puan_kontrol_at": "2026-12-15T05:23:38+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -21536,8 +21488,7 @@
      "Görevini yapmasına engel olabilecek hastalık bulunmamak",
      "KPSS puan türünden en az 50 puan almış olmak",
      "Kariyer Kapısı üzerinden başvuru yapmak",
-     "Belirtilen öğrenim düzeyinden mezun olmak",
-     "İlan edilen özel nitelikleri taşımak"
+     "İlan edilen öğrenim düzeyinden mezun olmak"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -21571,8 +21522,6 @@
        "Tarım Ekonomisi"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21589,8 +21538,6 @@
        "Gıda İşleme Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21607,8 +21554,6 @@
        "Su Ürünleri Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21624,8 +21569,6 @@
        "Balıkçılık Teknolojisi Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21644,8 +21587,6 @@
        "Geomatik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21661,8 +21602,6 @@
        "Veteriner"
       ],
       "zorunlu_sartlar": [
-       "Veteriner lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21683,8 +21622,6 @@
        "Biyoteknoloji ve Moleküler Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21700,9 +21637,7 @@
        "Hukuk"
       ],
       "zorunlu_sartlar": [
-       "Hukuk lisans programından mezun olmak",
        "Avukatlık ruhsatnamesine sahip olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21720,8 +21655,6 @@
        "Kimya-Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21744,8 +21677,6 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
@@ -21761,7 +21692,6 @@
       "yer": "Taşra",
       "bolumler": [
        "Muhasebe",
-       "Bilgisayar Destekli Muhasebe",
        "Büro Yönetimi",
        "Maliye",
        "İnsan Kaynakları",
@@ -21771,8 +21701,6 @@
        "Personel"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21792,8 +21720,6 @@
        "Otomotiv"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "En az B sınıfı sürücü belgesine sahip olmak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
@@ -21815,8 +21741,6 @@
        "Gemi Aşçılığı"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21836,8 +21760,6 @@
        "Yiyecek İçecek Hizmetleri"
       ],
       "zorunlu_sartlar": [
-       "İlgili ortaöğretim alanlarından mezun olmak",
-       "KPSSP94 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      }
@@ -25338,9 +25260,9 @@
     "ozel_sartlar": [
      "Türkiye Cumhuriyeti vatandaşı olmak",
      "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "18 yaşını tamamlamış olmak",
      "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
-     "İlan edilen pozisyonlardan yalnızca birine başvuru yapmak"
+     "Vardiyalı çalışmaya engel durumu bulunmamak"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -25558,7 +25480,8 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme (Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri)"
+       "Yapı Tesisat Sistemleri",
+       "Isıtma ve Sıhhi Tesisat Sistemleri"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25588,7 +25511,10 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Metal Teknolojisi (Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri)"
+       "Kaynakçılık",
+       "Metal Doğrama",
+       "Metal Levha İşlemeciliği",
+       "Sac İşleri"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25603,7 +25529,11 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Elektrik-Elektronik Teknolojisi (Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri)"
+       "Otomasyon Sistemleri",
+       "Görüntü ve Ses Sistemleri",
+       "Haberleşme Sistemleri",
+       "Elektronik ve Haberleşme",
+       "Güvenlik Sistemleri"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25618,7 +25548,9 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Elektrik-Elektronik Teknolojisi (Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü)"
+       "Yüksek Gerilim Sistemleri",
+       "Elektrik Tesisatları ve Dağıtımı",
+       "Elektrik Tesisatları ve Pano Montörlüğü"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25631,9 +25563,12 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul (1)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
-       "Elektrik-Elektronik Teknolojisi (Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım)"
+       "Büro Makinaları Teknik Servisi",
+       "Elektrikli Cihazlar Teknik Servisi",
+       "Elektrikli Ev Aletleri Teknik Servisi",
+       "Endüstriyel Bakım Onarım"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25648,7 +25583,10 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "İnşaat Teknolojisi (Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama)"
+       "Yapı Duvarcılığı",
+       "Yapı Dekorasyonculuğu",
+       "Yapı Yüzey Kaplama ve Yalıtım",
+       "Yapı Yüzey Kaplama"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25663,7 +25601,9 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "İnşaat Teknolojisi (Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım)"
+       "Beton, Çimento ve Zemin Teknolojisi",
+       "Yapı Yüzey Kaplamacılığı",
+       "Yapı Yüzey Kaplama ve Yalıtım"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25678,7 +25618,9 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "İnşaat Teknolojisi (Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı)"
+       "Yapı İç Mekan Dekorasyonu",
+       "Cephe Sistemleri ve PVC Doğrama",
+       "PVC Doğrama İmalat ve Montajcılığı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25691,7 +25633,7 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul (1)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
        "Bilişim Teknolojileri"
       ],
@@ -25712,8 +25654,7 @@
        "Kadın olmak",
        "163 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Örgün eğitim öğrencisi olmamak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
       ]
      },
      {
@@ -25729,8 +25670,7 @@
        "Erkek olmak",
        "175 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Örgün eğitim öğrencisi olmamak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
       ]
      },
      {
@@ -25746,8 +25686,7 @@
        "Kadın olmak",
        "163 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Örgün eğitim öğrencisi olmamak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
       ]
      },
      {
@@ -25763,8 +25702,7 @@
        "Erkek olmak",
        "175 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Örgün eğitim öğrencisi olmamak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
       ]
      },
      {
@@ -25778,8 +25716,7 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "B sınıfı sürücü belgesi",
-       "Psikoteknik raporu",
-       "Örgün eğitim öğrencisi olmamak"
+       "Psikoteknik raporu"
       ]
      },
      {
@@ -25789,11 +25726,10 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "98",
-      "yer": "Merkez Teşkilatı (96), İstanbul (2)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak",
-       "Örgün eğitim öğrencisi olmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -25808,8 +25744,7 @@
        "Aşçılık"
       ],
       "zorunlu_sartlar": [
-       "En az 2 yıl aşçılık deneyimi",
-       "Örgün eğitim öğrencisi olmamak"
+       "En az 2 yıl aşçılık deneyimi"
       ]
      }
     ],
@@ -26969,7 +26904,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Eski hükümlü alımı için sadece erkek adaylar başvurabilir."
+     "Sadece erkek adaylar başvurabilir (Eski hükümlü alımı için)."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -27045,7 +26980,7 @@
       ],
       "zorunlu_sartlar": [
        "36 yaşından gün almamış olmak",
-       "Sadece erkek adaylar başvurabilir"
+       "Erkek olmak"
       ]
      }
     ],
@@ -29864,7 +29799,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile toplam 5 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile 5 sözleşmeli personel alımı yapacaktır.",
     "bolum": "Psikoloji, Hasta ve Yaşlı Hizmetleri",
     "egitim": "Lisans, Ortaöğretim",
     "kpss_turu": "KPSS P3, KPSS P94",
@@ -30201,8 +30136,6 @@
     "Ortaöğretim"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
    "personel_alimi": true,
    "durum": "aktif",
    "kaynak_baglantilari": [
@@ -30210,16 +30143,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
-    },
-    {
-     "source_name": "ilan.gov.tr",
-     "link": "https://www.ilan.gov.tr/ilan/2280946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-     "source_url": "https://www.ilan.gov.tr/ilan/2280946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
     }
    ],
-   "diger_kaynaklar": [
-    "ilan.gov.tr"
-   ],
+   "diger_kaynaklar": [],
    "ai": {
     "ozet": "Marmara Üniversitesi Rektörlüğü, 657 sayılı Kanunun 4/B maddesi kapsamında 3 sözleşmeli şoför alımı yapacaktır.",
     "bolum": "belirtilmemis",
@@ -30259,7 +30185,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 3267662403,
@@ -30795,20 +30723,12 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
-    },
-    {
-     "source_name": "Adalet Bakanlığı",
-     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
-     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Adalet Bakanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": false,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "personel_alimi": true
+   "basvuru_tur": "genel"
   },
   {
    "id": 3285759732,
@@ -30835,8 +30755,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
    "sonuc_ilani": true,
    "durum": "arsiv",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
@@ -30848,7 +30766,9 @@
      "source_url": "https://www.aile.gov.tr/duyurular/"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 3287288060,
@@ -40106,7 +40026,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:05:54+00:00",
+   "puan_kontrol_at": "2026-12-15T05:23:40+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
