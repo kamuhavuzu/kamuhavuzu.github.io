@@ -262,6 +262,39 @@ function profilSiralamaPuani(i,d){
  }
  return profilUyumu(i,d);
 }
+
+/* ---------- pozisyon bazlı bölüm eşleştirme (bulanık) ---------- */
+const BOLUM_GENEL=new Set(['VE','ILE','BOLUMU','BOLUMLERI','PROGRAMI','PROGRAMCILIGI','MUHENDISLIGI','MUHENDISLIK','TEKNOLOJISI','TEKNOLOJILERI','TEKNIKERLIGI','TEKNISYENLIGI','ISLETMENLIGI','YONETIMI','HIZMETLERI','HIZMETLER','BILIMLERI','BILIMLER','FAKULTESI','YUKSEKOKULU','MESLEK','LISANS','ONLISANS','DIGER','ILGILI','VEYA','MEZUNU','HERHANGI','BIR']);
+function bolumKokleri(v){
+ let t=norm(String(v||'')).replace(/[^A-Z0-9 ]/g,' ');
+ t=t.replace(/\bBILISIM\w*|\bYAZILIM\w*|\bBILGI ISLEM\w*/g,'BILGISAYAR');
+ return t.split(/\s+/).filter(w=>w.length>=4&&!BOLUM_GENEL.has(w)).map(w=>w.slice(0,6));
+}
+function bolumEslesir(kullanici,liste){
+ const k=bolumKokleri(kullanici);if(!k.length)return null;
+ const ku=norm(kullanici);
+ return liste.some(x=>{const nx=norm(x);if(nx.includes(ku)||ku.includes(nx))return true;const r=bolumKokleri(x);return r.some(w=>k.includes(w))});
+}
+/* bölüm bilgisi pozisyonda yoksa unvandan beklenen bölüm (yalnızca ipucu; kesin sayılmaz) */
+const UNVAN_BOLUM=[
+ [/ITFAIYE/,'İtfaiyecilik ve Yangın Güvenliği',['ITFAIYE','YANGIN']],
+ [/BILGISAYAR|BILISIM|YAZILIM|SISTEM ANALIST|VERI TABANI|PROGRAMCI/,'Bilgisayar / Bilişim',['BILGISAYAR']],
+ [/HEMSIRE/,'Hemşirelik',['HEMSIR']],[/EBE\b/,'Ebelik',['EBELIK']],
+ [/ACIL TIP|PARAMEDIK|ATT\b/,'Acil Yardım ve Afet Yönetimi / Paramedik',['ACIL','PARAME']],
+ [/MIMAR\b/,'Mimarlık',['MIMARL']],[/INSAAT/,'İnşaat',['INSAAT']],[/ELEKTRIK/,'Elektrik / Elektronik',['ELEKTR']],
+ [/MAKINE/,'Makine',['MAKINE']],[/HARITA|KADASTRO/,'Harita ve Kadastro',['HARITA','KADAST']],
+ [/ECZACI|ECZANE/,'Eczacılık',['ECZACI']],[/DIYETISYEN/,'Beslenme ve Diyetetik',['BESLEN','DIYETE']],
+ [/FIZYOTERAPI/,'Fizyoterapi',['FIZYOT']],[/OGRETMEN/,'Eğitim / ilgili branş',['OGRETM','EGITIM']],
+ [/SOSYAL CALISMA|PSIKOLOG/,'Sosyal Hizmet / Psikoloji',['SOSYAL','PSIKOL']],
+ [/MUHASEBE|MUHASEBECI/,'Muhasebe / İşletme / İktisat',['MUHASE','ISLETM','IKTISA']],
+ [/AVUKAT|HUKUK/,'Hukuk',['HUKUK']],[/VETERINER/,'Veterinerlik',['VETERI']],
+ [/ZIRAAT|TARIM/,'Ziraat / Tarım',['ZIRAAT','TARIM']]
+];
+function unvanBolumIpucu(unvan){
+ const u=norm(String(unvan||''));
+ for(const [re,ad,anah] of UNVAN_BOLUM) if(re.test(u)) return {ad,anah};
+ return null;
+}
 function pozisyonDurumlari(i,d){
  const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
  if(!ps.length)return null;
@@ -279,16 +312,25 @@ function pozisyonDurumlari(i,d){
   }else ekle('Öğrenim düzeyi',null,'Pozisyona özel eğitim şartı net çıkarılamadı');
   const bk=temiz(p.bolum_kosulu).replace(/[^A-Z0-9]/g,'');
   const bl=Array.isArray(p.bolumler)?p.bolumler:[];
+  const seciliBolum=d.bolumYaz||(d.bolum&&d.bolum!=='Tümü'?d.bolum:'');
   if(bk==='HERHANGIBIRBOLUM'){
-   ekle('Bölüm şartı',true,'İlanda herhangi bir bölüm kabul ediliyor');
+   ekle('Bölüm şartı',true,'Bu pozisyon için bölüm şartı aranmıyor, herhangi bir bölüm kabul ediliyor');
   }else if(bl.length){
-   const seciliBolum=d.bolumYaz||(d.bolum&&d.bolum!=='Tümü'?d.bolum:'');
    if(seciliBolum){
-    const aranan=temiz(seciliBolum);
-    const uy=bl.some(x=>temiz(x).includes(aranan)||aranan.includes(temiz(x)));
-    ekle('Mezuniyet bölümü',uy,uy?'Bölümün ilan şartlarıyla eşleşiyor':'Bölümün aranan programlar arasında görünmüyor');
-   }else ekle('Mezuniyet bölümü',null,'Profilinde bölüm bilgisi girilmedi');
-  }else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
+    const uy=bolumEslesir(seciliBolum,bl);
+    if(uy===null)ekle('Mezuniyet bölümü',null,'Profilindeki bölüm okunamadı');
+    else ekle('Mezuniyet bölümü',uy,uy?'Bölümün ('+seciliBolum+') aranan bölümlerle uyumlu':'Bu pozisyon için bölüm şartı var: '+bl.slice(0,4).join(', ')+(bl.length>4?' …':'')+' · senin bölümün: '+seciliBolum);
+   }else ekle('Mezuniyet bölümü',null,'Bu pozisyon bölüm şartı arıyor ('+bl.slice(0,3).join(', ')+'); profilinde bölüm seçilmedi');
+  }else{
+   const ip=unvanBolumIpucu(p.unvan);
+   if(ip){
+    if(seciliBolum){
+     const uy=bolumEslesir(seciliBolum,[ip.ad+' '+ip.anah.join(' ')]);
+     ekle('Bölüm şartı (unvandan tahmin)',uy?true:null,uy?'Bölümün bu unvanla uyumlu görünüyor; resmî ilanı doğrula':'Bu unvan için '+ip.ad+' bölümü şartı olabilir · senin bölümün: '+seciliBolum+' · resmî ilanı kontrol et');
+    }else ekle('Bölüm şartı (unvandan tahmin)',null,'Bu unvan için '+ip.ad+' bölümü şartı olabilir; profilinde bölüm seçilmedi');
+   }else if(bk==='BELIRTILMEMIS'||!bk)ekle('Bölüm şartı',null,'İlanda bu pozisyon için bölüm şartı belirtilmemiş görünüyor; resmî ilanı kontrol et');
+   else ekle('Mezuniyet bölümü',null,'Pozisyona özel bölüm şartı doğrulanamadı');
+  }
   const kpssMetin=temiz(p.kpss_turu);
   const kpssYok=/^(YOK|ISTENMIYOR|GEREKMIYOR|ARANMIYOR|KPSSSARTIYOK)$/.test(kpssMetin)||/KPSS.*(ARANMAZ|ISTENMEZ|YOKTUR|GEREKMEZ|YOK)/.test(kpssMetin);
   const puanTurleri=[...String(p.kpss_turu||'').toUpperCase().matchAll(/P\s*(\d{1,3})/g)].map(x=>'P'+x[1]);
@@ -319,11 +361,14 @@ function pozisyonDurumlari(i,d){
   if(i.yasMax>0&&!ozel.some(x=>/YAS/.test(temiz(x))))ekle('İlan genel yaş sınırı',null,'İlanda '+i.yasMax+' yaş sınırı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
   if(i.ehlZorunlu&&!/EHLIYET|SURUCU BELGESI/.test(ozelMetin))ekle('İlan genel ehliyet şartı',null,'İlanda ehliyet şartı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
   const taninan=[];
-  if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/.test(ozelMetin)){
-   const turIsteniyor=/SILAHLI|SILAHSIZ/.test(ozelMetin);
-   if(turIsteniyor)ekle('Güvenlik kartı türü',null,d.guvenlik?'Kartın olduğunu belirttin; silahlı/silahsız türü profilinde kayıtlı değil':'Kart ve tür bilgisi profilinde doğrulanmadı');
-   else ekle('Özel güvenlik kimlik kartı',d.guvenlik?true:null,d.guvenlik?'Profilinde kartın olduğunu belirttin':'Kart bilgisi profilinde doğrulanmadı');
-   taninan.push(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK.*KART|SILAHSIZ GUVENLIK.*KART/);
+  const guvMetin=ozelMetin+' '+temiz(p.unvan);
+  if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK|SILAHSIZ GUVENLIK|GUVENLIK GOREVLISI/.test(guvMetin)){
+   const turIsteniyor=/SILAHLI|SILAHSIZ/.test(guvMetin);
+   const tur=/SILAHSIZ/.test(guvMetin)?'Silahsız':/SILAHLI/.test(guvMetin)?'Silahlı':'';
+   if(!d.guvenlik)ekle('Özel güvenlik kimlik kartı',false,(tur?tur+' g':'G')+'üvenlik kimlik kartı isteniyor · profilinde kart yok');
+   else if(turIsteniyor)ekle('Güvenlik kartı türü',null,tur+' kart isteniyor; profilinde kart türü kayıtlı değil, kartını kontrol et');
+   else ekle('Özel güvenlik kimlik kartı',true,'Profilinde kartın olduğunu belirttin');
+   taninan.push(/OZEL GUVENLIK|GUVENLIK KART|GUVENLIK KIMLIK/);
   }
   if(/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
    const sinif=ozelMetin.match(/\b([ABCDE]) SINIFI\b/);
