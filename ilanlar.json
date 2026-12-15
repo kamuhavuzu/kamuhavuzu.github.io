@@ -1,319 +1,275 @@
 {
- "guncelleme": "2026-12-15T18:22:47+00:00",
- "son_kontrol": "2026-12-15T18:22:47+00:00",
+ "guncelleme": "2026-12-15T18:39:16+00:00",
+ "son_kontrol": "2026-12-15T18:39:16+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T18:16:23+00:00",
-   "son_deneme": "2026-12-15T18:16:23+00:00",
+   "son_basari": "2026-12-15T18:32:18+00:00",
+   "son_deneme": "2026-12-15T18:32:18+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 16,
-   "son_basari": "2026-12-15T18:16:24+00:00",
-   "son_deneme": "2026-12-15T18:16:24+00:00",
+   "son_basari": "2026-12-15T18:32:20+00:00",
+   "son_deneme": "2026-12-15T18:32:20+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T18:16:25+00:00",
-   "son_deneme": "2026-12-15T18:16:25+00:00",
+   "son_basari": "2026-12-15T18:32:22+00:00",
+   "son_deneme": "2026-12-15T18:32:22+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T18:16:26+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "son_deneme": "2026-12-15T18:32:40+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T18:16:28+00:00",
-   "son_deneme": "2026-12-15T18:16:28+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T18:33:00+00:00",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T18:16:30+00:00",
-   "son_deneme": "2026-12-15T18:16:30+00:00",
+   "son_basari": "2026-12-15T18:33:04+00:00",
+   "son_deneme": "2026-12-15T18:33:04+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T18:16:31+00:00",
-   "son_deneme": "2026-12-15T18:16:31+00:00",
+   "son_basari": "2026-12-15T18:33:05+00:00",
+   "son_deneme": "2026-12-15T18:33:05+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T18:18:48+00:00",
-   "son_deneme": "2026-12-15T18:18:48+00:00",
+   "son_basari": "2026-12-15T18:34:51+00:00",
+   "son_deneme": "2026-12-15T18:34:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T18:18:50+00:00",
-   "son_deneme": "2026-12-15T18:18:50+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T18:35:09+00:00",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T18:18:53+00:00",
-   "son_deneme": "2026-12-15T18:18:53+00:00",
+   "son_basari": "2026-12-15T18:35:13+00:00",
+   "son_deneme": "2026-12-15T18:35:13+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-15T18:18:54+00:00",
-   "son_deneme": "2026-12-15T18:18:54+00:00",
+   "son_basari": "2026-12-15T18:35:15+00:00",
+   "son_deneme": "2026-12-15T18:35:15+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 7
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T18:18:55+00:00",
-   "son_deneme": "2026-12-15T18:18:55+00:00",
+   "son_basari": "2026-12-15T18:35:16+00:00",
+   "son_deneme": "2026-12-15T18:35:16+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T18:18:56+00:00",
-   "son_deneme": "2026-12-15T18:18:56+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 4
+   "son_deneme": "2026-12-15T18:35:35+00:00",
+   "sayi": 2
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T18:18:59+00:00",
-   "son_deneme": "2026-12-15T18:18:59+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T18:35:53+00:00",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
-   "son_deneme": "2026-12-15T18:18:59+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
+   "son_deneme": "2026-12-15T18:36:12+00:00",
    "sayi": 1
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
    "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:19:20+00:00",
+   "son_deneme": "2026-12-15T18:36:32+00:00",
    "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.gib.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:19:26+00:00",
+   "son_deneme": "2026-12-15T18:37:13+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
    "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:19:27+00:00",
+   "son_deneme": "2026-12-15T18:37:14+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:19:49+00:00",
+   "son_deneme": "2026-12-15T18:37:35+00:00",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "yeni": 1,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:19:50+00:00",
-   "son_deneme": "2026-12-15T18:19:50+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
+   "sayi": 2
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:19:51+00:00",
-   "son_deneme": "2026-12-15T18:19:51+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Sağlık Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:19:53+00:00",
-   "son_deneme": "2026-12-15T18:19:53+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:19:54+00:00",
-   "son_deneme": "2026-12-15T18:19:54+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TÜİK": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:19:57+00:00",
-   "son_deneme": "2026-12-15T18:19:57+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TCDD": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:20:00+00:00",
-   "son_deneme": "2026-12-15T18:20:00+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T18:20:02+00:00",
    "sayi": 1
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T18:20:23+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:20:44+00:00",
    "sayi": 1
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:20:51+00:00",
-   "son_deneme": "2026-12-15T18:20:51+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "DHMİ": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:20:56+00:00",
-   "son_deneme": "2026-12-15T18:20:56+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:00+00:00",
-   "son_deneme": "2026-12-15T18:21:00+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:01+00:00",
-   "son_deneme": "2026-12-15T18:21:01+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:03+00:00",
-   "son_deneme": "2026-12-15T18:21:03+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Hazine ve Maliye Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:04+00:00",
-   "son_deneme": "2026-12-15T18:21:04+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:05+00:00",
-   "son_deneme": "2026-12-15T18:21:05+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:08+00:00",
-   "son_deneme": "2026-12-15T18:21:08+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:10+00:00",
-   "son_deneme": "2026-12-15T18:21:10+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:11+00:00",
-   "son_deneme": "2026-12-15T18:21:11+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:16+00:00",
-   "son_deneme": "2026-12-15T18:21:16+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T18:21:28+00:00",
-   "son_deneme": "2026-12-15T18:21:28+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T18:21:49+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -2379,8 +2335,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 192029243,
@@ -2398,14 +2354,14 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 3 KİŞİLİK MÜFETTİŞ YARDIMCISI ALIMI (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 3 KİŞİLİK MÜFETTİŞ YARDIMCISI ALIMI (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-12-08T11:32:06+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/e89f94d0-a649-43a6-86dd-68453e214ee7.png",
    "akademik": false,
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f",
-   "puan_kontrol_at": "2026-12-15T02:50:53+00:00",
+   "puan_kontrol_at": "2026-12-15T18:39:10+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -4262,27 +4218,14 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00",
-   "personel_alimi": true
+   "archived_at": "2026-12-11T12:18:44+00:00"
   },
   {
    "id": 393279329,
@@ -6614,7 +6557,7 @@
    "ai": {
     "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim",
+    "egitim": "Ortaöğretim (Lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6622,11 +6565,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "76",
     "ozel_sartlar": [
-     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
-     "Boy ve kilo uyumuna sahip olmak",
+     "Aktif örgün eğitim öğrencisi olmamak",
+     "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Aktif örgün eğitim öğrencisi olmamak"
+     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -6636,7 +6579,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6645,15 +6588,14 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
-       "29/12/1991 ve sonrası doğumlu olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilo şartını sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6662,10 +6604,9 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
-       "29/12/1991 ve sonrası doğumlu olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilo şartını sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
     ],
@@ -8013,24 +7954,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "60",
-    "yas_siniri": "01.01.1991 ve sonrası doğumlu olmak",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "24 saat esasına göre çalışmaya engel akıl veya vücut hastalığı bulunmamak",
-     "Yurt dışı diplomalar için YÖK denklik belgesi",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak",
-     "Aktif örgün eğitim öğrencisi olmamak"
+     "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
+     "Yükseköğretim Kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+     "Yurtdışından alınmış diplomalar için YÖK denklik belgesi.",
+     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
+     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak."
     ],
     "belge_zorunlu": [
-     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
+     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -8044,9 +7985,10 @@
       "yer": "Üniversite Hastanesi",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı sistemde çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8059,9 +8001,10 @@
       "yer": "Üniversite birimleri",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı sistemde çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8076,7 +8019,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı sistemde çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8116,10 +8059,11 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Boy 175 cm'den kısa olmamak",
-       "Kilo şartını sağlamak",
-       "7/24 vardiyalı çalışmaya engel durumu bulunmamak"
+       "Boy ve kilo şartını sağlamak",
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "5188 sayılı kanun şartlarını taşımak"
       ]
      },
      {
@@ -8155,7 +8099,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı sistemde çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -8398,7 +8342,7 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI 30.11.2026 (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "TÜRK-ALMAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI 30.11.2026 (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-11-24T10:15:58+00:00",
    "akademik": false,
    "puanlar": {},
@@ -8414,7 +8358,7 @@
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
-   "puan_kontrol_at": "2026-12-15T02:35:43+00:00",
+   "puan_kontrol_at": "2026-12-15T18:39:10+00:00",
    "ai": {
     "ozet": "Türk-Alman Üniversitesi Rektörlüğü sözleşmeli bilişim personeli alım ilanı yayınlamıştır.",
     "bolum": "belirtilmemis",
@@ -10027,7 +9971,7 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "SAVUNMA SANAYİİ BAŞKANLIĞI - PROJE BAZLI SÖZLEŞMELİ PERSONEL ALIMI GİRİŞ SINAVI 2026 (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kar | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "SAVUNMA SANAYİİ BAŞKANLIĞI - PROJE BAZLI SÖZLEŞMELİ PERSONEL ALIMI GİRİŞ SINAVI 2026 (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kar | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-11-19T09:20:17+00:00",
    "akademik": false,
    "puanlar": {},
@@ -10057,7 +10001,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
-   "puan_kontrol_at": "2026-12-15T02:50:53+00:00",
+   "puan_kontrol_at": "2026-12-15T18:39:11+00:00",
    "personel_alimi": true
   },
   {
@@ -23308,12 +23252,12 @@
      "Görevini yapmasına engel olabilecek hastalık bulunmamak",
      "KPSS puan türünden en az 50 puan almış olmak",
      "Kariyer Kapısı üzerinden başvuru yapmak",
-     "İlan edilen öğrenim düzeyinden mezun olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak"
+     "Belirtilen öğrenim düzeyinden mezun olmak",
+     "İlan edilen özel nitelikleri taşımak"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
-     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
+     "Özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -23334,15 +23278,17 @@
        "Bahçe Bitkileri",
        "Tarla Bitkileri",
        "Bitki Koruma",
-       "Toprak Bilimi ve Bitki Besleme",
+       "Toprak Bilimi",
        "Biyosistem Mühendisliği",
        "Tarımsal Genetik Mühendisliği",
+       "Tarım Teknolojisi",
        "Tarım Makineleri",
-       "Tarımsal Yapılar ve Sulama",
        "Tarımsal Biyoteknoloji",
        "Tarım Ekonomisi"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23359,6 +23305,8 @@
        "Gıda İşleme Mühendisliği"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23375,6 +23323,8 @@
        "Su Ürünleri Mühendisliği"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23390,6 +23340,8 @@
        "Balıkçılık Teknolojisi Mühendisliği"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23408,6 +23360,8 @@
        "Geomatik Mühendisliği"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23423,6 +23377,8 @@
        "Veteriner"
       ],
       "zorunlu_sartlar": [
+       "Veteriner lisans programından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23437,12 +23393,12 @@
       "bolumler": [
        "Biyoloji",
        "Tıbbi Biyolojik Bilimler",
-       "Biyoloji Bilimleri ve Biyomühendislik",
-       "Moleküler Biyoloji",
        "Moleküler Biyoloji ve Genetik",
        "Biyoteknoloji ve Moleküler Biyoloji"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23458,7 +23414,9 @@
        "Hukuk"
       ],
       "zorunlu_sartlar": [
+       "Hukuk lisans programından mezun olmak",
        "Avukatlık ruhsatnamesine sahip olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23472,10 +23430,11 @@
       "yer": "Taşra",
       "bolumler": [
        "Kimya",
-       "Kimya/Biyoloji Kimya",
-       "Kimya-Biyoloji"
+       "Kimya/Biyoloji Kimya"
       ],
       "zorunlu_sartlar": [
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23488,16 +23447,14 @@
       "kontenjan": "4",
       "yer": "Taşra",
       "bolumler": [
-       "İşçi Sağlığı ve İş Güvenliği",
        "İş Sağlığı ve Güvenliği",
        "Ceza İnfaz ve Güvenlik Hizmetleri",
        "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik",
-       "Güvenlik",
-       "Kamu Güvenlik ve Asayişin Sağlanması",
-       "Güvenlik ve Koruma"
+       "Savunma ve Güvenlik"
       ],
       "zorunlu_sartlar": [
+       "İlgili ön lisans programlarından mezun olmak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
@@ -23512,16 +23469,14 @@
       "kontenjan": "2",
       "yer": "Taşra",
       "bolumler": [
-       "İşçi Sağlığı ve İş Güvenliği",
        "İş Sağlığı ve Güvenliği",
        "Ceza İnfaz ve Güvenlik Hizmetleri",
        "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik",
-       "Güvenlik",
-       "Kamu Güvenlik ve Asayişin Sağlanması",
-       "Güvenlik ve Koruma"
+       "Savunma ve Güvenlik"
       ],
       "zorunlu_sartlar": [
+       "İlgili ön lisans programlarından mezun olmak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
@@ -23537,15 +23492,15 @@
       "yer": "Taşra",
       "bolumler": [
        "Muhasebe",
-       "Bilgisayar Destekli Muhasebe",
        "Büro Yönetimi",
        "Maliye",
        "İnsan Kaynakları",
        "Bilgisayar Programcılığı",
-       "Halkla İlişkiler",
-       "Personel"
+       "Halkla İlişkiler"
       ],
       "zorunlu_sartlar": [
+       "İlgili ön lisans programlarından mezun olmak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23562,9 +23517,11 @@
        "Turizm ve Seyahat İşletmeciliği",
        "Makine",
        "İş Makineleri Operatörlüğü",
-       "Otomotiv"
+       "Otomotiv Teknolojisi"
       ],
       "zorunlu_sartlar": [
+       "İlgili ön lisans programlarından mezun olmak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "En az B sınıfı sürücü belgesine sahip olmak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
@@ -23581,11 +23538,11 @@
        "Aşçılık",
        "Hazır Yemek ve Aşçılık",
        "Mutfak Yönetimi",
-       "Yemek Pişirme Teknikleri",
-       "Gastronomi ve Mutfak Sanatları",
-       "Gemi Aşçılığı"
+       "Gastronomi ve Mutfak Sanatları"
       ],
       "zorunlu_sartlar": [
+       "İlgili ön lisans programlarından mezun olmak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23605,6 +23562,8 @@
        "Yiyecek İçecek Hizmetleri"
       ],
       "zorunlu_sartlar": [
+       "İlgili ortaöğretim programlarından mezun olmak",
+       "KPSSP94 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      }
@@ -27372,7 +27331,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez ve İstanbul birimlerinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -27383,10 +27342,10 @@
     "kontenjan": "255",
     "ozel_sartlar": [
      "Türkiye Cumhuriyeti vatandaşı olmak",
-     "35 yaşını doldurmamış olmak",
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Güvenlik soruşturması sonucunun olumlu olması",
-     "İlan edilen pozisyonlardan yalnızca birine başvuru yapılabilir"
+     "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
+     "İlan edilen pozisyonlardan yalnızca birine başvuru yapmak"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -27604,8 +27563,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Tesisat Sistemleri",
-       "Isıtma ve Sıhhi Tesisat Sistemleri"
+       "Tesisat Teknolojisi ve İklimlendirme (Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27635,10 +27593,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Kaynakçılık",
-       "Metal Doğrama",
-       "Metal Levha İşlemeciliği",
-       "Sac İşleri"
+       "Metal Teknolojisi (Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27653,11 +27608,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Otomasyon Sistemleri",
-       "Görüntü ve Ses Sistemleri",
-       "Haberleşme Sistemleri",
-       "Elektronik ve Haberleşme",
-       "Güvenlik Sistemleri"
+       "Elektrik-Elektronik Teknolojisi (Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27672,9 +27623,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yüksek Gerilim Sistemleri",
-       "Elektrik Tesisatları ve Dağıtımı",
-       "Elektrik Tesisatları ve Pano Montörlüğü"
+       "Elektrik-Elektronik Teknolojisi (Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27686,31 +27635,10 @@
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "P94",
       "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
+      "kontenjan": "3",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
-       "Büro Makinaları Teknik Servisi",
-       "Elektrikli Cihazlar Teknik Servisi",
-       "Elektrikli Ev Aletleri Teknik Servisi",
-       "Endüstriyel Bakım Onarım"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Elektrik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "İstanbul İl Temsilciliği",
-      "bolumler": [
-       "Büro Makinaları Teknik Servisi",
-       "Elektrikli Cihazlar Teknik Servisi",
-       "Elektrikli Ev Aletleri Teknik Servisi",
-       "Endüstriyel Bakım Onarım"
+       "Elektrik-Elektronik Teknolojisi (Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27725,10 +27653,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Duvarcılığı",
-       "Yapı Dekorasyonculuğu",
-       "Yapı Yüzey Kaplama ve Yalıtım",
-       "Yapı Yüzey Kaplama"
+       "İnşaat Teknolojisi (Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27743,9 +27668,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Beton, Çimento ve Zemin Teknolojisi",
-       "Yapı Yüzey Kaplamacılığı",
-       "Yapı Yüzey Kaplama ve Yalıtım"
+       "İnşaat Teknolojisi (Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27760,9 +27683,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı İç Mekan Dekorasyonu",
-       "Cephe Sistemleri ve PVC Doğrama",
-       "PVC Doğrama İmalat ve Montajcılığı"
+       "İnşaat Teknolojisi (Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27774,23 +27695,8 @@
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "P94",
       "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Bilişim Teknolojileri"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Bilgisayar)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "İstanbul İl Temsilciliği",
+      "kontenjan": "3",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
        "Bilişim Teknolojileri"
       ],
@@ -27810,8 +27716,9 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
+       "Boy-kilo farkı şartı",
        "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27826,8 +27733,9 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
+       "Boy-kilo farkı şartı",
        "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27842,8 +27750,9 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
+       "Boy-kilo farkı şartı",
        "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27858,8 +27767,9 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
+       "Boy-kilo farkı şartı",
        "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27874,7 +27784,7 @@
       "zorunlu_sartlar": [
        "B sınıfı sürücü belgesi",
        "Psikoteknik raporu",
-       "Şoförlük görevini yapmaya engel sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27883,24 +27793,12 @@
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "P94",
       "taban_puan": "60",
-      "kontenjan": "96",
-      "yer": "Merkez Teşkilatı",
+      "kontenjan": "98",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Temizlik görevini yapmaya engel sağlık raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Temizlik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "İstanbul İl Temsilciliği",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Temizlik görevini yapmaya engel sağlık raporu"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -27916,7 +27814,7 @@
       ],
       "zorunlu_sartlar": [
        "En az 2 yıl aşçılık deneyimi",
-       "Aşçılık görevini yapmaya engel sağlık raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      }
     ],
@@ -29393,7 +29291,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Sadece erkek adaylar başvurabilir (Eski hükümlü alımı için)."
+     "Eski hükümlü alımı için sadece erkek adaylar başvurabilir."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -32398,30 +32296,32 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Atatürk Üniversitesi Rektörlüğü, 2026 KPSS puan sıralaması esas alınarak çeşitli birimlerinde istihdam edilmek üzere toplam 5 sözleşmeli personel alımı yapacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
-    "yas_siniri": "belirtilmemis",
+    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile toplam 5 sözleşmeli personel alımı yapacaktır.",
+    "bolum": "Psikoloji, Hasta ve Yaşlı Hizmetleri",
+    "egitim": "Lisans, Ortaöğretim",
+    "kpss_turu": "KPSS P3, KPSS P94",
+    "taban_puan": "60",
+    "yas_siniri": "Destek personeli için 35 yaşını doldurmamış olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "5",
     "ozel_sartlar": [
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-     "Arşiv araştırması sonucu olumlu olmak",
-     "Erkek adaylar için askerlik durumu uygun olmak",
-     "Nöbet usulü çalışmaya engel durumu bulunmamak",
-     "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak"
+     "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
+     "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
+     "Vardiyalı çalışma düzenine uyum sağlamak",
+     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
+     "Arşiv araştırması sonucunun olumlu olması"
     ],
-    "belge_zorunlu": [],
+    "belge_zorunlu": [
+     "Klinik Psikoloji alanında yüksek lisans belgesi"
+    ],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
       "unvan": "Psikolog",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
+      "kpss_turu": "KPSS P3",
       "taban_puan": "60",
       "kontenjan": "3",
       "yer": "Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü",
@@ -32429,6 +32329,7 @@
        "Psikoloji"
       ],
       "zorunlu_sartlar": [
+       "Psikoloji bölümü lisans mezunu olmak",
        "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
        "2026 KPSS P3 puan türünden en az 60 puan almış olmak"
       ]
@@ -32437,7 +32338,7 @@
       "unvan": "Destek Personeli",
       "egitim": "Ortaöğretim",
       "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
+      "kpss_turu": "KPSS P94",
       "taban_puan": "60",
       "kontenjan": "2",
       "yer": "Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü",
@@ -32445,8 +32346,9 @@
        "Hasta ve Yaşlı Hizmetleri"
       ],
       "zorunlu_sartlar": [
+       "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
        "2026 KPSS P94 puan türünden en az 60 puan almış olmak",
-       "Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak",
+       "35 yaşını doldurmamış olmak",
        "Vardiyalı çalışma düzenine uyum sağlamak"
       ]
      }
@@ -33318,22 +33220,14 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
-    },
-    {
-     "source_name": "Adalet Bakanlığı",
-     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
-     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Adalet Bakanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": false,
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-15T07:08:28+00:00",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "personel_alimi": true
+   "basvuru_tur": "genel"
   },
   {
    "id": 3285759732,
