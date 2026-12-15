@@ -1,6 +1,12 @@
 name: Ilan guncelleme
 
 on:
+  # Motor/kaynak güncellemeleri push edildiğinde de tam tarama yap.
+  # Botun ilanlar.json yayını bu yolları değiştirmediği için döngü oluşturmaz.
+  push:
+    paths:
+      - ".github/workflows/ilan-guncelle.yml"
+      - "source-update.txt"
   schedule:
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
