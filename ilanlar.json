@@ -1,311 +1,277 @@
 {
- "guncelleme": "2026-12-15T13:22:57+00:00",
- "son_kontrol": "2026-12-15T13:22:57+00:00",
+ "guncelleme": "2026-12-15T13:38:34+00:00",
+ "son_kontrol": "2026-12-15T13:38:34+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T13:16:25+00:00",
-   "son_deneme": "2026-12-15T13:16:25+00:00",
+   "son_basari": "2026-12-15T13:31:46+00:00",
+   "son_deneme": "2026-12-15T13:31:46+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 16,
-   "son_basari": "2026-12-15T13:16:26+00:00",
-   "son_deneme": "2026-12-15T13:16:26+00:00",
+   "son_basari": "2026-12-15T13:31:48+00:00",
+   "son_deneme": "2026-12-15T13:31:48+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:16:27+00:00",
-   "son_deneme": "2026-12-15T13:16:27+00:00",
+   "son_basari": "2026-12-15T13:31:49+00:00",
+   "son_deneme": "2026-12-15T13:31:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T13:16:29+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "son_deneme": "2026-12-15T13:32:07+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:16:30+00:00",
-   "son_deneme": "2026-12-15T13:16:30+00:00",
+   "son_basari": "2026-12-15T13:32:08+00:00",
+   "son_deneme": "2026-12-15T13:32:08+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:16:32+00:00",
-   "son_deneme": "2026-12-15T13:16:32+00:00",
+   "son_basari": "2026-12-15T13:32:11+00:00",
+   "son_deneme": "2026-12-15T13:32:11+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:16:33+00:00",
-   "son_deneme": "2026-12-15T13:16:33+00:00",
+   "son_basari": "2026-12-15T13:32:12+00:00",
+   "son_deneme": "2026-12-15T13:32:12+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:18:58+00:00",
-   "son_deneme": "2026-12-15T13:18:58+00:00",
+   "son_basari": "2026-12-15T13:34:54+00:00",
+   "son_deneme": "2026-12-15T13:34:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T13:19:01+00:00",
-   "son_deneme": "2026-12-15T13:19:01+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T13:35:12+00:00",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:19:04+00:00",
-   "son_deneme": "2026-12-15T13:19:04+00:00",
+   "son_basari": "2026-12-15T13:35:14+00:00",
+   "son_deneme": "2026-12-15T13:35:14+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:19:05+00:00",
-   "son_deneme": "2026-12-15T13:19:05+00:00",
+   "son_basari": "2026-12-15T13:35:15+00:00",
+   "son_deneme": "2026-12-15T13:35:15+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:19:07+00:00",
-   "son_deneme": "2026-12-15T13:19:07+00:00",
+   "son_basari": "2026-12-15T13:35:16+00:00",
+   "son_deneme": "2026-12-15T13:35:16+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T13:19:08+00:00",
-   "son_deneme": "2026-12-15T13:19:08+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 4
+   "son_deneme": "2026-12-15T13:35:35+00:00",
+   "sayi": 2
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T13:19:10+00:00",
-   "son_deneme": "2026-12-15T13:19:10+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T13:35:53+00:00",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
-   "son_deneme": "2026-12-15T13:19:11+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
+   "son_deneme": "2026-12-15T13:36:11+00:00",
    "sayi": 1
-  },
-  "Millî Eğitim Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
-   "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T13:19:12+00:00",
-   "sayi": 1
-  },
-  "Gençlik ve Spor Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T13:19:34+00:00",
-   "sayi": 0
-  },
-  "Gelir İdaresi Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:19:36+00:00",
-   "sayi": 0
-  },
-  "Orman Genel Müdürlüğü": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:19:39+00:00",
-   "son_deneme": "2026-12-15T13:19:39+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Merkez Bankası": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:19:42+00:00",
-   "son_deneme": "2026-12-15T13:19:42+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Enerji ve Tabii Kaynaklar Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:19:55+00:00",
-   "son_deneme": "2026-12-15T13:19:55+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Adalet Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-15T13:19:56+00:00",
-   "son_deneme": "2026-12-15T13:19:56+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
-  },
-  "Sosyal Güvenlik Kurumu": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:19:57+00:00",
-   "son_deneme": "2026-12-15T13:19:57+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 1
-  },
-  "Sağlık Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:19:59+00:00",
-   "son_deneme": "2026-12-15T13:19:59+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "DHMİ": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:20:02+00:00",
-   "son_deneme": "2026-12-15T13:20:02+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Ticaret Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:20:16+00:00",
-   "son_deneme": "2026-12-15T13:20:16+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Tarım ve Orman Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:20:38+00:00",
-   "sayi": 0
-  },
-  "AFAD": {
-   "durum": "eski",
-   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:20:39+00:00",
-   "sayi": 0
-  },
-  "Devlet Su İşleri": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:21:00+00:00",
-   "sayi": 0
-  },
-  "Karayolları Genel Müdürlüğü": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:21:21+00:00",
-   "sayi": 1
-  },
-  "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:22+00:00",
-   "son_deneme": "2026-12-15T13:21:22+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Kültür ve Turizm Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:24+00:00",
-   "son_deneme": "2026-12-15T13:21:24+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 1
-  },
-  "Hazine ve Maliye Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:26+00:00",
-   "son_deneme": "2026-12-15T13:21:26+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Jandarma Genel Komutanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:27+00:00",
-   "son_deneme": "2026-12-15T13:21:27+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
-  },
-  "Tapu ve Kadastro Genel Müdürlüğü": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:35+00:00",
-   "son_deneme": "2026-12-15T13:21:35+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 1
-  },
-  "YÖK / Üniversiteler İdari Personel": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:21:37+00:00",
-   "son_deneme": "2026-12-15T13:21:37+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T13:21:59+00:00",
-   "sayi": 0
   },
   "TÜİK": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tuik.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-15T13:06:51+00:00",
+   "son_deneme": "2026-12-15T13:36:32+00:00",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:06:53+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:36:34+00:00",
+   "son_deneme": "2026-12-15T13:36:34+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.tbmm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww",
    "son_basari": "2026-12-15T13:06:54+00:00",
+   "son_deneme": "2026-12-15T13:36:54+00:00",
    "sayi": 0
   },
   "TCDD": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tcdd.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-15T13:07:10+00:00",
+   "son_deneme": "2026-12-15T13:37:16+00:00",
+   "sayi": 0
+  },
+  "Millî Eğitim Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T09:56:43+00:00",
+   "sayi": 1
+  },
+  "Gençlik ve Spor Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:16:23+00:00",
+   "sayi": 0
+  },
+  "Gelir İdaresi Başkanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 0
+  },
+  "Orman Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:07:10+00:00",
+   "son_basari": "2026-12-15T13:19:39+00:00",
+   "sayi": 0
+  },
+  "Merkez Bankası": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:19:42+00:00",
+   "sayi": 0
+  },
+  "Enerji ve Tabii Kaynaklar Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:19:55+00:00",
+   "sayi": 0
+  },
+  "Adalet Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:19:56+00:00",
+   "sayi": 2
+  },
+  "Sosyal Güvenlik Kurumu": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:19:57+00:00",
+   "sayi": 1
+  },
+  "Sağlık Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:19:59+00:00",
+   "sayi": 0
+  },
+  "DHMİ": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:20:02+00:00",
+   "sayi": 0
+  },
+  "Ticaret Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:20:16+00:00",
+   "sayi": 0
+  },
+  "Tarım ve Orman Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 0
+  },
+  "AFAD": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 0
+  },
+  "Devlet Su İşleri": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 0
+  },
+  "Karayolları Genel Müdürlüğü": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 1
+  },
+  "Sanayi ve Teknoloji Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:22+00:00",
+   "sayi": 0
+  },
+  "Kültür ve Turizm Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:24+00:00",
+   "sayi": 1
+  },
+  "Hazine ve Maliye Bakanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:26+00:00",
+   "sayi": 0
+  },
+  "Jandarma Genel Komutanlığı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:27+00:00",
+   "sayi": 3
+  },
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:35+00:00",
+   "sayi": 1
+  },
+  "YÖK / Üniversiteler İdari Personel": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:21:37+00:00",
+   "sayi": 0
+  },
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -1199,7 +1165,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2321025/kamu-akademik-personel-akademik-personel-alimlari-sinop-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:50:38+00:00",
+   "puan_kontrol_at": "2026-12-15T13:38:28+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -2371,8 +2337,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 192029243,
@@ -4254,27 +4220,14 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00",
-   "personel_alimi": true
+   "archived_at": "2026-12-11T12:18:44+00:00"
   },
   {
    "id": 393279329,
@@ -4362,7 +4315,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur. | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendi | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur.\n | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur.\n",
+   "description": "Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur. | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendi | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur.\n | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur.\n | Bursa Teknik Üniversitesi Rektörlüğünden ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemiz birimlerine 657 sayılı Kanunun 48 inci, 2547 sayılı Kanunun 50/d maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin ilgili hükümleri uyarınca Araştırma Görevlisi alınacaktır. Başvurular https://basvuru.btu.edu.tr adresinden yapılacak olup şahsen ya da posta yoluyla başvurular kabul edilmeyecektir. Son başvuru tarihinde saat 23:59’da başvuru sistemi otomatik olarak kapanacaktır. Başvuracak adayların ilgili mevzuatta ve ilanda belirtilen şartları taşımaları gerekmektedir. İlanda belirtilen bilgiler kadro ilanına başvurmak için asgari koşul olup kadroya atanma hakkını sağlamaz. SINAV TAKVİMİ Duyuru başlama tarihi 08 Aralık 2026 Sınav giriş tarih ve saati 07 Ocak 2027 Saat: 10.00 Son başvuru tarihi ve saati 22 Aralık 2026 Saat: 23:59 Sonuç açıklama tarihi 15 Ocak 2027 Ön değerlendirme tarihi 30 Aralık 2026 Sonuçların ilan edileceği adres www.btu.edu.tr İLAN NO FAKÜLTE / BÖLÜM / ABD ADI KADRO ÜNVANI KD ALES PUAN TÜRÜ ADET ÖZEL ŞARTLAR B26-02/01 Mühendislik ve Doğa Bilimleri Elektrik-Elektronik Mühendisliği Elektronik Araştırma Görevlisi 6 SAY 1 Elektronik Mühendisliği, Elektrik- Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği lisans mezunu olmak, Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği veya Kontrol ve Otomasyon Mühendisliği anabilim dalında tezli yüksek lisans yapıyor olmak. B26-02/02 Mühendislik ve Doğa Bilimleri Veri Bilimi ve Analitiği Veri Bilimi ve Analitiği Araştırma Görevlisi 6 SAY 1 Bilgisayar Mühendisliği, Yazılım Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik lisans mezunu olmak, Bilgisayar Mühendisliği, Siber Güvenlik, Veri Bilimi ve Analitiği, Yapay Zeka ve Veri Bilimi, Yapay Zeka ve Makine Öğrenmesi, Endüstri Mühendisliği, Matematik Mühendisliği, Matematik veya İstatistik alanında tezli yüksek lisans yapıyor olmak. B26- 02/03 Mühendislik ve Doğa Bilimleri Yapay Zeka ve Makine Öğrenmesi Yapay Zeka ve Makine Öğrenmesi Araştırma Görevlisi 6 SAY 1 Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik-Elektronik Mühendisliği veya Yapay Zeka ve Makine Öğrenmesi lisans mezunu olmak, Yapay Zeka Mühendisliği, Yapay Zeka ve Veri Mühendisliği, Bilgisayar Mühendisliği, Yazılım Mühendisliği, Elektrik- Elektronik Mühendisliği, Yapay Zeka ve Makine Öğrenmesi veya Yapay Zeka anabilim dalında tezli yüksek lisans yapıyor olmak. BAŞVURU NOTLARI: 1- Araştırma Görevlisi kadrolarına başvuracak adayların Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ te belirlenen şartları sağlamaları gerekir. ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 2- Ön değerlendirme ve sonuçlar https://idari.btu.edu.tr/pdb adresinde ilan edilecektir. Üniversitemizin web adresinde yayınlanacak duyurular tebligat niteliğinde olup ayrıca yazılı tebligat yapılmayacaktır. 3- e-Devletten alınan okunaklı karekodlu diploma ve öğrenci belgeleri başvurularda kullanılabilir ancak atanmaya hak kazanan adaylar bu belgelerin aslını veya onaylısını teslim etmek zorundadır. 4- Rektörlük; sınav takviminde zorunlu hallerde değişiklik yapma hakkını saklı tutar, gerekli görülmesi halinde ilanın her aşaması iptal edilebilir. 5- Atanmaya hak kazanan adaydan, atanmasına ilişkin istenecek diğer belgeler sonuç açıklama tarihinde duyurulacaktır. 6- Araştırma Görevlisi için başvuran adayların, Lisansüstü Eğitim Öğretim Yönetmeliğinin 35 inci maddesinin 6 ncı fıkrası “Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptıramaz ve devam edilemez” hükmü gereğince sadece ilgili programda öğrencilik şartı aranmaktadır. Aksi takdirde başvurusu geçersiz sayılacaktır. 7- Başvuru vb. konularla ilgili iletişim bilgilerine Üniversitemizin web sayfası üzerinden ulaşılabilir. İlan olunur.\n",
    "checked_at": "2026-12-08T06:45:50+00:00",
    "puanlar": {},
    "akademik": true,
@@ -4380,7 +4333,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:50:38+00:00",
+   "puan_kontrol_at": "2026-12-15T13:38:28+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -6604,9 +6557,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim",
+    "egitim": "Ortaöğretim (Lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6616,9 +6569,9 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "5188 sayılı Kanun'un 10. maddesindeki şartları taşımak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirtilen boy ve kilo kriterlerini karşılamak"
+     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -6628,7 +6581,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6636,16 +6589,15 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
-       "29/12/1991 ve sonrası doğumlu olmak",
-       "Sağlık kurulu raporu almak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilo şartını sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6653,11 +6605,10 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
-       "29/12/1991 ve sonrası doğumlu olmak",
-       "Sağlık kurulu raporu almak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilo şartını sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
     ],
@@ -8010,19 +7961,20 @@
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "60",
-    "yas_siniri": "01.01.1991 ve sonrası doğumlu olmak",
+    "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı sistemde çalışmaya engel durumu bulunmamak.",
-     "Yurtdışı diplomalar için YÖK denklik belgesi sahibi olmak.",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
-     "Sadece bir pozisyona başvuru yapılabilir.",
-     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak."
+     "Vardiyalı sistemde çalışmaya engel durumu bulunmamak",
+     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak",
+     "Yurtdışı diplomalar için YÖK denklik belgesi",
+     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak",
+     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak"
     ],
     "belge_zorunlu": [
-     "Özel güvenlik görevlisi kimlik kartı"
+     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı",
+     "Sağlık kurulu raporu"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -8109,9 +8061,9 @@
       ],
       "zorunlu_sartlar": [
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Boy ve kilo şartını sağlamak",
-       "Silahlı/silahsız özel güvenlik kimlik kartına sahip olmak",
-       "7/24 vardiyalı çalışmaya engel durumu bulunmamak"
+       "Boy 175 cm'den kısa olmamak",
+       "Boy-kilo endeksi şartını sağlamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -23282,7 +23234,7 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatına 128 sözleşmeli personel alımı yapılacaktır.",
+    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatında çeşitli unvanlarda 128 sözleşmeli personel alımı yapılacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -23292,106 +23244,108 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "128",
     "ozel_sartlar": [
-     "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak.",
-     "KPSS P3, P93 veya P94 puan türünden asgari 50 ve üzerinde puan almak.",
-     "Kariyer Kapısı üzerinden başvuruda bulunmak."
+     "Görevini yapmasına engel olabilecek hastalık bulunmamak",
+     "KPSS puan türünden en az 50 puan almış olmak",
+     "Kariyer Kapısı üzerinden başvuru yapmak",
+     "İlan edilen öğrenim düzeyinden mezun olmak"
     ],
-    "belge_zorunlu": [],
+    "belge_zorunlu": [
+     "Avukatlık ruhsatnamesi",
+     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
+    ],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
-      "unvan": "Mühendis (Ziraat Mühendisi)",
+      "unvan": "Mühendis (Ziraat)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "18",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Ziraat Mühendisliği",
        "Hayvansal Üretim",
-       "Hayvansal Üretim ve Teknolojileri",
        "Zootekni",
        "Süt Teknolojisi",
-       "Bitkisel Üretim",
        "Bahçe Bitkileri",
        "Tarla Bitkileri",
        "Bitki Koruma",
-       "Toprak Bilimi ve Bitki Besleme",
+       "Toprak Bilimi",
        "Biyosistem Mühendisliği",
        "Tarımsal Genetik Mühendisliği",
        "Tarım Teknolojisi",
-       "Tarım Makineleri ve Teknolojileri Mühendisliği",
+       "Tarım Makineleri",
        "Tarımsal Biyoteknoloji",
        "Tarım Ekonomisi"
       ],
       "zorunlu_sartlar": [
        "İlgili lisans programlarından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Gıda Mühendisi)",
+      "unvan": "Mühendis (Gıda)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "8",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Gıda Mühendisliği",
        "Gıda İşleme Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Gıda Mühendisliği veya Gıda İşleme Mühendisliği lisans programından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Su Ürünleri Mühendisi)",
+      "unvan": "Mühendis (Su Ürünleri)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "2",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Su Ürünleri",
        "Su Ürünleri Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Su Ürünleri veya Su Ürünleri Mühendisliği lisans programından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "İlgili lisans programlarından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Balıkçılık Teknolojisi Mühendisi)",
+      "unvan": "Mühendis (Balıkçılık Teknolojisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "1",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Balıkçılık Teknolojisi Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Balıkçılık Teknolojisi Mühendisliği lisans programından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "İlgili lisans programından mezun olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Harita Mühendisi)",
+      "unvan": "Mühendis (Harita)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "10",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Jeodezi ve Fotogrametri Mühendisliği",
        "Jeodezi ve Haritacılık Mühendisliği",
@@ -23400,8 +23354,8 @@
       ],
       "zorunlu_sartlar": [
        "İlgili lisans programlarından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23411,14 +23365,14 @@
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "46",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Veteriner"
       ],
       "zorunlu_sartlar": [
        "Veteriner lisans programından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23428,19 +23382,17 @@
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "2",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Biyoloji",
        "Tıbbi Biyolojik Bilimler",
-       "Biyoloji Bilimleri ve Biyomühendislik",
-       "Moleküler Biyoloji",
        "Moleküler Biyoloji ve Genetik",
        "Biyoteknoloji ve Moleküler Biyoloji"
       ],
       "zorunlu_sartlar": [
        "İlgili lisans programlarından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23450,89 +23402,55 @@
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "8",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Hukuk"
       ],
       "zorunlu_sartlar": [
        "Hukuk lisans programından mezun olmak",
-       "Avukatlık ruhsatnamesine tercih işlemlerinin son günü itibarıyla sahip olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "Avukatlık ruhsatnamesine sahip olmak",
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Diğer Teknik Hizmet Personeli (Kimyager)",
+      "unvan": "Kimyager",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
       "taban_puan": "50",
       "kontenjan": "2",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Kimya",
-       "Kimya/Biyoloji Kimya",
-       "Kimya-Biyoloji"
+       "Kimya/Biyoloji Kimya"
       ],
       "zorunlu_sartlar": [
        "İlgili lisans programlarından mezun olmak",
-       "2026 yılı KPSSP3 puan türünden asgari 50 ve üzeri puan almak",
-       "Ulusal Gıda Referans Laboratuvar Müdürlüğünü tercih edecek adaylarda yabancı dil şartı",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP3 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Koruma ve Güvenlik Görevlisi (Silahlı/Silahsız)",
+      "unvan": "Koruma ve Güvenlik Görevlisi",
       "egitim": "Ön Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP93",
       "taban_puan": "50",
-      "kontenjan": "4",
-      "yer": "Taşra Teşkilatı",
+      "kontenjan": "6",
+      "yer": "Taşra",
       "bolumler": [
-       "İşçi Sağlığı ve İş Güvenliği",
        "İş Sağlığı ve Güvenliği",
        "Ceza İnfaz ve Güvenlik Hizmetleri",
        "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik",
-       "Güvenlik",
-       "Kamu Güvenlik ve Asayişin Sağlanması",
-       "Güvenlik ve Koruma"
+       "Savunma ve Güvenlik"
       ],
       "zorunlu_sartlar": [
        "İlgili ön lisans programlarından mezun olmak",
-       "2026 yılı KPSSP93 puan türünden asgari 50 ve üzeri puan almak",
-       "En az altı ay geçerlilik süresi bulunan silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "5188 sayılı Kanunun 10 uncu maddesindeki şartları taşımak",
+       "KPSSP93 puan türünden en az 50 puan almak",
+       "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (Silahlı)",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra Teşkilatı",
-      "bolumler": [
-       "İşçi Sağlığı ve İş Güvenliği",
-       "İş Sağlığı ve Güvenliği",
-       "Ceza İnfaz ve Güvenlik Hizmetleri",
-       "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik",
-       "Güvenlik",
-       "Kamu Güvenlik ve Asayişin Sağlanması",
-       "Güvenlik ve Koruma"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "2026 yılı KPSSP93 puan türünden asgari 50 ve üzeri puan almak",
-       "En az altı ay geçerlilik süresi bulunan silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "5188 sayılı Kanunun 10 uncu maddesindeki şartları taşımak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23542,21 +23460,19 @@
       "kpss_turu": "KPSSP93",
       "taban_puan": "50",
       "kontenjan": "14",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Muhasebe",
        "Büro Yönetimi",
        "Maliye",
        "İnsan Kaynakları",
        "Bilgisayar Programcılığı",
-       "Bilgi Yönetimi",
-       "Halkla İlişkiler",
-       "Personel"
+       "Halkla İlişkiler"
       ],
       "zorunlu_sartlar": [
        "İlgili ön lisans programlarından mezun olmak",
-       "2026 yılı KPSSP93 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP93 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23566,7 +23482,7 @@
       "kpss_turu": "KPSSP93",
       "taban_puan": "50",
       "kontenjan": "5",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Otobüs Şoförlüğü",
        "Turizm ve Seyahat İşletmeciliği",
@@ -23576,9 +23492,9 @@
       ],
       "zorunlu_sartlar": [
        "İlgili ön lisans programlarından mezun olmak",
-       "2026 yılı KPSSP93 puan türünden asgari 50 ve üzeri puan almak",
+       "KPSSP93 puan türünden en az 50 puan almak",
        "En az B sınıfı sürücü belgesine sahip olmak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23588,19 +23504,17 @@
       "kpss_turu": "KPSSP93",
       "taban_puan": "50",
       "kontenjan": "3",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
        "Aşçılık",
        "Hazır Yemek ve Aşçılık",
        "Mutfak Yönetimi",
-       "Yemek Pişirme Teknikleri",
-       "Gastronomi ve Mutfak Sanatları",
-       "Gemi Aşçılığı"
+       "Gastronomi ve Mutfak Sanatları"
       ],
       "zorunlu_sartlar": [
        "İlgili ön lisans programlarından mezun olmak",
-       "2026 yılı KPSSP93 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "KPSSP93 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
@@ -23610,18 +23524,18 @@
       "kpss_turu": "KPSSP94",
       "taban_puan": "50",
       "kontenjan": "3",
-      "yer": "Taşra Teşkilatı",
+      "yer": "Taşra",
       "bolumler": [
-       "Aile ve Tüketici Hizmetleri Alanı",
-       "Büro Yönetimi Alanı",
-       "Halkla İlişkiler Alanı",
-       "Konaklama ve Seyahat Hizmetleri Alanı",
-       "Yiyecek İçecek Hizmetleri Alanı"
+       "Aile ve Tüketici Hizmetleri",
+       "Büro Yönetimi",
+       "Halkla İlişkiler",
+       "Konaklama ve Seyahat Hizmetleri",
+       "Yiyecek İçecek Hizmetleri"
       ],
       "zorunlu_sartlar": [
-       "Lise ve dengi okulların belirtilen alan ve dallarından mezun olmak",
-       "2026 yılı KPSSP94 puan türünden asgari 50 ve üzeri puan almak",
-       "Görevini yapmasına engel olabilecek hastalık ve benzeri durumu bulunmamak"
+       "İlgili ortaöğretim alanlarından mezun olmak",
+       "KPSSP94 puan türünden en az 50 puan almak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      }
     ],
@@ -27388,7 +27302,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -29363,7 +29277,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Eski hükümlü alımı için sadece erkek adaylar başvurabilir."
+     "Sadece erkek adaylar başvuru yapabilir (Eski hükümlü alımı için)."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -29441,7 +29355,8 @@
       ],
       "zorunlu_sartlar": [
        "36 yaşından gün almamış olmak",
-       "Erkek olmak"
+       "Erkek aday olmak",
+       "Çok tehlikeli işlerde çalışmaya uygun sağlık raporu"
       ]
      }
     ],
@@ -32370,7 +32285,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile 5 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile toplam 5 sözleşmeli personel alımı yapacaktır.",
     "bolum": "Psikoloji, Hasta ve Yaşlı Hizmetleri",
     "egitim": "Lisans, Ortaöğretim",
     "kpss_turu": "KPSS P3, KPSS P94",
@@ -32382,8 +32297,8 @@
     "ozel_sartlar": [
      "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
      "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
-     "Vardiyalı çalışma düzenine uyum sağlamak",
      "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
+     "Vardiyalı çalışma düzenine uyum sağlamak",
      "Arşiv araştırması sonucunun olumlu olması"
     ],
     "belge_zorunlu": [
@@ -32403,9 +32318,10 @@
        "Psikoloji"
       ],
       "zorunlu_sartlar": [
-       "Psikoloji bölümü lisans mezunu olmak",
        "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
-       "2026 KPSS P3 puan türünden en az 60 puan almış olmak"
+       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+       "Arşiv araştırması sonucunun olumlu olması",
+       "Nöbet usulü çalışmaya engel bir durumun bulunmaması"
       ]
      },
      {
@@ -32420,10 +32336,11 @@
        "Hasta ve Yaşlı Hizmetleri"
       ],
       "zorunlu_sartlar": [
-       "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
-       "2026 KPSS P94 puan türünden en az 60 puan almış olmak",
        "35 yaşını doldurmamış olmak",
-       "Vardiyalı çalışma düzenine uyum sağlamak"
+       "Vardiyalı çalışma düzenine uyum sağlamak",
+       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+       "Arşiv araştırması sonucunun olumlu olması",
+       "Nöbet usulü çalışmaya engel bir durumun bulunmaması"
       ]
      }
     ],
@@ -33294,22 +33211,14 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
-    },
-    {
-     "source_name": "Adalet Bakanlığı",
-     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
-     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Adalet Bakanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": false,
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-15T07:08:28+00:00",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "personel_alimi": true
+   "basvuru_tur": "genel"
   },
   {
    "id": 3285759732,
@@ -35641,7 +35550,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:50:36+00:00",
+   "puan_kontrol_at": "2026-12-15T13:38:26+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -38691,7 +38600,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1 | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyet | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1\n | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1\n",
+   "description": "İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1 | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyet | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1\n | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1\n | İstanbul Beykent Üniversitesi Rektörlüğünden: ARAŞTIRMA GÖREVLİSİ ALIM İLANI Üniversitemizin aşağıda belirtilen Fakülte/Yüksekokul, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri ile 09.11.2018 tarih ve 30590 sayılı Resmi Gazete’de yayımlanan “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca 1 Araştırma Görevlisi alınacaktır. Fakülte / Yüksekokul Bölüm / Program Kadro Sayısı Kadro Unvanı Özel Koşullar ALES/ YDS Eş Değeri Puanı ALES Puan Türü Mühendislik- Mimarlık Fakültesi Bilgisayar Mühendisliği (İngilizce) 1 Araştırma Görevlisi Bilgisayar Mühendisliği, Yazılım Mühendisliği, Hesaplamalı Bilim ve Mühendislik veya Enformatik alanlarının birinde en az tezli yüksek lisans yapıyor olmak ALES:70 YDS: 50 SAY BAŞVURU VE SINAV TAKVİMİ Duyuru Başlangıç Tarihi : 06.12.2026 Son Başvuru Tarihi : 20.12.2026 Ön Değerlendirme Sonuçlarının İlanı : 22.12.2026 Yazılı Sınav Tarihi : 24.12.2026 Nihai Değerlendirme Tarihi : 25.12.2026 Başvurular Yazı İşleri Müdürlüğü’ne şahsen ve/veya posta yoluyla yapılmalıdır. Süresi içerisinde yapılmayan ya da eksik belgeli başvurular işleme alınmayacak olup, posta ile yapılan başvuruların son başvuru tarihine kadar ulaşmış olması gerekmektedir. Postada yaşanan gecikmeler dikkate alınmayacaktır. Adayların yukarıda belirtilen genel koşullara ek olarak tabloda yer alan özel koşulları da sağlamaları gerekmektedir. Belirtilen şartları taşımayan ve alan dışı olan başvurular dikkate alınmayacaktır. İSTENEN BELGELER 1. İstanbul Beykent Üniversitesi Rektörlüğüne hitaben yazılmış, başvurulan kadroyu ve iletişim bilgilerini içeren ıslak imzalı başvuru dilekçesi, 2. YÖK formatlı özgeçmiş, 3. Nüfus Cüzdanı Fotokopisi, 4. 2 Adet fotoğraf (son altı ay içinde çekilmiş olmalı), 5. Adli Sicil Kaydı Belgesi (e-Devlet üzerinden alınan belge), 6. Lisans /Yüksek Lisans /Doktora Diploması onaylı örneği (Diploma Yurt Dışından Alınmış İse YÖK Denklik Belgesi) (e-Devlet üzerinden alınan belge), 7. Lisans Transkript belgesinin aslı ya da onaylı örneği (e-Devlet üzerinden alınan belge), 8. ALES Belgesi, 9. Yabancı Dil Belgesi, 10. ALES muafiyeti için, görev yapılan yükseköğretim kurumlarından alınacak hizmet belgesi ve atama olur yazısı, 11. Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi (e-Devlet üzerinden alınan belge), 12. Deneyim şartını sağladığını gösterir hizmet belgesi, 13. Erkek adaylar için askerlikle ilgili terhis, tecil veya muaf olduğunu belirten belge (e-Devlet üzerinden alınan belge), 14. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni. Ön Değerlendirme Sonuçları ve Nihai değerlendirme Sonuçları Üniversitemizin www.beykent.edu.tr web adresinde yayınlanacak olup, bu aynı zamanda tebligat niteliğinde olacaktır. Ayrıca tebligat yapılmayacaktır. Aday Başvuruları: İstanbul Beykent Üniversitesi Beylikdüzü Yerleşkesi Beylikdüzü Rektörlük Binası Cumhuriyet Mahallesi, Lise Sokak No:5 Beykent, Büyükçekmece / İstanbul Not: 6698 sayılı Kişisel Verilerin Korunması Mevzuatı uyarınca hazırlanan Aydınlatma Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-aydinlatma-metni linkinden erişim sağlanabilmektedir. 6698 sayılı Kişisel Verilerin Korunması Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metnine https://www.beykent.edu.tr/beykent-hakkinda/kisisel-verilerin-korunmasi/kvk-mevzuat-uyarinca-akademik-personel-adayi-acik-riza-metni linkinden erişim sağlanabilmektedir. İLGİLİ BİRİM TELEFON / DAHİLİ MAİL ADRESİ Mühendislik-Mimarlık Fakültesi 444 1997 / 2030-2031 furkanguler@beykent.edu.tr esrademircioglu@beykent.edu.tr Duyurulur. 12568/2/1-1\n",
    "checked_at": "2026-12-07T07:01:13+00:00",
    "puanlar": {},
    "akademik": true,
@@ -38712,7 +38621,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:50:36+00:00",
+   "puan_kontrol_at": "2026-12-15T13:38:26+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
