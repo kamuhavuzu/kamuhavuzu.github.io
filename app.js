@@ -243,7 +243,7 @@ function uygun(i,d,durumHaric){
 
 /* ---------- çizim ---------- */
 function kaynakDurumRozeti(i){
- if(i.kontrol_gerekli) return '<span class="rozet r-kontrol" title="Bu ilan ikincil kaynaktan geldi veya zorunlu alanları eksik; başvurmadan önce kurumun/İŞKUR’un resmî ilanıyla doğrula">İlan doğrulaması gerekli</span>';
+ if(i.kontrol_gerekli) return '<span class="rozet r-kontrol" title="'+(i.kpss_tahmin?'KPSS puan türü öğrenim düzeyinden tahmin edildi; resmî ilanda doğrula. ':'')+'Bu ilan ikincil kaynaktan geldi veya zorunlu alanları eksik; başvurmadan önce kurumun/İŞKUR’un resmî ilanıyla doğrula">İlan doğrulaması gerekli</span>';
  if(String(i.source_name||'').includes('KamuPersonel.com.tr')) return '<span class="rozet r-kontrol" title="KamuPersonel.com.tr CC BY 4.0 açık verisinden derlendi; başvuru bağlantısı resmî olabilir ancak bağlayıcı metin kurum ilanıdır">İkincil açık veri</span>';
  let host='';try{host=new URL(String(i.link||'')).hostname.toLowerCase()}catch(e){}
  const resmi=host.endsWith('.gov.tr')||host==='gov.tr';
