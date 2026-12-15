@@ -162,3 +162,6 @@ html.uyg[data-gor="kurs"] .hero,html.uyg[data-gor="kurs"] .kh-vstrip{display:non
 .fav{min-width:42px;min-height:42px;display:inline-flex;align-items:center;justify-content:center}
 #uygFiltre .uyg-ch{padding:7px 12px;font-size:12.5px}
 #uygFiltre .uyg-fe{font-size:11px;margin-bottom:5px}
+
+/* Mobil uygulama görünümünde gelişmiş filtrelere erişim: web dışı görünümde gizlenmiş düğmeyi geri aç. */
+html.uyg[data-gor="ilan"] .mobil-filtre{display:block!important;width:100%;margin:0 0 10px;}
