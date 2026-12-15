@@ -26,7 +26,7 @@ function profile(){
   '<a href="'+esc(resmi.onlisans||"#")+'" target="_blank" rel="noopener noreferrer">Ön lisans</a> · '+
   '<a href="'+esc(resmi.lisans||"#")+'" target="_blank" rel="noopener noreferrer">Lisans</a> · '+
   '<a href="'+esc(resmi.ortaogretim||"#")+'" target="_blank" rel="noopener noreferrer">Ortaöğretim</a> · '+
-  '<a href="'+esc(resmi.duyuru||"#")+'" target="_blank" rel="noopener noreferrer">ÖSYM duyurusu</a>. 2026/2 sonuç tablosu ÖSYM listesinde henüz görünmüyor.";
+  '<a href="'+esc(resmi.duyuru||"#")+'" target="_blank" rel="noopener noreferrer">ÖSYM duyurusu</a>. 2026/2 sonuç tablosu ÖSYM listesinde henüz görünmüyor.';
 }
 function rowEmpty(){return{u:"",x:"",k:"",m:"",kod:"",nit:""}}
 function options(selected){return '<option value="">Unvan seç…</option>'+unvanlar().map(function(x){return '<option value="'+esc(x)+'"'+(x===selected?" selected":"")+'>'+esc(x)+'</option>'}).join("")+'<option value="__diger"'+(selected==="__diger"?" selected":"")+'>Diğer / elle yaz</option>'}
