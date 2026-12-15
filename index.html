@@ -797,6 +797,14 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
  header.ust .kh-theme-half svg{width:17px;height:17px}
  header.ust .kh-header-notify{flex-basis:36px!important;width:36px!important;min-width:36px!important}
 }</style>
+<style id="menu-konum">
+/* Mobil menü paneli: başlığa göre tam genişlikte, ekran dışına taşmaz */
+@media(max-width:700px){
+ header.ust .kap{position:static!important}
+ header.ust details.menu-katalog{position:static!important}
+ header.ust details.menu-katalog .menu{position:absolute!important;left:10px!important;right:10px!important;top:calc(100% + 6px)!important;width:auto!important;max-width:none!important;max-height:calc(100vh - 130px)!important}
+}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/icon-512.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
 </head>
 <body class="kr-yeni">
