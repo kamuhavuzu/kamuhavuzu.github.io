@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Download official ÖSYM KPSS-2025/2 PDFs and build validated position-level data."""
 from pathlib import Path
-import json, re, urllib.request
+import json, re, time, urllib.error, urllib.request
 import fitz
 
 OUT = Path("kpss-pdf-probe")
@@ -33,8 +33,21 @@ report={"period":"2025/2","source":"ÖSYM","files":{}}
 for name,url in SOURCES.items():
     target=OUT/f"{name}.pdf"
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 KamuHavuzu"})
-    with urllib.request.urlopen(req,timeout=90) as response: data=response.read()
-    if not data.startswith(b"%PDF"): raise RuntimeError(f"{name}: not a PDF")
+    last_error=None
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req,timeout=90) as response:
+                data=response.read()
+            if not data.startswith(b"%PDF"):
+                raise RuntimeError(f"{name}: not a PDF")
+            break
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_error=exc
+            if attempt == 4:
+                raise RuntimeError(f"{name}: PDF download failed after 5 attempts: {last_error}") from exc
+            wait=min(2 ** attempt, 16)
+            print(f"{name}: temporary download error; retry {attempt + 1}/4 in {wait}s: {exc}", flush=True)
+            time.sleep(wait)
     target.write_bytes(data)
     doc=fitz.open(target)
     text="\n".join(page.get_text("text",sort=True) for page in doc)
