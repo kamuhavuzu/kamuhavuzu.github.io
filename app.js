@@ -1180,7 +1180,7 @@ $('modal').addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden)modalKapat();
   if(e.key==='Enter'&&e.target.matches&&e.target.matches('article.ilan')) modalAc(e.target.dataset.id)});
-$('mobilFiltre').addEventListener('click',()=>$('filtrePanel').classList.toggle('acik'));
+$('mobilFiltre').addEventListener('click',()=>{const acik=$('filtrePanel').classList.toggle('acik');$('mobilFiltre').setAttribute('aria-expanded',String(acik));$('mobilFiltre').textContent=acik?'Filtreleri kapat':'Filtreleri aç'});
 $('btnTema').addEventListener('click',()=>{const r=document.documentElement,k=matchMedia('(prefers-color-scheme:dark)').matches;
   const simdi=r.dataset.tema||(k?'koyu':'acik');const yeni=simdi==='koyu'?'acik':'koyu';r.dataset.tema=yeni;yaz('k_tema',yeni)});
 
