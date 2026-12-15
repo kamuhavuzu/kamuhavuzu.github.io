@@ -173,7 +173,7 @@ function kaydet(){const d=durum();['egitim','bolum','tur','puan','sehir','kurum'
 function yasSartiUygun(i,yas,ekMetin){
   if(!(yas>0))return null;
   const t=norm(String(ekMetin||'')+' '+String(i.metinN||''));
-  const m=t.match(/(\\d{2})\\s*YASINI\\s*DOLDURMAMIS|(\\d{2})\\s*YASINDAN\\s*GUN\\s*ALMAMIS|EN FAZLA\\s*(\\d{2})\\s*YASINDA|(\\d{2})\\s*YASINDAN\\s*BUYUK\\s*OLMAMAK/);
+  const m=t.match(/(\d{2})\s*YASINI\s*DOLDURMAMIS|(\d{2})\s*YASINDAN\s*GUN\s*ALMAMIS|EN FAZLA\s*(\d{2})\s*YASINDA|(\d{2})\s*YASINDAN\s*BUYUK\s*OLMAMAK/);
   if(m){
     const limit=Number(m[1]||m[2]||m[3]||m[4]);
     return m[1]||m[2]?yas<limit:yas<=limit;
@@ -208,12 +208,18 @@ function uygun(i,d,durumHaric){
     if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
     if(/(?:engelli[^.]{0,45}(?:kadro|aday|stat[uü]|rapor|olmak)|ekpss)/i.test(metin)&&!d.engelli)return false;
     if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
-    const ogrenciOlmamak=/\\bOGRENCI\\b[^.]{0,65}\\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\\b/.test(metin);
-    const ogrenciOlmak=!ogrenciOlmamak&&/\\bOGRENCI\\b[^.]{0,65}\\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\\b/.test(metin);
+    const ogrenciOlmamak=/\bOGRENCI\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
+    const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
     if(ogrenciOlmamak&&d.ogrenci)return false;
     if(ogrenciOlmak&&!d.ogrenci)return false;
-    if(d.hicCalismadi&&/(en az \d+ gün|\d+ gün sigortalı|sigortalı çalışma süresi)/i.test(metin))return false;
-    if(d.sgkGun>0){const req=metin.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet)/i);if(req&&d.sgkGun<Number(req[1]))return false;}
+    const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
+    if(d.hicCalismadi&&sigortaSarti)return false;
+    const sgkSarti=metin.match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
+    if(d.sgkGun>0&&sgkSarti&&d.sgkGun<Number(sgkSarti[1]))return false;
+    const stajSarti=/\bSTAJ\b[^.]{0,70}(?:YAPMIS|TAMAMLAMIS|YAPMAK|ZORUNLU)/.test(metin);
+    if(d.hicCalismadi&&stajSarti)return false;
+    const stajGunSarti=metin.match(/(?:EN AZ|ASGARI)\s*(\d{1,4})\s*(?:GUN\s*)?STAJ/);
+    if(d.stajGun>0&&stajGunSarti&&d.stajGun<Number(stajGunSarti[1]))return false;
   }
   if(d.belge){const b=i.ai&&typeof i.ai==='object'?[].concat(i.ai.belge_zorunlu||[],i.ai.belge_avantaj||[]).join(' '):'';if(!norm(b).includes(d.belge)) return false}
   if(d.kurum&&d.kurum!=='Tümü'&&i.tur!==d.kurum) return false;
@@ -372,13 +378,13 @@ function pozisyonDurumlari(i,d){
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
   const ozelMetin=temiz(ozel.join(' '));
-  const yasKosulu=/\\b\\d{2}\\s*YASINI\\s*DOLDURMAMIS|\\b\\d{2}\\s*YASINDAN\\s*GUN\\s*ALMAMIS|EN FAZLA\\s*\\d{2}\\s*YASINDA|\\b\\d{2}\\s*YASINDAN\\s*BUYUK\\s*OLMAMAK/.test(ozelMetin)||i.yasMax>0;
+  const yasKosulu=/\b\d{2}\s*YASINI\s*DOLDURMAMIS|\b\d{2}\s*YASINDAN\s*GUN\s*ALMAMIS|EN FAZLA\s*\d{2}\s*YASINDA|\b\d{2}\s*YASINDAN\s*BUYUK\s*OLMAMAK/.test(ozelMetin)||i.yasMax>0;
   if(yasKosulu){
    const ok=d.yas>0?yasSartiUygun(i,d.yas,ozelMetin):null;
    ekle('Yaş şartı',ok,ok===null?'Yaşın profilinde belirtilmedi':'İstenen yaş koşulu ile profilindeki yaş karşılaştırıldı');
   }
-  const ogrenciOlmamak=/\\bOGRENCI\\b[^.]{0,65}\\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\\b/.test(ozelMetin);
-  const ogrenciOlmak=!ogrenciOlmamak&&/\\bOGRENCI\\b[^.]{0,65}\\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\\b/.test(ozelMetin);
+  const ogrenciOlmamak=/\bOGRENCI\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
+  const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
   if(ogrenciOlmamak)ekle('Öğrencilik şartı',!d.ogrenci,'Bu pozisyon örgün öğretim öğrencisi olmamayı şart koşuyor');
   else if(ogrenciOlmak)ekle('Öğrencilik şartı',!!d.ogrenci,'Bu pozisyon öğrenci olmayı şart koşuyor');
   if(/ENGELLI[^.]{0,60}(?:STATU|KADRO|ADAY|RAPOR|OLMAK)|EKPSS/.test(ozelMetin))
@@ -389,7 +395,7 @@ function pozisyonDurumlari(i,d){
    else if(d.sgkGun>0||d.sigortali)ekle('Sigortalı çalışma',null,'İlanda istenen sigortalı çalışma süresini resmî şartlardan doğrula');
    else ekle('Sigortalı çalışma',null,'Sigortalı çalışma bilgisi profilinde belirtilmedi');
   }
-  const stajSarti=/\\bSTAJ\\b[^.]{0,70}(?:YAPMIS|TAMAMLAMIS|YAPMAK|ZORUNLU)/.test(ozelMetin);
+  const stajSarti=/\bSTAJ\b[^.]{0,70}(?:YAPMIS|TAMAMLAMIS|YAPMAK|ZORUNLU)/.test(ozelMetin);
   if(stajSarti){
    if(d.hicCalismadi)ekle('Staj şartı',false,'Profilinde staj yapmadığını belirttin');
    else if(d.stajGun>0)ekle('Staj şartı',null,'Staj süresi ilanın resmî şartlarıyla doğrulanmalı');
