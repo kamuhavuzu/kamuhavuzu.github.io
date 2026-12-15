@@ -53,3 +53,20 @@ jobs:
             exit 1
           fi
           cat "$LOG_FILE"
+      - name: Bildirim zamani geldi mi (ozel depodaki zamanlayici guvenilmez; buradan tetiklenir)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.MOTOR_TOKEN }}
+        run: |
+          cd motor
+          GEREKLI="$(python bildirim_gonder.py gerekli)"
+          echo "bildirim gerekli mi: $GEREKLI"
+          if [ "$GEREKLI" = "evet" ]; then
+            if gh workflow run bildirim.yml -R kamuhavuzu/kamuhavuzu-motor --ref main -f mod=otomatik; then
+              echo "Bildirim calismasi tetiklendi."
+            else
+              echo "Bildirim tetiklenemedi: MOTOR_TOKEN'in kamuhavuzu-motor deposunda 'Actions: Read and write' izni olmali."
+              exit 1
+            fi
+          fi
