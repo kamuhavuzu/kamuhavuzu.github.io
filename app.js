@@ -329,6 +329,16 @@ function unvanBolumIpucu(unvan){
  for(const [re,ad,anah] of UNVAN_BOLUM) if(re.test(u)) return {ad,anah};
  return null;
 }
+function egitimSeviyesiEslesir(ilanEgitimi, profilEgitimi){
+  const e=norm(String(ilanEgitimi||'')).replace(/[^A-Z0-9]+/g,' ').trim();
+  const p=norm(String(profilEgitimi||'')).replace(/[^A-Z0-9]+/g,' ').trim();
+  if(!e||!p)return false;
+  if(/ON\s*LISANS|ONLISANS/.test(p))return /\bON\s*LISANS\b|\bMESLEK YUKSEKOKULU\b/.test(e);
+  if(/ORTAOGRETIM|LISE/.test(p))return /\bORTAOGRETIM\b|\bLISE\b/.test(e);
+  if(/LISANSUSTU|YUKSEK LISANS|DOKTORA|UZMANLIK/.test(p))return /LISANSUSTU|YUKSEK LISANS|DOKTORA|UZMANLIK|TEZLI YUKSEK/.test(e);
+  if(/^LISANS$/.test(p))return /\bLISANS\b/.test(e)&&!/LISANSUSTU|YUKSEK LISANS/.test(e);
+  return e===p||e.includes(p)||p.includes(e);
+}
 function pozisyonDurumlari(i,d){
  const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
  if(!ps.length)return null;
@@ -341,7 +351,7 @@ function pozisyonDurumlari(i,d){
   if(/^(HERHANGI|TUM EGITIM DUZEYLERI|YOK|ISTENMIYOR)$/.test(eg)){
    ekle('Öğrenim düzeyi',true,'Pozisyon için belirli bir öğrenim düzeyi kısıtı görünmüyor');
   }else if(eg&&eg!=='BELIRTILMEMIS'){
-   if(d.egitim)ekle('Öğrenim düzeyi',eg.includes(temiz(d.egitim))||temiz(d.egitim).includes(eg),p.egitim);
+   if(d.egitim)ekle('Öğrenim düzeyi',egitimSeviyesiEslesir(p.egitim,d.egitim),p.egitim);
    else ekle('Öğrenim düzeyi',null,'Profilinde eğitim düzeyi seçilmedi');
   }else ekle('Öğrenim düzeyi',null,'Pozisyona özel eğitim şartı net çıkarılamadı');
   const bk=temiz(p.bolum_kosulu).replace(/[^A-Z0-9]/g,'');
