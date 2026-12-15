@@ -1,317 +1,273 @@
 {
- "guncelleme": "2026-12-15T09:38:02+00:00",
- "son_kontrol": "2026-12-15T09:38:02+00:00",
+ "guncelleme": "2026-12-15T09:54:27+00:00",
+ "son_kontrol": "2026-12-15T09:54:27+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T09:31:31+00:00",
-   "son_deneme": "2026-12-15T09:31:31+00:00",
+   "son_basari": "2026-12-15T09:46:48+00:00",
+   "son_deneme": "2026-12-15T09:46:48+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 17,
-   "son_basari": "2026-12-15T09:31:33+00:00",
-   "son_deneme": "2026-12-15T09:31:33+00:00",
+   "son_basari": "2026-12-15T09:46:50+00:00",
+   "son_deneme": "2026-12-15T09:46:50+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:31:34+00:00",
-   "son_deneme": "2026-12-15T09:31:34+00:00",
+   "son_basari": "2026-12-15T09:46:51+00:00",
+   "son_deneme": "2026-12-15T09:46:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T09:31:36+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
+   "son_deneme": "2026-12-15T09:47:10+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T09:31:37+00:00",
-   "son_deneme": "2026-12-15T09:31:37+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T09:47:29+00:00",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:31:40+00:00",
-   "son_deneme": "2026-12-15T09:31:40+00:00",
+   "son_basari": "2026-12-15T09:47:33+00:00",
+   "son_deneme": "2026-12-15T09:47:33+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:31:41+00:00",
-   "son_deneme": "2026-12-15T09:31:41+00:00",
+   "son_basari": "2026-12-15T09:47:34+00:00",
+   "son_deneme": "2026-12-15T09:47:34+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:33:52+00:00",
-   "son_deneme": "2026-12-15T09:33:52+00:00",
+   "son_basari": "2026-12-15T09:50:19+00:00",
+   "son_deneme": "2026-12-15T09:50:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T09:33:53+00:00",
-   "son_deneme": "2026-12-15T09:33:53+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T09:50:37+00:00",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:33:56+00:00",
-   "son_deneme": "2026-12-15T09:33:56+00:00",
+   "son_basari": "2026-12-15T09:50:41+00:00",
+   "son_deneme": "2026-12-15T09:50:41+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:33:58+00:00",
-   "son_deneme": "2026-12-15T09:33:58+00:00",
+   "son_basari": "2026-12-15T09:50:42+00:00",
+   "son_deneme": "2026-12-15T09:50:42+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:33:59+00:00",
-   "son_deneme": "2026-12-15T09:33:59+00:00",
+   "son_basari": "2026-12-15T09:50:43+00:00",
+   "son_deneme": "2026-12-15T09:50:43+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
    "son_basari": "2026-12-15T09:34:00+00:00",
-   "son_deneme": "2026-12-15T09:34:00+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 4
+   "son_deneme": "2026-12-15T09:51:02+00:00",
+   "sayi": 2
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "tamam",
-   "yeni": 2,
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
    "son_basari": "2026-12-15T09:34:03+00:00",
-   "son_deneme": "2026-12-15T09:34:03+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T09:51:21+00:00",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by NameResolutionError(\"HTTPSConnection",
-   "son_deneme": "2026-12-15T09:34:13+00:00",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
+   "son_deneme": "2026-12-15T09:51:39+00:00",
    "sayi": 1
+  },
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T09:51:59+00:00",
+   "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.gib.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:34:18+00:00",
+   "son_deneme": "2026-12-15T09:52:40+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
-   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:34:19+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:34:40+00:00",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:34:42+00:00",
-   "son_deneme": "2026-12-15T09:34:42+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:34:43+00:00",
-   "son_deneme": "2026-12-15T09:34:43+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TCDD": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:34:48+00:00",
-   "son_deneme": "2026-12-15T09:34:48+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T09:34:51+00:00",
    "sayi": 1
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:35:12+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:35:32+00:00",
    "sayi": 1
   },
   "TÜİK": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tuik.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:20:36+00:00",
-   "son_deneme": "2026-12-15T09:35:44+00:00",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:35:45+00:00",
-   "son_deneme": "2026-12-15T09:35:45+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:35:49+00:00",
-   "son_deneme": "2026-12-15T09:35:49+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:03+00:00",
-   "son_deneme": "2026-12-15T09:36:03+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "yeni": 1,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:05+00:00",
-   "son_deneme": "2026-12-15T09:36:05+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 3
+   "sayi": 2
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:06+00:00",
-   "son_deneme": "2026-12-15T09:36:06+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Sağlık Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:08+00:00",
-   "son_deneme": "2026-12-15T09:36:08+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "DHMİ": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:12+00:00",
-   "son_deneme": "2026-12-15T09:36:12+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:23+00:00",
-   "son_deneme": "2026-12-15T09:36:23+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:24+00:00",
-   "son_deneme": "2026-12-15T09:36:24+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:26+00:00",
-   "son_deneme": "2026-12-15T09:36:26+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Hazine ve Maliye Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:27+00:00",
-   "son_deneme": "2026-12-15T09:36:27+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:29+00:00",
-   "son_deneme": "2026-12-15T09:36:29+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:36+00:00",
-   "son_deneme": "2026-12-15T09:36:36+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T09:36:39+00:00",
-   "son_deneme": "2026-12-15T09:36:39+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T09:37:00+00:00",
-   "sayi": 0
-  },
-  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
-   "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_basari": "2026-12-12T10:16:23+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -2377,8 +2333,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 192029243,
@@ -3096,7 +3052,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
-   "description": "Uşak Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Kanun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik (güncel haline https://www.mevzuat.gov.tr adresinden ulaşılabilir) hükümleri uyarınca Öğretim Elemanı alınacaktır. Genel ve Özel Şartlar - Adayların 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımaları gerekmektedir. - ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. - Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. - Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. - Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az (Değişik ibare:RG-18/5/2021-31485) 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. Muafiyet - Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14. maddesinde yer alan hükümler uygulanacaktır. Başvuruda İstenilen Belgeler - Başvuru Formu (Personel Adayı Formları https://personel.usak.edu.tr/menu/43112 adresinden temin edilebilip eksiksiz doldurulmalıdır.) - Özgeçmiş (Yükseköğretim Kurumlarında çalışanlar YÖKSİS’ten alacaklardır) - ALES sınav sonuç belgesi (Geçerliliği devam eden) - Yabancı Dil Sınav Sonuç Belgesi (İlan edilen kadroya bağlı olarak) - Onaylı Diplomalar veya e-Devlet kapısından alınan barkodlu mezun belgeleri (Lisans, Yüksek Lisans, Doktora/Uzmanlık/Sanatta Yeterlik) - Lisansüstü Öğrenci olma şartı aranan kadrolar için onaylı öğrenci belgesi (e-Devlet barkodlu öğrenci belgesi geçerlidir.) - Onaylı Lisans Transkripti (e- Devlet barkodlu belge geçerlidir.) - 2 adet Vesikalık Fotoğraf (Son altı ay içerisinde çekilmiş) - Erkek adaylar için; Askerlikle ilgili terhis, tecilli veya muaf olduğuna dair askerlik belgesi (e-Devlet kapısından alınan belge geçerlidir.) - Onaylı hizmet belgesi veya e-Devlet Kapısı HİTAP programından alınan hizmet belgesi. (Kamu kurumunda görev yapan/görev yapmış olan adaylar için) - Tecrübe şartı bulunan kadrolar için; Yaptığı işi ve ünvanını gösterir onaylı çalışma belgesi ile e-Devlet üzerinden alınan SGK Tescil ve Hizmet Dökümü - Nüfus Cüzdanı veya T.C. Kimlik Kartı Fotokopisi ve Adli Sicil Kaydı (e-Devlet Çıktısı geçerlidir.) Açıklamalar - Öğretim üyesi dışındaki öğretim elemanı kadrolarına başvurularda kullanılacak ALES puan türleri ile ilgili Yükseköğretim Kurulu Başkanlığı Yürütme Kurulu’nun 23.08.2017 tarihli kararı https://personel.usak.edu.tr/menu/43112 adresi Personel Adayı Formları başlığı altında yer almaktadır. - Gerçeğe aykırı belge ile başvuru yapanlar ya da beyanda bulunanların atamaları yapılmayacak, yapılmış ise iptal edilecektir ve haklarında yasal işlem başlatılacaktır. - Bir adayın sadece bir kadroya başvurma imkânı vardır. Başvuru evrakları iade edilmeyecektir. - Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması ve öğrenim belgelerine eklenmesi gerekmektedir. - İdare uygun gördüğü takdirde ilanın her aşaması iptal edilebilir. İdare ilanda, ilan ve sınav takviminde değişiklik yapma hakkını saklı tutar. - Postadaki gecikmelerden, yanlış birime başvurulardan ve eksik belgeli başvurulardan Üniversitemiz sorumlu değildir. - Bu konularda ayrıca bir duyuru yapılmayacaktır. Üniversitemiz internet adresinde yayınlanacak duyurular tebligat niteliğindedir. İLAN VE SINAV TAKVİMİ Başvuru Yeri Kadro İlanına Çıkılan Birim Ön Değerlendirme Açıklama Tarihi 17.12.2026 Başvuru Şekli Şahsen veya Posta Sınav Giriş Tarihi 21.12.2026 Duyuru Başlama Tarihi (İlan Tarihi) 27.11.2026 Sonuç Açıklama Tarihi 24.12.2026 Son Başvuru Tarihi 14.12.2026 (mesai bitimi) Sonuçların Açıklanacağı Adres http://www.usak.edu.tr Kadro No Ünvan Derece Birim Bölüm Anabilim /Anasanat Dalı/ Program Adet İlan Açıklaması 154778 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 2 SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU DİŞÇİLİK HİZMETLERİ BÖLÜMÜ AĞIZ VE DİŞ SAĞLIĞI PR. 1 Üniversitelerin Diş Hekimliği Fakültelerinden mezun olmak ve mezuniyeti sonrasında alanında en az 4 (dört) yıl tecrübeye sahip olmak. 154780 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 2 ULUBEY MESLEK YÜKSEKOKULU FİNANS-BANKACILIK VE SİGORTACILIK BÖLÜMÜ BANKACILIK VE SİGORTACILIK PR. 1 Fakültelerin İşletme bölümü lisans mezunu olmak ve Yönetim ve Organizasyon anabilim dalında tezli yüksek lisans yapmış olmak. Yüksek lisans mezuniyeti sonrası Yükseköğretim kurumlarında en az 3 (üç) yıl ders verme deneyimine sahip olmak. 154723 ÖĞRETİM GÖREVLİSİ (UYGULAMALI BİRİM) 3 DİŞ HEKİMLİĞİ FAKÜLTESİ KLİNİK BİLİMLER BÖLÜMÜ AĞIZ, DİŞ VE ÇENE CERRAHİSİ ANABİLİM DALI 1 Uzmanlığını Ağız, Diş ve Çene Cerrahisi alanında  | \n | \n",
+   "description": "Uşak Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemiz birimlerine 2547 sayılı Kanun ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik (güncel haline https://www.mevzuat.gov.tr adresinden ulaşılabilir) hükümleri uyarınca Öğretim Elemanı alınacaktır. Genel ve Özel Şartlar - Adayların 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımaları gerekmektedir. - ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. - Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. - Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. - Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az (Değişik ibare:RG-18/5/2021-31485) 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. Muafiyet - Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14. maddesinde yer alan hükümler uygulanacaktır. Başvuruda İstenilen Belgeler - Başvuru Formu (Personel Adayı Formları https://personel.usak.edu.tr/menu/43112 adresinden temin edilebilip eksiksiz doldurulmalıdır.) - Özgeçmiş (Yükseköğretim Kurumlarında çalışanlar YÖKSİS’ten alacaklardır) - ALES sınav sonuç belgesi (Geçerliliği devam eden) - Yabancı Dil Sınav Sonuç Belgesi (İlan edilen kadroya bağlı olarak) - Onaylı Diplomalar veya e-Devlet kapısından alınan barkodlu mezun belgeleri (Lisans, Yüksek Lisans, Doktora/Uzmanlık/Sanatta Yeterlik) - Lisansüstü Öğrenci olma şartı aranan kadrolar için onaylı öğrenci belgesi (e-Devlet barkodlu öğrenci belgesi geçerlidir.) - Onaylı Lisans Transkripti (e- Devlet barkodlu belge geçerlidir.) - 2 adet Vesikalık Fotoğraf (Son altı ay içerisinde çekilmiş) - Erkek adaylar için; Askerlikle ilgili terhis, tecilli veya muaf olduğuna dair askerlik belgesi (e-Devlet kapısından alınan belge geçerlidir.) - Onaylı hizmet belgesi veya e-Devlet Kapısı HİTAP programından alınan hizmet belgesi. (Kamu kurumunda görev yapan/görev yapmış olan adaylar için) - Tecrübe şartı bulunan kadrolar için; Yaptığı işi ve ünvanını gösterir onaylı çalışma belgesi ile e-Devlet üzerinden alınan SGK Tescil ve Hizmet Dökümü - Nüfus Cüzdanı veya T.C. Kimlik Kartı Fotokopisi ve Adli Sicil Kaydı (e-Devlet Çıktısı geçerlidir.) Açıklamalar - Öğretim üyesi dışındaki öğretim elemanı kadrolarına başvurularda kullanılacak ALES puan türleri ile ilgili Yükseköğretim Kurulu Başkanlığı Yürütme Kurulu’nun 23.08.2017 tarihli kararı https://personel.usak.edu.tr/menu/43112 adresi Personel Adayı Formları başlığı altında yer almaktadır. - Gerçeğe aykırı belge ile başvuru yapanlar ya da beyanda bulunanların atamaları yapılmayacak, yapılmış ise iptal edilecektir ve haklarında yasal işlem başlatılacaktır. - Bir adayın sadece bir kadroya başvurma imkânı vardır. Başvuru evrakları iade edilmeyecektir. - Yabancı ülkelerden alınan diplomaların denkliğinin onaylanmış olması ve öğrenim belgelerine eklenmesi gerekmektedir. - İdare uygun gördüğü takdirde ilanın her aşaması iptal edilebilir. İdare ilanda, ilan ve sınav takviminde değişiklik yapma hakkını saklı tutar. - Postadaki gecikmelerden, yanlış birime başvurulardan ve eksik belgeli başvurulardan Üniversitemiz sorumlu değildir. - Bu konularda ayrıca bir duyuru yapılmayacaktır. Üniversitemiz internet adresinde yayınlanacak duyurular tebligat niteliğindedir. İLAN VE SINAV TAKVİMİ Başvuru Yeri Kadro İlanına Çıkılan Birim Ön Değerlendirme Açıklama Tarihi 17.12.2026 Başvuru Şekli Şahsen veya Posta Sınav Giriş Tarihi 21.12.2026 Duyuru Başlama Tarihi (İlan Tarihi) 27.11.2026 Sonuç Açıklama Tarihi 24.12.2026 Son Başvuru Tarihi 14.12.2026 (mesai bitimi) Sonuçların Açıklanacağı Adres http://www.usak.edu.tr Kadro No Ünvan Derece Birim Bölüm Anabilim /Anasanat Dalı/ Program Adet İlan Açıklaması 154778 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 2 SAĞLIK HİZMETLERİ MESLEK YÜKSEKOKULU DİŞÇİLİK HİZMETLERİ BÖLÜMÜ AĞIZ VE DİŞ SAĞLIĞI PR. 1 Üniversitelerin Diş Hekimliği Fakültelerinden mezun olmak ve mezuniyeti sonrasında alanında en az 4 (dört) yıl tecrübeye sahip olmak. 154780 ÖĞRETİM GÖREVLİSİ (DERS VERECEK) 2 ULUBEY MESLEK YÜKSEKOKULU FİNANS-BANKACILIK VE SİGORTACILIK BÖLÜMÜ BANKACILIK VE SİGORTACILIK PR. 1 Fakültelerin İşletme bölümü lisans mezunu olmak ve Yönetim ve Organizasyon anabilim dalında tezli yüksek lisans yapmış olmak. Yüksek lisans mezuniyeti sonrası Yükseköğretim kurumlarında en az 3 (üç) yıl ders verme deneyimine sahip olmak. 154723 ÖĞRETİM GÖREVLİSİ (UYGULAMALI BİRİM) 3 DİŞ HEKİMLİĞİ FAKÜLTESİ KLİNİK BİLİMLER BÖLÜMÜ AĞIZ, DİŞ VE ÇENE CERRAHİSİ ANABİLİM DALI 1 Uzmanlığını Ağız, Diş ve Çene Cerrahisi alanında  | \n | \n | \n",
    "checked_at": "2026-11-27T06:45:59+00:00",
    "puanlar": {},
    "akademik": true,
@@ -3117,7 +3073,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:20:51+00:00",
+   "puan_kontrol_at": "2026-12-15T09:54:21+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -4260,27 +4216,14 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00",
-   "personel_alimi": true
+   "archived_at": "2026-12-11T12:18:44+00:00"
   },
   {
    "id": 393279329,
@@ -5931,7 +5874,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul-atlas-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir) | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Ü | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir)\n | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir)\n",
+   "description": "İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir) | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Ü | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir)\n | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir)\n | İstanbul Atlas Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemize 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği'nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Başvurular, ilan tarihinden itibaren son başvuru tarihine kadar, Üniversitemiz İnsan Kaynakları Daire Başkanlığına şahsen/posta yolu ile yapılabilir. Postadaki gecikmeler, eksik belge ile yapılan veya süresi içinde yapılmayan başvurular dikkate alınmayacaktır. İngilizce Programlara başvuru yapacak adayların, Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik kapsamında belirlenen yabancı dil (İngilizce) yeterliliğini sağlamaları gerekmektedir. *Üniversitemiz Tıp Fakültesi ve Diş Hekimliği Fakültesi için yayınlanan öğretim üyesi ilanlarına “İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi”nde belirtilen puan ve diğer şartları sağlamayan adaylar da kadro ilanına başvuruda bulunabilirler. Söz konusu yönergede belirtilen puan ve diğer şartları sağlayan aday bulunmaması durumunda bu adayların başvuruları işleme alınacaktır. İlan Başlama Tarihi : 14.12.2026 İlan Bitiş Tarihi : 28.12.2026 Başvuru Yeri : Hamidiye Mah., Anadolu Cad., No:40/2 Kağıthane/İSTANBUL / 444 34 39 S/N FAKÜLTE / BİRİM BÖLÜM ANABİLİM DALI / BİLİMDALI / PROGRAM KADRO SAYISI KADRO ÜNVANI İLAN AÇIKLAMASI 1 Tıp Fakültesi (İngilizce) Cerrahi Tıp Bilimleri Bölümü Anesteziyoloji ve Reanimasyon Anabilim Dalı 1 Dr. Öğr. Üyesi Anesteziyoloji ve Reanimasyon alanında uzmanlık belgesine sahip olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 2 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Prof. Dr. Doçentliğini Göğüs Hastalıkları alanında almış olmak. 3 Tıp Fakültesi Dahili Tıp Bilimleri Bölümü Göğüs Hastalıkları Anabilim Dalı 1 Dr. Öğr. Üyesi Göğüs Hastalıkları alanında uzmanlık belgesine sahip olmak. 4 Tıp Fakültesi (İngilizce) Dahili Tıp Bilimleri Bölümü Fiziksel Tıp ve Rehabilitasyon Anabilim Dalı 1 Prof. Dr. Doçentliğini Fiziksel Tıp ve Rehabilitasyon alanında almış olmak. Yükseköğretim kurumlarında yabancı dil öğretimi ve yabancı dille öğretim yapılmasında uyulacak esaslara ilişkin yönetmelikte belirtilen yabancı dil yeterliliğine sahip olmak. 5 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü İlk ve Acil Yardım Programı 1 Dr. Öğr. Üyesi Acil Tıp, Genel Cerrahi, Halk Sağlığı veya Aile Hekimliği alanlarından birinde uzmanlığını almış olmak. 6 Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Ameliyathane Hizmetleri Programı 1 Dr. Öğr. Üyesi Genel Cerrahi veya Kadın Hastalıkları ve Doğum alanlarından birinde uzmanlığını almış olmak. BAŞVURU İÇİN GEREKLİ BELGELER: • Başvuru Dilekçesi (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Başvuru Formu (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • İstanbul Atlas Üniversitesi Öğretim Üyeliğine Yükseltme ve Atama Ölçütleri Yönergesi’nin ilgili kısımlarının doldurulmuş ve imzalanmış hali (Üniversitemiz web sitesinde duyurular kısmında yer almaktadır.)* • YÖK Formatında Özgeçmiş (örnek format üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • MT-033 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Açık Rıza Metni ve MT-034 KVKK Mevzuatı Uyarınca Akademik Personel Adayı Aydınlatma Metninin imzalı hali (üniversitemiz web sitesinde duyurular kısmında yer almaktadır) • Onaylı Diploma Fotokopileri veya e-Devlet kapısından alınan Mezuniyet Belgesi (Lisans, Yüksek Lisans, Doktora, Uzmanlık veya Sanatta Yeterlilik, Doçentlik Belgesi (Doçent adaylar için), • Yurt dışından alınan diploma var ise, Üniversitelerarası Kurulca onaylanan Denklik Belgesi • Nüfus Cüzdan Fotokopisi • Fotoğraf (2 Adet) • Bilimsel Çalışma ve Yayınlarını Kapsayan, Profesör İçin: 6 (Altı) adet CD veya USB, • Bilimsel Çalışma ve Yayınlarını Kapsayan, Doçent ve Dr. Öğretim Üyesi İçin: 4 (Dört) adet CD veya USB • Akademik Unvana Atanma Yazıları Profesör, Doçent, Dr. Öğretim Üyesi Atama Yazıları (Varsa) • Yabancı Dil Sınav Sonuç Belgesi YÖKDİL, ÜDS, E-YDS, TOEFL, YDS, KPDS veya Eşdeğerliliği YÖK Tarafından Onaylanan Yabancı Dil Sınavına İlişkin Belge (Varsa) • Vukuatlı Nüfus Kaydı (e-Devletten alınabilir) • Adli Sicil Kaydı (e-Devletten alınabilir) • İkametgâh (e-Devletten alınabilir)\n",
    "checked_at": "2026-12-14T07:13:44+00:00",
    "puanlar": {},
    "akademik": true,
@@ -5947,7 +5890,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul-atlas-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:20:29+00:00",
+   "puan_kontrol_at": "2026-12-15T09:54:20+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -6619,7 +6562,7 @@
    "ai": {
     "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim (Lise ve dengi)",
+    "egitim": "Ortaöğretim (lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6629,9 +6572,9 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
-     "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
+     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
+     "Sağlık kurulu raporu ile görev yapmaya engel durumu bulunmamak",
+     "Boy ve kilo kriterlerini karşılamak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -6641,7 +6584,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim (Lise ve dengi)",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6649,15 +6592,15 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
        "En az 170 cm boyunda olmak",
-       "Boy ve kilo endeksi şartını sağlamak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim (Lise ve dengi)",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6665,9 +6608,9 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
        "En az 160 cm boyunda olmak",
-       "Boy ve kilo endeksi şartını sağlamak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
@@ -8016,24 +7959,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "60",
+    "taban_puan": "belirtilmemis",
     "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
-     "Yurtdışından alınan diplomalar için YÖK denklik belgesi sahibi olmak.",
-     "İlan tarihinden önce istenen sertifika ve belgeleri sağlamış olmak.",
-     "Adaylar yalnızca bir pozisyona başvuru yapabilir.",
-     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak."
+     "Yurtdışından alınan diplomalar için YÖK denklik belgesi.",
+     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
+     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak.",
+     "Adaylar yalnızca bir pozisyona başvuru yapabilir."
     ],
     "belge_zorunlu": [
-     "Özel güvenlik görevlisi kimlik kartı"
+     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -8047,10 +7990,9 @@
       "yer": "Üniversite Hastanesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -8063,10 +8005,9 @@
       "yer": "Üniversite birimleri",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -8081,7 +8022,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -8121,11 +8062,10 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
-       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Boy 175 cm'den kısa olmamak",
-       "Vardiyalı çalışmaya engel durumu olmamak",
-       "5188 sayılı kanun şartlarını taşımak"
+       "Boy 175 cm'den kısa olmamalı",
+       "Kilo şartını sağlamak",
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -8161,7 +8101,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      }
     ],
@@ -14040,7 +13980,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman-demirel-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:20:29+00:00",
+   "puan_kontrol_at": "2026-12-15T09:54:21+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -27348,7 +27288,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -27358,11 +27298,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "255",
     "ozel_sartlar": [
-     "Türkiye Cumhuriyeti vatandaşı olmak",
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
      "18 yaşını tamamlamış olmak",
-     "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak"
+     "Kamu görevinden çıkarılmamış olmak",
+     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "Güvenlik soruşturması sonucu olumlu olmak",
+     "Sadece bir pozisyona başvuru yapılabilir"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -27498,7 +27438,7 @@
       "zorunlu_sartlar": []
      },
      {
-      "unvan": "Büro Personeli (Muhasebe-Önlisans)",
+      "unvan": "Büro Personeli (Muhasebe-Ön Lisans)",
       "egitim": "Önlisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "P93",
@@ -27565,7 +27505,7 @@
       "kontenjan": "3",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme"
+       "Tesisat Teknolojisi ve İklimlendirme Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27580,8 +27520,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Tesisat Sistemleri",
-       "Isıtma ve Sıhhi Tesisat Sistemleri"
+       "Tesisat Teknolojisi ve İklimlendirme Alanı (Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27596,7 +27535,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Ahşap Teknolojisi"
+       "Ahşap Teknolojisi Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27611,10 +27550,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Kaynakçılık",
-       "Metal Doğrama",
-       "Metal Levha İşlemeciliği",
-       "Sac İşleri"
+       "Metal Teknolojisi Alanı (Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27629,11 +27565,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Otomasyon Sistemleri",
-       "Görüntü ve Ses Sistemleri",
-       "Haberleşme Sistemleri",
-       "Elektronik ve Haberleşme",
-       "Güvenlik Sistemleri"
+       "Elektrik-Elektronik Teknolojisi Alanı (Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27648,9 +27580,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yüksek Gerilim Sistemleri",
-       "Elektrik Tesisatları ve Dağıtımı",
-       "Elektrik Tesisatları ve Pano Montörlüğü"
+       "Elektrik-Elektronik Teknolojisi Alanı (Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27663,12 +27593,9 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
       "bolumler": [
-       "Büro Makinaları Teknik Servisi",
-       "Elektrikli Cihazlar Teknik Servisi",
-       "Elektrikli Ev Aletleri Teknik Servisi",
-       "Endüstriyel Bakım Onarım"
+       "Elektrik-Elektronik Teknolojisi Alanı (Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27683,10 +27610,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Duvarcılığı",
-       "Yapı Dekorasyonculuğu",
-       "Yapı Yüzey Kaplama ve Yalıtım",
-       "Yapı Yüzey Kaplama"
+       "İnşaat Teknolojisi Alanı (Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27701,9 +27625,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Beton, Çimento ve Zemin Teknolojisi",
-       "Yapı Yüzey Kaplamacılığı",
-       "Yapı Yüzey Kaplama ve Yalıtım"
+       "İnşaat Teknolojisi Alanı (Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27718,9 +27640,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı İç Mekan Dekorasyonu",
-       "Cephe Sistemleri ve PVC Doğrama",
-       "PVC Doğrama İmalat ve Montajcılığı"
+       "İnşaat Teknolojisi Alanı (Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27733,9 +27653,9 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
       "bolumler": [
-       "Bilişim Teknolojileri"
+       "Bilişim Teknolojileri Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27753,8 +27673,9 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Boy-kilo farkı 15'i aşmamalı",
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur raporu"
       ]
      },
      {
@@ -27769,8 +27690,9 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Boy-kilo farkı 15'i aşmamalı",
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur raporu"
       ]
      },
      {
@@ -27785,8 +27707,9 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Boy-kilo farkı 15'i aşmamalı",
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur raporu"
       ]
      },
      {
@@ -27801,8 +27724,9 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Boy-kilo farkı 15'i aşmamalı",
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur raporu"
       ]
      },
      {
@@ -27815,7 +27739,6 @@
       "yer": "Merkez Teşkilatı",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "B sınıfı sürücü belgesi",
        "Şoförlük görevini yapmaya engel sağlık raporu",
        "Psikoteknik raporu"
       ]
@@ -27827,7 +27750,7 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "98",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (96), İstanbul İl Temsilciliği (2)",
       "bolumler": [],
       "zorunlu_sartlar": [
        "Temizlik görevini yapmaya engel sağlık raporu"
@@ -29346,9 +29269,7 @@
        "Raylı Sistemler Yol Teknolojisi",
        "İnşaat Teknolojisi",
        "Elektrik Elektronik Teknolojisi",
-       "Elektrik Elektronik",
        "Raylı Sistemler Elektrik Elektronik Teknolojisi",
-       "Makine",
        "Raylı Sistemler Makine Teknolojisi",
        "İş Makineleri Operatörlüğü",
        "Mekatronik",
@@ -33217,22 +33138,14 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
-    },
-    {
-     "source_name": "Adalet Bakanlığı",
-     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
-     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Adalet Bakanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": false,
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-15T07:08:28+00:00",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "personel_alimi": true
+   "basvuru_tur": "genel"
   },
   {
    "id": 3285759732,
