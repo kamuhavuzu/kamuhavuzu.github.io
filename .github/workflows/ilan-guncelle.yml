@@ -59,6 +59,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.MOTOR_TOKEN }}
         run: |
+          gh api repos/kamuhavuzu/kamuhavuzu-motor/actions/workflows/bildirim.yml -q '"MOTOR_TOKEN Actions izni tamam, is akisi durumu: " + .state' || echo "MOTOR_TOKEN Actions izni EKSIK"
           cd motor
           GEREKLI="$(python bildirim_gonder.py gerekli)"
           echo "bildirim gerekli mi: $GEREKLI"
