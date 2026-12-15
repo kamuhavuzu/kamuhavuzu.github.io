@@ -336,7 +336,7 @@ function egitimSeviyesiEslesir(ilanEgitimi, profilEgitimi){
   if(/ON\s*LISANS|ONLISANS/.test(p))return /\bON\s*LISANS\b|\bMESLEK YUKSEKOKULU\b/.test(e);
   if(/ORTAOGRETIM|LISE/.test(p))return /\bORTAOGRETIM\b|\bLISE\b/.test(e);
   if(/LISANSUSTU|YUKSEK LISANS|DOKTORA|UZMANLIK/.test(p))return /LISANSUSTU|YUKSEK LISANS|DOKTORA|UZMANLIK|TEZLI YUKSEK/.test(e);
-  if(/^LISANS$/.test(p))return /\bLISANS\b/.test(e)&&!/LISANSUSTU|YUKSEK LISANS/.test(e);
+  if(/^LISANS$/.test(p))return /\bLISANS\b/.test(e);
   return e===p||e.includes(p)||p.includes(e);
 }
 function pozisyonDurumlari(i,d){
