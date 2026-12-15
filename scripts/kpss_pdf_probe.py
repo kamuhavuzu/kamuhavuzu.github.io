@@ -83,6 +83,15 @@ for education,cfg in EDUCATION.items():
         raise RuntimeError(f"{education}: results mismatch, missing={missing[:10]}, counts={len(prefs)}/{len(results)}")
     for rec in prefs:
         rec.update(results[rec["program_code"]])
+        # Yerleştirme sonuç PDF'sindeki kurum/il alanı tam metindir.
+        # Tercih tablosunda uzun kurum adları satır kayması nedeniyle kırpılabildiğinden
+        # kurum ve il bilgisini aynı ÖSYM koduna bağlı sonuç kaydından doğrula.
+        program_parts = [part.strip() for part in rec["result_program"].split(" / ")]
+        if len(program_parts) != 3 or not all(program_parts):
+            raise RuntimeError(f"Result institution/location parse failed: {rec['program_code']} {rec['result_program']!r}")
+        rec["institution"] = program_parts[0]
+        rec["city"] = program_parts[1]
+        rec["result_district"] = program_parts[2]
         rec.update({"education":education,"period":"2025/2","source":"ÖSYM"})
         if not rec["qualification_codes"]: raise RuntimeError(f"No qualification codes: {rec['program_code']}")
         if not rec["title"] or not rec["result_title"]: raise RuntimeError(f"Missing title: {rec['program_code']}")
