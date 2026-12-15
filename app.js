@@ -429,7 +429,12 @@ function pozisyonDurumlari(i,d){
     ekle('Zorunlu belgeler',varMi,varMi?'Seçtiğin belgeler ilan şartlarıyla eşleşiyor':'İstenen belge profilindeki belgeler arasında yok');
    }else ekle('Zorunlu belgeler',null,'İlanın zorunlu belge listesi var; profilinde belge seçilmedi');
   }
-  if(i.ehlZorunlu&&!/EHLIYET|SURUCU BELGESI/.test(ozelMetin))ekle('İlan genel ehliyet şartı',null,'İlanda ehliyet şartı görünüyor; bu pozisyona uygulanıp uygulanmadığını resmî şartlardan kontrol et');
+  if(i.ehlZorunlu&&!/EHLIYET|SURUCU BELGESI/.test(ozelMetin)){
+   if(d.ehliyet==='Yok')ekle('İlan genel ehliyet şartı',false,'Profilinde ehliyetin olmadığını belirttin');
+   else if(d.ehliyet==='Var'&&!i.ehlSinif)ekle('İlan genel ehliyet şartı',true,'Profilinde ehliyetin olduğunu belirttin');
+   else if(d.ehliyet==='Var'&&i.ehlSinif&&Array.isArray(d.ehliyetSiniflari)&&d.ehliyetSiniflari.length)ekle('İlan genel ehliyet sınıfı',d.ehliyetSiniflari.some(x=>temiz(x).startsWith(i.ehlSinif)),i.ehlSinif+' sınıfı isteniyor');
+   else ekle('İlan genel ehliyet şartı',null,'İlanda ehliyet şartı görünüyor; sınıfını kontrol et');
+  }
   const taninan=[];
   const guvMetin=ozelMetin+' '+temiz(p.unvan);
   if(/OZEL GUVENLIK.*KIMLIK|SILAHLI GUVENLIK|SILAHSIZ GUVENLIK|GUVENLIK GOREVLISI/.test(guvMetin)){
