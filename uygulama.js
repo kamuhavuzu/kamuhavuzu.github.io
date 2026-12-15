@@ -254,7 +254,7 @@ function kur(){
    if(egs.length){ekle("Eğitim: "+egs.join(" / "),dd.egitim?egs.indexOf(dd.egitim)>=0:null,dd.egitim?"":"Profilde eğitim seçilmedi")}
    var taban=0;if(dd.tur&&i.puanlar&&i.puanlar[dd.tur])taban=i.puanlar[dd.tur];else if(i.minP>0)taban=i.minP;
    if(taban>0){ekle("KPSS en az "+String(taban).replace(".",","),dd.puan>0?dd.puan>=taban:null,dd.puan>0?"":"KPSS puanı girilmedi")}
-   if(i.yasMax>0)ekle("Yaş: en fazla "+i.yasMax,dd.yas>0?dd.yas<=i.yasMax:null,dd.yas>0?"":"Yaş girilmedi");
+   if(i.yasMax>0)ekle("Yaş şartı",dd.yas>0?yasSartiUygun(i,dd.yas):null,dd.yas>0?"":"Yaş girilmedi");
    if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
    var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
    if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
