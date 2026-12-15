@@ -63,7 +63,7 @@ function kapat(){
  mesgul=true;ciz();
  kayit().then(function(reg){return reg.pushManager.getSubscription()}).then(function(s){
   if(!s)return;
-  return fetch(PUSH_API.replace(/\/$/,"")+"/sil",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:s.endpoint})}).then(function(){return s.unsubscribe()});
+  return fetch(PUSH_API.replace(/\/$/,"")+"/sil",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:s.endpoint})}).then(function(r){if(!r.ok)throw new Error("Abonelik sunucudan silinemedi");return s.unsubscribe()}).then(function(ok){if(ok===false)throw new Error("Tarayıcı aboneliği kapatılamadı")});
  }).then(function(){ls("kh_push","0");ls("k_bildirim","0");ls("kh_son_senk","");acik=false;mesgul=false;gecici("Bildirimler kapatıldı.")}).catch(function(){mesgul=false;gecici("Kapatılamadı, tekrar dene.")});
 }
 var zaman=null;
