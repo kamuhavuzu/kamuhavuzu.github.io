@@ -1,258 +1,257 @@
 {
- "guncelleme": "2026-12-15T08:52:37+00:00",
- "son_kontrol": "2026-12-15T08:52:37+00:00",
+ "guncelleme": "2026-12-15T09:07:32+00:00",
+ "son_kontrol": "2026-12-15T09:07:32+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T08:46:33+00:00",
-   "son_deneme": "2026-12-15T08:46:33+00:00",
+   "son_basari": "2026-12-15T09:02:06+00:00",
+   "son_deneme": "2026-12-15T09:02:06+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 17,
-   "son_basari": "2026-12-15T08:46:35+00:00",
-   "son_deneme": "2026-12-15T08:46:35+00:00",
+   "son_basari": "2026-12-15T09:02:07+00:00",
+   "son_deneme": "2026-12-15T09:02:07+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:46:38+00:00",
-   "son_deneme": "2026-12-15T08:46:38+00:00",
+   "son_basari": "2026-12-15T09:02:08+00:00",
+   "son_deneme": "2026-12-15T09:02:08+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T08:46:40+00:00",
+   "son_deneme": "2026-12-15T09:02:09+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:46:42+00:00",
-   "son_deneme": "2026-12-15T08:46:42+00:00",
+   "son_basari": "2026-12-15T09:02:10+00:00",
+   "son_deneme": "2026-12-15T09:02:10+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:46:44+00:00",
-   "son_deneme": "2026-12-15T08:46:44+00:00",
+   "son_basari": "2026-12-15T09:02:13+00:00",
+   "son_deneme": "2026-12-15T09:02:13+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:46:46+00:00",
-   "son_deneme": "2026-12-15T08:46:46+00:00",
+   "son_basari": "2026-12-15T09:02:13+00:00",
+   "son_deneme": "2026-12-15T09:02:13+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.aile.gov.tr', port=443): Max retries exceeded with url: /duyurular/ (Caused by NameResolutionError(\"HTTPSConnecti",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.aile.gov.tr', port=443): Max retries exceeded with url: /duyurular/ (Caused by ConnectTimeoutError(<HTTPSConnectio",
    "son_basari": "2026-12-15T08:34:40+00:00",
-   "son_deneme": "2026-12-15T08:47:05+00:00",
+   "son_deneme": "2026-12-15T09:02:46+00:00",
    "sayi": 36
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:47:30+00:00",
-   "son_deneme": "2026-12-15T08:47:30+00:00",
+   "son_basari": "2026-12-15T09:03:14+00:00",
+   "son_deneme": "2026-12-15T09:03:14+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T08:47:41+00:00",
-   "son_deneme": "2026-12-15T08:47:41+00:00",
+   "son_basari": "2026-12-15T09:03:24+00:00",
+   "son_deneme": "2026-12-15T09:03:24+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T08:47:46+00:00",
-   "son_deneme": "2026-12-15T08:47:46+00:00",
+   "son_basari": "2026-12-15T09:03:28+00:00",
+   "son_deneme": "2026-12-15T09:03:28+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:47:51+00:00",
-   "son_deneme": "2026-12-15T08:47:51+00:00",
+   "son_basari": "2026-12-15T09:03:31+00:00",
+   "son_deneme": "2026-12-15T09:03:31+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-15T08:48:02+00:00",
-   "son_deneme": "2026-12-15T08:48:02+00:00",
+   "son_basari": "2026-12-15T09:03:41+00:00",
+   "son_deneme": "2026-12-15T09:03:41+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-15T08:48:13+00:00",
-   "son_deneme": "2026-12-15T08:48:13+00:00",
+   "son_basari": "2026-12-15T09:03:50+00:00",
+   "son_deneme": "2026-12-15T09:03:50+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
-   "son_deneme": "2026-12-15T08:48:32+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
+   "son_deneme": "2026-12-15T09:03:51+00:00",
    "sayi": 1
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
    "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T08:48:35+00:00",
+   "son_deneme": "2026-12-15T09:03:54+00:00",
    "sayi": 1
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:48:56+00:00",
+   "son_deneme": "2026-12-15T09:04:15+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:49:17+00:00",
+   "son_deneme": "2026-12-15T09:04:38+00:00",
    "sayi": 1
   },
   "TÜİK": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:20+00:00",
-   "son_deneme": "2026-12-15T08:49:20+00:00",
+   "son_basari": "2026-12-15T09:04:40+00:00",
+   "son_deneme": "2026-12-15T09:04:40+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:21+00:00",
-   "son_deneme": "2026-12-15T08:49:21+00:00",
+   "son_basari": "2026-12-15T09:04:43+00:00",
+   "son_deneme": "2026-12-15T09:04:43+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:25+00:00",
-   "son_deneme": "2026-12-15T08:49:25+00:00",
+   "son_basari": "2026-12-15T09:04:47+00:00",
+   "son_deneme": "2026-12-15T09:04:47+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:39+00:00",
-   "son_deneme": "2026-12-15T08:49:39+00:00",
+   "son_basari": "2026-12-15T09:04:59+00:00",
+   "son_deneme": "2026-12-15T09:04:59+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T08:49:41+00:00",
-   "son_deneme": "2026-12-15T08:49:41+00:00",
+   "son_basari": "2026-12-15T09:05:00+00:00",
+   "son_deneme": "2026-12-15T09:05:00+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:42+00:00",
-   "son_deneme": "2026-12-15T08:49:42+00:00",
+   "son_basari": "2026-12-15T09:05:01+00:00",
+   "son_deneme": "2026-12-15T09:05:01+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "DHMİ": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:46+00:00",
-   "son_deneme": "2026-12-15T08:49:46+00:00",
+   "son_basari": "2026-12-15T09:05:05+00:00",
+   "son_deneme": "2026-12-15T09:05:05+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:49:48+00:00",
-   "son_deneme": "2026-12-15T08:49:48+00:00",
+   "son_basari": "2026-12-15T09:05:05+00:00",
+   "son_deneme": "2026-12-15T09:05:05+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-15T08:50:01+00:00",
-   "son_deneme": "2026-12-15T08:50:01+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "son_deneme": "2026-12-15T09:05:17+00:00",
    "sayi": 0
   },
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:03+00:00",
-   "son_deneme": "2026-12-15T08:50:03+00:00",
+   "son_basari": "2026-12-15T09:05:18+00:00",
+   "son_deneme": "2026-12-15T09:05:18+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:04+00:00",
-   "son_deneme": "2026-12-15T08:50:04+00:00",
+   "son_basari": "2026-12-15T09:05:19+00:00",
+   "son_deneme": "2026-12-15T09:05:19+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Hazine ve Maliye Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:06+00:00",
-   "son_deneme": "2026-12-15T08:50:06+00:00",
+   "son_basari": "2026-12-15T09:05:21+00:00",
+   "son_deneme": "2026-12-15T09:05:21+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:08+00:00",
-   "son_deneme": "2026-12-15T08:50:08+00:00",
+   "son_basari": "2026-12-15T09:05:22+00:00",
+   "son_deneme": "2026-12-15T09:05:22+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:16+00:00",
-   "son_deneme": "2026-12-15T08:50:16+00:00",
+   "son_basari": "2026-12-15T09:05:30+00:00",
+   "son_deneme": "2026-12-15T09:05:30+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:50:19+00:00",
-   "son_deneme": "2026-12-15T08:50:19+00:00",
+   "son_basari": "2026-12-15T09:05:32+00:00",
+   "son_deneme": "2026-12-15T09:05:32+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
@@ -260,44 +259,44 @@
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T08:50:41+00:00",
+   "son_deneme": "2026-12-15T09:05:54+00:00",
    "sayi": 0
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
    "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:51:03+00:00",
+   "son_deneme": "2026-12-15T09:06:15+00:00",
    "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:51:09+00:00",
+   "son_deneme": "2026-12-15T09:06:16+00:00",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:51:12+00:00",
-   "son_deneme": "2026-12-15T08:51:12+00:00",
+   "son_basari": "2026-12-15T09:06:20+00:00",
+   "son_deneme": "2026-12-15T09:06:20+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:51:13+00:00",
-   "son_deneme": "2026-12-15T08:51:13+00:00",
+   "son_basari": "2026-12-15T09:06:21+00:00",
+   "son_deneme": "2026-12-15T09:06:21+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TCDD": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T08:51:22+00:00",
-   "son_deneme": "2026-12-15T08:51:22+00:00",
+   "son_basari": "2026-12-15T09:06:23+00:00",
+   "son_deneme": "2026-12-15T09:06:23+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
@@ -305,14 +304,14 @@
    "durum": "eski",
    "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:51:24+00:00",
+   "son_deneme": "2026-12-15T09:06:24+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T08:51:45+00:00",
+   "son_deneme": "2026-12-15T09:06:45+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -6618,7 +6617,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "Ortaöğretim",
     "kpss_turu": "KPSSP94",
@@ -6628,11 +6627,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "76",
     "ozel_sartlar": [
-     "Aktif örgün eğitim öğrencisi olmamak",
-     "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
+     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
+     "Boy ve kilo uyumuna sahip olmak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirtilen boy ve kilo kriterlerini karşılamak",
-     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
+     "Aktif örgün eğitim öğrencisi olmamak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -6651,10 +6650,10 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 170 cm olması",
-       "Kilo kriterlerini sağlamak",
+       "En az 170 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Sağlık kurulu raporu almak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      },
      {
@@ -6668,10 +6667,10 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 160 cm olması",
-       "Kilo kriterlerini sağlamak",
+       "En az 160 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Sağlık kurulu raporu almak"
+       "Vardiyalı çalışmaya engel durumu bulunmamak"
       ]
      }
     ],
@@ -8019,20 +8018,20 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "60",
+    "taban_puan": "belirtilmemis",
     "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı sistemde çalışmaya engel durumu bulunmamak.",
-     "Yurtdışı diplomalar için YÖK denklik belgesi sahibi olmak.",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
-     "Sadece bir pozisyona başvuru yapılabilir.",
+     "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
+     "Yükseköğretim Kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+     "Yurtdışından alınan diplomalar için YÖK denklik belgesi sahibi olmak.",
+     "İlan tarihinden önce istenen sertifika ve belgeleri sağlamış olmak.",
      "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak."
     ],
     "belge_zorunlu": [
@@ -8052,8 +8051,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8068,8 +8067,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8084,7 +8083,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8127,7 +8126,8 @@
        "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
        "Boy 175 cm'den kısa olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Kilo şartını sağlamak",
+       "7/24 vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8163,7 +8163,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -13726,7 +13726,7 @@
    "source_url": "https://www.dika.org.tr/duyurular",
    "source_name": "Kalkınma Ajansları Duyuruları (DİKA)",
    "employment_type": "Diğer",
-   "description": "31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU | Duyurular - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular 11 Aralık 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları DEVAMINI OKU 07 Aralık Ankara Kalkınma Ajansı Personel Alım İlanı DEVAMINI OKU 16 Kasım Ajansımıza Dört Uzman Personel Alımı DEVAMINI OKU 13 Kasım Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları DEVAMINI OKU 01 Ekim 2025 Yılı Kalkınma Ajansları Sürdürülebilirlik Raporu Yayımlandı DEVAMINI OKU 23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU 23 Eylül 2026 Yılı Teknik Destek Programı Temmuz-Ağustos Dönemi Değerlendirme Sonuçları Duyurusu DEVAMINI OKU 15 Eylül Siirt Tarım Girişimcilik Merkezi Projesi Değerlendirme Sonuçları İlanı DEVAMINI OKU 31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU 24 Ağustos Siirt ÇUGEP Atölyeleri Davet Çağrısı DEVAMINI OKU 1 2 3 4 5 6 Sonraki Sayfa Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları 31 Ağustos 2026 | 16:27 Ajansımızın 29 Nisan 2026 tarihinde gerçekleştirmiş olduğu sözlü yarışma sınavında başarılı olan adaylar aşağıdaki listede yer almaktadır. Uzman-1 alt grubundan mülakata katılan aday başarılı bulunmadığından Kalkınma Ajansları Personel Yönetmeliğinin 18 inci maddesinin üçüncü fıkrası uyarınca Uzman-4 grubundan sınava katılan ve başarılı bulunan aday Uzman-1 alt grubundan başarılı bulunarak pozisyonun doldurulmasına karar verilmiştir. Kalkınma Ajansları Personel Yönetmeliği'nin 19. maddesine göre sınav sonucu ayrıca göreve başlama çağrısı ile birlikte, kazanan adaylara yazılı olarak bildirilecektir. Göreve başlama sürecinde Kalkınma Ajansları Personel Yönetmeliği’nin 20’nci maddesi “Sınavı kazananların, Ajanstaki pozisyonlarda görevlendirilmesi işlemlerinin yapılabilmesi için, ilgililerin göreve başlama çağrısının kendilerine tebliğ edildiği günü müteakip 15 gün içerisinde Genel Sekreterliğe müracaat etmeleri gerekir. Yapılan tebligata rağmen, Ajans tarafından kabul edilebilir ve belgeyle ispatı mümkün bir makul sebep olmaksızın 15 gün içerisinde müracaat etmeyenler ile tebligat adreslerinde bulunmamaları nedeniyle kendilerine tebligat yapılamadığı için bu süre içinde müracaat edememiş olanların görevlendirilmesi yapılmaz. Belgeyle ispatı mümkün bir makul sebep nedeniyle göreve başlamama hali iki ayı aşamaz. Giriş sınavında hile yaptığı, sahte belge ibraz ettiği veya gerçeğe aykırı beyanda bulunduğu ya da Ajansta çalışmak için gerekli nitelikleri taşımadıkları sonradan anlaşılan adayların görevlendirme onayları derhal iptal olunarak ve sözleşmeleri feshedilerek, kendileri hakkında gerekli yasal işlemler yapılır” hükmü uygulanır. Sözlü yarışma sınavında başarılı olan adayları tebrik eder, diğer tüm adaylara ilgilerinden dolayı teşekkür ederiz. Kamuoyuna ilanen duyurulur. BAŞARILI ADAY LİSTESİ Sıra TC Kimlik No Ad Soyad Bölüm 1 226*****386 DENİZ DEMİREL Uluslararası İlişkiler 2 201*****132 TUĞRUL KOÇYİĞİT Şehir ve Bölge Planlama 3 289*****212 ARDA OTAK Hukuk 4 159*****690 BURCU DİNÇ Hukuk Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları 31 Ağustos 2026 | 16:27 Ajansımızın 29 Nisan 2026 tarihinde gerçekleştirmiş olduğu sözlü yarışma sınavında başarılı olan adaylar aşağıdaki listede yer almaktadır. Uzman-1 alt grubundan mülakata katılan aday başarılı bulunmadığından Kalkınma Ajansları Personel Yönetmeliğinin 18 inci maddesinin üçüncü fıkrası uyarınca Uzman-4 grubundan sınava katılan ve başarılı bulunan aday Uzman-1 alt grubundan başarılı bulunarak pozisyonun doldurulmasına karar verilmiştir. Kalkınma Ajansları Personel Yönetmeliği'nin 19. maddesine göre sınav sonucu ayrıca göreve başlama çağrısı ile birlikte, kazanan adaylara yazılı olarak bildirilecektir. Göreve başlama sürecinde Kalkınma Ajansları Personel Yönetmeliği’nin 20’nci maddesi “Sınavı kazananların, Ajanstaki pozisyonlarda görevlendirilmesi işlemlerinin yapılabilmesi için, ilgililerin göreve başlama çağrısının kendilerine tebliğ edildiği günü müteakip 15 gün içerisinde Genel Sekreterliğe müracaat etmeleri gerekir. Yapılan tebligata rağmen, Ajans tarafından kabul edilebilir ve belgeyle ispatı mümkün bir makul sebep olmaksızın 15 gün içerisinde müracaat etmeyenler ile tebligat adreslerinde bulunmamaları nedeniyle kendilerine tebligat yapılamadığı için bu süre içinde müracaat edememiş olanların görevlendirilmesi yapılmaz. Belgeyle ispatı mümkün bir makul sebep nedeniyle göreve başlamama hali iki ayı aşamaz. Giriş sınavında hile yaptığı, sahte belge ibraz ettiği veya gerçeğe aykırı beyanda bulunduğu ya da Ajansta çalışmak için gerekli nitelikleri taşımadıkları sonradan anlaşılan adayların görevlendirme onayları derhal iptal olunarak ve sözleşmeleri feshedilerek, kendileri hakkında gerekli yasal işlemler yapılır” hükmü uygulanır. Sözlü yarışma sınavında başarılı olan adayları tebrik eder, diğer tüm adaylara ilgilerinden dolayı teşekkür ederiz. Kamuoyuna ilanen duyurulur. BAŞARILI ADAY LİSTESİ Sıra TC Kimlik No Ad Soyad Bölüm 1 226*****386 DENİZ DEMİREL Uluslararası İlişkiler 2 201*****132 TUĞRUL KOÇYİĞİT Şehir ve Bölge Planlama 3 289*****212 ARDA OTAK Hukuk 4 159*****690 BURCU DİNÇ Hukuk Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n",
+   "description": "31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU | Duyurular - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular 11 Aralık 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları DEVAMINI OKU 07 Aralık Ankara Kalkınma Ajansı Personel Alım İlanı DEVAMINI OKU 16 Kasım Ajansımıza Dört Uzman Personel Alımı DEVAMINI OKU 13 Kasım Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları DEVAMINI OKU 01 Ekim 2025 Yılı Kalkınma Ajansları Sürdürülebilirlik Raporu Yayımlandı DEVAMINI OKU 23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU 23 Eylül 2026 Yılı Teknik Destek Programı Temmuz-Ağustos Dönemi Değerlendirme Sonuçları Duyurusu DEVAMINI OKU 15 Eylül Siirt Tarım Girişimcilik Merkezi Projesi Değerlendirme Sonuçları İlanı DEVAMINI OKU 31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU 24 Ağustos Siirt ÇUGEP Atölyeleri Davet Çağrısı DEVAMINI OKU 1 2 3 4 5 6 Sonraki Sayfa Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları 31 Ağustos 2026 | 16:27 Ajansımızın 29 Nisan 2026 tarihinde gerçekleştirmiş olduğu sözlü yarışma sınavında başarılı olan adaylar aşağıdaki listede yer almaktadır. Uzman-1 alt grubundan mülakata katılan aday başarılı bulunmadığından Kalkınma Ajansları Personel Yönetmeliğinin 18 inci maddesinin üçüncü fıkrası uyarınca Uzman-4 grubundan sınava katılan ve başarılı bulunan aday Uzman-1 alt grubundan başarılı bulunarak pozisyonun doldurulmasına karar verilmiştir. Kalkınma Ajansları Personel Yönetmeliği'nin 19. maddesine göre sınav sonucu ayrıca göreve başlama çağrısı ile birlikte, kazanan adaylara yazılı olarak bildirilecektir. Göreve başlama sürecinde Kalkınma Ajansları Personel Yönetmeliği’nin 20’nci maddesi “Sınavı kazananların, Ajanstaki pozisyonlarda görevlendirilmesi işlemlerinin yapılabilmesi için, ilgililerin göreve başlama çağrısının kendilerine tebliğ edildiği günü müteakip 15 gün içerisinde Genel Sekreterliğe müracaat etmeleri gerekir. Yapılan tebligata rağmen, Ajans tarafından kabul edilebilir ve belgeyle ispatı mümkün bir makul sebep olmaksızın 15 gün içerisinde müracaat etmeyenler ile tebligat adreslerinde bulunmamaları nedeniyle kendilerine tebligat yapılamadığı için bu süre içinde müracaat edememiş olanların görevlendirilmesi yapılmaz. Belgeyle ispatı mümkün bir makul sebep nedeniyle göreve başlamama hali iki ayı aşamaz. Giriş sınavında hile yaptığı, sahte belge ibraz ettiği veya gerçeğe aykırı beyanda bulunduğu ya da Ajansta çalışmak için gerekli nitelikleri taşımadıkları sonradan anlaşılan adayların görevlendirme onayları derhal iptal olunarak ve sözleşmeleri feshedilerek, kendileri hakkında gerekli yasal işlemler yapılır” hükmü uygulanır. Sözlü yarışma sınavında başarılı olan adayları tebrik eder, diğer tüm adaylara ilgilerinden dolayı teşekkür ederiz. Kamuoyuna ilanen duyurulur. BAŞARILI ADAY LİSTESİ Sıra TC Kimlik No Ad Soyad Bölüm 1 226*****386 DENİZ DEMİREL Uluslararası İlişkiler 2 201*****132 TUĞRUL KOÇYİĞİT Şehir ve Bölge Planlama 3 289*****212 ARDA OTAK Hukuk 4 159*****690 BURCU DİNÇ Hukuk Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları 31 Ağustos 2026 | 16:27 Ajansımızın 29 Nisan 2026 tarihinde gerçekleştirmiş olduğu sözlü yarışma sınavında başarılı olan adaylar aşağıdaki listede yer almaktadır. Uzman-1 alt grubundan mülakata katılan aday başarılı bulunmadığından Kalkınma Ajansları Personel Yönetmeliğinin 18 inci maddesinin üçüncü fıkrası uyarınca Uzman-4 grubundan sınava katılan ve başarılı bulunan aday Uzman-1 alt grubundan başarılı bulunarak pozisyonun doldurulmasına karar verilmiştir. Kalkınma Ajansları Personel Yönetmeliği'nin 19. maddesine göre sınav sonucu ayrıca göreve başlama çağrısı ile birlikte, kazanan adaylara yazılı olarak bildirilecektir. Göreve başlama sürecinde Kalkınma Ajansları Personel Yönetmeliği’nin 20’nci maddesi “Sınavı kazananların, Ajanstaki pozisyonlarda görevlendirilmesi işlemlerinin yapılabilmesi için, ilgililerin göreve başlama çağrısının kendilerine tebliğ edildiği günü müteakip 15 gün içerisinde Genel Sekreterliğe müracaat etmeleri gerekir. Yapılan tebligata rağmen, Ajans tarafından kabul edilebilir ve belgeyle ispatı mümkün bir makul sebep olmaksızın 15 gün içerisinde müracaat etmeyenler ile tebligat adreslerinde bulunmamaları nedeniyle kendilerine tebligat yapılamadığı için bu süre içinde müracaat edememiş olanların görevlendirilmesi yapılmaz. Belgeyle ispatı mümkün bir makul sebep nedeniyle göreve başlamama hali iki ayı aşamaz. Giriş sınavında hile yaptığı, sahte belge ibraz ettiği veya gerçeğe aykırı beyanda bulunduğu ya da Ajansta çalışmak için gerekli nitelikleri taşımadıkları sonradan anlaşılan adayların görevlendirme onayları derhal iptal olunarak ve sözleşmeleri feshedilerek, kendileri hakkında gerekli yasal işlemler yapılır” hükmü uygulanır. Sözlü yarışma sınavında başarılı olan adayları tebrik eder, diğer tüm adaylara ilgilerinden dolayı teşekkür ederiz. Kamuoyuna ilanen duyurulur. BAŞARILI ADAY LİSTESİ Sıra TC Kimlik No Ad Soyad Bölüm 1 226*****386 DENİZ DEMİREL Uluslararası İlişkiler 2 201*****132 TUĞRUL KOÇYİĞİT Şehir ve Bölge Planlama 3 289*****212 ARDA OTAK Hukuk 4 159*****690 BURCU DİNÇ Hukuk Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları 31 Ağustos 2026 | 16:27 Ajansımızın 29 Nisan 2026 tarihinde gerçekleştirmiş olduğu sözlü yarışma sınavında başarılı olan adaylar aşağıdaki listede yer almaktadır. Uzman-1 alt grubundan mülakata katılan aday başarılı bulunmadığından Kalkınma Ajansları Personel Yönetmeliğinin 18 inci maddesinin üçüncü fıkrası uyarınca Uzman-4 grubundan sınava katılan ve başarılı bulunan aday Uzman-1 alt grubundan başarılı bulunarak pozisyonun doldurulmasına karar verilmiştir. Kalkınma Ajansları Personel Yönetmeliği'nin 19. maddesine göre sınav sonucu ayrıca göreve başlama çağrısı ile birlikte, kazanan adaylara yazılı olarak bildirilecektir. Göreve başlama sürecinde Kalkınma Ajansları Personel Yönetmeliği’nin 20’nci maddesi “Sınavı kazananların, Ajanstaki pozisyonlarda görevlendirilmesi işlemlerinin yapılabilmesi için, ilgililerin göreve başlama çağrısının kendilerine tebliğ edildiği günü müteakip 15 gün içerisinde Genel Sekreterliğe müracaat etmeleri gerekir. Yapılan tebligata rağmen, Ajans tarafından kabul edilebilir ve belgeyle ispatı mümkün bir makul sebep olmaksızın 15 gün içerisinde müracaat etmeyenler ile tebligat adreslerinde bulunmamaları nedeniyle kendilerine tebligat yapılamadığı için bu süre içinde müracaat edememiş olanların görevlendirilmesi yapılmaz. Belgeyle ispatı mümkün bir makul sebep nedeniyle göreve başlamama hali iki ayı aşamaz. Giriş sınavında hile yaptığı, sahte belge ibraz ettiği veya gerçeğe aykırı beyanda bulunduğu ya da Ajansta çalışmak için gerekli nitelikleri taşımadıkları sonradan anlaşılan adayların görevlendirme onayları derhal iptal olunarak ve sözleşmeleri feshedilerek, kendileri hakkında gerekli yasal işlemler yapılır” hükmü uygulanır. Sözlü yarışma sınavında başarılı olan adayları tebrik eder, diğer tüm adaylara ilgilerinden dolayı teşekkür ederiz. Kamuoyuna ilanen duyurulur. BAŞARILI ADAY LİSTESİ Sıra TC Kimlik No Ad Soyad Bölüm 1 226*****386 DENİZ DEMİREL Uluslararası İlişkiler 2 201*****132 TUĞRUL KOÇYİĞİT Şehir ve Bölge Planlama 3 289*****212 ARDA OTAK Hukuk 4 159*****690 BURCU DİNÇ Hukuk Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantıla",
    "checked_at": "2026-12-15T04:55:11+00:00",
    "kontrol_gerekli": true,
    "akademik": false,
@@ -23291,7 +23291,7 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatında çeşitli unvanlarda 128 sözleşmeli personel alımı yapılacaktır.",
+    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatında 128 sözleşmeli personel alımı yapılacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -23313,7 +23313,7 @@
     "belge_avantaj": [],
     "pozisyonlar": [
      {
-      "unvan": "Mühendis (Ziraat)",
+      "unvan": "Mühendis (Ziraat Mühendisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23325,25 +23325,25 @@
        "Hayvansal Üretim",
        "Zootekni",
        "Süt Teknolojisi",
+       "Bitkisel Üretim",
        "Bahçe Bitkileri",
        "Tarla Bitkileri",
        "Bitki Koruma",
-       "Toprak Bilimi",
+       "Toprak Bilimi ve Bitki Besleme",
        "Biyosistem Mühendisliği",
        "Tarımsal Genetik Mühendisliği",
        "Tarım Teknolojisi",
        "Tarım Makineleri",
+       "Tarımsal Yapılar ve Sulama",
        "Tarımsal Biyoteknoloji",
        "Tarım Ekonomisi"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Gıda)",
+      "unvan": "Mühendis (Gıda Mühendisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23355,13 +23355,11 @@
        "Gıda İşleme Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Su Ürünleri)",
+      "unvan": "Mühendis (Su Ürünleri Mühendisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23373,13 +23371,11 @@
        "Su Ürünleri Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Balıkçılık Teknolojisi)",
+      "unvan": "Mühendis (Balıkçılık Teknolojisi Mühendisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23390,13 +23386,11 @@
        "Balıkçılık Teknolojisi Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Mühendis (Harita)",
+      "unvan": "Mühendis (Harita Mühendisi)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23410,8 +23404,6 @@
        "Geomatik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23427,8 +23419,6 @@
        "Veteriner"
       ],
       "zorunlu_sartlar": [
-       "Veteriner lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23443,12 +23433,12 @@
       "bolumler": [
        "Biyoloji",
        "Tıbbi Biyolojik Bilimler",
+       "Biyoloji Bilimleri ve Biyomühendislik",
+       "Moleküler Biyoloji",
        "Moleküler Biyoloji ve Genetik",
        "Biyoteknoloji ve Moleküler Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23464,14 +23454,12 @@
        "Hukuk"
       ],
       "zorunlu_sartlar": [
-       "Hukuk lisans programından mezun olmak",
        "Avukatlık ruhsatnamesine sahip olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Kimyager",
+      "unvan": "Diğer Teknik Hizmet Personeli (Kimyager)",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP3",
@@ -23480,32 +23468,58 @@
       "yer": "Taşra",
       "bolumler": [
        "Kimya",
-       "Kimya/Biyoloji Kimya"
+       "Kimya/Biyoloji Kimya",
+       "Kimya-Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
+       "Ulusal Gıda Referans Laboratuvarı için yabancı dil belgesi",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
      {
-      "unvan": "Koruma ve Güvenlik Görevlisi",
+      "unvan": "Koruma ve Güvenlik Görevlisi (Silahlı/Silahsız)",
       "egitim": "Ön Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "KPSSP93",
       "taban_puan": "50",
-      "kontenjan": "6",
+      "kontenjan": "4",
       "yer": "Taşra",
       "bolumler": [
+       "İşçi Sağlığı ve İş Güvenliği",
        "İş Sağlığı ve Güvenliği",
        "Ceza İnfaz ve Güvenlik Hizmetleri",
        "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik"
+       "Savunma ve Güvenlik",
+       "Güvenlik",
+       "Kamu Güvenlik ve Asayişin Sağlanması",
+       "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
+       "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı",
+       "Vardiyalı çalışmaya engel durumu bulunmamak",
+       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
+      ]
+     },
+     {
+      "unvan": "Koruma ve Güvenlik Görevlisi (Silahlı)",
+      "egitim": "Ön Lisans",
+      "bolum_kosulu": "belirli_bolumler",
+      "kpss_turu": "KPSSP93",
+      "taban_puan": "50",
+      "kontenjan": "2",
+      "yer": "Taşra",
+      "bolumler": [
+       "İşçi Sağlığı ve İş Güvenliği",
+       "İş Sağlığı ve Güvenliği",
+       "Ceza İnfaz ve Güvenlik Hizmetleri",
+       "Özel Güvenlik ve Koruma",
+       "Savunma ve Güvenlik",
+       "Güvenlik",
+       "Kamu Güvenlik ve Asayişin Sağlanması",
+       "Güvenlik ve Koruma"
+      ],
+      "zorunlu_sartlar": [
+       "Silahlı özel güvenlik görevlisi kimlik kartı",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
@@ -23520,15 +23534,16 @@
       "yer": "Taşra",
       "bolumler": [
        "Muhasebe",
+       "Bilgisayar Destekli Muhasebe",
        "Büro Yönetimi",
        "Maliye",
        "İnsan Kaynakları",
        "Bilgisayar Programcılığı",
-       "Halkla İlişkiler"
+       "Bilgi Yönetimi",
+       "Halkla İlişkiler",
+       "Personel"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23545,12 +23560,10 @@
        "Turizm ve Seyahat İşletmeciliği",
        "Makine",
        "İş Makineleri Operatörlüğü",
-       "Otomotiv Teknolojisi"
+       "Otomotiv"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "En az B sınıfı sürücü belgesine sahip olmak",
+       "En az B sınıfı sürücü belgesi",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23566,11 +23579,11 @@
        "Aşçılık",
        "Hazır Yemek ve Aşçılık",
        "Mutfak Yönetimi",
-       "Gastronomi ve Mutfak Sanatları"
+       "Yemek Pişirme Teknikleri",
+       "Gastronomi ve Mutfak Sanatları",
+       "Gemi Aşçılığı"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -23590,8 +23603,6 @@
        "Yiyecek İçecek Hizmetleri"
       ],
       "zorunlu_sartlar": [
-       "İlgili ortaöğretim alanlarından mezun olmak",
-       "KPSSP94 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      }
@@ -27142,7 +27153,7 @@
    "kpss_var": true,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman-demirel-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:20:28+00:00",
+   "puan_kontrol_at": "2026-12-15T09:07:27+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -27359,7 +27370,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez ve İstanbul birimlerinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -27369,11 +27380,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "255",
     "ozel_sartlar": [
-     "18 yaşını tamamlamış olmak",
-     "Kamu görevinden çıkarılmamış olmak",
+     "Türkiye Cumhuriyeti vatandaşı olmak",
+     "35 yaşını doldurmamış olmak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Güvenlik soruşturması sonucu olumlu olmak",
-     "Sadece bir pozisyona başvuru yapılabilir"
+     "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
+     "İlan edilen pozisyonlardan yalnızca birine başvuru yapmak"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -27576,7 +27587,7 @@
       "kontenjan": "3",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme"
+       "Tesisat Teknolojisi ve İklimlendirme Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27607,7 +27618,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Ahşap Teknolojisi"
+       "Ahşap Teknolojisi Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27674,7 +27685,7 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
        "Büro Makinaları Teknik Servisi",
        "Elektrikli Cihazlar Teknik Servisi",
@@ -27744,9 +27755,9 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
-       "Bilişim Teknolojileri"
+       "Bilişim Teknolojileri Alanı"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -27764,6 +27775,8 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
+       "Boy-kilo farkı 15'i aşmamak",
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -27779,6 +27792,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
+       "Boy-kilo farkı 15'i aşmamak",
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -27794,6 +27809,8 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
+       "Boy-kilo farkı 15'i aşmamak",
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -27809,6 +27826,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
+       "Boy-kilo farkı 15'i aşmamak",
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -27823,6 +27842,7 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "B sınıfı sürücü belgesi",
+       "Psikoteknik raporu",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -27833,9 +27853,10 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "98",
-      "yer": "Merkez Teşkilatı (96), İstanbul İl Temsilciliği (2)",
+      "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Vardiyalı çalışmaya engel durumu olmamak",
        "Örgün eğitim öğrencisi olmamak"
       ]
      },
@@ -31998,7 +32019,7 @@
    "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular",
    "source_name": "Diyanet İşleri Başkanlığı",
    "employment_type": "Sözleşmeli personel",
-   "description": "2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | İnsan Kaynakları Genel Müdürlüğü TumHaberler --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri  | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n",
+   "description": "2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | İnsan Kaynakları Genel Müdürlüğü TumHaberler --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri  | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı (Sözlü) Sonuç Duyurusu 2026 Yılı Aşçı Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir. İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n",
    "checked_at": "2026-12-11T11:41:56+00:00",
    "kontrol_gerekli": true,
    "akademik": false,
@@ -32311,8 +32332,8 @@
     "ozel_sartlar": [
      "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
      "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
-     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
      "Vardiyalı çalışma düzenine uyum sağlamak",
+     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
      "Arşiv araştırması sonucunun olumlu olması"
     ],
     "belge_zorunlu": [
@@ -32332,10 +32353,9 @@
        "Psikoloji"
       ],
       "zorunlu_sartlar": [
+       "Psikoloji bölümü lisans mezunu olmak",
        "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
-       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-       "Arşiv araştırması sonucunun olumlu olması",
-       "Nöbet usulü çalışmaya engel durumun bulunmaması"
+       "2026 KPSS P3 puan türünden en az 60 puan almış olmak"
       ]
      },
      {
@@ -32350,11 +32370,10 @@
        "Hasta ve Yaşlı Hizmetleri"
       ],
       "zorunlu_sartlar": [
+       "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
+       "2026 KPSS P94 puan türünden en az 60 puan almış olmak",
        "35 yaşını doldurmamış olmak",
-       "Vardiyalı çalışma düzenine uyum sağlamak",
-       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-       "Arşiv araştırması sonucunun olumlu olması",
-       "Nöbet usulü çalışmaya engel durumun bulunmaması"
+       "Vardiyalı çalışma düzenine uyum sağlamak"
       ]
      }
     ],
@@ -37390,7 +37409,7 @@
    "source_url": "https://www.dika.org.tr/duyurular",
    "source_name": "Kalkınma Ajansları Duyuruları (DİKA)",
    "employment_type": "Diğer",
-   "description": "23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU | Duyurular - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular 11 Aralık 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları DEVAMINI OKU 07 Aralık Ankara Kalkınma Ajansı Personel Alım İlanı DEVAMINI OKU 16 Kasım Ajansımıza Dört Uzman Personel Alımı DEVAMINI OKU 13 Kasım Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları DEVAMINI OKU 01 Ekim 2025 Yılı Kalkınma Ajansları Sürdürülebilirlik Raporu Yayımlandı DEVAMINI OKU 23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU 23 Eylül 2026 Yılı Teknik Destek Programı Temmuz-Ağustos Dönemi Değerlendirme Sonuçları Duyurusu DEVAMINI OKU 15 Eylül Siirt Tarım Girişimcilik Merkezi Projesi Değerlendirme Sonuçları İlanı DEVAMINI OKU 31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU 24 Ağustos Siirt ÇUGEP Atölyeleri Davet Çağrısı DEVAMINI OKU 1 2 3 4 5 6 Sonraki Sayfa Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı 23 Eylül 2026 | 17:19 Ajansımız, 15 Temmuz 2018 tarih ve 30479 sayılı Resmi Gazetede yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi ile 29 Mayıs 2019 tarih ve 30788 sayılı Resmi Gazete’de yayımlanan Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde; 3 (üç) Uzman Personel istihdamı gerçekleştirecektir. Batı Akdeniz Kalkınma Ajansı'nın merkezi Isparta ili olup Ajansın faaliyet alanını Isparta, Antalya ve Burdur illeri oluşturmaktadır. Bu nedenle, sınavda başarılı olan adaylar bu illerden Ajansın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar. Sınav Takvimi Başvuru ve Sözlü Sınav Tarihleri Başvuru Tarihleri 12.10.2026 - 31.10.2026 Sözlü Sınava Katılacakların İlan Tarihi 06.11.2026 Sözlü Sınav Tarihleri www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden daha sonra duyurulacaktır. Sınav Başvuru Adresi https://kariyerkapisi.gov.tr adresinden başvurulabilecektir. Sınav Yeri Batı Akdeniz Kalkınma Ajansı Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA Tel: (0246) 224 37 37, Faks: (0242) 227 82 74 E-mail: info@baka.gov.tr İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden duyurulacaktır. Sınava İlişkin Detaylı Bilgi www.baka.gov.tr Kamuoyuna ilanen duyurulur. Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı 23 Eylül 2026 | 17:19 Ajansımız, 15 Temmuz 2018 tarih ve 30479 sayılı Resmi Gazetede yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi ile 29 Mayıs 2019 tarih ve 30788 sayılı Resmi Gazete’de yayımlanan Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde; 3 (üç) Uzman Personel istihdamı gerçekleştirecektir. Batı Akdeniz Kalkınma Ajansı'nın merkezi Isparta ili olup Ajansın faaliyet alanını Isparta, Antalya ve Burdur illeri oluşturmaktadır. Bu nedenle, sınavda başarılı olan adaylar bu illerden Ajansın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar. Sınav Takvimi Başvuru ve Sözlü Sınav Tarihleri Başvuru Tarihleri 12.10.2026 - 31.10.2026 Sözlü Sınava Katılacakların İlan Tarihi 06.11.2026 Sözlü Sınav Tarihleri www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden daha sonra duyurulacaktır. Sınav Başvuru Adresi https://kariyerkapisi.gov.tr adresinden başvurulabilecektir. Sınav Yeri Batı Akdeniz Kalkınma Ajansı Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA Tel: (0246) 224 37 37, Faks: (0242) 227 82 74 E-mail: info@baka.gov.tr İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden duyurulacaktır. Sınava İlişkin Detaylı Bilgi www.baka.gov.tr Kamuoyuna ilanen duyurulur. Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n",
+   "description": "23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU | Duyurular - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular 11 Aralık 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları DEVAMINI OKU 07 Aralık Ankara Kalkınma Ajansı Personel Alım İlanı DEVAMINI OKU 16 Kasım Ajansımıza Dört Uzman Personel Alımı DEVAMINI OKU 13 Kasım Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları DEVAMINI OKU 01 Ekim 2025 Yılı Kalkınma Ajansları Sürdürülebilirlik Raporu Yayımlandı DEVAMINI OKU 23 Eylül Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı DEVAMINI OKU 23 Eylül 2026 Yılı Teknik Destek Programı Temmuz-Ağustos Dönemi Değerlendirme Sonuçları Duyurusu DEVAMINI OKU 15 Eylül Siirt Tarım Girişimcilik Merkezi Projesi Değerlendirme Sonuçları İlanı DEVAMINI OKU 31 Ağustos Ajansımızın Personel Alımı Sözlü Yarışma Sınavı Sonuçları DEVAMINI OKU 24 Ağustos Siirt ÇUGEP Atölyeleri Davet Çağrısı DEVAMINI OKU 1 2 3 4 5 6 Sonraki Sayfa Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı 23 Eylül 2026 | 17:19 Ajansımız, 15 Temmuz 2018 tarih ve 30479 sayılı Resmi Gazetede yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi ile 29 Mayıs 2019 tarih ve 30788 sayılı Resmi Gazete’de yayımlanan Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde; 3 (üç) Uzman Personel istihdamı gerçekleştirecektir. Batı Akdeniz Kalkınma Ajansı'nın merkezi Isparta ili olup Ajansın faaliyet alanını Isparta, Antalya ve Burdur illeri oluşturmaktadır. Bu nedenle, sınavda başarılı olan adaylar bu illerden Ajansın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar. Sınav Takvimi Başvuru ve Sözlü Sınav Tarihleri Başvuru Tarihleri 12.10.2026 - 31.10.2026 Sözlü Sınava Katılacakların İlan Tarihi 06.11.2026 Sözlü Sınav Tarihleri www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden daha sonra duyurulacaktır. Sınav Başvuru Adresi https://kariyerkapisi.gov.tr adresinden başvurulabilecektir. Sınav Yeri Batı Akdeniz Kalkınma Ajansı Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA Tel: (0246) 224 37 37, Faks: (0242) 227 82 74 E-mail: info@baka.gov.tr İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden duyurulacaktır. Sınava İlişkin Detaylı Bilgi www.baka.gov.tr Kamuoyuna ilanen duyurulur. Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı 23 Eylül 2026 | 17:19 Ajansımız, 15 Temmuz 2018 tarih ve 30479 sayılı Resmi Gazetede yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi ile 29 Mayıs 2019 tarih ve 30788 sayılı Resmi Gazete’de yayımlanan Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde; 3 (üç) Uzman Personel istihdamı gerçekleştirecektir. Batı Akdeniz Kalkınma Ajansı'nın merkezi Isparta ili olup Ajansın faaliyet alanını Isparta, Antalya ve Burdur illeri oluşturmaktadır. Bu nedenle, sınavda başarılı olan adaylar bu illerden Ajansın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar. Sınav Takvimi Başvuru ve Sözlü Sınav Tarihleri Başvuru Tarihleri 12.10.2026 - 31.10.2026 Sözlü Sınava Katılacakların İlan Tarihi 06.11.2026 Sözlü Sınav Tarihleri www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden daha sonra duyurulacaktır. Sınav Başvuru Adresi https://kariyerkapisi.gov.tr adresinden başvurulabilecektir. Sınav Yeri Batı Akdeniz Kalkınma Ajansı Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA Tel: (0246) 224 37 37, Faks: (0242) 227 82 74 E-mail: info@baka.gov.tr İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden duyurulacaktır. Sınava İlişkin Detaylı Bilgi www.baka.gov.tr Kamuoyuna ilanen duyurulur. Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n | Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı - T.C. Dicle Kalkınma Ajansı Loading... Bizi Sosyal Medyada Takip Edin ! English Anasayfa Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Basında Biz Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu İletişim Bize Ulaşın Bilgilendirme Formu KAPAT X ARA Popüler Aramalar Yatırım Destek Anasayfa Duyurular Duyuru Galerisi Batı Akdeniz Kalkınma Ajansı (BAKA) Personel Alım İlanı 23 Eylül 2026 | 17:19 Ajansımız, 15 Temmuz 2018 tarih ve 30479 sayılı Resmi Gazetede yayımlanan Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında 4 Sayılı Cumhurbaşkanlığı Kararnamesi ile 29 Mayıs 2019 tarih ve 30788 sayılı Resmi Gazete’de yayımlanan Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde; 3 (üç) Uzman Personel istihdamı gerçekleştirecektir. Batı Akdeniz Kalkınma Ajansı'nın merkezi Isparta ili olup Ajansın faaliyet alanını Isparta, Antalya ve Burdur illeri oluşturmaktadır. Bu nedenle, sınavda başarılı olan adaylar bu illerden Ajansın uygun göreceği herhangi birinde çalışmayı kabul ve taahhüt etmiş sayılırlar. Sınav Takvimi Başvuru ve Sözlü Sınav Tarihleri Başvuru Tarihleri 12.10.2026 - 31.10.2026 Sözlü Sınava Katılacakların İlan Tarihi 06.11.2026 Sözlü Sınav Tarihleri www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden daha sonra duyurulacaktır. Sınav Başvuru Adresi https://kariyerkapisi.gov.tr adresinden başvurulabilecektir. Sınav Yeri Batı Akdeniz Kalkınma Ajansı Çünür Mah. 102. Cadde Ekonomi Kampüsü A2 Blok No:185-B 32200 Merkez/ISPARTA Tel: (0246) 224 37 37, Faks: (0242) 227 82 74 E-mail: info@baka.gov.tr İlan ve Sınav Sonuçlarının Duyurulacağı Adres www.baka.gov.tr ve https://kariyerkapisi.gov.tr internet adresinden duyurulacaktır. Sınava İlişkin Detaylı Bilgi www.baka.gov.tr Kamuoyuna ilanen duyurulur. Diğer Duyurular 2026 Yılı Teknik Destek Programı Eylül-Ekim Dönemi Değerlendirme Sonuçları 11 Aralık 2026 | 16:37 Ankara Kalkınma Ajansı Personel Alım İlanı 07 Aralık 2026 | 16:55 Ajansımıza Dört Uzman Personel Alımı 16 Kasım 2026 | 17:17 DİKA MEGA Programı Kapsamında Kurumsal Sürdürülebilirlik ve Enerji Yönetim Sistemleri Eğitimleri Ön Kayıt Duyurusu 11 Kasım 2026 | 12:38 Zafer Kalkınma Ajansı Personel Alım İlanı 04 Kasım 2026 | 17:28 Doğu Karadeniz Kalkınma Ajansı (DOKA) Personel Alım İlanı 03 Kasım 2026 | 10:10 Siirt Kurtalan Tekstil Atölyesi Davet Çağrısı 27 Ekim 2026 | 17:22 Orta Anadolu Kalkınma Ajansı (ORAN) Personel Alım İlanı 21 Ekim 2026 | 09:19 İstanbul Kalkınma Ajansı (İSTKA) Personel Alım İlanı 16 Ekim 2026 | 15:40 Siirt Tarım Girişimcilik Merkezi Projesi Girişimci Adaylarının Eğitim Başvuruları 13 Kasım 2026 | 13:50 Kayıt Olun Yenilik ve Bilgilendirmelerden faydalanmak için lütfen üye olunuz. Adınız - Soyadınız E- Posta Adresiniz Kurum Türü Seçiniz Kurum Türü Kamu Kurumu STK Özel Sektör Gerçek Kişi GÖNDER Kurumsal Kalkınma Ajansları Hakkında Vizyon ve Misyon Temel Değerlerimiz Görevler ve Yetkiler Organizasyon Yapısı Kurumsal Logo Bütçe Çalışma Programı Faaliyet Raporları Mevzuat Destekler Ajans Destekleri Açık Destek Programları Sosyal Gelişmeyi Destekleme Programı (SOGEP) Cazibe Merkezlerini Destekleme Programı (CMDP) Sözleşme Belgeleri Bölgemiz Bölgenin Dünyadaki Konumu Bölgenin Türkiye'deki Konumu Batman Mardin Siirt Şırnak Planlama Sosyo-Ekonomik Gelişmişlik Sıralaması Araştırmaları Üst Ölçekli Planlar-Programlar Bölge Planı Dokümanları Sektörel Araştırmalar Kurumsal Stratejik Plan Diğer Yayınlarımız Diğer Kurumlar Tarafından Hazırlanan Raporlar Yöresel Ürünler Kataloğu Desteklenmiş Projeler Tanıtım Kataloğu Bağlantılar Cumhurbaşkanlığı İletişim Merkezi T.C. Batman Valiliği T.C. Mardin Valiliği T.C. Siirt Valiliği T.C. Şırnak Valiliği Mardin Yatırım Destek Ofisi Yenişehir Mahallesi Kızıltepe Caddesi No:4 Artuklu / MARDİN mardinydo@dika.org.tr 0 (482) 212 17 25 Batman Yatırım Destek Ofisi GAP Mah. 2509. Sok. Bina No: 2 Safir Plaza Kat: 5 Daire: 505 BATMAN batman@dika.org.tr 0 (488) 212 65 24 Siirt Yatırım Destek Ofisi Barış Mahallesi Hükumet Bulvarı Muhsin Özel Apartmanı No:61B SİİRT info@dika.org.tr 0 (484) 223 39 09 Şırnak Yatırım Destek Ofisi Vakıfkent Mahallesi, Şehit Jandarma Üsteğmen Mehmet Esin Caddesi, Şırnak Ticaret ve Sanayi Odası Binası, No: 34, Şırnak Yatırım Destek Ofisi - Merkez / ŞIRNAK info@dika.org.tr 0 (486) 216 24 68 Copyright © 2021 - 2026 DİCLE KALKINMA AJANSI | Yayınlanan her türlü bilgi ve belgenin tüm hakları saklıdır. Yer Sağlayıcı:\n",
    "checked_at": "2026-12-15T04:55:11+00:00",
    "kontrol_gerekli": true,
    "akademik": false,
