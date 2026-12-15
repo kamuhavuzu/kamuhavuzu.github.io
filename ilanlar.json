@@ -1,188 +1,261 @@
 {
- "guncelleme": "2026-12-15T06:08:11+00:00",
- "son_kontrol": "2026-12-15T06:08:11+00:00",
+ "guncelleme": "2026-12-15T06:22:58+00:00",
+ "son_kontrol": "2026-12-15T06:22:58+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T06:01:50+00:00",
-   "son_deneme": "2026-12-15T06:01:50+00:00",
+   "son_basari": "2026-12-15T06:16:39+00:00",
+   "son_deneme": "2026-12-15T06:16:39+00:00",
    "sayi": 316
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-15T06:01:52+00:00",
-   "son_deneme": "2026-12-15T06:01:52+00:00",
+   "yeni": 16,
+   "son_basari": "2026-12-15T06:16:40+00:00",
+   "son_deneme": "2026-12-15T06:16:40+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:01:55+00:00",
-   "son_deneme": "2026-12-15T06:01:55+00:00",
+   "son_basari": "2026-12-15T06:16:42+00:00",
+   "son_deneme": "2026-12-15T06:16:42+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
-   "son_deneme": "2026-12-15T06:01:56+00:00",
+   "son_deneme": "2026-12-15T06:16:43+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:01:58+00:00",
-   "son_deneme": "2026-12-15T06:01:58+00:00",
+   "son_basari": "2026-12-15T06:16:44+00:00",
+   "son_deneme": "2026-12-15T06:16:44+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
-   "durum": "eski",
-   "mesaj": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "son_basari": "2026-12-15T05:46:45+00:00",
-   "son_deneme": "2026-12-15T06:02:00+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:16:47+00:00",
+   "son_deneme": "2026-12-15T06:16:47+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:02:01+00:00",
-   "son_deneme": "2026-12-15T06:02:01+00:00",
+   "son_basari": "2026-12-15T06:16:48+00:00",
+   "son_deneme": "2026-12-15T06:16:48+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T06:04:22+00:00",
-   "son_deneme": "2026-12-15T06:04:22+00:00",
+   "son_basari": "2026-12-15T06:19:44+00:00",
+   "son_deneme": "2026-12-15T06:19:44+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:04:25+00:00",
-   "son_deneme": "2026-12-15T06:04:25+00:00",
+   "son_basari": "2026-12-15T06:19:45+00:00",
+   "son_deneme": "2026-12-15T06:19:45+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T06:04:28+00:00",
-   "son_deneme": "2026-12-15T06:04:28+00:00",
+   "son_basari": "2026-12-15T06:19:48+00:00",
+   "son_deneme": "2026-12-15T06:19:48+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T06:04:29+00:00",
-   "son_deneme": "2026-12-15T06:04:29+00:00",
+   "son_basari": "2026-12-15T06:19:49+00:00",
+   "son_deneme": "2026-12-15T06:19:49+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:04:30+00:00",
-   "son_deneme": "2026-12-15T06:04:30+00:00",
+   "son_basari": "2026-12-15T06:19:50+00:00",
+   "son_deneme": "2026-12-15T06:19:50+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-15T06:04:31+00:00",
-   "son_deneme": "2026-12-15T06:04:31+00:00",
+   "son_basari": "2026-12-15T06:19:53+00:00",
+   "son_deneme": "2026-12-15T06:19:53+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 4
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-15T06:04:34+00:00",
-   "son_deneme": "2026-12-15T06:04:34+00:00",
+   "son_basari": "2026-12-15T06:19:55+00:00",
+   "son_deneme": "2026-12-15T06:19:55+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
    "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
-   "son_deneme": "2026-12-15T06:04:52+00:00",
+   "son_deneme": "2026-12-15T06:20:13+00:00",
    "sayi": 1
+  },
+  "TÜİK": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:27+00:00",
+   "son_deneme": "2026-12-15T06:20:27+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sağlık Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:28+00:00",
+   "son_deneme": "2026-12-15T06:20:28+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Ticaret Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:49+00:00",
+   "son_deneme": "2026-12-15T06:20:49+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sanayi ve Teknoloji Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:50+00:00",
+   "son_deneme": "2026-12-15T06:20:50+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Kültür ve Turizm Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:51+00:00",
+   "son_deneme": "2026-12-15T06:20:51+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 1
+  },
+  "Jandarma Genel Komutanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:53+00:00",
+   "son_deneme": "2026-12-15T06:20:53+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 3
+  },
+  "Hazine ve Maliye Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:20:54+00:00",
+   "son_deneme": "2026-12-15T06:20:54+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:21:00+00:00",
+   "son_deneme": "2026-12-15T06:21:00+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 1
+  },
+  "YÖK / Üniversiteler İdari Personel": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T06:21:02+00:00",
+   "son_deneme": "2026-12-15T06:21:02+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:05:13+00:00",
+   "son_deneme": "2026-12-15T06:21:24+00:00",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:15+00:00",
-   "son_deneme": "2026-12-15T06:05:15+00:00",
+   "son_basari": "2026-12-15T06:21:26+00:00",
+   "son_deneme": "2026-12-15T06:21:26+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TBMM": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:16+00:00",
-   "son_deneme": "2026-12-15T06:05:16+00:00",
+   "son_basari": "2026-12-15T06:21:27+00:00",
+   "son_deneme": "2026-12-15T06:21:27+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "TCDD": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:19+00:00",
-   "son_deneme": "2026-12-15T06:05:19+00:00",
+   "son_basari": "2026-12-15T06:21:36+00:00",
+   "son_deneme": "2026-12-15T06:21:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:20+00:00",
-   "son_deneme": "2026-12-15T06:05:20+00:00",
+   "son_basari": "2026-12-15T06:21:37+00:00",
+   "son_deneme": "2026-12-15T06:21:37+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:24+00:00",
-   "son_deneme": "2026-12-15T06:05:24+00:00",
+   "son_basari": "2026-12-15T06:21:41+00:00",
+   "son_deneme": "2026-12-15T06:21:41+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:36+00:00",
-   "son_deneme": "2026-12-15T06:05:36+00:00",
+   "son_basari": "2026-12-15T06:21:55+00:00",
+   "son_deneme": "2026-12-15T06:21:55+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T06:05:38+00:00",
-   "son_deneme": "2026-12-15T06:05:38+00:00",
+   "son_basari": "2026-12-15T06:21:57+00:00",
+   "son_deneme": "2026-12-15T06:21:57+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T06:05:39+00:00",
-   "son_deneme": "2026-12-15T06:05:39+00:00",
+   "son_basari": "2026-12-15T06:21:59+00:00",
+   "son_deneme": "2026-12-15T06:21:59+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
@@ -190,111 +263,49 @@
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
    "son_basari": "2026-12-12T09:56:43+00:00",
-   "son_deneme": "2026-12-15T06:05:40+00:00",
+   "son_deneme": "2026-12-15T06:22:01+00:00",
    "sayi": 1
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:16:23+00:00",
-   "son_deneme": "2026-12-15T06:06:01+00:00",
    "sayi": 0
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:06:22+00:00",
    "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:06:28+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
-   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:06:29+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:06:50+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T06:07:10+00:00",
    "sayi": 1
   },
   "DHMİ": {
    "durum": "tamam",
-   "yeni": 0,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T06:07:14+00:00",
-   "son_deneme": "2026-12-15T06:07:14+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "TÜİK": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:36+00:00",
-   "sayi": 0
-  },
-  "Sağlık Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:37+00:00",
-   "sayi": 0
-  },
-  "Ticaret Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:41+00:00",
-   "sayi": 0
-  },
-  "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:42+00:00",
-   "sayi": 0
-  },
-  "Kültür ve Turizm Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:44+00:00",
-   "sayi": 1
-  },
-  "Jandarma Genel Komutanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:45+00:00",
-   "sayi": 3
-  },
-  "Hazine ve Maliye Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:52+00:00",
-   "sayi": 0
-  },
-  "Tapu ve Kadastro Genel Müdürlüğü": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:52+00:00",
-   "sayi": 1
-  },
-  "YÖK / Üniversiteler İdari Personel": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:51:55+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -6002,9 +6013,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim",
+    "egitim": "Ortaöğretim (lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6012,21 +6023,21 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "76",
     "ozel_sartlar": [
+     "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirtilen boy ve kilo kriterlerini karşılamak",
-     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
+     "Belirtilen boy ve kilo kriterlerini karşılamak"
     ],
     "belge_zorunlu": [
-     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
+     "Silahlı özel güvenlik görevlisi kimlik kartı",
      "Sağlık kurulu raporu"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6036,12 +6047,13 @@
       "zorunlu_sartlar": [
        "En az 170 cm boyunda olmak",
        "Boy-kilo endeksi kriterlerine uygun olmak",
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak"
+       "Silahlı özel güvenlik kimlik kartına sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6051,7 +6063,8 @@
       "zorunlu_sartlar": [
        "En az 160 cm boyunda olmak",
        "Boy-kilo endeksi kriterlerine uygun olmak",
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak"
+       "Silahlı özel güvenlik kimlik kartına sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
     ],
@@ -7324,10 +7337,10 @@
     "kontenjan": "20",
     "ozel_sartlar": [
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
-     "Yurtdışından alınan diplomalar için YÖK denklik belgesi.",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
+     "Yurtdışından alınan diplomalar için YÖK denklik belgesi sahibi olmak.",
+     "İlan tarihinden önce istenen şartları sağlamış olmak.",
      "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak.",
-     "Adaylar yalnızca bir pozisyona başvuru yapabilir."
+     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak."
     ],
     "belge_zorunlu": [
      "Özel güvenlik görevlisi kimlik kartı"
@@ -7344,9 +7357,10 @@
       "yer": "Üniversite Hastanesi",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -7359,9 +7373,10 @@
       "yer": "Üniversite birimleri",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -7376,7 +7391,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -7416,11 +7431,10 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
        "Boy 175 cm'den kısa olmamak",
-       "Kilo boy endeksi şartını sağlamak",
-       "Silahlı/silahsız özel güvenlik kimlik kartına sahip olmak",
-       "7/24 vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -7456,7 +7470,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -21541,6 +21555,7 @@
        "Hayvansal Üretim",
        "Zootekni",
        "Süt Teknolojisi",
+       "Bitkisel Üretim",
        "Bahçe Bitkileri",
        "Tarla Bitkileri",
        "Bitki Koruma",
@@ -21553,8 +21568,6 @@
        "Tarım Ekonomisi"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21571,8 +21584,6 @@
        "Gıda İşleme Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21589,8 +21600,6 @@
        "Su Ürünleri Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21606,8 +21615,6 @@
        "Balıkçılık Teknolojisi Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21626,8 +21633,6 @@
        "Geomatik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21643,8 +21648,6 @@
        "Veteriner"
       ],
       "zorunlu_sartlar": [
-       "Veteriner lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21659,12 +21662,12 @@
       "bolumler": [
        "Biyoloji",
        "Tıbbi Biyolojik Bilimler",
+       "Biyoloji Bilimleri ve Biyomühendislik",
+       "Moleküler Biyoloji",
        "Moleküler Biyoloji ve Genetik",
        "Biyoteknoloji ve Moleküler Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21680,9 +21683,7 @@
        "Hukuk"
       ],
       "zorunlu_sartlar": [
-       "Hukuk lisans programından mezun olmak",
        "Avukatlık ruhsatnamesine sahip olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21696,11 +21697,10 @@
       "yer": "Taşra",
       "bolumler": [
        "Kimya",
-       "Kimya/Biyoloji Kimya"
+       "Kimya/Biyoloji Kimya",
+       "Kimya-Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21713,14 +21713,16 @@
       "kontenjan": "6",
       "yer": "Taşra",
       "bolumler": [
+       "İşçi Sağlığı ve İş Güvenliği",
        "İş Sağlığı ve Güvenliği",
        "Ceza İnfaz ve Güvenlik Hizmetleri",
        "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik"
+       "Savunma ve Güvenlik",
+       "Güvenlik",
+       "Kamu Güvenlik ve Asayişin Sağlanması",
+       "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
        "Vardiyalı çalışmaya engel durumu bulunmamak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
@@ -21740,11 +21742,11 @@
        "Maliye",
        "İnsan Kaynakları",
        "Bilgisayar Programcılığı",
-       "Halkla İlişkiler"
+       "Bilgi Yönetimi",
+       "Halkla İlişkiler",
+       "Personel"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21760,11 +21762,10 @@
        "Otobüs Şoförlüğü",
        "Turizm ve Seyahat İşletmeciliği",
        "Makine",
-       "Otomotiv Teknolojisi"
+       "İş Makineleri Operatörlüğü",
+       "Otomotiv"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "En az B sınıfı sürücü belgesine sahip olmak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
@@ -21779,11 +21780,13 @@
       "yer": "Taşra",
       "bolumler": [
        "Aşçılık",
-       "Gastronomi ve Mutfak Sanatları"
+       "Hazır Yemek ve Aşçılık",
+       "Mutfak Yönetimi",
+       "Yemek Pişirme Teknikleri",
+       "Gastronomi ve Mutfak Sanatları",
+       "Gemi Aşçılığı"
       ],
       "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      },
@@ -21799,11 +21802,10 @@
        "Aile ve Tüketici Hizmetleri",
        "Büro Yönetimi",
        "Halkla İlişkiler",
+       "Konaklama ve Seyahat Hizmetleri",
        "Yiyecek İçecek Hizmetleri"
       ],
       "zorunlu_sartlar": [
-       "İlgili ortaöğretim programlarından mezun olmak",
-       "KPSSP94 puan türünden en az 50 puan almak",
        "Görevini yapmasına engel olabilecek hastalık bulunmamak"
       ]
      }
@@ -25327,7 +25329,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -25559,8 +25561,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Tesisat Sistemleri",
-       "Isıtma ve Sıhhi Tesisat Sistemleri"
+       "Tesisat Teknolojisi ve İklimlendirme (Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25590,10 +25591,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Kaynakçılık",
-       "Metal Doğrama",
-       "Metal Levha İşlemeciliği",
-       "Sac İşleri"
+       "Metal Teknolojisi (Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25608,11 +25606,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Otomasyon Sistemleri",
-       "Görüntü ve Ses Sistemleri",
-       "Haberleşme Sistemleri",
-       "Elektronik ve Haberleşme",
-       "Güvenlik Sistemleri"
+       "Elektrik-Elektronik Teknolojisi (Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25627,9 +25621,7 @@
       "kontenjan": "1",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yüksek Gerilim Sistemleri",
-       "Elektrik Tesisatları ve Dağıtımı",
-       "Elektrik Tesisatları ve Pano Montörlüğü"
+       "Elektrik-Elektronik Teknolojisi (Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25644,10 +25636,7 @@
       "kontenjan": "3",
       "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [
-       "Büro Makinaları Teknik Servisi",
-       "Elektrikli Cihazlar Teknik Servisi",
-       "Elektrikli Ev Aletleri Teknik Servisi",
-       "Endüstriyel Bakım Onarım"
+       "Elektrik-Elektronik Teknolojisi (Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25662,10 +25651,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı Duvarcılığı",
-       "Yapı Dekorasyonculuğu",
-       "Yapı Yüzey Kaplama ve Yalıtım",
-       "Yapı Yüzey Kaplama"
+       "İnşaat Teknolojisi (Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25680,9 +25666,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Beton, Çimento ve Zemin Teknolojisi",
-       "Yapı Yüzey Kaplamacılığı",
-       "Yapı Yüzey Kaplama ve Yalıtım"
+       "İnşaat Teknolojisi (Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25697,9 +25681,7 @@
       "kontenjan": "2",
       "yer": "Merkez Teşkilatı",
       "bolumler": [
-       "Yapı İç Mekan Dekorasyonu",
-       "Cephe Sistemleri ve PVC Doğrama",
-       "PVC Doğrama İmalat ve Montajcılığı"
+       "İnşaat Teknolojisi (Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı)"
       ],
       "zorunlu_sartlar": [
        "Örgün eğitim öğrencisi olmamak"
@@ -25732,8 +25714,8 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur sağlık raporu"
       ]
      },
      {
@@ -25748,8 +25730,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur sağlık raporu"
       ]
      },
      {
@@ -25764,8 +25746,8 @@
       "zorunlu_sartlar": [
        "Kadın olmak",
        "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur sağlık raporu"
       ]
      },
      {
@@ -25780,8 +25762,8 @@
       "zorunlu_sartlar": [
        "Erkek olmak",
        "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı",
+       "Özel güvenlik görevlisi olur sağlık raporu"
       ]
      },
      {
@@ -25795,7 +25777,8 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "B sınıfı sürücü belgesi",
-       "Psikoteknik raporu"
+       "Psikoteknik raporu",
+       "Şoförlük görevini yapmaya engel sağlık raporu"
       ]
      },
      {
@@ -25808,7 +25791,7 @@
       "yer": "Merkez Teşkilatı ve İstanbul",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Temizlik görevini yapmaya engel sağlık raporu"
       ]
      },
      {
@@ -25823,7 +25806,8 @@
        "Aşçılık"
       ],
       "zorunlu_sartlar": [
-       "En az 2 yıl aşçılık deneyimi"
+       "En az 2 yıl aşçılık deneyimi",
+       "Aşçılık görevini yapmaya engel sağlık raporu"
       ]
      }
     ],
@@ -26983,7 +26967,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Sadece erkek adaylar başvurabilir (Eski hükümlü alımı için)."
+     "Eski hükümlü alımı için sadece erkek adaylar başvurabilir."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -27011,7 +26995,6 @@
        "Motorlu Araçlar Teknolojisi",
        "Metal Teknolojisi",
        "İnşaat",
-       "Raylı Sistemler Yol",
        "Raylı Sistemler İşletme",
        "Raylı Sistemler Yol Teknolojisi",
        "İnşaat Teknolojisi",
@@ -27023,12 +27006,11 @@
        "Kaynak Teknolojisi",
        "Elektrik Enerjisi Üretim İletim ve Dağıtımı",
        "Elektronik Haberleşme Teknolojisi",
-       "Raylı Sistemler Teknolojisi",
        "Raylı Sistemler Makinistlik"
       ],
       "zorunlu_sartlar": [
-       "İlan tarihi itibarıyla 46 yaşından gün almamış olmak.",
-       "İlan edilen il sınırlarında ikamet ediyor olmak."
+       "İlan edilen il sınırlarında ikamet ediyor olmak",
+       "46 yaşından gün almamış olmak"
       ]
      },
      {
@@ -27060,8 +27042,8 @@
        "Raylı Sistemler İşletme"
       ],
       "zorunlu_sartlar": [
-       "İlan tarihi itibarıyla 36 yaşından gün almamış olmak.",
-       "Sadece erkek adaylar başvurabilir."
+       "36 yaşından gün almamış olmak",
+       "Erkek olmak"
       ]
      }
     ],
@@ -29616,7 +29598,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Sözleşmeli personel",
-   "description": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n",
+   "description": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n",
    "checked_at": "2026-12-10T07:31:08+00:00",
    "puanlar": {},
    "akademik": true,
@@ -29633,7 +29615,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:06:00+00:00",
+   "puan_kontrol_at": "2026-12-15T06:22:50+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -29881,20 +29863,20 @@
    ],
    "ai": {
     "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile 5 sözleşmeli personel alımı yapacaktır.",
-    "bolum": "Psikoloji, Hasta ve Yaşlı Hizmetleri",
-    "egitim": "Lisans, Ortaöğretim",
-    "kpss_turu": "KPSS P3, KPSS P94",
-    "taban_puan": "60",
-    "yas_siniri": "Destek personeli için 35 yaşını doldurmamış olmak",
+    "bolum": "belirtilmemis",
+    "egitim": "belirtilmemis",
+    "kpss_turu": "belirtilmemis",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "belirtilmemis",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "5",
     "ozel_sartlar": [
-     "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
-     "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
-     "Vardiyalı çalışma düzenine uyum sağlamak",
-     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
-     "Arşiv araştırması sonucunun olumlu olması"
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak.",
+     "Arşiv araştırması sonucu olumlu olmak.",
+     "Erkek adaylar için askerlik durumu uygun olmak.",
+     "Nöbet usulü çalışmaya engel durumu bulunmamak.",
+     "Emeklilik veya yaşlılık aylığı almıyor olmak."
     ],
     "belge_zorunlu": [
      "Klinik Psikoloji alanında yüksek lisans belgesi"
@@ -29905,7 +29887,7 @@
       "unvan": "Psikolog",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSS P3",
+      "kpss_turu": "P3",
       "taban_puan": "60",
       "kontenjan": "3",
       "yer": "Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü",
@@ -29922,7 +29904,7 @@
       "unvan": "Destek Personeli",
       "egitim": "Ortaöğretim",
       "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSS P94",
+      "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "2",
       "yer": "Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü",
