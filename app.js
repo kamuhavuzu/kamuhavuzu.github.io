@@ -265,7 +265,18 @@ function profilUyumu(i,d){
  if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(i.city===d.sehir?1:0);
  if(d.puan>0&&d.tur){const taban=i.puanlar[d.tur]||((i.kpss_type===d.tur)?i.minP:0);if(taban>0)kriter.push(d.puan>=taban?1:0)}
  if(d.bolumYaz){const b=norm(d.bolumYaz);if(i.ai&&i.ai.bolum)kriter.push(norm(i.ai.bolum).includes(b)?1:0);else if(i.description||i.title)kriter.push(norm((i.title||"")+" "+(i.description||"")).includes(b)?1:0)}
- if(d.yas>0&&i.yasMax>0)kriter.push(d.yas<=i.yasMax?1:0);
+ if(d.yas>0&&i.yasMax>0)kriter.push(yasSartiUygun(i,d.yas)?1:0);
+ const metin=i.metinN||'';
+ const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
+ const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
+ if(ogrenciOlmamak)kriter.push(d.ogrenci?0:1);else if(ogrenciOlmak)kriter.push(d.ogrenci?1:0);
+ const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
+ if(sigortaSarti&&(d.sigortali||d.sgkGun>0))kriter.push(1);
+ const sgkSarti=metin.match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
+ if(sgkSarti&&d.sgkGun>0)kriter.push(d.sgkGun>=Number(sgkSarti[1])?1:0);
+ const stajSarti=/\bSTAJ\b[^.]{0,70}(?:YAPMIS|TAMAMLAMIS|YAPMAK|ZORUNLU)/.test(metin);
+ const stajGunSarti=metin.match(/(?:EN AZ|ASGARI)\s*(\d{1,4})\s*(?:GUN\s*)?STAJ/);
+ if(stajSarti&&d.stajGun>0)kriter.push(stajGunSarti?(d.stajGun>=Number(stajGunSarti[1])?1:0):1);
  if(d.ehliyet&&i.ehlZorunlu)kriter.push(d.ehliyet==="Var"?1:0);
  if(d.ehliyetSiniflari.length){const m=i.metinN||'';const req=m.match(/(?:ehliyet|sürücü belgesi)\s*(?:sınıfı|sınıf)?\s*([abcdeftgm]{1,2})\b/i);if(req)kriter.push(d.ehliyetSiniflari.some(x=>x.toLowerCase()===req[1].toLowerCase())?1:0)}
  if(d.sgkGun>0){const m=i.metinN||'';const req=m.match(/(?:en az|asgari)\s*(\d{2,5})\s*(?:gün|prim günü)\s*(?:sigortalı|çalışma|hizmet|prim|sgk)/i);if(req)kriter.push(d.sgkGun>=Number(req[1])?1:0)}
