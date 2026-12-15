@@ -756,7 +756,14 @@ function sekmeGecer(i,d,bugun,s){
   if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
   if(s==='sartsiz') return !i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
-  if(s==='uygun') return d.puan>0&&(i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false);
+  if(s==='uygun'){
+    if(!(d.puan>0))return false;
+    if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length){
+      const es=pozisyonDurumlari(i,d)||[];
+      return es.some(x=>x.durum==='uygun'||x.durum==='kontrol');
+    }
+    return i.durum==='yesil'||i.durum==='sari'||i.kpssVar===false;
+  }
   return true;
 }
 function sekmeCiz(d,bugun){
