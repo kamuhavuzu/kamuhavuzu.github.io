@@ -935,10 +935,11 @@ function favoriBildirimleriniGoster(){
 function kaynakCiz(k){
   const ad=Object.keys(k);
   $('kaynakDurum').innerHTML=ad.length?ad.map(a=>{const d=k[a];
+    const sayfa=d.sayfa_sayisi?` · sayfa ${d.son_taranan_sayfa||1}/${d.sayfa_sayisi}`:'';
     if(d.durum==='hata') return `<span class="k-rozet hata" title="${esc(d.mesaj||'')}">⚠ ${esc(a)} okunamadı</span>`;
     if(d.durum==='pasif') return `<span class="k-rozet" title="${esc(d.mesaj||'Kaynak taraması kapalı; eski ilanlar korunuyor.')}">⏸ ${esc(a)} tarama kapalı · ${d.sayi||0} kayıt korumada</span>`;
-    if(d.durum==='kontrol-edilmeli') return `<span class="k-rozet dene" title="${esc(d.mesaj||'')}">⚠ ${esc(a)} · eşleşme yok (${d.bulunan_baglanti||0} bağlantı)</span>`;
-    return `<span class="k-rozet ${d.not?'dene':'ok'}" title="${esc(d.not||'')}">${d.not?'🧪':'✅'} ${esc(a)} (${d.sayi||0})</span>`}).join('')
+    if(d.durum==='kontrol-edilmeli') return `<span class="k-rozet dene" title="${esc(d.mesaj||'')}">⚠ ${esc(a)} · eşleşme yok (${d.bulunan_baglanti||0} bağlantı)${sayfa}</span>`;
+    return `<span class="k-rozet ${d.not?'dene':'ok'}" title="${esc(d.not||d.mesaj||'')}">${d.not?'🧪':'✅'} ${esc(a)} (${d.sayi||0})${sayfa}</span>`}).join('')
     :'<span class="k-rozet">Henüz kaynak bilgisi yok</span>';
 }
 
