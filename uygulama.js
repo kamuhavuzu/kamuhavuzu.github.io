@@ -213,9 +213,19 @@ function kur(){
    var p=0;if(sehir&&norm(i.city)===norm(sehir))p+=3;
    kel.forEach(function(w){if((i.metinN||"").indexOf(w)>=0)p+=2});
    if(i.kalan!==null&&i.kalan!==undefined&&i.kalan<=7)p+=1;
-   return{i:i,p:p}}).sort(function(a,b){return b.p-a.p}).slice(0,12);
-  if(!L.length){box.innerHTML='<p class="uyg-not">Şimdilik uygun ilan bulunamadı. Bilgilerini genişletmeyi dene.</p>';return}
-  box.innerHTML=L.map(function(x){var i=x.i,oz=window.khPozisyonOzetText?window.khPozisyonOzetText(i):"";return'<button type="button" class="uyg-oz" data-id="'+esc(i.id)+'"><b>'+esc(i.title)+'</b><small>'+esc(i.institution)+(i.city?' · '+esc(i.city):'')+(i.kalan!=null?' · '+i.kalan+' gün kaldı':'')+'</small>'+(oz?'<small class="uyg-pos-summary">'+esc(oz)+'</small>':'')+'</button>'}).join("");
+   var ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
+   var durum="kontrol";
+   if(ps.length&&typeof pozisyonDurumlari==="function"){
+    var ds=pozisyonDurumlari(i,dd)||[];
+    if(ds.some(function(x){return x.durum==="uygun"}))durum="uygun";
+   }
+   return{i:i,p:p,durum:durum}
+  }).sort(function(a,b){return (a.durum==="uygun"?0:1)-(b.durum==="uygun"?0:1)||b.p-a.p});
+  var kesin=L.filter(function(x){return x.durum==="uygun"}).length;
+  var kontrol=L.length-kesin;
+  if(!L.length){box.innerHTML='<p class="uyg-not">Şimdilik eşleşen ilan bulunamadı. Profil bilgilerini ve ilanların özel şartlarını kontrol et.</p>';return}
+  box.innerHTML='<p class="uyg-not">🟢 Pozisyon şartları eşleşen: <b>'+kesin+'</b> · 🟡 Ayrıntılı kontrol gereken: <b>'+kontrol+'</b>. Bilgisi eksik ilanlar kesin uygun olarak gösterilmez.</p>'+
+   L.slice(0,12).map(function(x){var i=x.i,oz=window.khPozisyonOzetText?window.khPozisyonOzetText(i):"",etiket=x.durum==="uygun"?"🟢 Pozisyon şartları eşleşiyor":"🟡 İlan şartlarını kontrol et";return'<button type="button" class="uyg-oz" data-id="'+esc(i.id)+'"><b>'+esc(i.title)+'</b><small>'+esc(i.institution)+(i.city?' · '+esc(i.city):'')+(i.kalan!=null?' · '+i.kalan+' gün kaldı':'')+'</small><small class="uyg-pos-summary">'+etiket+'</small>'+(oz?'<small class="uyg-pos-summary">'+esc(oz)+'</small>':'')+'</button>'}).join("");
  }
  pv.addEventListener("input",function(e){
   var id=e.target.id;
