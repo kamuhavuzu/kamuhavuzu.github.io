@@ -243,6 +243,7 @@ function uygun(i,d,durumHaric){
 
 /* ---------- çizim ---------- */
 function kaynakDurumRozeti(i){
+ if(i.kontrol_gerekli) return '<span class="rozet r-kontrol" title="Bu ilan ikincil kaynaktan geldi veya zorunlu alanları eksik; başvurmadan önce kurumun/İŞKUR’un resmî ilanıyla doğrula">İlan doğrulaması gerekli</span>';
  let host='';try{host=new URL(String(i.link||'')).hostname.toLowerCase()}catch(e){}
  const resmi=host.endsWith('.gov.tr')||host==='gov.tr';
  return resmi?'<span class="rozet r-resmi" title="Bağlantı resmî .gov.tr alan adında; ilan metnini yine de kurum sayfasından doğrula">✓ Resmî alan adı</span>':'<span class="rozet r-kontrol" title="Kaynak adresi otomatik doğrulanamadı; başvurmadan önce kontrol et">Kaynak kontrolü gerekli</span>';
