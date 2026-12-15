@@ -516,7 +516,8 @@ function fitRozet(i){
   return '';
 }
 function kart(i,idx){
-  const rz=[fitRozet(i)];
+  const pozisyonlu=!!(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length);
+  const rz=pozisyonlu?[]:[fitRozet(i)];
   const pk_=Object.keys(i.puanlar);
   if(pk_.length) rz.push(...pk_.slice(0,2).map(t=>`<span class="rozet r-mavi">${esc(t)} ≥ ${virg(i.puanlar[t])}</span>`));
   else if(i.minP>0) rz.push(`<span class="rozet r-mavi">Taban ${virg(i.minP)}${i.pk==='tahmin'?' (tahmin)':i.pk==='manuel'?' (elle)':''}</span>`);
@@ -697,7 +698,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-oz]');if(!
   else if(a==='puan'){const q=$('krQuickScore');if(q){q.scrollIntoView({behavior:'smooth',block:'center'});q.focus()}}});
 function listele(){
   const d=durum(), bugun=new Date(); bugun.setHours(0,0,0,0);
-  tum.forEach(i=>{i.kalan=i.bitis?Math.round((i.bitis-bugun)/864e5):null; durumHesapla(i,d.puan,d.tur)});
+  tum.forEach(i=>{
+    i.kalan=i.bitis?Math.round((i.bitis-bugun)/864e5):null;
+    durumHesapla(i,d.puan,d.tur);
+    if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length){
+      const es=pozisyonDurumlari(i,d)||[];
+      if(es.some(x=>x.durum==='uygun'))i.durum='yesil';
+      else if(es.some(x=>x.durum==='kontrol'))i.durum='bilinmiyor';
+      else if(es.length)i.durum='kirmizi';
+    }
+  });
   const aday=tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,sekme));
   sekmeCiz(d,bugun);
   try{ozetCiz(d,bugun)}catch(e){}
