@@ -1,193 +1,215 @@
 {
- "guncelleme": "2026-12-15T13:38:34+00:00",
- "son_kontrol": "2026-12-15T13:38:34+00:00",
+ "guncelleme": "2026-12-15T13:52:42+00:00",
+ "son_kontrol": "2026-12-15T13:52:42+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T13:31:46+00:00",
-   "son_deneme": "2026-12-15T13:31:46+00:00",
+   "son_basari": "2026-12-15T13:46:25+00:00",
+   "son_deneme": "2026-12-15T13:46:25+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 16,
-   "son_basari": "2026-12-15T13:31:48+00:00",
-   "son_deneme": "2026-12-15T13:31:48+00:00",
+   "son_basari": "2026-12-15T13:46:27+00:00",
+   "son_deneme": "2026-12-15T13:46:27+00:00",
    "sayi": 70
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:31:49+00:00",
-   "son_deneme": "2026-12-15T13:31:49+00:00",
+   "son_basari": "2026-12-15T13:46:28+00:00",
+   "son_deneme": "2026-12-15T13:46:28+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-   "son_deneme": "2026-12-15T13:32:07+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "son_deneme": "2026-12-15T13:46:29+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:32:08+00:00",
-   "son_deneme": "2026-12-15T13:32:08+00:00",
+   "son_basari": "2026-12-15T13:46:30+00:00",
+   "son_deneme": "2026-12-15T13:46:30+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:32:11+00:00",
-   "son_deneme": "2026-12-15T13:32:11+00:00",
+   "son_basari": "2026-12-15T13:46:32+00:00",
+   "son_deneme": "2026-12-15T13:46:32+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:32:12+00:00",
-   "son_deneme": "2026-12-15T13:32:12+00:00",
+   "son_basari": "2026-12-15T13:46:33+00:00",
+   "son_deneme": "2026-12-15T13:46:33+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:34:54+00:00",
-   "son_deneme": "2026-12-15T13:34:54+00:00",
+   "son_basari": "2026-12-15T13:49:21+00:00",
+   "son_deneme": "2026-12-15T13:49:21+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T13:19:01+00:00",
-   "son_deneme": "2026-12-15T13:35:12+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:49:23+00:00",
+   "son_deneme": "2026-12-15T13:49:23+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:35:14+00:00",
-   "son_deneme": "2026-12-15T13:35:14+00:00",
+   "son_basari": "2026-12-15T13:49:25+00:00",
+   "son_deneme": "2026-12-15T13:49:25+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T13:35:15+00:00",
-   "son_deneme": "2026-12-15T13:35:15+00:00",
+   "son_basari": "2026-12-15T13:49:26+00:00",
+   "son_deneme": "2026-12-15T13:49:26+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T13:35:16+00:00",
-   "son_deneme": "2026-12-15T13:35:16+00:00",
+   "son_basari": "2026-12-15T13:49:27+00:00",
+   "son_deneme": "2026-12-15T13:49:27+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
-   "son_basari": "2026-12-15T13:19:08+00:00",
-   "son_deneme": "2026-12-15T13:35:35+00:00",
-   "sayi": 2
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T13:49:29+00:00",
+   "son_deneme": "2026-12-15T13:49:29+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 4
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T13:19:10+00:00",
-   "son_deneme": "2026-12-15T13:35:53+00:00",
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T13:49:31+00:00",
+   "son_deneme": "2026-12-15T13:49:31+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
    "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
-   "son_deneme": "2026-12-15T13:36:11+00:00",
+   "son_deneme": "2026-12-15T13:49:50+00:00",
    "sayi": 1
-  },
-  "TÜİK": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tuik.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-15T13:06:51+00:00",
-   "son_deneme": "2026-12-15T13:36:32+00:00",
-   "sayi": 0
-  },
-  "Sayıştay": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-15T13:36:34+00:00",
-   "son_deneme": "2026-12-15T13:36:34+00:00",
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 0
-  },
-  "TBMM": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.tbmm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww",
-   "son_basari": "2026-12-15T13:06:54+00:00",
-   "son_deneme": "2026-12-15T13:36:54+00:00",
-   "sayi": 0
-  },
-  "TCDD": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tcdd.gov.tr', port=443): Read timed out. (read timeout=10)",
-   "son_basari": "2026-12-15T13:07:10+00:00",
-   "son_deneme": "2026-12-15T13:37:16+00:00",
-   "sayi": 0
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
    "son_basari": "2026-12-12T09:56:43+00:00",
+   "son_deneme": "2026-12-15T13:49:51+00:00",
    "sayi": 1
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:16:23+00:00",
+   "son_deneme": "2026-12-15T13:50:02+00:00",
+   "sayi": 0
+  },
+  "Tarım ve Orman Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:50:23+00:00",
+   "sayi": 0
+  },
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:50:43+00:00",
    "sayi": 0
   },
   "Gelir İdaresi Başkanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
    "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:50:45+00:00",
    "sayi": 0
+  },
+  "AFAD": {
+   "durum": "eski",
+   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:50:46+00:00",
+   "sayi": 0
+  },
+  "Devlet Su İşleri": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:51:06+00:00",
+   "sayi": 0
+  },
+  "Karayolları Genel Müdürlüğü": {
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T13:51:27+00:00",
+   "sayi": 1
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:19:39+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:51:28+00:00",
+   "son_deneme": "2026-12-15T13:51:28+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:19:42+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:51:31+00:00",
+   "son_deneme": "2026-12-15T13:51:31+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:19:55+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:51:43+00:00",
+   "son_deneme": "2026-12-15T13:51:43+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:19:56+00:00",
-   "sayi": 2
+   "yeni": 1,
+   "son_basari": "2026-12-15T13:51:44+00:00",
+   "son_deneme": "2026-12-15T13:51:44+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T13:19:57+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T13:51:45+00:00",
+   "son_deneme": "2026-12-15T13:51:45+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "Sağlık Bakanlığı": {
@@ -207,30 +229,6 @@
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T13:20:16+00:00",
    "sayi": 0
-  },
-  "Tarım ve Orman Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "AFAD": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Devlet Su İşleri": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Karayolları Genel Müdürlüğü": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 1
   },
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "tamam",
@@ -268,10 +266,28 @@
    "son_basari": "2026-12-15T13:21:37+00:00",
    "sayi": 0
   },
-  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+  "TÜİK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_basari": "2026-12-15T13:06:51+00:00",
+   "sayi": 0
+  },
+  "Sayıştay": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:36:34+00:00",
+   "sayi": 0
+  },
+  "TBMM": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:06:54+00:00",
+   "sayi": 0
+  },
+  "TCDD": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-15T13:07:10+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -2337,8 +2353,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
-   "basvuru_tur": "ozel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 192029243,
@@ -4220,14 +4236,27 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "Diyanet İşleri Başkanlığı"
+   ],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00"
+   "archived_at": "2026-12-11T12:18:44+00:00",
+   "personel_alimi": true
   },
   {
    "id": 393279329,
@@ -6557,9 +6586,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim (Lise ve dengi)",
+    "egitim": "Ortaöğretim",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6569,8 +6598,8 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
+     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
+     "Belirlenen boy ve kilo kriterlerini karşılamak",
      "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
@@ -6581,7 +6610,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim (Lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6590,14 +6619,14 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 170 cm olması",
-       "Kilo şartını sağlamak",
+       "En az 170 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim (Lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6606,8 +6635,8 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 160 cm olması",
-       "Kilo şartını sağlamak",
+       "En az 160 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
@@ -6804,7 +6833,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2317749/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak. | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav i | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n",
+   "description": "İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak. | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav i | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n | İstinye Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun 33. maddesi ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelikin ilgili maddelerine göre Öğretim Görevlisi alınacaktır. İlk Başvuru Tarihi : 08.12.2026 Son Başvuru Tarihi : 22.12.2026 Ön Değerlendirme Tarihi : 24.12.2026 Sınav Giriş Tarihi : 28.12.2026 Sonuç Açıklama Tarihi : 30.12.2026 Başvurular, Akademik Atama ve Yükseltme Başvuru Sistemi üzerinden elektronik ortamda kabul edilecektir. Şahsen veya posta yoluyla yapılan başvurular değerlendirmeye alınmayacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi: https://akademikatama.istinye.edu.tr İlanın Resmî Gazete’de yayımlanmasını müteakip Üniversitemiz internet sitesinde yayımlanacak duyuru kapsamında başvuru dilekçesi örneğine erişim sağlanabilecektir. Başvuruda İstenen Belgeler - Başvuru Dilekçesi - YÖK Formatlı özgeçmiş - Lisans/Lisansüstü Diploma fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Lisans/Lisansüstü Transkript fotokopileri (e-Devletten alınan barkodlu belgeler geçerlidir.) - Öğrenci olanlardan Lisansüstü Eğitim gördüğüne dair öğrenci belgesi - ALES ve Yabancı Dil Sınavı Sonuç Fotokopisi (YDS, e-YDS, YÖKDİL, TOEFL), - Askerlik Belgesi - Adli sicil kaydı (e-Devlet üzerinden alınan belge) - Yabancı yükseköğretim kurumu mezunlarının diplomalarının Üniversitelerarası Kurulca denkliğini gösterir belgenin fotokopisi - Özel şartta bulunması halinde tecrübeyi kanıtlayıcı resmî çalışma belgesi ve SGK hizmet dökümü - 1 adet Vesikalık Fotoğraf İlan edilen süre içerisinde elektronik ortamda tamamlanmayan başvurular geçersiz sayılacaktır. Akademik Atama ve Yükseltme Başvuru Sistemi ile ilgili teknik sorunlar için akademik.basvuru@istinye.edu.tr e-posta adresi üzerinden iletişime geçilebilir. Lisans düzeyinde eğitim veren bölüm/programlarda Arş. Gör. / Öğr. Gör. kadrolarına başvuru yapacak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarının birinden yönetmelikte belirlenen asgari puanı almış olması şartı aranmaktadır. Yabancı Dil Belgesinin ibraz edilmesi gerekmektedir. (Meslek Yüksekokulları dışında puan belirtilmeyen tüm Bölümler için geçerlidir.) Süresi içinde yapılmayan veya e-posta yoluyla yapılan başvurular geçerli kabul edilmeyecektir. Sonuçların açıklanacağı web adresi: www.istinye.edu.tr FAKÜLTE/ BİRİM BÖLÜM/PROGRAM/ ANABİLİM DALI ÜNVAN KADRO SAYISI ALES İLAN METNİ Meslek Yüksekokulu Otomotiv Teknolojisi Programı Öğr. Gör. 1 70 (SAYISAL) Fakültelerin Makine Mühendisliği, Otomotiv Mühendisliği, Otomotiv Öğretmenliği, Enerji Sistemleri Mühendisliği lisans programlarından mezun olmak; ilgili alanların birinde tezli yüksek lisans yapmış olmak.\n",
    "checked_at": "2026-12-08T06:45:49+00:00",
    "puanlar": {},
    "akademik": true,
@@ -6822,7 +6851,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2317749/kamu-akademik-personel-akademik-personel-alimlari-istinye-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T02:06:38+00:00",
+   "puan_kontrol_at": "2026-12-15T13:52:33+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -7956,25 +7985,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "60",
+    "taban_puan": "belirtilmemis",
     "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı sistemde çalışmaya engel durumu bulunmamak",
-     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak",
-     "Yurtdışı diplomalar için YÖK denklik belgesi",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak",
-     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak"
+     "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
+     "Yurtdışından alınan diplomalar için YÖK denklik belgesi.",
+     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
+     "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak.",
+     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak."
     ],
     "belge_zorunlu": [
-     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı",
-     "Sağlık kurulu raporu"
+     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -7989,8 +8017,8 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8004,8 +8032,8 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -8020,7 +8048,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8062,8 +8090,8 @@
       "zorunlu_sartlar": [
        "01.01.1991 ve sonrasında doğmuş olmak",
        "Boy 175 cm'den kısa olmamak",
-       "Boy-kilo endeksi şartını sağlamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "5188 sayılı kanun şartlarını taşımak"
       ]
      },
      {
@@ -8099,7 +8127,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -23233,314 +23261,7 @@
     }
    ],
    "diger_kaynaklar": [],
-   "ai": {
-    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatında çeşitli unvanlarda 128 sözleşmeli personel alımı yapılacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "50",
-    "yas_siniri": "belirtilmemis",
-    "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
-    "kontenjan": "128",
-    "ozel_sartlar": [
-     "Görevini yapmasına engel olabilecek hastalık bulunmamak",
-     "KPSS puan türünden en az 50 puan almış olmak",
-     "Kariyer Kapısı üzerinden başvuru yapmak",
-     "İlan edilen öğrenim düzeyinden mezun olmak"
-    ],
-    "belge_zorunlu": [
-     "Avukatlık ruhsatnamesi",
-     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
-    ],
-    "belge_avantaj": [],
-    "pozisyonlar": [
-     {
-      "unvan": "Mühendis (Ziraat)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "18",
-      "yer": "Taşra",
-      "bolumler": [
-       "Ziraat Mühendisliği",
-       "Hayvansal Üretim",
-       "Zootekni",
-       "Süt Teknolojisi",
-       "Bahçe Bitkileri",
-       "Tarla Bitkileri",
-       "Bitki Koruma",
-       "Toprak Bilimi",
-       "Biyosistem Mühendisliği",
-       "Tarımsal Genetik Mühendisliği",
-       "Tarım Teknolojisi",
-       "Tarım Makineleri",
-       "Tarımsal Biyoteknoloji",
-       "Tarım Ekonomisi"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Gıda)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "8",
-      "yer": "Taşra",
-      "bolumler": [
-       "Gıda Mühendisliği",
-       "Gıda İşleme Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Su Ürünleri)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Su Ürünleri",
-       "Su Ürünleri Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Balıkçılık Teknolojisi)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "1",
-      "yer": "Taşra",
-      "bolumler": [
-       "Balıkçılık Teknolojisi Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Harita)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "10",
-      "yer": "Taşra",
-      "bolumler": [
-       "Jeodezi ve Fotogrametri Mühendisliği",
-       "Jeodezi ve Haritacılık Mühendisliği",
-       "Harita Mühendisliği",
-       "Geomatik Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Veteriner Hekim",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "46",
-      "yer": "Taşra",
-      "bolumler": [
-       "Veteriner"
-      ],
-      "zorunlu_sartlar": [
-       "Veteriner lisans programından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Biyolog",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Biyoloji",
-       "Tıbbi Biyolojik Bilimler",
-       "Moleküler Biyoloji ve Genetik",
-       "Biyoteknoloji ve Moleküler Biyoloji"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Avukat",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "8",
-      "yer": "Taşra",
-      "bolumler": [
-       "Hukuk"
-      ],
-      "zorunlu_sartlar": [
-       "Hukuk lisans programından mezun olmak",
-       "Avukatlık ruhsatnamesine sahip olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Kimyager",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Kimya",
-       "Kimya/Biyoloji Kimya"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili lisans programlarından mezun olmak",
-       "KPSSP3 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "6",
-      "yer": "Taşra",
-      "bolumler": [
-       "İş Sağlığı ve Güvenliği",
-       "Ceza İnfaz ve Güvenlik Hizmetleri",
-       "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Büro Personeli",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "14",
-      "yer": "Taşra",
-      "bolumler": [
-       "Muhasebe",
-       "Büro Yönetimi",
-       "Maliye",
-       "İnsan Kaynakları",
-       "Bilgisayar Programcılığı",
-       "Halkla İlişkiler"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Şoför)",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "5",
-      "yer": "Taşra",
-      "bolumler": [
-       "Otobüs Şoförlüğü",
-       "Turizm ve Seyahat İşletmeciliği",
-       "Makine",
-       "İş Makineleri Operatörlüğü",
-       "Otomotiv Teknolojisi"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "En az B sınıfı sürücü belgesine sahip olmak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Aşçı)",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "3",
-      "yer": "Taşra",
-      "bolumler": [
-       "Aşçılık",
-       "Hazır Yemek ve Aşçılık",
-       "Mutfak Yönetimi",
-       "Gastronomi ve Mutfak Sanatları"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ön lisans programlarından mezun olmak",
-       "KPSSP93 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Temizlik Görevlisi)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP94",
-      "taban_puan": "50",
-      "kontenjan": "3",
-      "yer": "Taşra",
-      "bolumler": [
-       "Aile ve Tüketici Hizmetleri",
-       "Büro Yönetimi",
-       "Halkla İlişkiler",
-       "Konaklama ve Seyahat Hizmetleri",
-       "Yiyecek İçecek Hizmetleri"
-      ],
-      "zorunlu_sartlar": [
-       "İlgili ortaöğretim alanlarından mezun olmak",
-       "KPSSP94 puan türünden en az 50 puan almak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     }
-    ],
-    "pozisyon_analiz_surumu": 1
-   },
+   "ai": null,
    "personel_alimi": true,
    "kontrol_gerekli": false,
    "egitimler": [
@@ -27301,511 +27022,7 @@
    "diger_kaynaklar": [
     "Kariyer Kapısı"
    ],
-   "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
-    "yas_siniri": "35 yaşını doldurmamış olmak",
-    "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
-    "kontenjan": "255",
-    "ozel_sartlar": [
-     "Türkiye Cumhuriyeti vatandaşı olmak",
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-     "18 yaşını tamamlamış olmak",
-     "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak"
-    ],
-    "belge_zorunlu": [
-     "Avukatlık ruhsatnamesi",
-     "Silahlı özel güvenlik görevlisi kimlik kartı",
-     "Özel güvenlik görevlisi olur sağlık kurulu raporu",
-     "Psikoteknik raporu",
-     "Aşçılık sertifikası veya ustalık belgesi"
-    ],
-    "belge_avantaj": [],
-    "pozisyonlar": [
-     {
-      "unvan": "Avukat",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Hukuk"
-      ],
-      "zorunlu_sartlar": [
-       "Avukatlık ruhsatnamesine sahip olmak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Elektrik)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Elektrik Mühendisliği",
-       "Elektrik ve Elektronik Mühendisliği",
-       "Elektrik-Elektronik Mühendisliği"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Mühendis (Makine)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Makine Mühendisliği",
-       "Makine ve İmalat Mühendisliği",
-       "Makine ve Malzeme Mühendisliği"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Diyetisyen",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Beslenme ve Diyetetik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Muhasebe)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "7",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İşletme",
-       "İktisat",
-       "Maliye",
-       "Maliye-Muhasebe"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Arşiv)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "8",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Bilgi ve Belge Yönetimi",
-       "Dokümantasyon ve Enformasyon",
-       "Arşivcilik",
-       "Kütüphanecilik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (İnsan Kaynakları)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İnsan Kaynakları",
-       "Personel Yönetimi",
-       "İnsan Kaynakları Yönetimi"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Büro)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "7",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Büro Yönetimi",
-       "Büro Yönetimi ve Sekreterlik",
-       "Büro Yönetimi ve Yönetici Asistanlığı",
-       "Sekreterlik",
-       "Ofis Teknolojileri ve Yönetimi",
-       "Büro Hizmetleri ve Yönetici Asistanlığı",
-       "Büro Hizmetleri ve Sekreterlik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Muhasebe-Önlisans)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "10",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Muhasebe",
-       "Bilgisayar Destekli Muhasebe",
-       "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
-       "Muhasebe ve Vergi Uygulamaları",
-       "İşletme-Muhasebe"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Halkla İlişkiler)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Halkla İlişkiler",
-       "Halkla İlişkiler ve Reklamcılık",
-       "Halkla İlişkiler ve Tanıtım",
-       "İletişim ve Halkla İlişkiler"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Çağrı Merkezi)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Çağrı Merkezi Hizmetleri"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Depo)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Lojistik Yönetimi"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Teknisyen (İklimlendirme)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Sıhhi Tesisat)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Yapı Tesisat Sistemleri",
-       "Isıtma ve Sıhhi Tesisat Sistemleri"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Marangoz)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Ahşap Teknolojisi"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Kaynak)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Kaynakçılık",
-       "Metal Doğrama",
-       "Metal Levha İşlemeciliği",
-       "Sac İşleri"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Görüntü ve Ses)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Otomasyon Sistemleri",
-       "Görüntü ve Ses Sistemleri",
-       "Haberleşme Sistemleri",
-       "Elektronik ve Haberleşme",
-       "Güvenlik Sistemleri"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Kuvvetli Akım)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Yüksek Gerilim Sistemleri",
-       "Elektrik Tesisatları ve Dağıtımı",
-       "Elektrik Tesisatları ve Pano Montörlüğü"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Elektrik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
-      "bolumler": [
-       "Büro Makinaları Teknik Servisi",
-       "Elektrikli Cihazlar Teknik Servisi",
-       "Elektrikli Ev Aletleri Teknik Servisi",
-       "Endüstriyel Bakım Onarım"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Sıva-Boya)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Yapı Duvarcılığı",
-       "Yapı Dekorasyonculuğu",
-       "Yapı Yüzey Kaplama ve Yalıtım",
-       "Yapı Yüzey Kaplama"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Fayansçı)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Beton, Çimento ve Zemin Teknolojisi",
-       "Yapı Yüzey Kaplamacılığı",
-       "Yapı Yüzey Kaplama ve Yalıtım"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Doğrama, Dekorasyon ve Montaj)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Yapı İç Mekan Dekorasyonu",
-       "Cephe Sistemleri ve PVC Doğrama",
-       "PVC Doğrama İmalat ve Montajcılığı"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Bilgisayar)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
-      "bolumler": [
-       "Bilişim Teknolojileri"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (I. Grup)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P93",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Kadın olmak",
-       "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (II. Grup)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P93",
-      "taban_puan": "60",
-      "kontenjan": "15",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Erkek olmak",
-       "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (III. Grup)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Kadın olmak",
-       "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (IV. Grup)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "39",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Erkek olmak",
-       "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Şoför)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "20",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "B sınıfı sürücü belgesi",
-       "Şoförlük görevini yapmaya engel sağlık raporu",
-       "Psikoteknik raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Temizlik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "98",
-      "yer": "Merkez Teşkilatı ve İstanbul",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Temizlik görevini yapmaya engel sağlık raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Aşçı)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Aşçılık"
-      ],
-      "zorunlu_sartlar": [
-       "En az 2 yıl aşçılık deneyimi",
-       "Aşçılık görevini yapmaya engel sağlık raporu"
-      ]
-     }
-    ],
-    "pozisyon_analiz_surumu": 1
-   },
+   "ai": null,
    "description_full_checked": true,
    "personel_alimi": true
   },
@@ -29277,7 +28494,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Sadece erkek adaylar başvuru yapabilir (Eski hükümlü alımı için)."
+     "Sadece erkek adaylar başvurabilir (Eski hükümlü alımı için)."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -29321,8 +28538,8 @@
        "Raylı Sistemler Makinistlik"
       ],
       "zorunlu_sartlar": [
-       "İlan edilen il sınırlarında ikamet ediyor olmak",
-       "46 yaşından gün almamış olmak"
+       "İlan tarihi itibarıyla 46 yaşından gün almamış olmak.",
+       "İlan edilen il sınırlarında ikamet ediyor olmak."
       ]
      },
      {
@@ -29354,9 +28571,8 @@
        "Raylı Sistemler İşletme"
       ],
       "zorunlu_sartlar": [
-       "36 yaşından gün almamış olmak",
-       "Erkek aday olmak",
-       "Çok tehlikeli işlerde çalışmaya uygun sağlık raporu"
+       "İlan tarihi itibarıyla 36 yaşından gün almamış olmak.",
+       "Erkek aday olmak."
       ]
      }
     ],
@@ -32297,8 +31513,8 @@
     "ozel_sartlar": [
      "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
      "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
-     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
      "Vardiyalı çalışma düzenine uyum sağlamak",
+     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
      "Arşiv araştırması sonucunun olumlu olması"
     ],
     "belge_zorunlu": [
@@ -32318,10 +31534,9 @@
        "Psikoloji"
       ],
       "zorunlu_sartlar": [
+       "Psikoloji bölümü lisans mezunu olmak",
        "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
-       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-       "Arşiv araştırması sonucunun olumlu olması",
-       "Nöbet usulü çalışmaya engel bir durumun bulunmaması"
+       "2026 KPSS P3 puan türünden en az 60 puan almış olmak"
       ]
      },
      {
@@ -32336,11 +31551,10 @@
        "Hasta ve Yaşlı Hizmetleri"
       ],
       "zorunlu_sartlar": [
+       "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
+       "2026 KPSS P94 puan türünden en az 60 puan almış olmak",
        "35 yaşını doldurmamış olmak",
-       "Vardiyalı çalışma düzenine uyum sağlamak",
-       "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-       "Arşiv araştırması sonucunun olumlu olması",
-       "Nöbet usulü çalışmaya engel bir durumun bulunmaması"
+       "Vardiyalı çalışma düzenine uyum sağlamak"
       ]
      }
     ],
@@ -33211,14 +32425,22 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
+    },
+    {
+     "source_name": "Adalet Bakanlığı",
+     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
+     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "Adalet Bakanlığı"
+   ],
    "kpss_var": false,
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-15T07:08:28+00:00",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "personel_alimi": true
   },
   {
    "id": 3285759732,
