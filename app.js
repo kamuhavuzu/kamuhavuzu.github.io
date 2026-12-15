@@ -142,7 +142,7 @@ function hazirla(i,bugun){
   if(Object.keys(puanlar).length){minP=Math.min(...Object.values(puanlar));pk='ilan'}
   const siralama=!(minP>0)&&/PUAN SIRALAMA|BASARI SIRALAMA|SIRALAMASINA GORE|PUANA GORE SIRALAMA/.test(metin);
   const ym=metin.match(/(\d{2})\s*YASINI\s*(?:DOLDURMAMIS|ASMAMIS)|(\d{2})\s*YASINDAN\s*GUN\s*ALMAMIS|EN FAZLA\s*(\d{2})\s*YASINDA|(\d{2})\s*YASINDAN\s*BUYUK\s*OLMAMAK/);
-  let yasMax=ym?parseInt(ym[1]||ym[2]||ym[3]||ym[4]):0; if(yasMax<18||yasMax>60) yasMax=0;
+  let yasMax=ym?parseInt(ym[1]||ym[2]||ym[3]||ym[4]):0; if(yasMax<18||yasMax>99) yasMax=0;
   const ehlZorunlu=/SURUCU BELGESINE SAHIP|SURUCU BELGESI(?: SAHIBI)? OLMAK|[A-E]\d? SINIFI SURUCU BELGESI|EHLIYETE SAHIP/.test(metin);
   const ehlSinif=(metin.match(/\b([A-E]\d?) SINIFI SURUCU/)||[])[1]||'';
   const yds=/\bYDS\b|\bKPDS\b|YABANCI DIL (?:SINAV|PUAN|BELGE)/.test(metin);
