@@ -1,278 +1,310 @@
 {
- "guncelleme": "2026-12-15T05:23:45+00:00",
- "son_kontrol": "2026-12-15T05:23:45+00:00",
+ "guncelleme": "2026-12-15T05:38:05+00:00",
+ "son_kontrol": "2026-12-15T05:38:05+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T05:16:53+00:00",
-   "son_deneme": "2026-12-15T05:16:53+00:00",
+   "son_basari": "2026-12-15T05:31:44+00:00",
+   "son_deneme": "2026-12-15T05:31:44+00:00",
    "sayi": 316
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 16,
-   "son_basari": "2026-12-15T05:16:55+00:00",
-   "son_deneme": "2026-12-15T05:16:55+00:00",
+   "son_basari": "2026-12-15T05:31:46+00:00",
+   "son_deneme": "2026-12-15T05:31:46+00:00",
    "sayi": 69
   },
   "MSB Personel Temin": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='personeltemin.msb.gov.tr', port=443): Max retries exceeded with url: /AnaSayfa/Duyurular (Caused by ConnectTimeoutErro",
-   "son_basari": "2026-12-15T05:02:17+00:00",
-   "son_deneme": "2026-12-15T05:18:08+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:31:49+00:00",
+   "son_deneme": "2026-12-15T05:31:49+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-   "son_deneme": "2026-12-15T05:18:26+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "son_deneme": "2026-12-15T05:31:50+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:18:28+00:00",
-   "son_deneme": "2026-12-15T05:18:28+00:00",
+   "son_basari": "2026-12-15T05:31:51+00:00",
+   "son_deneme": "2026-12-15T05:31:51+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:18:35+00:00",
-   "son_deneme": "2026-12-15T05:18:35+00:00",
+   "son_basari": "2026-12-15T05:31:53+00:00",
+   "son_deneme": "2026-12-15T05:31:53+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:18:36+00:00",
-   "son_deneme": "2026-12-15T05:18:36+00:00",
+   "son_basari": "2026-12-15T05:31:54+00:00",
+   "son_deneme": "2026-12-15T05:31:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T05:19:19+00:00",
-   "son_deneme": "2026-12-15T05:19:19+00:00",
+   "son_basari": "2026-12-15T05:34:31+00:00",
+   "son_deneme": "2026-12-15T05:34:31+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T05:04:50+00:00",
-   "son_deneme": "2026-12-15T05:19:38+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:34:34+00:00",
+   "son_deneme": "2026-12-15T05:34:34+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T05:19:41+00:00",
-   "son_deneme": "2026-12-15T05:19:41+00:00",
+   "son_basari": "2026-12-15T05:34:36+00:00",
+   "son_deneme": "2026-12-15T05:34:36+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T05:19:43+00:00",
-   "son_deneme": "2026-12-15T05:19:43+00:00",
+   "son_basari": "2026-12-15T05:34:37+00:00",
+   "son_deneme": "2026-12-15T05:34:37+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T05:19:44+00:00",
-   "son_deneme": "2026-12-15T05:19:44+00:00",
+   "son_basari": "2026-12-15T05:34:38+00:00",
+   "son_deneme": "2026-12-15T05:34:38+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
-   "son_basari": "2026-12-15T05:04:57+00:00",
-   "son_deneme": "2026-12-15T05:20:02+00:00",
-   "sayi": 2
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T05:34:40+00:00",
+   "son_deneme": "2026-12-15T05:34:40+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 4
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T05:04:59+00:00",
-   "son_deneme": "2026-12-15T05:20:21+00:00",
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T05:34:42+00:00",
+   "son_deneme": "2026-12-15T05:34:42+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
    "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
-   "son_deneme": "2026-12-15T05:20:22+00:00",
+   "son_deneme": "2026-12-15T05:34:43+00:00",
    "sayi": 1
+  },
+  "Millî Eğitim Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
+   "son_basari": "2026-12-12T09:56:43+00:00",
+   "son_deneme": "2026-12-15T05:34:44+00:00",
+   "sayi": 1
+  },
+  "Gençlik ve Spor Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:16:23+00:00",
+   "son_deneme": "2026-12-15T05:35:05+00:00",
+   "sayi": 0
+  },
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:35:27+00:00",
+   "sayi": 0
+  },
+  "Gelir İdaresi Başkanlığı": {
+   "durum": "eski",
+   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.gib.gov.tr/duyurular",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:35:33+00:00",
+   "sayi": 0
+  },
+  "AFAD": {
+   "durum": "eski",
+   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:35:33+00:00",
+   "sayi": 0
+  },
+  "Devlet Su İşleri": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:35:54+00:00",
+   "sayi": 0
+  },
+  "Karayolları Genel Müdürlüğü": {
+   "durum": "eski",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T05:36:15+00:00",
+   "sayi": 1
+  },
+  "DHMİ": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:18+00:00",
+   "son_deneme": "2026-12-15T05:36:18+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "TÜİK": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:21+00:00",
+   "son_deneme": "2026-12-15T05:36:21+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sağlık Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:22+00:00",
+   "son_deneme": "2026-12-15T05:36:22+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Ticaret Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:36+00:00",
+   "son_deneme": "2026-12-15T05:36:36+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sanayi ve Teknoloji Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:37+00:00",
+   "son_deneme": "2026-12-15T05:36:37+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Kültür ve Turizm Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:38+00:00",
+   "son_deneme": "2026-12-15T05:36:38+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 1
+  },
+  "Jandarma Genel Komutanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:39+00:00",
+   "son_deneme": "2026-12-15T05:36:39+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 3
+  },
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:45+00:00",
+   "son_deneme": "2026-12-15T05:36:45+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 1
+  },
+  "Hazine ve Maliye Bakanlığı": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:46+00:00",
+   "son_deneme": "2026-12-15T05:36:46+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "YÖK / Üniversiteler İdari Personel": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:48+00:00",
+   "son_deneme": "2026-12-15T05:36:48+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sayıştay": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:50+00:00",
+   "son_deneme": "2026-12-15T05:36:50+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "TBMM": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:51+00:00",
+   "son_deneme": "2026-12-15T05:36:51+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "TCDD": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T05:36:56+00:00",
+   "son_deneme": "2026-12-15T05:36:56+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
    "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T05:20:43+00:00",
+   "son_deneme": "2026-12-15T05:37:17+00:00",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.ogm.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T04:56:28+00:00",
-   "son_deneme": "2026-12-15T05:21:04+00:00",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "eski",
-   "mesaj": "ConnectionError: HTTPSConnectionPool(host='www.tcmb.gov.tr', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ww",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T04:56:32+00:00",
-   "son_deneme": "2026-12-15T05:21:24+00:00",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "eski",
-   "mesaj": "HTTPError: 504 Server Error: Gateway Timeout for url: https://enerji.gov.tr/",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:05:29+00:00",
-   "son_deneme": "2026-12-15T05:21:38+00:00",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.adalet.gov.tr', port=443): Max retries exceeded with url: /Duyurular (Caused by ConnectTimeoutError(<HTTPSConnecti",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:05:30+00:00",
-   "son_deneme": "2026-12-15T05:21:58+00:00",
    "sayi": 2
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.sgk.gov.tr', port=443): Max retries exceeded with url: /Duyuru (Caused by ConnectTimeoutError(<HTTPSConnection(hos",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
    "son_basari": "2026-12-15T05:05:31+00:00",
-   "son_deneme": "2026-12-15T05:22:19+00:00",
    "sayi": 1
-  },
-  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Gelir İdaresi Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "AFAD": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Devlet Su İşleri": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Karayolları Genel Müdürlüğü": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 1
-  },
-  "DHMİ": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:42+00:00",
-   "sayi": 0
-  },
-  "TÜİK": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:45+00:00",
-   "sayi": 0
-  },
-  "Sağlık Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:46+00:00",
-   "sayi": 0
-  },
-  "Ticaret Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:53+00:00",
-   "sayi": 0
-  },
-  "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:54+00:00",
-   "sayi": 0
-  },
-  "Millî Eğitim Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T09:56:43+00:00",
-   "sayi": 1
-  },
-  "Kültür ve Turizm Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:06:59+00:00",
-   "sayi": 1
-  },
-  "Jandarma Genel Komutanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:00+00:00",
-   "sayi": 3
-  },
-  "Tapu ve Kadastro Genel Müdürlüğü": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:06+00:00",
-   "sayi": 1
-  },
-  "Gençlik ve Spor Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:16:23+00:00",
-   "sayi": 0
-  },
-  "Hazine ve Maliye Bakanlığı": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:28+00:00",
-   "sayi": 0
-  },
-  "YÖK / Üniversiteler İdari Personel": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:30+00:00",
-   "sayi": 0
-  },
-  "Sayıştay": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:32+00:00",
-   "sayi": 0
-  },
-  "TBMM": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:32+00:00",
-   "sayi": 0
-  },
-  "TCDD": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T05:07:42+00:00",
-   "sayi": 0
   },
   "ÖSYM Duyurular": {
    "durum": "pasif",
@@ -2333,8 +2365,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
-   "basvuru_tur": "ozel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 192029243,
@@ -3783,14 +3815,27 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "Diyanet İşleri Başkanlığı"
+   ],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00"
+   "archived_at": "2026-12-11T12:18:44+00:00",
+   "personel_alimi": true
   },
   {
    "id": 393279329,
@@ -5979,7 +6024,7 @@
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
      "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
-     "Sağlık kurulu raporu ile boy ve kilo şartlarını sağlamak",
+     "Boy ve kilo kriterlerini karşılamak",
      "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
@@ -6000,7 +6045,7 @@
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
        "Boy uzunluğunun en az 170 cm olması",
-       "Kilosunun boy uzunluğunun son iki rakamından 20 kg fazla veya az olmaması",
+       "Kilo kriterini sağlamak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      },
@@ -6016,7 +6061,7 @@
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
        "Boy uzunluğunun en az 160 cm olması",
-       "Kilosunun boy uzunluğunun son iki rakamından 20 kg fazla veya az olmaması",
+       "Kilo kriterini sağlamak",
        "29/12/1991 ve sonrası doğumlu olmak"
       ]
      }
@@ -7279,24 +7324,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "60",
-    "yas_siniri": "01.01.1991 ve sonrası doğumlu olmak",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "24 saat esasına göre çalışmaya engel akıl veya vücut hastalığı bulunmamak",
-     "Yurtdışı diplomalar için YÖK denklik belgesi",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak",
-     "Aktif örgün eğitim öğrencisi olmamak"
+     "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
+     "Yükseköğretim Kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak.",
+     "Yurtdışından alınmış diplomalar için YÖK denklik belgesi sahibi olmak.",
+     "İlan edilen pozisyonlar için 2026 KPSS (B) grubu puanına sahip olmak.",
+     "Adaylar yalnızca bir pozisyona başvuru yapabilir."
     ],
     "belge_zorunlu": [
-     "Özel güvenlik görevlisi kimlik kartı"
+     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -7310,10 +7355,9 @@
       "yer": "Üniversite Hastanesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Erkek olmak",
-       "01.01.1991 ve sonrası doğumlu olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "01.01.1991 ve sonrasında doğmuş olmak",
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -7326,10 +7370,9 @@
       "yer": "Üniversite birimleri",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Erkek olmak",
-       "01.01.1991 ve sonrası doğumlu olmak",
-       "Aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "01.01.1991 ve sonrasında doğmuş olmak",
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -7344,7 +7387,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -7384,11 +7427,10 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
-       "Erkek olmak",
-       "01.01.1991 ve sonrası doğumlu olmak",
+       "01.01.1991 ve sonrasında doğmuş olmak",
        "Boy 175 cm'den kısa olmamak",
-       "Kilo boy endeksi şartını sağlamak",
-       "7/24 vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak",
+       "5188 sayılı kanun şartlarını taşımak"
       ]
      },
      {
@@ -7424,7 +7466,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -11683,7 +11725,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:05:59+00:00",
+   "puan_kontrol_at": "2026-12-15T05:37:58+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -13536,7 +13578,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/egm-sozlesmeli-destek-personeli-hizmetli-alimi-sozluuygulamali-sinav-sonucu-2025---5-donem",
-   "puan_kontrol_at": "2026-12-15T01:05:56+00:00",
+   "puan_kontrol_at": "2026-12-15T05:37:58+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -25248,7 +25290,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere çeşitli unvanlarda 255 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -25258,11 +25300,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "255",
     "ozel_sartlar": [
-     "Türkiye Cumhuriyeti vatandaşı olmak",
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
      "18 yaşını tamamlamış olmak",
-     "Güvenlik soruşturması ve arşiv araştırması sonucu olumlu olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak"
+     "Kamu görevinden çıkarılmamış olmak",
+     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "Güvenlik soruşturması sonucu olumlu olmak",
+     "Sadece bir pozisyona başvuru yapılabilir"
     ],
     "belge_zorunlu": [
      "Avukatlık ruhsatnamesi",
@@ -25563,7 +25605,7 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
       "bolumler": [
        "Büro Makinaları Teknik Servisi",
        "Elektrikli Cihazlar Teknik Servisi",
@@ -25633,7 +25675,7 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "3",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
       "bolumler": [
        "Bilişim Teknolojileri"
       ],
@@ -25654,7 +25696,8 @@
        "Kadın olmak",
        "163 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25670,7 +25713,8 @@
        "Erkek olmak",
        "175 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25686,7 +25730,8 @@
        "Kadın olmak",
        "163 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25702,7 +25747,8 @@
        "Erkek olmak",
        "175 cm'den kısa olmamak",
        "Boy-kilo farkı 15'i aşmamak",
-       "Silahlı özel güvenlik kimlik kartı sahibi olmak"
+       "Silahlı özel güvenlik kimlik kartı sahibi olmak",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25716,7 +25762,7 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "B sınıfı sürücü belgesi",
-       "Psikoteknik raporu"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25726,10 +25772,10 @@
       "kpss_turu": "P94",
       "taban_puan": "60",
       "kontenjan": "98",
-      "yer": "Merkez Teşkilatı ve İstanbul",
+      "yer": "Merkez Teşkilatı (96), İstanbul İl Temsilciliği (2)",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu olmamak"
+       "Örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -25744,7 +25790,8 @@
        "Aşçılık"
       ],
       "zorunlu_sartlar": [
-       "En az 2 yıl aşçılık deneyimi"
+       "En az 2 yıl aşçılık deneyimi",
+       "Örgün eğitim öğrencisi olmamak"
       ]
      }
     ],
@@ -26904,7 +26951,7 @@
      "Askerlikle ilişiği bulunmamak.",
      "Vardiyalı çalışmaya uygun olmak.",
      "Çok tehlikeli işlerde çalışmaya sağlık açısından uygun olmak.",
-     "Sadece erkek adaylar başvurabilir (Eski hükümlü alımı için)."
+     "Eski hükümlü alımı için sadece erkek adaylar başvurabilir."
     ],
     "belge_zorunlu": [
      "Engelli Sağlık Kurulu Raporu",
@@ -29810,13 +29857,13 @@
     "kontenjan": "5",
     "ozel_sartlar": [
      "Klinik Psikoloji alanında yüksek lisans yapmış olmak",
-     "Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak",
+     "Hasta ve Yaşlı Hizmetleri alanı mezunu olmak",
      "Vardiyalı çalışma düzenine uyum sağlamak",
-     "Nöbet usulü çalışmaya engel bir durumun bulunmaması",
-     "Arşiv araştırması sonucunun olumlu olması"
+     "Nöbet usulü çalışmaya engel durumu bulunmamak",
+     "Arşiv araştırması sonucu olumlu olmak"
     ],
     "belge_zorunlu": [
-     "Klinik Psikoloji alanında yüksek lisans belgesi"
+     "Klinik Psikoloji yüksek lisans belgesi"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
