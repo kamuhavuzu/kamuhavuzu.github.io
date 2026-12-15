@@ -997,7 +997,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();cle
 document.querySelectorAll('a[href="#ilanlar"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();ilanlaraKaydir()}));
 $('btnDaha').addEventListener('click',()=>{gorunen+=SAYFA;listele()});
 $('aktifBar').addEventListener('click',e=>{if(e.target.id==='btnHepsiniKaldir')$('btnTemizle').click()});
-$('btnTemizle').addEventListener('click',()=>{$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
+$('btnTemizle').addEventListener('click',()=>{$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fTur').value='P3';$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';$('fSira').value='uygun';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
 $('cipler').addEventListener('click',e=>{const b=e.target.closest('.cip');if(!b)return;const k=b.dataset.cip;
   if(EG[k]){$('fEgitim').value=$('fEgitim').value===EG[k]?'':EG[k];bolumDoldur();otoTur();kaydet()}
   else{cip.has(k)?cip.delete(k):cip.add(k);kaydet()} yenidenCiz()});
