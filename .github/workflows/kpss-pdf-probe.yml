@@ -10,6 +10,11 @@ on:
 permissions:
   contents: write
 
+# İlan motoruyla aynı ana dal yayın kilidi: iki iş aynı anda git push yapmasın.
+concurrency:
+  group: kamuhavuzu-main-publisher
+  cancel-in-progress: false
+
 jobs:
   inspect:
     runs-on: ubuntu-latest
@@ -37,7 +42,17 @@ jobs:
             echo "Veri dosyasında değişiklik yok."
           else
             git commit -m "Add verified KPSS 2025/2 position records"
-            git push
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main
+              if git push origin HEAD:main; then
+                echo "Doğrulanmış 2025/2 verisi yayımlandı."
+                exit 0
+              fi
+              echo "Ana dal eşzamanlı güncellendi; yeniden denenecek ($attempt/5)."
+              sleep $((attempt * 3))
+            done
+            echo "Veri doğrulandı ancak ana dala gönderilemedi."
+            exit 1
           fi
       - name: PDF ve kontrol raporunu sakla
         if: always()
