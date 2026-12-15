@@ -208,8 +208,8 @@ function uygun(i,d,durumHaric){
     if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
     if(/(?:engelli[^.]{0,45}(?:kadro|aday|stat[uü]|rapor|olmak)|ekpss)/i.test(metin)&&!d.engelli)return false;
     if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
-    const ogrenciOlmamak=/\bOGRENCI\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
-    const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
+    const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
+    const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
     if(ogrenciOlmamak&&d.ogrenci)return false;
     if(ogrenciOlmak&&!d.ogrenci)return false;
     const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
@@ -386,8 +386,8 @@ function pozisyonDurumlari(i,d){
    const ok=d.yas>0?yasSartiUygun(i,d.yas,ozelMetin):null;
    ekle('Yaş şartı',ok,ok===null?'Yaşın profilinde belirtilmedi':'İstenen yaş koşulu ile profilindeki yaş karşılaştırıldı');
   }
-  const ogrenciOlmamak=/\bOGRENCI\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
-  const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
+  const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
+  const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
   if(ogrenciOlmamak)ekle('Öğrencilik şartı',!d.ogrenci,'Bu pozisyon örgün öğretim öğrencisi olmamayı şart koşuyor');
   else if(ogrenciOlmak)ekle('Öğrencilik şartı',!!d.ogrenci,'Bu pozisyon öğrenci olmayı şart koşuyor');
   if(/ENGELLI[^.]{0,60}(?:STATU|KADRO|ADAY|RAPOR|OLMAK)|EKPSS/.test(ozelMetin))
