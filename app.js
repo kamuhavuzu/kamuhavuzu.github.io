@@ -197,7 +197,7 @@ function uygun(i,d,durumHaric){
     const eslesmeler=pozisyonDurumlari(i,d)||[];
     if(eslesmeler.length&&eslesmeler.every(x=>x.durum==='uygun-degil'))return false;
   }else{
-    if(d.sehir&&d.sehir!=='Tümü'&&i.city!==d.sehir) return false;
+    if(d.sehir&&d.sehir!=='Tümü'&&norm(i.city)!==norm(d.sehir)) return false;
     if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
     if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
     if(d.bolumYaz&&!i.metinN.includes(d.bolumYaz)) return false;
@@ -262,7 +262,7 @@ function profilUyumu(i,d){
  if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length)return null;
  const kriter=[];
  if(d.egitim){if(i.egitimler.length)kriter.push(i.egitimler.includes(d.egitim)?1:0);else if(i.education_level)kriter.push(i.education_level===d.egitim?1:0)}
- if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(i.city===d.sehir?1:0);
+ if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(norm(i.city)===norm(d.sehir)?1:0);
  if(d.puan>0&&d.tur){const taban=i.puanlar[d.tur]||((i.kpss_type===d.tur)?i.minP:0);if(taban>0)kriter.push(d.puan>=taban?1:0)}
  if(d.bolumYaz){const b=norm(d.bolumYaz);if(i.ai&&i.ai.bolum)kriter.push(norm(i.ai.bolum).includes(b)?1:0);else if(i.description||i.title)kriter.push(norm((i.title||"")+" "+(i.description||"")).includes(b)?1:0)}
  if(d.yas>0&&i.yasMax>0)kriter.push(yasSartiUygun(i,d.yas)?1:0);
@@ -386,8 +386,11 @@ function pozisyonDurumlari(i,d){
   }
   if(d.sehir&&d.sehir!=='Tümü'){
    const yer=temiz(p.yer||''),secili=temiz(d.sehir);
+   const yerSehri=SEHIRLER.find(c=>yer.includes(temiz(c)));
+   const ilanSehri=temiz(i.city||'');
    if(/TURKIYE(?: GENELI)?|81 IL|ULKE GENELI|YURT GENELI|HER IL/.test(yer))ekle('Şehir',true,p.yer||'Türkiye geneli');
-   else if(yer)ekle('Şehir',yer.includes(secili)||secili.includes(yer),p.yer);
+   else if(yerSehri)ekle('Şehir',temiz(yerSehri)===secili,'Pozisyon yeri: '+p.yer);
+   else if(ilanSehri)ekle('Şehir',ilanSehri===secili,'İlanın şehri: '+(i.city||''));
    else ekle('Şehir',null,'Pozisyona özel şehir bilgisi bulunamadı');
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
@@ -713,8 +716,8 @@ function listele(){
   try{ozetCiz(d,bugun)}catch(e){}
 
   // il sayıları (şehir süzgeci hariç)
-  if(iller){const s={};tum.filter(i=>uygun(i,{...d,sehir:''})).forEach(i=>{if(i.city)s[i.city]=(s[i.city]||0)+1});
-    $('iller').innerHTML=SEHIRLER.map(c=>`<div class="il ${s[c]?'':'sifir'}" data-il="${c}">${c}<b>${s[c]||0}</b></div>`).join('')}
+  if(iller){const s={};tum.filter(i=>uygun(i,{...d,sehir:''})).forEach(i=>{if(i.city){const k=norm(i.city);s[k]=(s[k]||0)+1}});
+    $('iller').innerHTML=SEHIRLER.map(c=>{const n=s[norm(c)]||0;return `<div class="il ${n?'':'sifir'}" data-il="${c}">${c}<b>${n}</b></div>`}).join('')}
 
   // uygunluk düğmeleri
   if(d.puan>0){
