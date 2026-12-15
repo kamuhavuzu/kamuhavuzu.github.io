@@ -1,208 +1,226 @@
 {
- "guncelleme": "2026-12-15T09:54:27+00:00",
- "son_kontrol": "2026-12-15T09:54:27+00:00",
+ "guncelleme": "2026-12-15T10:08:22+00:00",
+ "son_kontrol": "2026-12-15T10:08:22+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 18,
-   "son_basari": "2026-12-15T09:46:48+00:00",
-   "son_deneme": "2026-12-15T09:46:48+00:00",
+   "son_basari": "2026-12-15T10:01:54+00:00",
+   "son_deneme": "2026-12-15T10:01:54+00:00",
    "sayi": 330
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 17,
-   "son_basari": "2026-12-15T09:46:50+00:00",
-   "son_deneme": "2026-12-15T09:46:50+00:00",
-   "sayi": 70
+   "yeni": 16,
+   "son_basari": "2026-12-15T10:01:56+00:00",
+   "son_deneme": "2026-12-15T10:01:56+00:00",
+   "sayi": 69
   },
   "MSB Personel Temin": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:46:51+00:00",
-   "son_deneme": "2026-12-15T09:46:51+00:00",
+   "son_basari": "2026-12-15T10:01:58+00:00",
+   "son_deneme": "2026-12-15T10:01:58+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='kamuilan.sbb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host",
-   "son_deneme": "2026-12-15T09:47:10+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "son_deneme": "2026-12-15T10:01:59+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=18)",
-   "son_basari": "2026-12-15T09:31:37+00:00",
-   "son_deneme": "2026-12-15T09:47:29+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:02:00+00:00",
+   "son_deneme": "2026-12-15T10:02:00+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "İŞKUR Kamu İşçi Alımı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:47:33+00:00",
-   "son_deneme": "2026-12-15T09:47:33+00:00",
+   "son_basari": "2026-12-15T10:02:04+00:00",
+   "son_deneme": "2026-12-15T10:02:04+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 1
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:47:34+00:00",
-   "son_deneme": "2026-12-15T09:47:34+00:00",
+   "son_basari": "2026-12-15T10:02:05+00:00",
+   "son_deneme": "2026-12-15T10:02:05+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:50:19+00:00",
-   "son_deneme": "2026-12-15T09:50:19+00:00",
+   "son_basari": "2026-12-15T10:04:54+00:00",
+   "son_deneme": "2026-12-15T10:04:54+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.csgb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T09:33:53+00:00",
-   "son_deneme": "2026-12-15T09:50:37+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:04:55+00:00",
+   "son_deneme": "2026-12-15T10:04:55+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:50:41+00:00",
-   "son_deneme": "2026-12-15T09:50:41+00:00",
+   "son_basari": "2026-12-15T10:04:59+00:00",
+   "son_deneme": "2026-12-15T10:04:59+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 8
   },
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-15T09:50:42+00:00",
-   "son_deneme": "2026-12-15T09:50:42+00:00",
+   "son_basari": "2026-12-15T10:05:01+00:00",
+   "son_deneme": "2026-12-15T10:05:01+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-15T09:50:43+00:00",
-   "son_deneme": "2026-12-15T09:50:43+00:00",
+   "son_basari": "2026-12-15T10:05:02+00:00",
+   "son_deneme": "2026-12-15T10:05:02+00:00",
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='insankaynaklari.diyanet.gov.tr', port=443): Read timed out. (read timeout=18)",
-   "son_basari": "2026-12-15T09:34:00+00:00",
-   "son_deneme": "2026-12-15T09:51:02+00:00",
-   "sayi": 2
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T10:05:06+00:00",
+   "son_deneme": "2026-12-15T10:05:06+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 4
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.dika.org.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection",
-   "son_basari": "2026-12-15T09:34:03+00:00",
-   "son_deneme": "2026-12-15T09:51:21+00:00",
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-15T10:05:08+00:00",
+   "son_deneme": "2026-12-15T10:05:08+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 2
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.ndk.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
-   "son_deneme": "2026-12-15T09:51:39+00:00",
+   "mesaj": "HTTPError: 403 Client Error: Forbidden Request for url: https://www.ndk.gov.tr/duyurular",
+   "son_deneme": "2026-12-15T10:05:09+00:00",
    "sayi": 1
   },
-  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+  "Millî Eğitim Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='csb.gov",
-   "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:51:59+00:00",
+   "mesaj": "HTTPError: 404 Client Error: Sayfa BulunamadÄ± for url: https://www.meb.gov.tr/haberler",
+   "son_basari": "2026-12-12T09:56:43+00:00",
+   "son_deneme": "2026-12-15T10:05:12+00:00",
+   "sayi": 1
+  },
+  "Gençlik ve Spor Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.gsb.gov.tr', port=443): Read timed out. (read timeout=10)",
+   "son_basari": "2026-12-12T10:16:23+00:00",
+   "son_deneme": "2026-12-15T10:05:34+00:00",
    "sayi": 0
   },
-  "Gelir İdaresi Başkanlığı": {
+  "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
-   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.gib.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.tarimorman.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "son_deneme": "2026-12-15T09:52:40+00:00",
+   "son_deneme": "2026-12-15T10:05:54+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "SSLError: HTTPSConnectionPool(host='www.afad.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
    "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T10:05:56+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "ReadTimeout: HTTPSConnectionPool(host='www.dsi.gov.tr', port=443): Read timed out. (read timeout=10)",
    "son_basari": "2026-12-12T10:24:11+00:00",
-   "sayi": 0
-  },
-  "Sayıştay": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:34:42+00:00",
-   "sayi": 0
-  },
-  "TBMM": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:34:43+00:00",
-   "sayi": 0
-  },
-  "TCDD": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:34:48+00:00",
-   "sayi": 0
-  },
-  "Millî Eğitim Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T09:56:43+00:00",
-   "sayi": 1
-  },
-  "Tarım ve Orman Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T10:06:16+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='www.kgm.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
    "son_basari": "2026-12-12T10:24:11+00:00",
+   "son_deneme": "2026-12-15T10:06:37+00:00",
    "sayi": 1
   },
   "TÜİK": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:20:36+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:39+00:00",
+   "son_deneme": "2026-12-15T10:06:39+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "Sayıştay": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:42+00:00",
+   "son_deneme": "2026-12-15T10:06:42+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "TBMM": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:43+00:00",
+   "son_deneme": "2026-12-15T10:06:43+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 0
+  },
+  "TCDD": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:46+00:00",
+   "son_deneme": "2026-12-15T10:06:46+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:35:45+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:48+00:00",
+   "son_deneme": "2026-12-15T10:06:48+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:35:49+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:06:52+00:00",
+   "son_deneme": "2026-12-15T10:06:52+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:36:03+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-15T10:07:10+00:00",
+   "son_deneme": "2026-12-15T10:07:10+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-15T09:36:05+00:00",
-   "sayi": 2
+   "yeni": 1,
+   "son_basari": "2026-12-15T10:07:12+00:00",
+   "son_deneme": "2026-12-15T10:07:12+00:00",
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
@@ -264,10 +282,16 @@
    "son_basari": "2026-12-15T09:36:39+00:00",
    "sayi": 0
   },
-  "Gençlik ve Spor Bakanlığı": {
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
-   "son_basari": "2026-12-12T10:16:23+00:00",
+   "son_basari": "2026-12-12T10:24:11+00:00",
+   "sayi": 0
+  },
+  "Gelir İdaresi Başkanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi",
+   "son_basari": "2026-12-12T10:24:11+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -2333,8 +2357,8 @@
    "ai": null,
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
-   "basvuru_tur": "ozel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
+   "basvuru_tur": "genel"
   },
   {
    "id": 192029243,
@@ -4216,14 +4240,27 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    },
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "Diyanet İşleri Başkanlığı"
+   ],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
    "puan_kontrol_at": "2026-12-11T12:18:28+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-11T12:18:44+00:00"
+   "archived_at": "2026-12-11T12:18:44+00:00",
+   "personel_alimi": true
   },
   {
    "id": 393279329,
@@ -5287,16 +5324,9 @@
      "source_name": "ilan.gov.tr",
      "link": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma-onyedi-eylul-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
      "source_url": "https://www.ilan.gov.tr/ilan/2308098/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bandirma-onyedi-eylul-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani"
-    },
-    {
-     "source_name": "Kariyer Kapısı",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-     "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6"
     }
    ],
-   "diger_kaynaklar": [
-    "Kariyer Kapısı"
-   ],
+   "diger_kaynaklar": [],
    "ai": {
     "ozet": "Bandırma Onyedi Eylül Üniversitesi, KPSS puan sıralaması esas alınarak çeşitli birimlerinde görevlendirilmek üzere toplam 7 sözleşmeli destek personeli alımı yapacaktır.",
     "bolum": "belirtilmemis",
@@ -6560,9 +6590,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim (lise ve dengi)",
+    "egitim": "Ortaöğretim",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -6572,9 +6602,9 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
-     "Sağlık kurulu raporu ile görev yapmaya engel durumu bulunmamak",
-     "Boy ve kilo kriterlerini karşılamak"
+     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "Belirtilen boy ve kilo kriterlerini karşılamak",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -6584,7 +6614,7 @@
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim (lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6593,14 +6623,15 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
-       "29/12/1991 ve sonrası doğumlu olmak"
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilo kriterlerini sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak",
+       "Sağlık kurulu raporu almak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim (lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -6609,9 +6640,10 @@
       "bolumler": [],
       "zorunlu_sartlar": [
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
-       "29/12/1991 ve sonrası doğumlu olmak"
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilo kriterlerini sağlamak",
+       "29/12/1991 ve sonrası doğumlu olmak",
+       "Sağlık kurulu raporu almak"
       ]
      }
     ],
@@ -7959,24 +7991,24 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi Rektörlüğü, 657 sayılı kanunun 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi Rektörlüğü, çeşitli birimlerinde istihdam edilmek üzere 2026 KPSS puanı esas alınarak toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
+    "taban_puan": "60",
     "yas_siniri": "01.01.1991 ve sonrasında doğmuş olmak",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
     "kontenjan": "20",
     "ozel_sartlar": [
      "Vardiyalı sistemde çalışmasına engel bir durumu bulunmamak.",
-     "Yurtdışından alınan diplomalar için YÖK denklik belgesi.",
-     "İlan tarihinden önce sertifika ve belge şartlarını sağlamış olmak.",
+     "Yurtdışından alınan diplomalar için YÖK denklik belgesi sahibi olmak.",
+     "İlan tarihinden önce istenen şartları sağlamış olmak.",
      "24 saat esasına dayalı çalışmaya engel akıl veya vücut hastalığı bulunmamak.",
-     "Adaylar yalnızca bir pozisyona başvuru yapabilir."
+     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak."
     ],
     "belge_zorunlu": [
-     "silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
+     "Özel güvenlik görevlisi kimlik kartı"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
@@ -7990,9 +8022,10 @@
       "yer": "Üniversite Hastanesi",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8005,9 +8038,10 @@
       "yer": "Üniversite birimleri",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olmamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Aktif örgün eğitim öğrencisi olmamak",
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8022,7 +8056,7 @@
        "Perfüzyon"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8062,10 +8096,11 @@
        "Güvenlik ve Koruma"
       ],
       "zorunlu_sartlar": [
+       "Erkek olmak",
        "01.01.1991 ve sonrasında doğmuş olmak",
-       "Boy 175 cm'den kısa olmamalı",
-       "Kilo şartını sağlamak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Boy 175 cm'den kısa olmamak",
+       "Silahlı/silahsız özel güvenlik kimlik kartına sahip olmak",
+       "7/24 vardiyalı çalışmaya engel durumu olmamak"
       ]
      },
      {
@@ -8101,7 +8136,7 @@
        "İlk ve Acil Yardım"
       ],
       "zorunlu_sartlar": [
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Vardiyalı çalışmaya engel durumu olmamak"
       ]
      }
     ],
@@ -11705,7 +11740,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316155/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T01:20:52+00:00",
+   "puan_kontrol_at": "2026-12-15T10:08:16+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -23235,298 +23270,7 @@
     }
    ],
    "diger_kaynaklar": [],
-   "ai": {
-    "ozet": "Tarım ve Orman Bakanlığı taşra teşkilatında çeşitli unvanlarda 128 sözleşmeli personel alımı yapılacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "50",
-    "yas_siniri": "belirtilmemis",
-    "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
-    "kontenjan": "128",
-    "ozel_sartlar": [
-     "Görevini yapmasına engel olabilecek hastalık bulunmamak",
-     "KPSS puan türünden en az 50 puan almış olmak",
-     "Kariyer Kapısı üzerinden başvuru yapmak",
-     "İlan edilen öğrenim düzeyinden mezun olmak"
-    ],
-    "belge_zorunlu": [
-     "Avukatlık ruhsatnamesi",
-     "Silahlı/silahsız özel güvenlik görevlisi kimlik kartı"
-    ],
-    "belge_avantaj": [],
-    "pozisyonlar": [
-     {
-      "unvan": "Mühendis (Ziraat)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "18",
-      "yer": "Taşra",
-      "bolumler": [
-       "Ziraat Mühendisliği",
-       "Hayvansal Üretim",
-       "Zootekni",
-       "Süt Teknolojisi",
-       "Bitkisel Üretim",
-       "Bahçe Bitkileri",
-       "Tarla Bitkileri",
-       "Bitki Koruma",
-       "Toprak Bilimi",
-       "Biyosistem Mühendisliği",
-       "Tarımsal Genetik Mühendisliği",
-       "Tarım Teknolojisi",
-       "Tarım Makineleri",
-       "Tarımsal Biyoteknoloji",
-       "Tarım Ekonomisi"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Gıda)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "8",
-      "yer": "Taşra",
-      "bolumler": [
-       "Gıda Mühendisliği",
-       "Gıda İşleme Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Su Ürünleri)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Su Ürünleri",
-       "Su Ürünleri Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Balıkçılık Teknolojisi)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "1",
-      "yer": "Taşra",
-      "bolumler": [
-       "Balıkçılık Teknolojisi Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Harita)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "10",
-      "yer": "Taşra",
-      "bolumler": [
-       "Jeodezi ve Fotogrametri Mühendisliği",
-       "Jeodezi ve Haritacılık Mühendisliği",
-       "Harita Mühendisliği",
-       "Geomatik Mühendisliği"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Veteriner Hekim",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "46",
-      "yer": "Taşra",
-      "bolumler": [
-       "Veteriner"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Biyolog",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Biyoloji",
-       "Tıbbi Biyolojik Bilimler",
-       "Biyoloji Bilimleri ve Biyomühendislik",
-       "Moleküler Biyoloji",
-       "Moleküler Biyoloji ve Genetik",
-       "Biyoteknoloji ve Moleküler Biyoloji"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Avukat",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "8",
-      "yer": "Taşra",
-      "bolumler": [
-       "Hukuk"
-      ],
-      "zorunlu_sartlar": [
-       "Avukatlık ruhsatnamesine sahip olmak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Kimyager",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP3",
-      "taban_puan": "50",
-      "kontenjan": "2",
-      "yer": "Taşra",
-      "bolumler": [
-       "Kimya",
-       "Kimya/Biyoloji Kimya",
-       "Kimya-Biyoloji"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "6",
-      "yer": "Taşra",
-      "bolumler": [
-       "İşçi Sağlığı ve İş Güvenliği",
-       "İş Sağlığı ve Güvenliği",
-       "Ceza İnfaz ve Güvenlik Hizmetleri",
-       "Özel Güvenlik ve Koruma",
-       "Savunma ve Güvenlik",
-       "Güvenlik",
-       "Kamu Güvenlik ve Asayişin Sağlanması",
-       "Güvenlik ve Koruma"
-      ],
-      "zorunlu_sartlar": [
-       "Silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Büro Personeli",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "14",
-      "yer": "Taşra",
-      "bolumler": [
-       "Muhasebe",
-       "Büro Yönetimi",
-       "Maliye",
-       "İnsan Kaynakları",
-       "Bilgisayar Programcılığı",
-       "Bilgi Yönetimi",
-       "Halkla İlişkiler",
-       "Personel"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Şoför)",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "5",
-      "yer": "Taşra",
-      "bolumler": [
-       "Otobüs Şoförlüğü",
-       "Turizm ve Seyahat İşletmeciliği",
-       "Makine",
-       "İş Makineleri Operatörlüğü",
-       "Otomotiv"
-      ],
-      "zorunlu_sartlar": [
-       "En az B sınıfı sürücü belgesine sahip olmak",
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Aşçı)",
-      "egitim": "Ön Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP93",
-      "taban_puan": "50",
-      "kontenjan": "3",
-      "yer": "Taşra",
-      "bolumler": [
-       "Aşçılık",
-       "Hazır Yemek ve Aşçılık",
-       "Mutfak Yönetimi",
-       "Yemek Pişirme Teknikleri",
-       "Gastronomi ve Mutfak Sanatları",
-       "Gemi Aşçılığı"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Temizlik Görevlisi)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "KPSSP94",
-      "taban_puan": "50",
-      "kontenjan": "3",
-      "yer": "Taşra",
-      "bolumler": [
-       "Aile ve Tüketici Hizmetleri",
-       "Büro Yönetimi",
-       "Halkla İlişkiler",
-       "Konaklama ve Seyahat Hizmetleri",
-       "Yiyecek İçecek Hizmetleri"
-      ],
-      "zorunlu_sartlar": [
-       "Görevini yapmasına engel olabilecek hastalık bulunmamak"
-      ]
-     }
-    ],
-    "pozisyon_analiz_surumu": 1
-   },
+   "ai": null,
    "personel_alimi": true,
    "kontrol_gerekli": false,
    "egitimler": [
@@ -27287,494 +27031,7 @@
    "diger_kaynaklar": [
     "Kariyer Kapısı"
    ],
-   "ai": {
-    "ozet": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde istihdam edilmek üzere 255 sözleşmeli personel alımı yapacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "belirtilmemis",
-    "kpss_turu": "belirtilmemis",
-    "taban_puan": "belirtilmemis",
-    "yas_siniri": "35 yaşını doldurmamış olmak",
-    "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
-    "kontenjan": "255",
-    "ozel_sartlar": [
-     "18 yaşını tamamlamış olmak",
-     "Kamu görevinden çıkarılmamış olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Güvenlik soruşturması sonucu olumlu olmak",
-     "Sadece bir pozisyona başvuru yapılabilir"
-    ],
-    "belge_zorunlu": [
-     "Avukatlık ruhsatnamesi",
-     "Silahlı özel güvenlik görevlisi kimlik kartı",
-     "Özel güvenlik görevlisi olur sağlık kurulu raporu",
-     "Psikoteknik raporu",
-     "Aşçılık sertifikası veya ustalık belgesi"
-    ],
-    "belge_avantaj": [],
-    "pozisyonlar": [
-     {
-      "unvan": "Avukat",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Hukuk"
-      ],
-      "zorunlu_sartlar": [
-       "Avukatlık ruhsatnamesine sahip olmak"
-      ]
-     },
-     {
-      "unvan": "Mühendis (Elektrik)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Elektrik Mühendisliği",
-       "Elektrik ve Elektronik Mühendisliği",
-       "Elektrik-Elektronik Mühendisliği"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Mühendis (Makine)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Makine Mühendisliği",
-       "Makine ve İmalat Mühendisliği",
-       "Makine ve Malzeme Mühendisliği"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Diyetisyen",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Beslenme ve Diyetetik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Muhasebe)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "7",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İşletme",
-       "İktisat",
-       "Maliye",
-       "Maliye-Muhasebe"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Arşiv)",
-      "egitim": "Lisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P3",
-      "taban_puan": "70",
-      "kontenjan": "8",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Bilgi ve Belge Yönetimi",
-       "Dokümantasyon ve Enformasyon",
-       "Arşivcilik",
-       "Kütüphanecilik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (İnsan Kaynakları)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İnsan Kaynakları",
-       "Personel Yönetimi",
-       "İnsan Kaynakları Yönetimi"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Büro)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "7",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Büro Yönetimi",
-       "Büro Yönetimi ve Sekreterlik",
-       "Büro Yönetimi ve Yönetici Asistanlığı",
-       "Sekreterlik",
-       "Ofis Teknolojileri ve Yönetimi",
-       "Büro Hizmetleri ve Yönetici Asistanlığı",
-       "Büro Hizmetleri ve Sekreterlik"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Muhasebe-Ön Lisans)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "10",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Muhasebe",
-       "Bilgisayar Destekli Muhasebe",
-       "Bilgisayarlı Muhasebe ve Vergi Uygulamaları",
-       "Muhasebe ve Vergi Uygulamaları",
-       "İşletme-Muhasebe"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Halkla İlişkiler)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Halkla İlişkiler",
-       "Halkla İlişkiler ve Reklamcılık",
-       "Halkla İlişkiler ve Tanıtım",
-       "İletişim ve Halkla İlişkiler"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Çağrı Merkezi)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Çağrı Merkezi Hizmetleri"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Büro Personeli (Depo)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P93",
-      "taban_puan": "70",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Lojistik Yönetimi"
-      ],
-      "zorunlu_sartlar": []
-     },
-     {
-      "unvan": "Teknisyen (İklimlendirme)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme Alanı"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Sıhhi Tesisat)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Tesisat Teknolojisi ve İklimlendirme Alanı (Yapı Tesisat Sistemleri, Isıtma ve Sıhhi Tesisat Sistemleri)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Marangoz)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Ahşap Teknolojisi Alanı"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Kaynak)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Metal Teknolojisi Alanı (Kaynakçılık, Metal Doğrama, Metal Levha İşlemeciliği, Sac İşleri)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Görüntü ve Ses)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Elektrik-Elektronik Teknolojisi Alanı (Otomasyon Sistemleri, Görüntü ve Ses Sistemleri, Haberleşme Sistemleri, Elektronik ve Haberleşme, Güvenlik Sistemleri)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Kuvvetli Akım)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "1",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Elektrik-Elektronik Teknolojisi Alanı (Yüksek Gerilim Sistemleri, Elektrik Tesisatları ve Dağıtımı, Elektrik Tesisatları ve Pano Montörlüğü)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Elektrik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
-      "bolumler": [
-       "Elektrik-Elektronik Teknolojisi Alanı (Büro Makinaları Teknik Servisi, Elektrikli Cihazlar Teknik Servisi, Elektrikli Ev Aletleri Teknik Servisi, Endüstriyel Bakım Onarım)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Sıva-Boya)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İnşaat Teknolojisi Alanı (Yapı Duvarcılığı, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Fayansçı)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İnşaat Teknolojisi Alanı (Beton, Çimento ve Zemin Teknolojisi, Yapı Yüzey Kaplamacılığı, Yapı Yüzey Kaplama ve Yalıtım)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Doğrama, Dekorasyon ve Montaj)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "İnşaat Teknolojisi Alanı (Yapı İç Mekan Dekorasyonu, Cephe Sistemleri ve PVC Doğrama, PVC Doğrama İmalat ve Montajcılığı)"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Teknisyen (Bilgisayar)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "3",
-      "yer": "Merkez Teşkilatı (2), İstanbul İl Temsilciliği (1)",
-      "bolumler": [
-       "Bilişim Teknolojileri Alanı"
-      ],
-      "zorunlu_sartlar": [
-       "Örgün eğitim öğrencisi olmamak"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (I. Grup)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P93",
-      "taban_puan": "60",
-      "kontenjan": "2",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Kadın olmak",
-       "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamalı",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur raporu"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (II. Grup)",
-      "egitim": "Önlisans",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P93",
-      "taban_puan": "60",
-      "kontenjan": "15",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Erkek olmak",
-       "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamalı",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur raporu"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (III. Grup)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Kadın olmak",
-       "163 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamalı",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur raporu"
-      ]
-     },
-     {
-      "unvan": "Koruma ve Güvenlik Görevlisi (IV. Grup)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "39",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Erkek olmak",
-       "175 cm'den kısa olmamak",
-       "Boy-kilo farkı 15'i aşmamalı",
-       "Silahlı özel güvenlik kimlik kartı",
-       "Özel güvenlik görevlisi olur raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Şoför)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "20",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Şoförlük görevini yapmaya engel sağlık raporu",
-       "Psikoteknik raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Temizlik)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "herhangi_bir_bolum",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "98",
-      "yer": "Merkez Teşkilatı (96), İstanbul İl Temsilciliği (2)",
-      "bolumler": [],
-      "zorunlu_sartlar": [
-       "Temizlik görevini yapmaya engel sağlık raporu"
-      ]
-     },
-     {
-      "unvan": "Destek Personeli (Aşçı)",
-      "egitim": "Ortaöğretim",
-      "bolum_kosulu": "belirli_bolumler",
-      "kpss_turu": "P94",
-      "taban_puan": "60",
-      "kontenjan": "4",
-      "yer": "Merkez Teşkilatı",
-      "bolumler": [
-       "Aşçılık"
-      ],
-      "zorunlu_sartlar": [
-       "En az 2 yıl aşçılık deneyimi",
-       "Aşçılık görevini yapmaya engel sağlık raporu"
-      ]
-     }
-    ],
-    "pozisyon_analiz_surumu": 1
-   },
+   "ai": null,
    "description_full_checked": true,
    "personel_alimi": true
   },
@@ -29269,7 +28526,9 @@
        "Raylı Sistemler Yol Teknolojisi",
        "İnşaat Teknolojisi",
        "Elektrik Elektronik Teknolojisi",
+       "Elektrik Elektronik",
        "Raylı Sistemler Elektrik Elektronik Teknolojisi",
+       "Makine",
        "Raylı Sistemler Makine Teknolojisi",
        "İş Makineleri Operatörlüğü",
        "Mekatronik",
@@ -29285,7 +28544,8 @@
       ],
       "zorunlu_sartlar": [
        "36 yaşından gün almamış olmak",
-       "Erkek olmak"
+       "Erkek olmak",
+       "Çok tehlikeli işlerde çalışmaya uygun sağlık raporu"
       ]
      }
     ],
@@ -32214,7 +31474,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile 5 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puanı ile toplam 5 sözleşmeli personel alımı yapacaktır.",
     "bolum": "Psikoloji, Hasta ve Yaşlı Hizmetleri",
     "egitim": "Lisans, Ortaöğretim",
     "kpss_turu": "KPSS P3, KPSS P94",
@@ -33138,14 +32398,22 @@
      "source_name": "Adalet Bakanlığı",
      "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m12102026025323",
      "source_url": "https://www.adalet.gov.tr/duyurular"
+    },
+    {
+     "source_name": "Adalet Bakanlığı",
+     "link": "https://pgm.adalet.gov.tr/Home/SayfaDetay/bakanligimiz-merkez-teskilati-ve-personel-egitim-merkezi-mudurlukleri-ile-adli-destek-ve-m17072026044513",
+     "source_url": "https://www.adalet.gov.tr/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "Adalet Bakanlığı"
+   ],
    "kpss_var": false,
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-15T07:08:28+00:00",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "personel_alimi": true
   },
   {
    "id": 3285759732,
