@@ -248,7 +248,10 @@ function kaynakDurumRozeti(i){
  return resmi?'<span class="rozet r-resmi" title="Bağlantı resmî .gov.tr alan adında; ilan metnini yine de kurum sayfasından doğrula">✓ Resmî alan adı</span>':'<span class="rozet r-kontrol" title="Kaynak adresi otomatik doğrulanamadı; başvurmadan önce kontrol et">Kaynak kontrolü gerekli</span>';
 }
 function son(i){
-  if(i.kalan===null) return '<span class="son">Son tarih belirtilmemiş</span>';
+  if(i.kalan===null){
+    const b0=String(i.application_start||'').slice(0,10),g=b0?Math.floor((Date.now()-new Date(b0+'T00:00:00').getTime())/864e5):null;
+    return '<span class="son" title="Resmî ilanda son tarih okunamadı; başvurmadan önce kaynağı kontrol et">Son tarih belirtilmemiş'+(g!==null&&g>=0?' · '+(g===0?'bugün':g+' gün önce')+' yayımlandı':'')+'</span>';
+  }
   if(i.kalan<0) return `<span class="son bitti">Süresi doldu · ${gunFmt(i.bitis)}</span>`;
   if(i.kalan===0) return '<span class="son acil">⏰ Bugün son gün</span>';
   if(i.kalan===1) return '<span class="son acil">⏰ Yarın son gün</span>';
