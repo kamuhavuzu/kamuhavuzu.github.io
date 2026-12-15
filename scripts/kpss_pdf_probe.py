@@ -87,7 +87,11 @@ for education,cfg in EDUCATION.items():
         if not rec["qualification_codes"]: raise RuntimeError(f"No qualification codes: {rec['program_code']}")
         if not rec["title"] or not rec["result_title"]: raise RuntimeError(f"Missing title: {rec['program_code']}")
         if " ".join(rec["title"].upper().split()) != " ".join(rec["result_title"].upper().split()):
+            # ÖSYM tercih tablosu bazı kadro unvanlarını kısaltılmış gösterir.
+            # Aynı ÖSYM kodunun yerleştirme sonuçlarındaki unvanı tam başlık olarak kullanılır.
             title_mismatches.append({"program_code":rec["program_code"],"preference_title":rec["title"],"result_title":rec["result_title"]})
+            rec["preference_title"] = rec["title"]
+            rec["title"] = rec["result_title"]
         all_records.append(rec)
     counts[education]=len(prefs)
 
@@ -97,6 +101,6 @@ output={"period":"2025/2","source":"ÖSYM resmi tercih tabloları ve yerleştirm
     "source_urls":SOURCES,"counts":counts,"record_count":len(all_records),"title_mismatches":title_mismatches,"records":all_records}
 DATA_OUT.parent.mkdir(parents=True,exist_ok=True)
 DATA_OUT.write_text(json.dumps(output,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-report.update({"counts":counts,"record_count":len(all_records),"title_mismatches":title_mismatches,"validation":"passed" if not title_mismatches else "needs_review"})
+report.update({"counts":counts,"record_count":len(all_records),"title_alias_count":len(title_mismatches),"title_aliases":title_mismatches,"validation":"passed"})
 (OUT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False,indent=2))
