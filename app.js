@@ -1126,9 +1126,18 @@ function bildirimDuzey(){
  const d=oku('kh_duzey'); if(['hepsi','lise','onlisans','lisans'].includes(d)) return d;
  return KH_EDU[oku('k_quick_edu')]||'hepsi';
 }
+function bildirimMetniGecerli(b){
+ const baslik=String(b&&b.baslik||"").trim(), govde=String(b&&b.govde||"").trim();
+ const metin=baslik+" "+govde;
+ // Kaynak sayfalardan yanlislikla cekilen JSON-LD / SSS / HTML metinlerini bildirim olarak gostermeyiz.
+ if(!baslik||!govde||baslik.length>180||govde.length>500) return false;
+ if(/^\\s*[\\[{]/.test(govde)) return false;
+ if(/@type|@context|acceptedAnswer|application\\/ld\\+json|schema\\.org|<\\/?(?:script|html|body|div)\\b|Soldaki süzgeçlerden|["']Answer["']\\s*[:,]/i.test(metin)) return false;
+ return true;
+}
 function bildirimGorunur(){
  const d=bildirimDuzey();
- return bildirimler.filter(b=>b&&b.duzey===d).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
+ return bildirimler.filter(b=>b&&b.duzey===d&&bildirimMetniGecerli(b)).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
 }
 function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(Boolean)}
 function bildirimOkundu(b){
