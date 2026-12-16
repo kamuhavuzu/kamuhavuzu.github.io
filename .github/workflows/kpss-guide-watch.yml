@@ -28,6 +28,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Python sözdizimini doğrula
+        run: python -m py_compile scripts/kpss_guide_watch.py
       - name: PDF okuma aracını kur
         run: python -m pip install --upgrade pymupdf
       - name: ÖSYM KPSS-2026/2 duyuru ve PDF bağlantılarını tara
