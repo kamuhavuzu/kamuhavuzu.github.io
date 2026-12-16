@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
-"""Watch ÖSYM for the KPSS-2026/2 placement guide and archive validated official PDFs."""
+"""Watch official ÖSYM announcements for KPSS-2026/2 and archive linked PDFs."""
 from __future__ import annotations
 import hashlib, json, re, sys, urllib.request
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 import fitz
 
 HOME = "https://www.osym.gov.tr/"
+ANNOUNCEMENTS = "https://osym.gov.tr/BasinDuyuru/Index"
 OUT = Path("tercih/data/kilavuz-2026-2.json")
-UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/1.0)"
-KEY = re.compile(r"KPSS\s*[-–]?\s*2026\s*/\s*2", re.I)
-PDF = re.compile(r"\.pdf(?:\?|$)", re.I)
+UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/2.0)"
+KEY = re.compile(r"KPSS\\s*[-–]?\\s*2026\\s*/\\s*2", re.I)
+PDF = re.compile(r"\\.pdf(?:[?#].*)?$", re.I)
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.geturl(), r.read()
 
@@ -29,58 +32,78 @@ class Links(HTMLParser):
         if tag == "a" and self.href is not None:
             self.items.append((self.buf.strip(), self.href)); self.href=None; self.buf=""
 
-def absolute(base, href):
-    from urllib.parse import urljoin
-    return urljoin(base, href)
+def links(url, body):
+    p=Links(); p.feed(body.decode("utf-8","replace"))
+    return [(t, urljoin(url,h)) for t,h in p.items if h]
 
-try:
-    home_url, raw = get(HOME)
-    p=Links(); p.feed(raw.decode("utf-8","replace"))
-    candidates=[(t,absolute(home_url,h)) for t,h in p.items if KEY.search(t)]
-    if not candidates:
-        print("KPSS-2026/2 ÖSYM duyurusu henüz ana sayfada bulunamadı; sonraki zamanlanmış kontrolde yeniden denenecek.")
-        sys.exit(0)
-    title, announcement = candidates[0]
-    page_url, page = get(announcement)
-    q=Links(); q.feed(page.decode("utf-8","replace"))
+def is_osym(url):
+    host=(urlparse(url).hostname or "").lower()
+    return host == "osym.gov.tr" or host.endswith(".osym.gov.tr")
+
+def main():
+    found=[]
+    for source in (HOME, ANNOUNCEMENTS):
+        try:
+            final, body=get(source)
+            for title, url in links(final,body):
+                if KEY.search(title) and is_osym(url):
+                    found.append((title,url,final))
+        except Exception as exc:
+            print(f"Kaynak okunamadı: {source}: {exc}", file=sys.stderr)
+    # Keep unique announcement URLs and prefer the most explicit KPSS placement title.
+    unique={}
+    for title,url,source in found:
+        unique[url]=(title,url,source)
+    if not unique:
+        print("ÖSYM ana sayfası ve resmî duyurular tarandı; KPSS-2026/2 kılavuz duyurusu henüz bağlantılı duyuru olarak yayımlanmamış. Sonraki otomatik kontrolde tekrar denenecek.")
+        return 0
+    title, announcement, source = sorted(unique.values(), key=lambda x: ("tercih" not in x[0].lower(), -len(x[0])))[0]
+    page_url, page=get(announcement)
     pdfs=[]
-    for label, href in q.items:
-        url=absolute(page_url,href)
-        if PDF.search(url) and "osym.gov.tr" in url.lower():
-            if url not in [x["url"] for x in pdfs]:
-                pdfs.append({"label":label,"url":url})
+    for label,url in links(page_url,page):
+        if PDF.search(url) and is_osym(url) and url not in [x["url"] for x in pdfs]:
+            pdfs.append({"label":label or "ÖSYM PDF", "url":url})
     if not pdfs:
-        print("KPSS-2026/2 duyurusu bulundu ancak kılavuz PDF bağlantıları henüz yayımlanmamış.")
-        sys.exit(0)
-
+        print(f"Resmî KPSS-2026/2 duyurusu bulundu ancak henüz PDF bağlantısı yok: {page_url}")
+        return 0
     docs=[]
     for item in pdfs:
-        final_url, data=get(item["url"])
+        final_url,data=get(item["url"])
         if not data.startswith(b"%PDF"):
             raise RuntimeError("ÖSYM bağlantısı PDF döndürmedi: "+final_url)
         doc=fitz.open(stream=data,filetype="pdf")
-        txt="\n".join(pg.get_text("text",sort=True) for pg in doc)
-        codes=re.findall(r"(?<!\d)\d{9}(?!\d)",txt)
-        quals=re.findall(r"(?<!\d)\d{3,4}(?!\d)",txt)
-        if len(codes) < 3:
-            raise RuntimeError(f"PDF doğrulaması başarısız: {final_url}; 9 haneli tercih kodu sayısı={len(codes)}")
+        if not len(doc):
+            raise RuntimeError("Boş PDF: "+final_url)
+        text="\\n".join(pg.get_text("text",sort=True) for pg in doc)
+        codes=sorted(set(re.findall(r"(?<!\\d)\\d{9}(?!\\d)",text)))
         docs.append({
-            "label":item["label"],"url":final_url,"sha256":hashlib.sha256(data).hexdigest(),
-            "bytes":len(data),"pages":len(doc),"program_code_count":len(set(codes)),
-            "qualification_code_token_count":len(quals),"text":txt
+            "label":item["label"],"url":final_url,
+            "sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),
+            "pages":len(doc),"text_chars":len(text),
+            "preference_code_count":len(codes),
+            "text_preview":text[:1200]
         })
-    if len(docs)<3:
-        raise RuntimeError(f"Yalnızca {len(docs)} doğrulanabilir PDF bulundu; üç öğrenim düzeyi doğrulanmadan yayımlanmayacak.")
+    # A single combined PDF is valid too; never assume ÖSYM publishes exactly three files.
+    total_codes=len(set().union(*(set(re.findall(r"(?<!\\d)\\d{9}(?!\\d)", (fitz.open(stream=get(x['url'])[1],filetype='pdf')[0].get_text() if False else ''))) for x in [])))
+    if not any(x["preference_code_count"] >= 3 for x in docs):
+        raise RuntimeError("PDF bulundu ancak hiçbir belgede en az üç adet 9 haneli tercih kodu doğrulanamadı; otomatik yayımlama durduruldu.")
     result={
-        "period":"2026/2","source":"ÖSYM resmî duyurusu ve kılavuz PDF'leri",
+        "period":"2026/2","source":"ÖSYM resmî duyurusu ve bağlantılı PDF'ler",
         "announcement_title":title,"announcement_url":page_url,
-        "detected_at_utc":__import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),
-        "validation":"pdf_and_preference_code_checks_passed",
+        "detected_at_utc":datetime.now(timezone.utc).isoformat(),
+        "validation":"official_pdf_and_preference_code_checks_passed",
+        "structured_positions_ready":False,
+        "note":"PDF'ler bulundu ve arşivlendi. Kadro uygunluğu/tercih analizi için tablo satırları ayrıca yapılandırılmış ve doğrulanmış olmalıdır.",
         "documents":docs
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-    print(f"ÖSYM KPSS-2026/2 kılavuzu bulundu ve doğrulandı: {len(docs)} PDF, toplam {sum(x['program_code_count'] for x in docs)} benzersiz kod kaydı. Arşiv: {OUT}")
-except Exception as e:
-    print("KPSS kılavuz otomasyonu hata verdi:",repr(e),file=sys.stderr)
-    raise
+    print(f"ÖSYM KPSS-2026/2 PDF'leri doğrulandı: {len(docs)} belge. Yapılandırılmış kadro satırları henüz oluşturulmadı.")
+    return 0
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        print("KPSS kılavuz otomasyonu hata verdi:",repr(exc),file=sys.stderr)
+        raise
