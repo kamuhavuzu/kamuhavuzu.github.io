@@ -120,5 +120,16 @@ $("onay").onchange=function(){["rapor","yaz","ai"].forEach(function(id){$(id).di
 $("rapor").onclick=function(){var t=report();$("cikti").hidden=false;$("cikti").textContent=t;copy(t,$("rapor"))};
 $("ai").onclick=function(){var t="Sen KPSS tercih listesi kontrolünde yardımcı ol. Geçmiş puanları yerleşme olasılığı gibi sunma; kadro kodu ve nitelik kodları eksikse bunu açıkça belirt. Adayın gerçek tercih sırasını kendi önceliğine göre koru. Resmî kılavuz olmadan uygunluk iddiasında bulunma.\n\n"+report();$("cikti").hidden=false;$("cikti").textContent=t;$("aiNot").hidden=false;copy(t,$("ai"))};
 $("yaz").onclick=function(){$("cikti").hidden=false;$("cikti").textContent=report();window.print()};
+window.KHAddPosition=function(r){
+ if(!r)return false;
+ var lim=Math.max(1,Math.min(30,parseInt(ST.p.limit,10)||30));
+ if(ST.l.length>=lim){alert("Tercih listesi sınırına ulaştın ("+lim+").");return false}
+ var title=String(r.title||"").trim();
+ var known=unvanlar().find(function(x){return x.toLocaleLowerCase("tr")===title.toLocaleLowerCase("tr")});
+ ST.l.push({u:known||"__diger",x:[r.institution,r.city].filter(Boolean).join(" / "),k:known?"":title,m:"",kod:String(r.program_code||""),nit:(r.qualification_codes||[]).join(", ")});
+ save();renderList();
+ var section=$("s2b");if(section)section.scrollIntoView({behavior:"smooth"});
+ return true;
+};
 profile();plan();renderList();
 })();
