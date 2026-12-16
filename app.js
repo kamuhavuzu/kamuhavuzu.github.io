@@ -1137,7 +1137,7 @@ function bildirimMetniGecerli(b){
  // Kaynak sitelerin ana sayfa/yardim/SSS ve JSON-LD metinleri bildirim olamaz.
  if(!baslik||!govde||baslik.length>180||govde.length>500) return false;
  if(/^\s*[\[{]/.test(govde)) return false;
- if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|<\/?(?:script|html|body|div)\b|Soldaki süzgeçlerden|["']Answer["']\s*[:,]|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç/i.test(metin)) return false;
+ if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|<\/?(?:script|html|body|div)\b|Soldaki süzgeçlerden|asıl süzerim|["']?Answer["']?\s*[:,]|["']text["']\s*:|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç|^\s*[\[{]/i.test(metin)) return false;
  return true;
 }
 function bildirimGorunur(){
@@ -1151,7 +1151,7 @@ function bildirimIlanMetniGecerli(i){
  const kaynak=String(i&&i.source_url||'')+' '+String(i&&i.link||'');
  const metin=baslik+' '+kurum+' '+aciklama;
  if(!baslik||baslik.length>180) return false;
- if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|Soldaki süzgeçlerden|["']Answer["']\s*[:,]|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç|tercih listesi|ilanlar asistan|kurumlar$/i.test(metin)) return false;
+ if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|Soldaki süzgeçlerden|asıl süzerim|["']?Answer["']?\s*[:,]|["']text["']\s*:|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç|tercih listesi|ilanlar asistan|kurumlar$|^\s*[\[{]/i.test(metin)) return false;
  if(/kamupersonel\.com\.tr\/(?:asistan|uyari|tercih-robotu|maas|takvim|kurumlar)?\/?(?:$|\s)/i.test(kaynak)) return false;
  return true;
 }
@@ -1203,7 +1203,10 @@ function bildirimAc(id){
 async function bildirimYenile(){
  try{
   const r=await fetch('bildirimler.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return;
-  const j=await r.json(); bildirimler=Array.isArray(j.liste)?j.liste:[]; zilCiz();
+  const j=await r.json();
+  // Bozuk FAQ/JSON-LD veya ham kaynak metinleri bildirim paneline aktarılmaz.
+  bildirimler=(Array.isArray(j.liste)?j.liste:[]).filter(b=>bildirimMetniGecerli(b));
+  zilCiz();
  }catch(e){}
 }
 $('btnZil').addEventListener('click',e=>{e.stopPropagation();$('zilPanel').hidden?zilAc():zilKapat()});
