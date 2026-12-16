@@ -1144,7 +1144,16 @@ function bildirimGorunur(){
  const d=bildirimDuzey();
  return bildirimler.filter(b=>b&&b.duzey===d&&bildirimMetniGecerli(b)).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
 }
-function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(Boolean)}
+function bildirimIlanMetniGecerli(i){
+  const baslik=String(i&&i.title||'').replace(/\s+/g,' ').trim();
+  const kurum=String(i&&i.institution||'').trim();
+  if(!baslik||baslik.length>180) return false;
+  if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|Soldaki süzgeçlerden|["']Answer["']\s*[:,]/i.test(baslik)) return false;
+  if(/ana sayfa|içeriğe geç|tercih listesi|ilanlar asistan|kurumlar$/i.test(baslik)) return false;
+  if(/KamuPersonel\.com\.tr Açık İlanlar/i.test(kurum)) return false;
+  return true;
+}
+function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(i=>i&&bildirimIlanMetniGecerli(i))}
 function bildirimOkundu(b){
  if(okunan.has(String(b.id))) return true;
  const L=bildirimIlanlari(b).map(i=>String(i.id));
