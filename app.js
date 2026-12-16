@@ -190,6 +190,8 @@ function uygun(i,d,durumHaric){
     const kayit=takip[String(i.id)];
     const durum=String(kayit&&kayit.status||'').toLowerCase().replace(/[ _-]/g,'');
     if(['notinterested','banauygundegil','uygundegil','uninterested'].includes(durum)) return false;
+    // Başvurulan veya sonucu takip edilen yalnızca bu ilanı ana akıştan gizle; kurumun diğer ilanları görünür kalır.
+    if(['applied','exam','placed','reserve','notplaced','cancelled','result'].includes(durum)) return false;
   } catch(e) {}
   if(i.iptal) return false;
   if(!d.liste&&String(i.link).includes('#')) return false;
