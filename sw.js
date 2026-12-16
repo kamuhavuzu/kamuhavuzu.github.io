@@ -13,19 +13,17 @@ self.addEventListener("fetch",event=>{
  if(url.origin!==self.location.origin)return;
  if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")||url.pathname.endsWith("/videolar.json")||url.pathname.endsWith("/kurslar.json")){
   const key="./"+url.pathname.split("/").pop();
-  // Önbellekteki son veriyi hemen göster; ağ isteğini arkada tamamlayıp sonraki yenilemeye hazırla.
-  event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
+  // Önbellek varsa hemen sun; yeni veri ağdan arka planda indirilip önbelleğe yazılır.
+  const cachePromise=caches.open(CACHE_NAME);
+  const network=cachePromise.then(cache=>fetch(req,{cache:"no-store"}).then(res=>{
+   if(res.ok)return cache.put(key,res.clone()).then(()=>res);
+   return res;
+  })).catch(()=>null);
+  event.waitUntil(network);
+  event.respondWith(cachePromise.then(async cache=>{
    const cached=await cache.match(key);
-   const refresh=fetch(req,{cache:"no-store"}).then(async res=>{
-    if(res.ok) await cache.put(key,res.clone());
-    return res;
-   }).catch(()=>null);
-   if(cached){
-    event.waitUntil(refresh);
-    return cached;
-   }
-   const fresh=await refresh;
-   return fresh||new Response("Veri şu an alınamıyor.",{status:503});
+   if(cached)return cached;
+   return (await network)||new Response("Veri şu an alınamıyor.",{status:503});
   }));
   return;
  }
