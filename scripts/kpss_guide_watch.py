@@ -84,7 +84,6 @@ def main():
             "text_preview":text[:1200]
         })
     # A single combined PDF is valid too; never assume ÖSYM publishes exactly three files.
-    total_codes=len(set().union(*(set(re.findall(r"(?<!\d)\d{9}(?!\d)", (fitz.open(stream=get(x['url'])[1],filetype='pdf')[0].get_text() if False else ''))) for x in [])))
     if not any(x["preference_code_count"] >= 3 for x in docs):
         raise RuntimeError("PDF bulundu ancak hiçbir belgede en az üç adet 9 haneli tercih kodu doğrulanamadı; otomatik yayımlama durduruldu.")
     result={
