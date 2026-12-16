@@ -184,13 +184,9 @@ function yasSartiUygun(i,yas,ekMetin){
 }
 
 function uygun(i,d,durumHaric){
-  // Kullanıcının "Bana uygun değil" olarak işaretlediği ilanları ana listeden gizle.
-  try {
-    const takip=JSON.parse(localStorage.getItem('k_basvuru')||'{}');
-    const kayit=takip[String(i.id)];
-    const durum=String(kayit&&kayit.status||'').toLowerCase().replace(/[ _-]/g,'');
-    if(['notinterested','banauygundegil','uygundegil','uninterested'].includes(durum)) return false;
-  } catch(e) {}
+  // "Bana uygun değil" ve "Başvurdum" (başvuru sonrası aşamalar) olarak işaretlenen ilanlar ana listeden gizlenir.
+  // Aynı kurumdan yeni bir ilan (farklı kayıt) gelirse normal şekilde görünür.
+  if(window.khBasvuru&&window.khBasvuru.gizli(i)) return false;
   if(i.iptal) return false;
   if(!d.liste&&String(i.link).includes('#')) return false;
   const metin=i.metinN||norm((i.title||'')+' '+(i.description||''));
@@ -901,16 +897,21 @@ async function yukle(){
       if(!r.ok) continue; const j=await r.json(); return Array.isArray(j)?{ilanlar:j}:j;}catch(e){}
   } return null;
 }
+/* Kaynak sayfalardan yanlışlıkla gelen kod kırıntılarını (JSON-LD vb.) ilan sayma */
+function copIlan(i){
+  const t=String((i&&i.title)||'')+' '+String((i&&i.institution)||'');
+  return /@type|acceptedAnswer|urlTemplate|SearchAction|\{\s*"|"\s*:\s*"|\}\s*,\s*"/.test(t);
+}
 async function veriYenile(ilk){
   const j=await yukle();
   if(!j){ $('canli').innerHTML='⚠ Veri dosyası okunamadı. Sayfayı yenile veya biraz sonra tekrar dene.'; if(ilk)tum=[]; return}
   const bugun=new Date();bugun.setHours(0,0,0,0);
   bolumBirlestir(j.bolumler); bolumDoldur($('fBolum').value);
-  tum=(j.ilanlar||[]).map(i=>hazirla(i,bugun)); veriMeta=j;
+  tum=(j.ilanlar||[]).filter(i=>!copIlan(i)).map(i=>hazirla(i,bugun)); veriMeta=j;
   const g=(j.son_kontrol||j.guncelleme)?new Date(j.son_kontrol||j.guncelleme):null;
   const dk=g?Math.max(0,Math.round((Date.now()-g)/6e4)):null;
   $('canli').innerHTML=g?`İlanlar en son <b>${dk<60?dk+' dk':dk<1440?Math.round(dk/60)+' saat':Math.round(dk/1440)+' gün'} önce</b> kontrol edildi · sayfa 5 dakikada bir kendiliğinden yenilenir`:'Henüz veri toplanmadı.';
-  istatistik(); secenekler(); kaynakCiz(j.kaynaklar||{}); listele(); favoriBildirimleriniGoster(); videoCiz();
+  istatistik(); secenekler(); kaynakCiz(j.kaynaklar||{}); listele(); favoriBildirimleriniGoster(); videoCiz(); try{window.khBasvuru&&window.khBasvuru.yenile();zilCiz()}catch(e){}
   if(!ilanLinkAcildi){ilanLinkAcildi=true;try{const x=new URLSearchParams(location.search).get('ilan');if(x&&tum.some(i=>String(i.id)===x))modalAc(x)}catch(e){}}
 }
 
@@ -1116,6 +1117,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.ge
 
 /* ---------- bildirim kutusu (zil): cihaza giden bildirimlerin site içi kaydı ---------- */
 let bildirimler=[];
+function tumBildirimler(){
+  let y=[]; try{y=(window.khBasvuru&&window.khBasvuru.sonucBildirimleri(tum))||[]}catch(e){}
+  return bildirimler.concat(y);
+}
 const okunan=new Set((()=>{try{return JSON.parse(oku('kh_okunan')||'[]').map(String)}catch(e){return[]}})());
 const KH_EDU={'Ortaöğretim':'lise','Ön Lisans':'onlisans','Lisans':'lisans'};
 const zilKisa=(s,n)=>{s=String(s||'').replace(/\s+/g,' ').trim();return s.length>n?s.slice(0,n-1).trimEnd()+'…':s};
@@ -1126,7 +1131,7 @@ function bildirimDuzey(){
 }
 function bildirimGorunur(){
  const d=bildirimDuzey();
- return bildirimler.filter(b=>b&&b.duzey===d).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
+ return tumBildirimler().filter(b=>b&&(b.duzey===d||b.duzey==='*')).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
 }
 function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(Boolean)}
 function bildirimOkundu(b){
@@ -1166,7 +1171,7 @@ function zilAc(sekmeAd){
 }
 function zilKapat(){$('zilPanel').hidden=true;$('btnZil').setAttribute('aria-expanded','false');katmanBirak()}
 function bildirimAc(id){
- const b=bildirimler.find(x=>String(x.id)===String(id)); if(!b) return;
+ const b=tumBildirimler().find(x=>String(x.id)===String(id)); if(!b) return;
  okunan.add(String(b.id)); zilKaydet(); zilKapat();
  const ils=bildirimIlanlari(b);
  if(ils.length===1){modalAc(ils[0].id)}
