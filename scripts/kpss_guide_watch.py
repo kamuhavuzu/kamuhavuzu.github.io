@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Watch official ÖSYM announcements for KPSS-2026/2 and archive linked PDFs."""
+"""Watch ÖSYM for KPSS-2026/2 and extract validated position rows when table PDFs appear."""
 from __future__ import annotations
 import hashlib, json, re, sys, urllib.request
 from datetime import datetime, timezone
@@ -11,9 +11,25 @@ import fitz
 HOME = "https://www.osym.gov.tr/"
 ANNOUNCEMENTS = "https://osym.gov.tr/BasinDuyuru/Index"
 OUT = Path("tercih/data/kilavuz-2026-2.json")
-UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/2.0)"
+UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/3.0)"
 KEY = re.compile(r"KPSS\s*[-–]?\s*2026\s*/\s*2", re.I)
 PDF = re.compile(r"\.pdf(?:[?#].*)?$", re.I)
+
+# Coordinates validated against the existing ÖSYM 2025/2 table parser.
+EDUCATION = {
+    "ortaogretim": {"columns":{
+        "institution":(102,307.2),"employment_type":(307.2,392.8),"title":(392.8,491.0),
+        "city":(491.0,552.5),"district":(552.5,603.7),"organization":(603.7,635.0),
+        "class":(635,657),"grade":(657,684),"quota":(684,704),"qualifications":(704,900)}},
+    "onlisans": {"columns":{
+        "institution":(102,277),"employment_type":(277,352),"title":(352,467),
+        "city":(467,521),"district":(521,578),"organization":(578,606),
+        "class":(606,625),"grade":(625,649),"quota":(649,666),"qualifications":(666,900)}},
+    "lisans": {"columns":{
+        "institution":(102,182.2),"employment_type":(182.2,251.8),"title":(251.8,310.4),
+        "city":(310.4,363.9),"district":(363.9,422.6),"organization":(422.6,452.9),
+        "class":(452.9,476.5),"grade":(476.5,495.7),"quota":(495.7,509.4),"qualifications":(509.4,900)}}
+}
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
@@ -40,6 +56,48 @@ def is_osym(url):
     host=(urlparse(url).hostname or "").lower()
     return host == "osym.gov.tr" or host.endswith(".osym.gov.tr")
 
+def infer_education(label, url, text):
+    token=" ".join((label,url,text[:2500])).lower()
+    token=token.replace("ı","i").replace("İ","i").replace("ö","o").replace("ü","u").replace("ş","s").replace("ğ","g").replace("ç","c")
+    if re.search(r"orta.?ogretim|ortaogretim|tablo.?1.?ort",token):
+        return "ortaogretim"
+    if re.search(r"on.?lisans|onlisans|tablo.?2.?on",token):
+        return "onlisans"
+    if re.search(r"lisans|tablo.?3.?lis",token):
+        return "lisans"
+    return None
+
+def parse_positions(data, education):
+    columns=EDUCATION[education]["columns"]
+    doc=fitz.open(stream=data,filetype="pdf")
+    records=[]
+    for page_no,page in enumerate(doc,1):
+        words=page.get_text("words")
+        codewords=[w for w in words if re.fullmatch(r"\d{9}",w[4]) and w[0]<60]
+        for codeword in codewords:
+            y=codeword[1]
+            row=sorted([w for w in words if abs(w[1]-y)<1.5],key=lambda w:w[0])
+            rec={"program_code":codeword[4]}
+            for field,(left,right) in columns.items():
+                rec[field]=" ".join(w[4] for w in row if left<=w[0]<right).strip()
+            rec["qualification_codes"]=sorted(set(re.findall(r"(?<!\d)\d{3,4}(?!\d)",rec.pop("qualifications"))))
+            if not rec["quota"].isdigit():
+                raise RuntimeError(f"{education}: kontenjan okunamadı, kod={rec['program_code']} satır={rec['quota']!r}")
+            rec["quota"]=int(rec["quota"])
+            for field in ("institution","title","city"):
+                if not rec[field]:
+                    raise RuntimeError(f"{education}: {field} alanı boş, kod={rec['program_code']} sayfa={page_no}")
+            if not rec["qualification_codes"]:
+                raise RuntimeError(f"{education}: nitelik kodu bulunamadı, kod={rec['program_code']}")
+            rec.update({"education":education,"period":"2026/2","source":"ÖSYM"})
+            records.append(rec)
+    codes=[r["program_code"] for r in records]
+    if not records:
+        raise RuntimeError(f"{education}: tercih satırı bulunamadı")
+    if len(codes)!=len(set(codes)):
+        raise RuntimeError(f"{education}: yinelenen tercih kodu bulundu")
+    return records
+
 def main():
     found=[]
     for source in (HOME, ANNOUNCEMENTS):
@@ -50,10 +108,7 @@ def main():
                     found.append((title,url,final))
         except Exception as exc:
             print(f"Kaynak okunamadı: {source}: {exc}", file=sys.stderr)
-    # Keep unique announcement URLs and prefer the most explicit KPSS placement title.
-    unique={}
-    for title,url,source in found:
-        unique[url]=(title,url,source)
+    unique={url:(title,url,source) for title,url,source in found}
     if not unique:
         print("ÖSYM ana sayfası ve resmî duyurular tarandı; KPSS-2026/2 kılavuz duyurusu henüz bağlantılı duyuru olarak yayımlanmamış. Sonraki otomatik kontrolde tekrar denenecek.")
         return 0
@@ -66,7 +121,8 @@ def main():
     if not pdfs:
         print(f"Resmî KPSS-2026/2 duyurusu bulundu ancak henüz PDF bağlantısı yok: {page_url}")
         return 0
-    docs=[]
+
+    docs=[]; records=[]; parse_errors=[]; parsed_levels=set()
     for item in pdfs:
         final_url,data=get(item["url"])
         if not data.startswith(b"%PDF"):
@@ -74,30 +130,47 @@ def main():
         doc=fitz.open(stream=data,filetype="pdf")
         if not len(doc):
             raise RuntimeError("Boş PDF: "+final_url)
-        text="\n".join(pg.get_text("text",sort=True) for pg in doc)
-        codes=sorted(set(re.findall(r"(?<!\d)\d{9}(?!\d)",text)))
+        extracted="\n".join(pg.get_text("text",sort=True) for pg in doc)
+        codes=sorted(set(re.findall(r"(?<!\d)\d{9}(?!\d)",extracted)))
+        if len(codes)<3:
+            raise RuntimeError(f"PDF'de yeterli 9 haneli tercih kodu yok: {final_url}")
+        item_education=infer_education(item["label"],final_url,extracted)
         docs.append({
             "label":item["label"],"url":final_url,
             "sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),
-            "pages":len(doc),"text_chars":len(text),
-            "preference_code_count":len(codes),
-            "text_preview":text[:1200]
+            "pages":len(doc),"text_chars":len(extracted),
+            "preference_code_count":len(codes),"education":item_education
         })
-    # A single combined PDF is valid too; never assume ÖSYM publishes exactly three files.
-    if not any(x["preference_code_count"] >= 3 for x in docs):
-        raise RuntimeError("PDF bulundu ancak hiçbir belgede en az üç adet 9 haneli tercih kodu doğrulanamadı; otomatik yayımlama durduruldu.")
+        if item_education:
+            try:
+                parsed=parse_positions(data,item_education)
+                if item_education in parsed_levels:
+                    raise RuntimeError(f"{item_education}: birden fazla tablo PDF'si bulundu; otomatik birleştirme yapılmadı")
+                records.extend(parsed); parsed_levels.add(item_education)
+            except Exception as exc:
+                parse_errors.append(str(exc))
+
+    counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
+    structured=len(parsed_levels)==3 and not parse_errors and len(records)>0
     result={
         "period":"2026/2","source":"ÖSYM resmî duyurusu ve bağlantılı PDF'ler",
         "announcement_title":title,"announcement_url":page_url,
         "detected_at_utc":datetime.now(timezone.utc).isoformat(),
         "validation":"official_pdf_and_preference_code_checks_passed",
-        "structured_positions_ready":False,
-        "note":"PDF'ler bulundu ve arşivlendi. Kadro uygunluğu/tercih analizi için tablo satırları ayrıca yapılandırılmış ve doğrulanmış olmalıdır.",
+        "structured_positions_ready":structured,
+        "education_counts":counts,
+        "record_count":len(records),
+        "records":records,
+        "parse_errors":parse_errors,
+        "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
+                if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
         "documents":docs
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-    print(f"ÖSYM KPSS-2026/2 PDF'leri doğrulandı: {len(docs)} belge. Yapılandırılmış kadro satırları henüz oluşturulmadı.")
+    print(f"ÖSYM KPSS-2026/2: {len(docs)} PDF, {len(records)} ayrıştırılmış kadro. Yapılandırılmış veri hazır={structured}.")
+    if parse_errors:
+        print("Tablo ayrıştırma uyarıları: "+" | ".join(parse_errors),file=sys.stderr)
     return 0
 
 if __name__ == "__main__":
