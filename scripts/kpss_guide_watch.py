@@ -57,13 +57,21 @@ def is_osym(url):
     return host == "osym.gov.tr" or host.endswith(".osym.gov.tr")
 
 def infer_education(label, url, text):
-    token=" ".join((label,url,text[:2500])).lower()
+    token=" ".join((label,url)).lower()
     token=token.replace("ı","i").replace("İ","i").replace("ö","o").replace("ü","u").replace("ş","s").replace("ğ","g").replace("ç","c")
-    if re.search(r"orta.?ogretim|ortaogretim|tablo.?1.?ort",token):
+    if re.search(r"orta.?ogretim|ortaogretim|tablo.?1",token):
         return "ortaogretim"
-    if re.search(r"on.?lisans|onlisans|tablo.?2.?on",token):
+    if re.search(r"on.?lisans|onlisans|tablo.?2",token):
         return "onlisans"
-    if re.search(r"lisans|tablo.?3.?lis",token):
+    if re.search(r"lisans|tablo.?3",token):
+        return "lisans"
+    # Fall back only to an explicit table heading, not generic mentions in guide text.
+    body=text[:5000].lower().replace("ı","i").replace("ö","o").replace("ü","u").replace("ş","s").replace("ğ","g").replace("ç","c")
+    if re.search(r"tablo\s*1.{0,80}orta.?ogretim",body):
+        return "ortaogretim"
+    if re.search(r"tablo\s*2.{0,80}on.?lisans",body):
+        return "onlisans"
+    if re.search(r"tablo\s*3.{0,80}lisans",body):
         return "lisans"
     return None
 
@@ -132,8 +140,6 @@ def main():
             raise RuntimeError("Boş PDF: "+final_url)
         extracted="\n".join(pg.get_text("text",sort=True) for pg in doc)
         codes=sorted(set(re.findall(r"(?<!\d)\d{9}(?!\d)",extracted)))
-        if len(codes)<3:
-            raise RuntimeError(f"PDF'de yeterli 9 haneli tercih kodu yok: {final_url}")
         item_education=infer_education(item["label"],final_url,extracted)
         docs.append({
             "label":item["label"],"url":final_url,
@@ -143,6 +149,8 @@ def main():
         })
         if item_education:
             try:
+                if len(codes)<3:
+                    raise RuntimeError(f"{item_education}: tabloda yeterli tercih kodu bulunamadı: {final_url}")
                 parsed=parse_positions(data,item_education)
                 if item_education in parsed_levels:
                     raise RuntimeError(f"{item_education}: birden fazla tablo PDF'si bulundu; otomatik birleştirme yapılmadı")
@@ -150,6 +158,8 @@ def main():
             except Exception as exc:
                 parse_errors.append(str(exc))
 
+    if not any(d["preference_code_count"]>=3 for d in docs):
+        parse_errors.append("PDF bağlantıları bulundu ancak tercih kodu içeren kadro tablosu tespit edilemedi.")
     counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
     structured=len(parsed_levels)==3 and not parse_errors and len(records)>0
     result={
