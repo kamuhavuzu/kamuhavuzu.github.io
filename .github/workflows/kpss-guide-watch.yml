@@ -22,15 +22,17 @@ jobs:
     steps:
       - name: Depoyu al
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Python hazırla
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: PDF okuma aracını kur
         run: python -m pip install --upgrade pymupdf
-      - name: ÖSYM KPSS-2026/2 kılavuzunu kontrol et ve doğrula
+      - name: ÖSYM KPSS-2026/2 duyuru ve PDF bağlantılarını tara
         run: python scripts/kpss_guide_watch.py
-      - name: Bulunan resmî kılavuz verisini depoya kaydet
+      - name: Bulunan resmî PDF kayıtlarını depoya kaydet
         run: |
           if [ ! -f tercih/data/kilavuz-2026-2.json ]; then
             echo "Kılavuz henüz yayımlanmadı; sonraki otomatik kontrol beklenecek."
@@ -40,9 +42,26 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tercih/data/kilavuz-2026-2.json
           if git diff --cached --quiet; then
-            echo "Kılavuz verisi değişmedi; tekrar commit oluşturulmadı."
-          else
-            git commit -m "Archive official KPSS 2026/2 preference guide"
-            git pull --rebase -X theirs origin main
-            git push origin HEAD:main
+            echo "Kılavuz verisi değişmedi; yeni commit oluşturulmadı."
+            exit 0
           fi
+          git commit -m "Archive official KPSS 2026/2 guide PDFs"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main
+            if git push origin HEAD:main; then
+              echo "Resmî KPSS-2026/2 PDF kayıtları depoya gönderildi."
+              exit 0
+            fi
+            echo "Ana dal eşzamanlı güncellendi; yeniden denenecek ($attempt/5)."
+            sleep $((attempt * 3))
+          done
+          echo "Veri bulundu ancak ana dala gönderilemedi."
+          exit 1
+      - name: Tarama raporunu sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kpss-2026-2-guide-watch
+          path: tercih/data/kilavuz-2026-2.json
+          if-no-files-found: ignore
+          retention-days: 14
