@@ -76,6 +76,8 @@ const oku=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const gorulen=new Set((()=>{try{return JSON.parse(oku('k_gorulen')||'[]').map(String)}catch(e){return[]}})());
 const norm=s=>String(s??'').replace(/İ/g,'I').replace(/ı/g,'I').replace(/Ö/g,'O').replace(/ö/g,'O').replace(/Ü/g,'U').replace(/ü/g,'U').replace(/Ş/g,'S').replace(/ş/g,'S').replace(/Ç/g,'C').replace(/ç/g,'C').replace(/Ğ/g,'G').replace(/ğ/g,'G').toUpperCase();
+const KISALTMALAR=[['petrolleri','tpao'],['boru hatlari','botas'],['devlet demiryollari','tcdd'],['posta ve telgraf','ptt'],['sosyal guvenlik kurumu','sgk'],['devlet su isleri','dsi'],['makine ve kimya','mke'],['elektrik iletim','teias'],['elektrik uretim','euas'],['karayollari genel','kgm'],['devlet hava meydanlari','dhmi'],['turkiye is kurumu','iskur'],['ziraat bankasi','ziraat'],['halk bankasi','halkbank'],['vakif bank','vakifbank'],['kizilay','kizilay'],['milli egitim','meb']].map(([a,b])=>[norm(a),norm(b)]);
+function kisaltmaEk(k){const n=norm(k||'');let e='';for(const [a,b] of KISALTMALAR){if(n.includes(a))e+=' '+b}return e}
 
 let tum=[], veriMeta={}, gorunen=SAYFA, cip=new Set(), durumFiltre='hepsi', iller=false;
 let favoriler=new Set(JSON.parse(oku('k_fav')||'[]')), manuel=JSON.parse(oku('k_manuel')||'{}');
@@ -147,7 +149,7 @@ function hazirla(i,bugun){
   const ehlSinif=(metin.match(/\b([A-E]\d?) SINIFI SURUCU/)||[])[1]||'';
   const yds=/\bYDS\b|\bKPDS\b|YABANCI DIL (?:SINAV|PUAN|BELGE)/.test(metin);
   const deney=/(?:\d+|BIR|IKI|UC|DORT|BES) *(?:\(\d+\))? *YIL[^.]{0,60}(?:DENEYIM|TECRUBE|CALISMIS)|DENEYIM SAHIBI|FIILEN[^.]{0,30}CALISMIS/.test(metin);
-  return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')),fark:0,durum:'notr'};
+  return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')+' '+kisaltmaEk(i.institution)),fark:0,durum:'notr'};
 }
 function durumHesapla(i,puan,tur){
   const k=Object.keys(i.puanlar);
