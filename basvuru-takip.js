@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded",function(){
  var ic=document.getElementById("modalIc");
  if(ic){new MutationObserver(function(){attachModal()}).observe(ic,{childList:true,subtree:true});}
  var list=document.getElementById("khTrackList");
- if(list){list.addEventListener("change",function(e){var s=e.target.closest("[data-kh-status]");if(!s)return;var d=read();if(d[s.dataset.khStatus]){d[s.dataset.khStatus].status=s.value;d[s.dataset.khStatus].updated=Date.now();write(d);render()}});list.addEventListener("click",function(e){var b=e.target.closest("[data-kh-remove]");if(!b)return;var d=read();delete d[b.dataset.khRemove];write(d);render()})}
+ if(list){list.addEventListener("change",function(e){var s=e.target.closest("[data-kh-status]");if(!s)return;var d=read();if(d[s.dataset.khStatus]){d[s.dataset.khStatus].status=s.value;if(s.value==="applied"&&!d[s.dataset.khStatus].applicationDate)d[s.dataset.khStatus].applicationDate=new Date().toISOString();d[s.dataset.khStatus].updated=Date.now();write(d);render()}});list.addEventListener("click",function(e){var b=e.target.closest("[data-kh-remove]");if(!b)return;var d=read();delete d[b.dataset.khRemove];write(d);render()})}
  var t1=document.getElementById("khTrackShowTracked"),t2=document.getElementById("khTrackShowUnsuitable");function setView(v){activeView=v;if(t1)t1.setAttribute("aria-pressed",String(v==="tracked"));if(t2)t2.setAttribute("aria-pressed",String(v==="unsuitable"));render()}if(t1)t1.addEventListener("click",function(){setView("tracked")});if(t2)t2.addEventListener("click",function(){setView("unsuitable")});
  var cal=document.getElementById("khTrackCalendar");if(cal)cal.addEventListener("click",exportCalendar);
 });
