@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: kamuhavuzu-main-publisher
@@ -77,3 +78,32 @@ jobs:
               exit 1
             fi
           fi
+      - name: Kacirilan ilan dedektoru (haberde gecen kurumun sitede ilani yoksa issue acar)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # yaklasik 3 saatte bir calisir (dis tetikleyici ~15 dk'da bir geldigi icin)
+          if [ "$(( 10#$(date -u +%H) % 3 ))" != "0" ] || [ "$(date -u +%M)" -ge 15 ]; then
+            if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ] || [ -z "${FORCE_HABER:-}" ]; then echo "haber kontrolu bu turda yok"; exit 0; fi
+          fi
+          cd motor
+          python haber_kontrol.py ../site/ilanlar.json > "$RUNNER_TEMP/aday.json" || echo "[]" > "$RUNNER_TEMP/aday.json"
+          python - <<'PY' > "$RUNNER_TEMP/aday.tsv"
+          import json, os
+          for a in json.load(open(os.environ["RUNNER_TEMP"] + "/aday.json"))[:5]:
+              print("\t".join([a["kurum"], a["baslik"].replace("\t", " "), a["link"]]))
+          PY
+          while IFS=$'\t' read -r KURUM BASLIK LINK; do
+            [ -z "$KURUM" ] && continue
+            VAR="$(gh issue list -R "$GITHUB_REPOSITORY" --state all --search "in:title \"Olası eksik ilan: $KURUM\"" --json number -q length)"
+            if [ "$VAR" = "0" ]; then
+              gh issue create -R "$GITHUB_REPOSITORY" --title "Olası eksik ilan: $KURUM" --body "Haberde geçti ama sitede bu kuruma ait aktif ilan bulunamadı.
+
+          **Haber:** $BASLIK
+          $LINK
+
+          Gerçekten eksikse kaynak eklenecek. Gerek yoksa bu issue'yu kapat; aynı kurum için tekrar açılmaz."
+            fi
+          done < "$RUNNER_TEMP/aday.tsv"
