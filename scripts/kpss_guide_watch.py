@@ -12,8 +12,8 @@ HOME = "https://www.osym.gov.tr/"
 ANNOUNCEMENTS = "https://osym.gov.tr/BasinDuyuru/Index"
 OUT = Path("tercih/data/kilavuz-2026-2.json")
 UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/2.0)"
-KEY = re.compile(r"KPSS\\s*[-–]?\\s*2026\\s*/\\s*2", re.I)
-PDF = re.compile(r"\\.pdf(?:[?#].*)?$", re.I)
+KEY = re.compile(r"KPSS\s*[-–]?\s*2026\s*/\s*2", re.I)
+PDF = re.compile(r"\.pdf(?:[?#].*)?$", re.I)
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
@@ -74,8 +74,8 @@ def main():
         doc=fitz.open(stream=data,filetype="pdf")
         if not len(doc):
             raise RuntimeError("Boş PDF: "+final_url)
-        text="\\n".join(pg.get_text("text",sort=True) for pg in doc)
-        codes=sorted(set(re.findall(r"(?<!\\d)\\d{9}(?!\\d)",text)))
+        text="\n".join(pg.get_text("text",sort=True) for pg in doc)
+        codes=sorted(set(re.findall(r"(?<!\d)\d{9}(?!\d)",text)))
         docs.append({
             "label":item["label"],"url":final_url,
             "sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),
@@ -84,7 +84,7 @@ def main():
             "text_preview":text[:1200]
         })
     # A single combined PDF is valid too; never assume ÖSYM publishes exactly three files.
-    total_codes=len(set().union(*(set(re.findall(r"(?<!\\d)\\d{9}(?!\\d)", (fitz.open(stream=get(x['url'])[1],filetype='pdf')[0].get_text() if False else ''))) for x in [])))
+    total_codes=len(set().union(*(set(re.findall(r"(?<!\d)\d{9}(?!\d)", (fitz.open(stream=get(x['url'])[1],filetype='pdf')[0].get_text() if False else ''))) for x in [])))
     if not any(x["preference_code_count"] >= 3 for x in docs):
         raise RuntimeError("PDF bulundu ancak hiçbir belgede en az üç adet 9 haneli tercih kodu doğrulanamadı; otomatik yayımlama durduruldu.")
     result={
