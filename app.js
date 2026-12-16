@@ -1136,8 +1136,8 @@ function bildirimMetniGecerli(b){
  const metin=baslik+" "+govde;
  // Kaynak sayfalardan yanlislikla cekilen JSON-LD / SSS / HTML metinlerini bildirim olarak gostermeyiz.
  if(!baslik||!govde||baslik.length>180||govde.length>500) return false;
- if(/^\\s*[\\[{]/.test(govde)) return false;
- if(/@type|@context|acceptedAnswer|application\\/ld\\+json|schema\\.org|<\\/?(?:script|html|body|div)\\b|Soldaki süzgeçlerden|["']Answer["']\\s*[:,]/i.test(metin)) return false;
+ if(/^\s*[\[{]/.test(govde)) return false;
+ if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|<\/?(?:script|html|body|div)\b|Soldaki süzgeçlerden|["']Answer["']\s*[:,]/i.test(metin)) return false;
  return true;
 }
 function bildirimGorunur(){
