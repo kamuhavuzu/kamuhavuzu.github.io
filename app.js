@@ -1134,10 +1134,10 @@ function bildirimDuzey(){
 function bildirimMetniGecerli(b){
  const baslik=String(b&&b.baslik||"").trim(), govde=String(b&&b.govde||"").trim();
  const metin=baslik+" "+govde;
- // Kaynak sayfalardan yanlislikla cekilen JSON-LD / SSS / HTML metinlerini bildirim olarak gostermeyiz.
+ // Kaynak sitelerin ana sayfa/yardim/SSS ve JSON-LD metinleri bildirim olamaz.
  if(!baslik||!govde||baslik.length>180||govde.length>500) return false;
  if(/^\s*[\[{]/.test(govde)) return false;
- if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|<\/?(?:script|html|body|div)\b|Soldaki süzgeçlerden|["']Answer["']\s*[:,]/i.test(metin)) return false;
+ if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|<\/?(?:script|html|body|div)\b|Soldaki süzgeçlerden|["']Answer["']\s*[:,]|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç/i.test(metin)) return false;
  return true;
 }
 function bildirimGorunur(){
@@ -1145,13 +1145,15 @@ function bildirimGorunur(){
  return bildirimler.filter(b=>b&&b.duzey===d&&bildirimMetniGecerli(b)).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
 }
 function bildirimIlanMetniGecerli(i){
-  const baslik=String(i&&i.title||'').replace(/\s+/g,' ').trim();
-  const kurum=String(i&&i.institution||'').trim();
-  if(!baslik||baslik.length>180) return false;
-  if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|Soldaki süzgeçlerden|["']Answer["']\s*[:,]/i.test(baslik)) return false;
-  if(/ana sayfa|içeriğe geç|tercih listesi|ilanlar asistan|kurumlar$/i.test(baslik)) return false;
-  if(/KamuPersonel\.com\.tr Açık İlanlar/i.test(kurum)) return false;
-  return true;
+ const baslik=String(i&&i.title||'').replace(/\s+/g,' ').trim();
+ const kurum=String(i&&i.institution||'').replace(/\s+/g,' ').trim();
+ const aciklama=String(i&&i.description||'').slice(0,1200);
+ const kaynak=String(i&&i.source_url||'')+' '+String(i&&i.link||'');
+ const metin=baslik+' '+kurum+' '+aciklama;
+ if(!baslik||baslik.length>180) return false;
+ if(/@type|@context|acceptedAnswer|application\/ld\+json|schema\.org|Soldaki süzgeçlerden|["']Answer["']\s*[:,]|kamupersonel\.com\.tr|ana sayfa|İçeriğe geç|tercih listesi|ilanlar asistan|kurumlar$/i.test(metin)) return false;
+ if(/kamupersonel\.com\.tr\/(?:asistan|uyari|tercih-robotu|maas|takvim|kurumlar)?\/?(?:$|\s)/i.test(kaynak)) return false;
+ return true;
 }
 function bildirimIlanlari(b){return (b.ilanlar||[]).map(id=>tum.find(i=>String(i.id)===String(id))).filter(i=>i&&bildirimIlanMetniGecerli(i))}
 function bildirimOkundu(b){
