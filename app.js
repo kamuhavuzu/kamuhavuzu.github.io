@@ -903,7 +903,10 @@ async function yukle(){
       if(!r.ok) continue; const j=await r.json(); return Array.isArray(j)?{ilanlar:j}:j;}catch(e){}
   } return null;
 }
+let veriYenileme=null;
 async function veriYenile(ilk){
+  if(veriYenileme) return veriYenileme;
+  veriYenileme=(async()=>{
   const j=await yukle();
   if(!j){ $('canli').innerHTML='⚠ Veri dosyası okunamadı. Sayfayı yenile veya biraz sonra tekrar dene.'; if(ilk)tum=[]; return}
   const bugun=new Date();bugun.setHours(0,0,0,0);
@@ -914,6 +917,8 @@ async function veriYenile(ilk){
   $('canli').innerHTML=g?`İlanlar en son <b>${dk<60?dk+' dk':dk<1440?Math.round(dk/60)+' saat':Math.round(dk/1440)+' gün'} önce</b> kontrol edildi · sayfa 5 dakikada bir kendiliğinden yenilenir`:'Henüz veri toplanmadı.';
   istatistik(); secenekler(); kaynakCiz(j.kaynaklar||{}); listele(); favoriBildirimleriniGoster(); videoCiz();
   if(!ilanLinkAcildi){ilanLinkAcildi=true;try{const x=new URLSearchParams(location.search).get('ilan');if(x&&tum.some(i=>String(i.id)===x))modalAc(x)}catch(e){}}
+  })().finally(()=>{veriYenileme=null});
+  return veriYenileme;
 }
 
 /* Video Merkezi: ayrı sayfaya normal tarayıcı navigasyonu. */
