@@ -25,6 +25,11 @@ function val(id){var el=document.getElementById(id);return el?el.value.trim():""
 function codes(s){return (s.match(/\d{3,4}/g)||[])}
 function esc(v){return String(v==null?"":v).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function safeUrl(v){var s=String(v||"");try{var u=new URL(s);return u.protocol==="https:"&&/(^|\.)osym\.gov\.tr$/i.test(u.hostname)?esc(s):"#"}catch(e){return "#"}}
+positions.addEventListener("click",function(e){
+ var b=e.target.closest("button[data-add]");if(!b||!current)return;
+ var r=current.records[Number(b.dataset.add)];
+ if(window.KHAddPosition&&window.KHAddPosition(r)){b.textContent="Eklendi ✓";b.disabled=true}
+});
 function render(){
  if(!current||!Array.isArray(current.records)||!current.records.length){
   positions.innerHTML='<p class="soluk">ÖSYM PDF arşivi hazır; kadro satırları henüz güvenilir biçimde ayrıştırılamadı. Sistem yanlış kadro üretmemek için otomatik eşleşme göstermiyor.</p>';return;
@@ -34,17 +39,17 @@ function render(){
  var exact=[],partial=[];
  all.forEach(function(r){
   var req=(r.qualification_codes||[]).map(String),missing=req.filter(function(x){return profile.indexOf(x)<0}),matched=req.filter(function(x){return profile.indexOf(x)>=0});
-  var item={r:r,missing:missing};
+  var item={r:r,missing:missing,index:current.records.indexOf(r)};
   if(profile.length&&req.length&&missing.length===0)exact.push(item);
   else if(profile.length&&matched.length)partial.push(item);
  });
- var visible=profile.length?exact.concat(partial):all.map(function(r){return{r:r,missing:[]}}); 
+ var visible=profile.length?exact.concat(partial):all.map(function(r){return{r:r,missing:[],index:current.records.indexOf(r)}}); 
  positions.innerHTML='<h3>KPSS-2026/2 güncel kadroları ('+all.length+')</h3>'+
   '<p class="soluk">'+(profile.length?exact.length+' kayıtta yazdığın kodların tamamı listelenmiş; '+partial.length+' kayıtta kısmi örtüşme var. Bu sonuç resmî uygunluk kararı değildir.':"Nitelik kodu girmediğin için öğrenim düzeyi ve şehir filtresine uyan kadrolar listeleniyor.")+
   ' '+(current.structured_positions_ready?"Üç öğrenim düzeyi için tablo verisi doğrulandı.":"Veri kısmi olabilir; tüm öğrenim düzeyleri doğrulanmadı.")+'</p>'+
   visible.slice(0,100).map(function(x){
    var r=x.r,full=profile.length&&x.missing.length===0;
-   return '<article class="blok"><div class="blok-bas"><b>'+esc(r.title)+'</b><span class="rozet '+(full?"r-kesin":"r-yok")+'">'+(full?"Girilen kodların tamamı listede":profile.length?"Kısmi kod örtüşmesi":"Kod karşılaştırılmadı")+'</span></div><div style="padding:10px 12px"><b>'+esc(r.institution)+'</b> · '+esc(r.city)+'<br>Tercih kodu: <b>'+esc(r.program_code)+'</b> · Kontenjan: '+Number(r.quota||0)+'<br>Nitelik kodları: '+esc((r.qualification_codes||[]).join(", "))+(profile.length&&x.missing.length?'<br><span class="soluk">Profilinde bulunmayan kodlar: '+esc(x.missing.join(", "))+'</span>':"")+'</div></article>';
+   return '<article class="blok"><div class="blok-bas"><b>'+esc(r.title)+'</b><span class="rozet '+(full?"r-kesin":"r-yok")+'">'+(full?"Girilen kodların tamamı listede":profile.length?"Kısmi kod örtüşmesi":"Kod karşılaştırılmadı")+'</span></div><div style="padding:10px 12px"><b>'+esc(r.institution)+'</b> · '+esc(r.city)+'<br>Tercih kodu: <b>'+esc(r.program_code)+'</b> · Kontenjan: '+Number(r.quota||0)+'<br>Nitelik kodları: '+esc((r.qualification_codes||[]).join(", "))+(profile.length&&x.missing.length?'<br><span class="soluk">Profilinde bulunmayan kodlar: '+esc(x.missing.join(", "))+'</span>':"")+'<p><button class="btn ikinci" type="button" data-add="'+x.index+'">Tercih listeme ekle</button></p></div></article>';
   }).join("")+(visible.length>100?'<p class="soluk">İlk 100 kayıt gösteriliyor. Şehir veya nitelik kodu alanını daraltarak listeyi küçültebilirsin.</p>':"")+
   (!visible.length?'<p class="soluk">Bu öğrenim ve şehir filtresinde kodlarınla örtüşen kadro bulunamadı. Kodların ve filtrelerin doğruluğunu kontrol et.</p>':"");
 }
