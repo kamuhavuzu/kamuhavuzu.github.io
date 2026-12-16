@@ -1,7 +1,7 @@
-/* KamuHavuzu - kişisel başvuru takibi. Kayıtlar yalnızca bu cihazın tarayıcısında tutulur. */
+/* KamuHavuzu - kişisel başvuru takibi. Giriş yapan hesaplarda k_basvuru hesap.js tarafından sunucuya eşitlenir. */
 (function(){
 "use strict";
-var STATES=[["notInterested","Bana uygun değil"],["plan","Başvuracağım"],["applied","Başvurdum"],["exam","Sınav / değerlendirme bekliyorum"],["result","Sonuçlandı"]];
+var STATES=[["notInterested","Bana uygun değil"],["plan","Başvuracağım"],["applied","Başvurdum · Sonuç bekleniyor"],["exam","Sınav / değerlendirme bekliyorum"],["placed","Asil yerleşti"],["reserve","Yedek aday"],["notPlaced","Yerleşemedi"],["cancelled","Alım iptal edildi"],["result","Sonuçlandı"]];
 var activeView="tracked";
 function read(){try{var v=JSON.parse(localStorage.getItem("k_basvuru")||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{}}catch(e){return{}}}
 function write(v){try{localStorage.setItem("k_basvuru",JSON.stringify(v))}catch(e){}}
@@ -34,7 +34,7 @@ function attachModal(){
  select.addEventListener("change",function(){
   var d=read();
   if(!select.value)delete d[id];
-  else d[id]={status:select.value,title:title?title.textContent:"Kamu ilanı",institution:institution?institution.textContent:"",deadline:deadline,startDate:startDate,link:link?link.href:"",updated:Date.now()};
+  else d[id]={status:select.value,title:title?title.textContent:"Kamu ilanı",institution:institution?institution.textContent:"",deadline:deadline,startDate:startDate,link:link?link.href:"",applicationDate:(d[id]&&d[id].applicationDate)||(select.value==="applied"?new Date().toISOString():""),resultLink:(d[id]&&d[id].resultLink)||"",updated:Date.now()};
   write(d);render();
  });
 }
