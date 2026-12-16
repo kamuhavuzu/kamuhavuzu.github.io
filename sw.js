@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v63";
+const CACHE_NAME="kamuhavuzu-shell-v64";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./app.js","./hesap.js","./bildirim.js","./basvuru-takip.js","./tur.js","./uygulama.css","./uygulama.js","./tercih/index.html","./tercih/app.js","./tercih/data.js"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -13,14 +13,16 @@ self.addEventListener("fetch",event=>{
  if(url.origin!==self.location.origin)return;
  if(url.pathname.endsWith("/ilanlar.json")||url.pathname.endsWith("/ilanlar-site.json")||url.pathname.endsWith("/bildirimler.json")||url.pathname.endsWith("/videolar.json")||url.pathname.endsWith("/kurslar.json")){
   const key="./"+url.pathname.split("/").pop();
+  // Veri dosyalarında ağ öncelikli: çevrimiçiyken her yenilemede güncel JSON'u döndür.
+  // Bağlantı yoksa son başarılı önbellek kopyasını kullan.
   event.respondWith(caches.open(CACHE_NAME).then(async cache=>{
-   const cached=await cache.match(key);
-   const yenile=fetch(req).then(async res=>{
+   try{
+    const res=await fetch(req,{cache:"no-store"});
     if(res.ok) await cache.put(key,res.clone());
     return res;
-   }).catch(()=>null);
-   if(cached){event.waitUntil(yenile.then(()=>{}));return cached;}
-   return (await yenile)||new Response("Veri şu an alınamıyor.",{status:503});
+   }catch(e){
+    return (await cache.match(key))||new Response("Veri şu an alınamıyor.",{status:503});
+   }
   }));
   return;
  }
