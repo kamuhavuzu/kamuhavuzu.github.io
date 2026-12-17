@@ -59,7 +59,6 @@ function evaluateCode(code,p,ctx){
   if(!p.vardiya)return{state:"unknown",why:"Vardiyalı çalışma şartı için yanıt verilmedi.",desc:desc};
   return{state:p.vardiya==="evet"?"yes":"no",why:"Vardiyalı çalışma şartı karşılaştırıldı.",desc:desc};
  }
- if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti.",desc:desc};
  if(ctx.auto.indexOf(code)>=0){
   if(code==="6551"&&p.guvenlik==="yok")return{state:"no",why:"Özel güvenlik kimlik kartı bulunmadığı belirtildi.",desc:desc};
   return{state:"yes",why:"Profildeki bilgiyle eşleşti.",desc:desc};
@@ -108,13 +107,18 @@ function evaluateCode(code,p,ctx){
  if(t.indexOf("en az 5 yildir")>=0&&t.indexOf("surucu belgesi")>=0){if(!p.ehliyetYil)return{state:"unknown",why:"Ehliyet sahiplik süresi belirtilmedi.",desc:desc};return{state:p.ehliyetYil==="evet"?"yes":"no",why:"Ehliyet sahiplik süresi karşılaştırıldı.",desc:desc};}
  if(t.indexOf("src")>=0&&ctx.checked.indexOf("src")>=0)return{state:"yes",why:"SRC belgesi bildirildi.",desc:desc};
  if(t.indexOf("is makinesi operator")>=0&&ctx.checked.indexOf("op")>=0)return{state:"yes",why:"İş makinesi operatör belgesi bildirildi.",desc:desc};
- if((t.indexOf("ilk yardim")>=0||t.indexOf("itfaiye")>=0)&&ctx.checked.indexOf("ilk")>=0)return{state:"yes",why:"İlk yardım/itfaiye belgesi bildirildi.",desc:desc};
+ if(t.indexOf("ilk yardim")>=0)return{state:ctx.checked.indexOf("ilk")>=0?"yes":"unknown",why:"İlk yardım belgesi kontrolü.",desc:desc};
+ if(t.indexOf("itfaiye")>=0)return{state:ctx.checked.indexOf("itfaiye")>=0?"yes":"unknown",why:"İtfaiye belgesi kontrolü.",desc:desc};
+ if(t.indexOf("ascilik sertifikasi")>=0)return{state:ctx.checked.indexOf("asc")>=0?"yes":"unknown",why:"Aşçılık sertifikası kontrolü.",desc:desc};
+ if(t.indexOf("dogalgaz kalorifer atesciligi")>=0)return{state:ctx.checked.indexOf("dog")>=0?"yes":"unknown",why:"Doğalgaz kalorifer ateşçiliği sertifikası kontrolü.",desc:desc};
+ if(t.indexOf("kalorifer atesciligi")>=0)return{state:ctx.checked.indexOf("kal")>=0?"yes":"unknown",why:"Kalorifer ateşçiliği sertifikası kontrolü.",desc:desc};
  if(t.indexOf("b sinifi surucu")>=0||t.indexOf("b sinif")>=0&&t.indexOf("surucu")>=0){
   return{state:ctx.auto.indexOf("6506")>=0?"yes":"unknown",why:"B sınıfı sürücü belgesi kontrolü.",desc:desc};
  }
  if(t.indexOf("bilgisayar isletmen")>=0||t.indexOf("meb onayli")>=0&&t.indexOf("bilgisayar")>=0){
   return{state:ctx.auto.indexOf("6225")>=0?"yes":"unknown",why:"MEB onaylı bilgisayar sertifikası kontrolü.",desc:desc};
  }
+ if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti; kod açıklamasında otomatik doğrulanabilen bir profil şartı bulunmadı.",desc:desc};
  return{state:"unknown",why:desc?"Bu koşul profil alanlarından otomatik doğrulanamadı.":"ÖSYM kod açıklaması veri kataloğunda bulunamadı; kılavuzdan kontrol edilmeli.",desc:desc};
 }
 function codeInfo(code,p,ctx){return{code:code,result:evaluateCode(code,p,ctx)}}
