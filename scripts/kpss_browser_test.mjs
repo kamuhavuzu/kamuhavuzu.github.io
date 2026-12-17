@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 import fs from "node:fs";
+import http from "node:http";
+import path from "node:path";
 
 const data = JSON.parse(fs.readFileSync("tercih/data/kilavuz-2026-2.json", "utf8"));
 const expected = {
@@ -23,6 +25,22 @@ for (const [level, exp] of Object.entries(expected)) {
 }
 assert(Object.keys(data.catalogs?.special_conditions || {}).length > 0, "special-condition catalog missing");
 
+const root = process.cwd();
+const mime = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8", ".css": "text/css; charset=utf-8" };
+const server = http.createServer((req, res) => {
+  try {
+    const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    const relative = pathname.endsWith("/") ? pathname + "index.html" : pathname;
+    const file = path.resolve(root, "." + relative);
+    if (!file.startsWith(root)) { res.writeHead(403); res.end("Forbidden"); return; }
+    const body = fs.readFileSync(file);
+    res.writeHead(200, { "Content-Type": mime[path.extname(file)] || "application/octet-stream" });
+    res.end(body);
+  } catch {
+    res.writeHead(404); res.end("Not found");
+  }
+});
+await new Promise(resolve => server.listen(8000, "127.0.0.1", resolve));
 const browser = await chromium.launch({ headless: true });
 try {
   const page = await browser.newPage();
@@ -55,4 +73,5 @@ try {
   console.log("PASS: all three education levels, real official records, neutral defaults, and browser matching.");
 } finally {
   await browser.close();
+  await new Promise(resolve => server.close(resolve));
 }
