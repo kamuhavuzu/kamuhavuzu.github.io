@@ -276,6 +276,14 @@ def main():
             for program_code in set(re.findall(r"(?<!\d)\d{4}(?!\d)", description)) & program_codes:
                 mapped.setdefault(program_code, []).append(qualification_code)
         program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
+    program_qualification_map={}
+    for level, program_catalog in catalogs["programs"].items():
+        program_codes=set(program_catalog)
+        mapped={}
+        for qualification_code, description in catalogs["qualifications"].get(level, {}).items():
+            for program_code in set(re.findall(r"(?<!\d)\d{4}(?!\d)", description)) & program_codes:
+                mapped.setdefault(program_code, []).append(qualification_code)
+        program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
     counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
     structured=len(parsed_levels)==3 and not parse_errors and len(records)>0
     result={
@@ -290,7 +298,7 @@ def main():
         "parse_errors":parse_errors,
         "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
                 if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
-        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,"program_qualification_map":program_qualification_map,
+        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,"program_qualification_map":program_qualification_map,"program_qualification_map":program_qualification_map,
         "catalog_counts":{"programs":{k:len(v) for k,v in catalogs["programs"].items()},"qualifications":{k:len(v) for k,v in catalogs["qualifications"].items()},"special_conditions":len(catalogs["special_conditions"]),"program_qualification_map":{k:len(v) for k,v in program_qualification_map.items()}}
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
