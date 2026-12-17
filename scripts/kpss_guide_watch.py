@@ -10,6 +10,7 @@ import fitz
 
 HOME = "https://www.osym.gov.tr/"
 ANNOUNCEMENTS = "https://osym.gov.tr/BasinDuyuru/Index"
+ANNOUNCEMENT_URL = "https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar"
 OUT = Path("tercih/data/kilavuz-2026-2.json")
 UA = "Mozilla/5.0 (compatible; KamuHavuzu-KPSS-GuideBot/3.0)"
 KEY = re.compile(r"KPSS\s*[-–]?\s*2026\s*/\s*2", re.I)
@@ -107,21 +108,11 @@ def parse_positions(data, education):
     return records
 
 def main():
-    found=[]
-    for source in (HOME, ANNOUNCEMENTS):
-        try:
-            final, body=get(source)
-            for title, url in links(final,body):
-                if KEY.search(title) and is_osym(url):
-                    found.append((title,url,final))
-        except Exception as exc:
-            print(f"Kaynak okunamadı: {source}: {exc}", file=sys.stderr)
-    unique={url:(title,url,source) for title,url,source in found}
-    if not unique:
-        print("ÖSYM ana sayfası ve resmî duyurular tarandı; KPSS-2026/2 kılavuz duyurusu henüz bağlantılı duyuru olarak yayımlanmamış. Sonraki otomatik kontrolde tekrar denenecek.")
-        return 0
-    title, announcement, source = sorted(unique.values(), key=lambda x: ("tercih" not in x[0].lower(), -len(x[0])))[0]
-    page_url, page=get(announcement)
+    # Yalnızca yayımlanmış KPSS-2026/2 resmî duyuru sayfasını kaynak kabul et.
+    page_url, page = get(ANNOUNCEMENT_URL)
+    if not is_osym(page_url):
+        raise RuntimeError("ÖSYM duyuru adresi resmî alan adından gelmiyor.")
+    title = "KPSS-2026/2 Tercih Kılavuzu ve Tablolar"
     pdfs=[]
     for label,url in links(page_url,page):
         if PDF.search(url) and is_osym(url) and url not in [x["url"] for x in pdfs]:
@@ -130,7 +121,7 @@ def main():
         print(f"Resmî KPSS-2026/2 duyurusu bulundu ancak henüz PDF bağlantısı yok: {page_url}")
         return 0
 
-    docs=[]; records=[]; parse_errors=[]; parsed_levels=set()
+    docs=[]; support_docs=[]; records=[]; parse_errors=[]; parsed_levels=set()
     for item in pdfs:
         final_url,data=get(item["url"])
         if not data.startswith(b"%PDF"):
@@ -141,12 +132,18 @@ def main():
         extracted="\n".join(pg.get_text("text",sort=True) for pg in doc)
         codes=sorted(set(re.findall(r"(?<!\d)\d{9}(?!\d)",extracted)))
         item_education=infer_education(item["label"],final_url,extracted)
-        docs.append({
+        document_entry = {
             "label":item["label"],"url":final_url,
             "sha256":hashlib.sha256(data).hexdigest(),"bytes":len(data),
             "pages":len(doc),"text_chars":len(extracted),
             "preference_code_count":len(codes),"education":item_education
-        })
+        }
+        # Arayüzde yalnızca güncel üç kadro tablosunu göster; ortak destek PDF'leri
+        # doğrulama için metadata içinde ayrı tutulur.
+        if item_education:
+            docs.append(document_entry)
+        else:
+            support_docs.append(document_entry)
         if item_education:
             try:
                 if len(codes)<3:
@@ -158,6 +155,8 @@ def main():
             except Exception as exc:
                 parse_errors.append(str(exc))
 
+    if len(docs) != 3 or {d["education"] for d in docs} != {"ortaogretim","onlisans","lisans"}:
+        parse_errors.append("KPSS-2026/2 için ortaöğretim, ön lisans ve lisans tablolarının üçü de tekil olarak bulunamadı.")
     if not any(d["preference_code_count"]>=3 for d in docs):
         parse_errors.append("PDF bağlantıları bulundu ancak tercih kodu içeren kadro tablosu tespit edilemedi.")
     counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
@@ -174,7 +173,7 @@ def main():
         "parse_errors":parse_errors,
         "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
                 if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
-        "documents":docs
+        "documents":docs,"supporting_documents":support_docs
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
