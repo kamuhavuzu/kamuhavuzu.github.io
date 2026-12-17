@@ -6,7 +6,7 @@ function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").r
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function build(){
  var edu=$("ogr").value, name=norm($("bolum").value),codes=String($("nitelik").value||"").match(/\d{4}/g)||[],limit=Math.max(1,Math.min(30,Number($("limit").value)||30));
- MAP.forEach(function(m){if(m.n.some(function(n){return name.indexOf(norm(n))>=0})&&codes.indexOf(m.c)<0)codes.push(m.c)});
+ MAP.forEach(function(m){if(m.n.some(function(n){return name.indexOf(norm(n))>=0})&&codes.indexOf(m.c)<0)codes.push(m.c)});if(edu==="onlisans"&&codes.indexOf("3001")<0)codes.push("3001");
  if(!name&&!codes.length){$("autoSummary").textContent="Mezuniyet programını veya resmî nitelik kodunu gir.";return}
  $("autoSummary").textContent="ÖSYM'nin gerçek kadro kayıtları taranıyor…";
  fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("Kılavuz verisi okunamadı");return r.json()}).then(function(d){
