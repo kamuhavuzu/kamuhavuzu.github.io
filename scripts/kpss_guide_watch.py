@@ -108,6 +108,34 @@ def _norm(v):
 def _clean(v):
     return re.sub(r"\s+", " ", str(v or "")).strip()
 
+def extract_code_catalog(data):
+    """Extract official four-digit code descriptions from ÖSYM supporting PDFs."""
+    doc = fitz.open(stream=data, filetype="pdf")
+    lines = []
+    for page in doc:
+        lines.extend(page.get_text("text", sort=True).splitlines())
+    catalog = {}
+    current = None
+    parts = []
+    def flush():
+        if current and parts:
+            description = _clean(" ".join(parts))
+            if description:
+                catalog[current] = description
+    for line in lines:
+        line = _clean(line)
+        if not line:
+            continue
+        match = re.match(r"^(\\d{4})\\s*(?:[-–.)])?\\s+(.+)$", line)
+        if match:
+            flush()
+            current = match.group(1)
+            parts = [match.group(2)]
+        elif current and not re.fullmatch(r"(?:sayfa\\s*)?\\d+", line, re.I):
+            parts.append(line)
+    flush()
+    return catalog
+
 def _column_map(header):
     cols = {}
     nit = []
@@ -177,7 +205,7 @@ def main():
         print(f"Resmî KPSS-2026/2 duyurusu bulundu ancak henüz PDF bağlantısı yok: {page_url}")
         return 0
 
-    docs=[]; support_docs=[]; records=[]; parse_errors=[]; parsed_levels=set()
+    docs=[]; support_docs=[]; records=[]; parse_errors=[]; parsed_levels=set(); catalogs={"programs":{},"qualifications":{},"special_conditions":{}}
     for item in pdfs:
         final_url,data=get(item["url"])
         if not data.startswith(b"%PDF"):
@@ -200,6 +228,23 @@ def main():
             docs.append(document_entry)
         else:
             support_docs.append(document_entry)
+        if not item_education:
+            label_norm = _norm(item["label"])
+            extracted_catalog = extract_code_catalog(data)
+            if "mezun olunan" in label_norm:
+                level = ("ortaogretim" if "ortaogretim" in label_norm else
+                         "onlisans" if "on lisans" in label_norm or "onlisans" in label_norm else
+                         "lisans" if "lisans" in label_norm else None)
+                if level:
+                    catalogs["programs"][level] = extracted_catalog
+            elif "nitelik kodlari" in label_norm:
+                level = ("ortaogretim" if "ortaogretim" in label_norm else
+                         "onlisans" if "on lisans" in label_norm or "onlisans" in label_norm else
+                         "lisans" if "lisans" in label_norm else None)
+                if level:
+                    catalogs["qualifications"][level] = extracted_catalog
+            elif "ozel kosullar" in label_norm:
+                catalogs["special_conditions"] = extracted_catalog
         if item_education:
             try:
                 if len(codes)<3:
@@ -232,7 +277,8 @@ def main():
         "parse_errors":parse_errors,
         "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
                 if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
-        "documents":docs,"supporting_documents":support_docs
+        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,
+        "catalog_counts":{"programs":{k:len(v) for k,v in catalogs["programs"].items()},"qualifications":{k:len(v) for k,v in catalogs["qualifications"].items()},"special_conditions":len(catalogs["special_conditions"])}
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
