@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Watch ÖSYM for KPSS-2026/2 and extract validated position rows when table PDFs appear."""
 from __future__ import annotations
-import hashlib, json, re, sys, urllib.request
+import hashlib, json, re, sys, time, urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -33,9 +33,27 @@ EDUCATION = {
 }
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.geturl(), r.read()
+    last_error = None
+    for attempt in range(1, 6):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": UA,
+                "Accept": "text/html,application/pdf,*/*",
+                "Accept-Encoding": "identity",
+                "Connection": "close",
+                "Referer": ANNOUNCEMENT_URL
+            })
+            with urllib.request.urlopen(req, timeout=90) as r:
+                body = r.read()
+                if not body:
+                    raise RuntimeError("ÖSYM boş yanıt döndürdü: " + url)
+                return r.geturl(), body
+        except Exception as exc:
+            last_error = exc
+            print(f"İndirme denemesi {attempt}/5 başarısız: {url}: {exc}", file=sys.stderr)
+            if attempt < 5:
+                time.sleep(attempt * 3)
+    raise RuntimeError(f"ÖSYM kaynağı 5 denemede indirilemedi: {url}: {last_error}")
 
 class Links(HTMLParser):
     def __init__(self):
