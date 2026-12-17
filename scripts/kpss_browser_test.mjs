@@ -55,6 +55,7 @@ try {
   assert.deepEqual(defaults, { education: "", score: "", program: "" }, "page must not prefill personal data");
   for (const [level, exp] of Object.entries(expected)) {
     await page.locator("#ogr").selectOption(level);
+    await page.waitForFunction(() => document.querySelector("#programSecenekleri").options.length > 0, null, { timeout: 10000 });
     const mappedProgramCode = Object.keys(data.program_qualification_map[level] || {})[0];
     const programName = data.catalogs.programs[level][mappedProgramCode];
     assert(programName, level + " mapped sample program name missing");
@@ -67,6 +68,10 @@ try {
     assert(summary.includes("program kodu eşleşti"), level + " official program-code crosswalk was not used: " + summary);
     assert(await page.locator("#autoResults").locator("article").count() > 0, level + " no matched/review cards");
     assert((await page.locator("#autoResults").innerText()).includes("ÖSYM tercih kodu"), level + " cards lack official preference codes");
+    await page.locator("#onay").check();
+    await page.locator("#rapor").click();
+    const report = await page.locator("#cikti").innerText();
+    assert(report.includes("OTOMATİK ÖSYM KADRO LİSTESİ"), level + " generated positions are missing from the report");
     await page.evaluate(() => localStorage.removeItem("khr_durum_v2"));
     await page.reload({ waitUntil: "networkidle" });
   }
