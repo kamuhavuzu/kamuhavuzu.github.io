@@ -89,6 +89,7 @@ try {
   assert(specialText.includes("202010234"), "MEB computer-operator certificate was not applied to the matching position");
   assert(specialText.includes("7303") && specialText.includes("73xx kodu ayrıntılı özel başvuru koşulu içerir"), "manual entry must not bypass the detailed 73xx review");
   await page.locator("#cinsiyet").selectOption("kadin");
+  await page.locator("#ekKosulKodlari").fill("7303,1101");
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
   specialText = await page.locator("#autoResults").innerText();
@@ -104,6 +105,7 @@ try {
   let licenseText = await page.locator("#autoResults").innerText();
   assert(licenseText.includes("102010710") && licenseText.includes("6506"), "B-license requirement did not match the declared B class");
   await page.locator("#ehliyetSiniflari").fill("D");
+  await page.locator("#ekKosulKodlari").fill("6506");
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
   licenseText = await page.locator("#autoResults").innerText();
