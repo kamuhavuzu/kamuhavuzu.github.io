@@ -231,6 +231,7 @@ def main():
         if not item_education:
             label_norm = _norm(item["label"])
             extracted_catalog = extract_code_catalog(data)
+            print("CATALOG DEBUG", item["label"], "first_lines=", fitz.open(stream=data, filetype="pdf")[0].get_text("text", sort=True).splitlines()[:24], "entries=", len(extracted_catalog))
             if "mezun olunan" in label_norm:
                 level = ("ortaogretim" if "ortaogretim" in label_norm else
                          "onlisans" if "on lisans" in label_norm or "onlisans" in label_norm else
