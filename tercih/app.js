@@ -2,7 +2,7 @@
 "use strict";
 var V=window.VERI||{},$=function(id){return document.getElementById(id)};
 var OGR={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
-var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["e","E sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik kimlik kartı"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım / itfaiye belgesi"],["bil","MEB onaylı bilgisayar işletmenliği sertifikası"],["yd","Yabancı dil belgesi"]];
+var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["de","DE sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik kimlik kartı"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım belgesi"],["itfaiye","İtfaiye belgesi"],["bil","MEB onaylı bilgisayar işletmenliği sertifikası"],["asc","MEB onaylı aşçılık sertifikası"],["dog","MEB onaylı doğalgaz kalorifer ateşçiliği sertifikası"],["kal","MEB onaylı kalorifer ateşçiliği sertifikası"],["yd","Yabancı dil belgesi"]];
 var HAZIR={dengeli:["zor","zor","orta","orta","kesin","kesin"],cesur:["zor","zor","zor","orta","orta","kesin"],guvenli:["zor","orta","orta","kesin","kesin","kesin"]};
 var AD={zor:"Altında",orta:"Aralıkta",kesin:"Üstünde"};
 var ST={plan:HAZIR.dengeli.slice(),p:{ogr:"",puan:"",sira:"",bolum:"",nitelik:"",ekKosulKodlari:"",cinsiyet:"",yas:"",vatandas:"",askerlik:"",guvenlik:"",vardiya:"",seyahat:"",ehliyetSiniflari:"",ehliyetYil:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
