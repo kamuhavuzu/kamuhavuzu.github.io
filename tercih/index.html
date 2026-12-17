@@ -205,6 +205,47 @@ a{color:#087f78;text-underline-offset:3px}
 #autoKpss .auto-warn{font-size:13px;background:var(--orta-bg);padding:8px;border-radius:8px;margin-top:8px}
 #autoKpss .auto-order{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-top:8px}
 #autoKpss .auto-order button{border:1px solid var(--cizgi);background:var(--bg);border-radius:7px;padding:5px 9px;color:var(--yazi)}
+
+/* ÖSYM benzeri, belirgin tercih satırları */
+#autoKpss .osym-list-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#123d50;color:#fff;border-radius:15px;padding:17px 19px;margin:18px 0 12px}
+#autoKpss .osym-list-heading span{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#8fe0d3}
+#autoKpss .osym-list-heading h3{font-size:20px;color:#fff;margin:3px 0}
+#autoKpss .osym-list-heading p{font-size:12px;color:#d3e5e8;margin:0}
+#autoKpss .osym-list-heading>strong{font-size:27px;white-space:nowrap;color:#fff}
+#autoKpss .osym-list-heading small{display:block;font-size:11px;text-align:center;font-weight:700}
+#autoKpss .osym-pref{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0;padding:0;overflow:hidden;border:1px solid #cbdedb;border-radius:13px;background:#fff;box-shadow:0 3px 10px rgba(20,59,69,.055)}
+#autoKpss .osym-pref-top{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:12px 7px;background:#eaf4f5;border-right:1px solid #d5e4e4;text-align:center}
+#autoKpss .osym-pref-label,#autoKpss .osym-pref-code-label{font-size:9px;line-height:1.25;letter-spacing:.45px;font-weight:800;color:#527078}
+#autoKpss .osym-pref-number{font-size:29px;line-height:1;color:#087f78}
+#autoKpss .osym-pref-code{font-size:11px;font-weight:800;color:#173f52;background:#fff;border:1px solid #cbdedb;border-radius:5px;padding:5px 4px;overflow-wrap:anywhere}
+#autoKpss .osym-pref-body{min-width:0;padding:13px 14px}
+#autoKpss .osym-pref-title>span{display:block;font-size:11px;line-height:1.45;font-weight:750;color:#607b7c;margin-bottom:3px}
+#autoKpss .osym-pref-title h3{font-size:16px;line-height:1.4;color:#173f52;margin:0 0 10px}
+#autoKpss .osym-pref-facts{display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:7px;padding:9px;background:#f5faf9;border:1px solid #e0ece9;border-radius:8px}
+#autoKpss .osym-pref-facts div{min-width:0}
+#autoKpss .osym-pref-facts small{display:block;font-size:9px;letter-spacing:.5px;color:#71898a;font-weight:800;margin-bottom:3px}
+#autoKpss .osym-pref-facts b{display:block;font-size:12px;line-height:1.4;color:#294e50;overflow-wrap:anywhere}
+#autoKpss .osym-pref-details{margin-top:9px;border-top:1px solid #e7efed;padding-top:8px}
+#autoKpss .osym-pref-details summary{cursor:pointer;font-size:12px;font-weight:800;color:#087f78;list-style:none}
+#autoKpss .osym-pref-details summary::-webkit-details-marker{display:none}
+#autoKpss .osym-pref-details summary:after{content:"＋";float:right;font-size:15px}
+#autoKpss .osym-pref-details[open] summary:after{content:"−"}
+#autoKpss .osym-pref-detail-content{padding-top:8px;font-size:12px;line-height:1.5;color:#526d6e;overflow-wrap:anywhere}
+#autoKpss .osym-pref-detail-content p{margin:5px 0}
+#autoKpss .osym-pref .auto-warn{margin-top:9px}
+#autoKpss .osym-pref .auto-order{margin-top:10px}
+@media(max-width:480px){
+ #autoKpss .osym-pref{grid-template-columns:65px minmax(0,1fr)}
+ #autoKpss .osym-pref-top{padding:9px 4px}
+ #autoKpss .osym-pref-number{font-size:25px}
+ #autoKpss .osym-pref-label,#autoKpss .osym-pref-code-label{font-size:8px}
+ #autoKpss .osym-pref-body{padding:10px}
+ #autoKpss .osym-pref-facts{grid-template-columns:1fr 1fr}
+ #autoKpss .osym-pref-facts div:last-child{grid-column:1/-1}
+ #autoKpss .osym-list-heading{padding:14px}
+ #autoKpss .osym-list-heading h3{font-size:17px}
+ #autoKpss .osym-list-heading>strong{font-size:23px}
+}
 </style>
 
 
