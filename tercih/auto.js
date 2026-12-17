@@ -7,10 +7,20 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 function isEduCode(code,edu){var n=Number(code);return edu==="ortaogretim"?n>=2000&&n<=2999:edu==="onlisans"?n>=3000&&n<=3999:edu==="lisans"?n>=4000&&n<=4999:false}
 function eduName(k){return{ortaogretim:"Ortaöğretim",onlisans:"Ön lisans",lisans:"Lisans"}[k]||k}
 function resolveProgramCodes(edu,name,manual){
- var found=manual.filter(function(c){return isEduCode(c,edu)&&c!==({ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu])});
- var table=(catalogs.programs&&catalogs.programs[edu])||{},needle=norm(name),names=Object.keys(table);
- if(needle)names.forEach(function(code){var candidate=norm(table[code]);if(candidate===needle||candidate.indexOf(needle)>=0||needle.indexOf(candidate)>=0){if(found.indexOf(code)<0)found.push(code)}});
- return found;
+ var found=manual.filter(function(c){return isEduCode(c,edu)}),programTable=(catalogs.programs&&catalogs.programs[edu])||{},cross=(window.KPSS_PROGRAM_MAP&&window.KPSS_PROGRAM_MAP[edu])||{},needle=norm(name),matched=[];
+ if(needle){
+  Object.keys(programTable).forEach(function(code){
+   var candidate=norm(programTable[code]),label=norm(programTable[code].split(/\d/)[0]);
+   if(candidate===needle||candidate.indexOf(needle)>=0||needle.indexOf(candidate)>=0||(label.length>=4&&(needle.indexOf(label)>=0||label.indexOf(needle)>=0)))matched.push(code);
+  });
+ }
+ matched.forEach(function(programCode){
+  (cross[programCode]||[]).forEach(function(qualificationCode){if(found.indexOf(qualificationCode)<0)found.push(qualificationCode)});
+ });
+ manual.forEach(function(code){
+  if(!isEduCode(code,edu)&&(cross[code]||[]).length)(cross[code]||[]).forEach(function(q){if(found.indexOf(q)<0)found.push(q)});
+ });
+ return{codes:found,programCodes:matched};
 }
 function profileCodes(p,extraDescriptions){
  var manual=codesOf(p.ekKosulKodlari),auto=[],unknown=[];
@@ -104,11 +114,11 @@ function build(){
  chosen=[];review=[];excluded=[];
  var edu=$("ogr").value,name=$("bolum").value.trim(),manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30));
  if(!edu){$("autoSummary").textContent="Önce öğrenim düzeyini seç.";return}
- if(!name&&!manual.some(function(c){return isEduCode(c,edu)})){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
+ if(!name&&!manual.some(function(c){return isEduCode(c,edu)||(window.KPSS_PROGRAM_MAP&&window.KPSS_PROGRAM_MAP[edu]&&window.KPSS_PROGRAM_MAP[edu][c])})){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
  $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
  fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
-  catalogs=d.catalogs||{};
+  catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
   var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value};
   var codes=resolveProgramCodes(edu,name,manual),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
