@@ -72,6 +72,7 @@ var $sosyalCiz=function(){
 
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const guvenliHref=u=>/^https?:\/\//i.test(String(u||'').trim())?esc(String(u).trim()):'#';
 const oku=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const gorulen=new Set((()=>{try{return JSON.parse(oku('k_gorulen')||'[]').map(String)}catch(e){return[]}})());
@@ -671,9 +672,9 @@ function modalAc(id){
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
    <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
    <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${pozisyonAnalizHtml(i,d)}${fit}${analizKart}${giris}
-     ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${esc(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
-     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
-     :`<a class="btn-ana" target="_blank" rel="noopener" href="${esc(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
+     ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${guvenliHref(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
+     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
+     :`<a class="btn-ana" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
      <button type="button" class="btn-ikinci" data-fav="${esc(i.id)}">${f?'★ Favorilerden çıkar':'☆ Favoriye ekle'}</button>
      <button type="button" class="btn-ikinci" data-share-id="${esc(i.id)}">↗ İlanı paylaş</button>
      <button type="button" class="btn-ikinci" data-linkkopya="${esc(ilanPaylasUrl(i))}">🔗 KamuHavuzu bağlantısını kopyala</button>
@@ -843,7 +844,7 @@ function kyKaydir(yol,yon){
 }
 function yaklasanCiz(aday){
   const y=aday.filter(i=>i.kalan!==null&&i.kalan>=0&&i.kalan<=5).sort((a,b)=>a.kalan-b.kalan).slice(0,12);
-  $('yaklasan').innerHTML=y.length?`<div class="serit-baslik"><h2>⏰ Son başvurusu yaklaşanlar</h2></div><div class="serit">${y.map(i=>`<a class="mini" target="_blank" rel="noopener" href="${esc(i.link)}"><b>${esc(i.title)}</b><span>${esc(i.institution)} <em class="mini-deadline">· ${i.kalan===0?'bugün':i.kalan+' gün'}</em></span></a>`).join('')}</div>`:'';
+  $('yaklasan').innerHTML=y.length?`<div class="serit-baslik"><h2>⏰ Son başvurusu yaklaşanlar</h2></div><div class="serit">${y.map(i=>`<a class="mini" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"><b>${esc(i.title)}</b><span>${esc(i.institution)} <em class="mini-deadline">· ${i.kalan===0?'bugün':i.kalan+' gün'}</em></span></a>`).join('')}</div>`:'';
 }
 
 const CIP_LISTE=[['sartsiz','KPSS şartı görünmüyor'],['lise','Lise'],['onlisans','Ön lisans'],['lisans','Lisans'],['akademik','Akademik'],['hafta','Bu hafta'],['sozlesmeli','Sözleşmeli (4/B)'],['isci','Kamu işçi'],['belediye','Belediye'],['universite','Üniversite'],['fav','⭐ Favoriler']];
