@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[];
-var PROGRAMS=[{code:"3249",names:["bilgisayar programlama","bilgisayar programciligi","bilgisayar programcılığı","computer programming"]},{code:"3248",names:["bilgisayar teknolojisi","bilgisayar teknolojileri"]},{code:"3246",names:["bilgisayar teknolojisi ve programlama"]}];
+var PROGRAMS=[{code:"3249",names:["bilgisayar programlama","bilgisayar programciligi","bilgisayar programcılığı","bilgisayar teknolojisi ve programlama","web teknolojileri ve programlama","bilgisayar bilimleri","computer programming"]},{code:"3248",names:["bilgisayar teknolojisi","bilgisayar teknolojileri"]}];
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function codesOf(s){return (String(s||"").match(/\b\d{4}\b/g)||[]).filter(function(v,i,a){return a.indexOf(v)===i})}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
