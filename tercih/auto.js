@@ -25,17 +25,29 @@ function resolveProgramCodes(edu,name,manual){
  });
  return{codes:found,programCodes:matched};
 }
-function profileCodes(p,extraDescriptions){
- var manual=codesOf(p.ekKosulKodlari),auto=[],unknown=[];
+function profileCodes(p){
+ var manual=codesOf(p.ekKosulKodlari),auto=[],checked=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});
  function add(c){if(auto.indexOf(c)<0)auto.push(c)}
- if(p.cinsiyet==="erkek")add("1101");
- if(p.cinsiyet==="kadin")add("1103");
+ var classes=checked.filter(function(x){return ["m","a1","a2","a","b1","b","be","c1","c1e","c","ce","d1","d1e","d","de","f","g"].indexOf(x)>=0});
+ String(p.ehliyetSiniflari||"").toLowerCase().split(/[,; ]+/).forEach(function(x){x=x.trim();if(x&&classes.indexOf(x)<0)classes.push(x)});
  if(p.guvenlik==="silahsiz"||p.guvenlik==="silahli")add("6551");
- var checked=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});
+ Object.keys(catalogs.special_conditions||{}).forEach(function(code){
+  var desc=String(catalogs.special_conditions[code]||""),t=norm(desc);
+  var driver=desc.match(/\b(M|A1|A2|A|B1|B|BE|C1|C1E|C|CE|D1|D1E|D|DE|F|G)\s*Sınıfı\s*Sürücü\s*Belgesi/i);
+  if(driver&&classes.indexOf(driver[1].toLowerCase())>=0)add(code);
+  if(t.indexOf("en az 5 yildir sahip olmak")>=0&&p.ehliyetYil==="evet")add(code);
+  if(t.indexOf("src")>=0&&checked.indexOf("src")>=0)add(code);
+  if(t.indexOf("ozel guvenlik gorevlisi kimlik karti")>=0&&checked.indexOf("guv")>=0)add(code);
+  if(t.indexOf("is makinesi operator")>=0&&checked.indexOf("op")>=0)add(code);
+  if((t.indexOf("ilk yardim")>=0||t.indexOf("itfaiye")>=0)&&checked.indexOf("ilk")>=0)add(code);
+  if(t.indexOf("bilgisayar isletmenligi")>=0&&checked.indexOf("bil")>=0)add(code);
+  if(t.indexOf("ascilik sertifikasi")>=0&&checked.indexOf("asc")>=0)add(code);
+  if(t.indexOf("dogalgaz kalorifer atesciligi")>=0&&checked.indexOf("dog")>=0)add(code);
+  if(t.indexOf("kalorifer atesciligi")>=0&&checked.indexOf("kal")>=0)add(code);
+ });
  if(checked.indexOf("b")>=0)add("6506");
- if(checked.indexOf("guv")>=0)add("6551");
  if(checked.indexOf("bil")>=0)add("6225");
- return{manual:manual,auto:auto,checked:checked};
+ return{manual:manual,auto:auto,checked:checked,classes:classes};
 }
 function evaluateCode(code,p,ctx){
  var desc=(catalogs.special_conditions&&catalogs.special_conditions[code])||
@@ -125,7 +137,7 @@ function build(){
   if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
-  var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value};
+  var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
   var resolved=resolveProgramCodes(edu,name,manual),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
   var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
