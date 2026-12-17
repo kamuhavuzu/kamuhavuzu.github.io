@@ -2,7 +2,12 @@
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
 var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
-function refreshPrograms(){var list=$("programSecenekleri"),edu=$("ogr").value;if(!list)return;var table=(catalogs.programs&&catalogs.programs[edu])||{};list.innerHTML=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))}).map(function(code){return '<option value="'+esc(table[code])+'"></option>'}).join("")}
+function refreshPrograms(){
+ var list=$("bolum"),edu=$("ogr").value;if(!list)return;
+ var table=(catalogs.programs&&catalogs.programs[edu])||{},keys=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))});
+ list.innerHTML='<option value="">Önce öğrenim düzeyini seç</option>'+keys.map(function(code){return '<option value="'+esc(code)+'">'+esc(table[code])+'</option>'}).join("")+'<option value="__manual__">Listede yok – bölümümü kendim yazacağım</option>';
+ $("bolumManualWrap").hidden=true;$("bolumManual").value="";
+}
 
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function codesOf(s){return (String(s||"").match(/\b\d{4}\b/g)||[]).filter(function(v,i,a){return a.indexOf(v)===i})}
@@ -25,9 +30,10 @@ function preferencePlan(){
  var sequence={zor_kolay:["zor","orta","kolay"],kolay_zor:["kolay","orta","zor"],hepsi_zor:["zor","zor","zor"],hepsi_orta:["orta","orta","orta"],hepsi_kolay:["kolay","kolay","kolay"]}[mode]||["zor","orta","kolay"];
  return{values:values,total:total,sequence:sequence,mode:mode};
 }
-function resolveProgramCodes(edu,name,manual){
+function resolveProgramCodes(edu,name,manual,selectedCode){
  var found=manual.filter(function(c){return isEduCode(c,edu)}),programTable=(catalogs.programs&&catalogs.programs[edu])||{},cross=(window.KPSS_PROGRAM_MAP&&window.KPSS_PROGRAM_MAP[edu])||{},needle=norm(name),matched=[];
- if(needle){
+ if(selectedCode&&selectedCode!=="__manual__"&&programTable[selectedCode])matched.push(selectedCode);
+ if(needle&&!matched.length){
   Object.keys(programTable).forEach(function(code){
    var candidate=norm(programTable[code]),label=norm(programTable[code].split(/\d/)[0]);
    if(candidate===needle||candidate.indexOf(needle)>=0||needle.indexOf(candidate)>=0||(label.length>=4&&(needle.indexOf(label)>=0||label.indexOf(needle)>=0)))matched.push(code);
@@ -155,18 +161,18 @@ function render(){
 }
 function build(){
  chosen=[];review=[];excluded=[];
- var edu=$("ogr").value,name=$("bolum").value.trim(),manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),plan=preferencePlan(),limit=30;
+ var edu=$("ogr").value,selectedProgram=$("bolum").value,name=selectedProgram==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),plan=preferencePlan(),limit=30;
  if(!edu){$("autoSummary").textContent="Önce öğrenim düzeyini seç.";return}
  if(plan.total!==30){$("autoSummary").textContent="Üç bölümün tercih sayıları toplamı 30 olmalı. Şu an toplam: "+plan.total+".";return}
  var scoreRaw=String($("puan").value||"").trim(),scoreValue=Number(scoreRaw.replace(",", "."));if(!scoreRaw||!Number.isFinite(scoreValue)||scoreValue<0||scoreValue>100){$("autoSummary").textContent="Zorluk bölümlerini belirlemek için 0–100 arasında KPSS puanını gir.";return}
- if(!name&&!manual.length){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
+ if((!selectedProgram||selectedProgram==="__manual__"&&!name)&&!manual.length){$("autoSummary").textContent="Öğrenim düzeyine uygun mezuniyet programını listeden seç. Listede yoksa “Bölümümü kendim yazacağım” seçeneğini kullan.";return}
  $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
  dataPromise.then(function(d){
   if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
   var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
-  var resolved=resolveProgramCodes(edu,name,manual),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
+  var resolved=resolveProgramCodes(edu,name,manual,selectedProgram),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
   var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
   var matches=base.map(function(r){
@@ -196,6 +202,7 @@ function sortRows(a,b){
  return score(b)-score(a)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code);
 }
 $("ogr").addEventListener("change",refreshPrograms);
+$("bolum").addEventListener("change",function(){var manual=this.value==="__manual__";$("bolumManualWrap").hidden=!manual;if(manual)$("bolumManual").focus()});
 $("autoBuild").addEventListener("click",build);
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 ["bolum1","bolum2","bolum3","riskSirasi"].forEach(function(id){$(id).addEventListener("change",function(){var p=preferencePlan();$("dagilimToplam").textContent="Toplam: "+p.total+" / 30";$("dagilimToplam").style.color=p.total===30?"#087f78":"#c94b58"})});
