@@ -76,6 +76,37 @@ try {
     await page.evaluate(() => localStorage.removeItem("khr_durum_v2"));
     await page.reload({ waitUntil: "networkidle" });
   }
+  // Synthetic associate-degree profile: gender, security ID, and MEB certificate checks.
+  await page.locator("#ogr").selectOption("onlisans");
+  await page.locator("#bolum").fill("İnsan Kaynakları");
+  await page.locator("#cinsiyet").selectOption("erkek");
+  await page.locator("#guvenlik").selectOption("silahsiz");
+  await page.locator('#sert input[data-s="bil"]').check();
+  await page.locator("#autoBuild").click();
+  await page.waitForTimeout(1000);
+  let specialText = await page.locator("#autoResults").innerText();
+  assert(specialText.includes("202010234"), "MEB computer-operator certificate was not applied to the matching position");
+  assert(specialText.includes("7303"), "complex security condition was not retained for manual review");
+  await page.locator("#cinsiyet").selectOption("kadin");
+  await page.locator("#autoBuild").click();
+  await page.waitForTimeout(1000);
+  specialText = await page.locator("#autoResults").innerText();
+  assert(specialText.includes("Cinsiyet koşulu karşılanmıyor"), "gender mismatch was not excluded");
+
+  // Synthetic high-school profile: B-license match and mismatch.
+  await page.locator("#ogr").selectOption("ortaogretim");
+  const hsProgramCode = Object.keys(data.program_qualification_map.ortaogretim)[0];
+  await page.locator("#bolum").fill(data.catalogs.programs.ortaogretim[hsProgramCode]);
+  await page.locator("#ehliyetSiniflari").fill("B");
+  await page.locator("#autoBuild").click();
+  await page.waitForTimeout(1000);
+  let licenseText = await page.locator("#autoResults").innerText();
+  assert(licenseText.includes("102010710") && licenseText.includes("6506"), "B-license requirement did not match the declared B class");
+  await page.locator("#ehliyetSiniflari").fill("D");
+  await page.locator("#autoBuild").click();
+  await page.waitForTimeout(1000);
+  licenseText = await page.locator("#autoResults").innerText();
+  assert(licenseText.includes("İstenen sürücü belgesi sınıfı profilde bulunmuyor"), "a mismatched driver-license class was not rejected");
   assert.deepEqual(errors, [], "browser runtime errors: " + errors.join("; "));
   console.log("PASS: all three education levels, real official records, neutral defaults, and browser matching.");
 } finally {
