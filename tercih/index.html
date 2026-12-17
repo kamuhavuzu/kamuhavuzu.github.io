@@ -79,7 +79,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
 <h2 style="margin-top:14px">Nasıl kullanılır?</h2>
 <div class="kartlar">
  <div class="mk"><span>1️⃣</span><b>Profilini gir</b><p>Her ziyaretçi kendi bilgilerini girer. Profil bilgileri tercih listesi oluşturmak için kullanılır.</p></div>
- <div class="mk"><span>2️⃣</span><b>Planını seç</b><p>Sistem güncel kılavuzdan şartlarına uyan kadroları bulur ve en fazla 30 gerçek tercih önerir.</p></div>
+ <div class="mk"><span>2️⃣</span><b>Planını seç</b><p>Sistem güncel kılavuzdan koşulları girilen bilgilerle eşleşen en fazla 30 gerçek kadro gösterir; sayı 30’dan az olabilir.</p></div>
  <div class="mk"><span>3️⃣</span><b>Oluştur ve kontrol et</b><p>Listeyi incele, gerçek tercih önceliğine göre sırala ve her kadronun koşullarını kontrol et.</p></div>
 </div>
 <div class="kartlar">
@@ -96,7 +96,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
   <div id="kpssGuideStatus" class="uyari">Yalnızca ÖSYM KPSS-2026/2 kılavuzunun Ortaöğretim, Ön Lisans ve Lisans kadro tabloları gösterilir.</div>
   <div id="kpssGuideFiles"></div>
   <div id="kpssGuidePositions"></div>
-  <div class="otomatik-tercih" id="otomatikTercih"><h3>🎯 Her adaya özel tercih listesi</h3><p>Bu araç tüm ziyaretçiler için aynı listeyi göstermez. Her adayın öğrenim düzeyi, mezuniyet programı, KPSS puanı, puan türü, sertifika ve diğer koşulları ayrı değerlendirilir.</p><p><b>Geliştirme durumu:</b> Otomatik kadro uygunluğu tamamlanıyor. Doğrulanmamış kadrolar sonuçlara eklenmeyecek; 30 uygun kadro bulunamazsa gerçek sayı gösterilecek.</p></div>
+  <div class="otomatik-tercih" id="otomatikTercih"><h3>🎯 Her adaya özel tercih listesi</h3><p>Bu araç tüm ziyaretçiler için aynı listeyi göstermez. Her adayın öğrenim düzeyi, mezuniyet programı, KPSS puanı, puan türü, sertifika ve diğer koşulları ayrı değerlendirilir.</p><p><b>Geliştirme durumu:</b> Öğrenim kodlarından en az biri eşleşmeli; öğrenim dışındaki kodların tamamı adayın karşıladığı kodlarda bulunmalı. Belirsiz özel koşullar ayrıca uyarı verir; eksik sayılar sahte kadroyla tamamlanmaz.</p></div>
 </section>
 
 
@@ -110,16 +110,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
 #autoKpss .auto-order{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-top:8px}
 #autoKpss .auto-order button{border:1px solid var(--cizgi);background:var(--bg);border-radius:7px;padding:5px 9px;color:var(--yazi)}
 </style>
-<section class="kart" id="autoKpss">
-<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
-<p class="soluk">Sistem ÖSYM'nin güncel kadro kodlarını kullanır. Mezuniyet programı eşleşmesi ile diğer özel koşullar ayrı değerlendirilir. Kontrol edilmemiş şartı olan kadro kesin uygun diye gösterilmez.</p>
-<div class="auto-actions">
-<button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
-<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
-</div>
-<div id="autoSummary" class="uyari">Öğrenim düzeyini ve mezuniyet programını girip “gerçek kadroları getir” düğmesine bas.</div>
-<div id="autoResults"></div>
-</section>
+
 
 <section class="kart" id="s1">
   <h2>1) Profilin</h2>
@@ -130,8 +121,8 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
       <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
     <div><label for="sira">Genel sıralaman (isteğe bağlı)</label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
     <div><label for="bolum">Mezuniyet programın</label><input id="bolum" placeholder="Diplomadaki tam program adı"></div>
-    <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Biliyorsan kodları virgülle yaz"></div>
-    <div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
+    <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
+    <div><label for="ekKosulKodlari">Karşıladığın diğer özel koşul kodları</label><input id="ekKosulKodlari" placeholder="Örn. 1101, 6551 (yalnızca gerçekten taşıdıkların)"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
     <div><label for="limit">En fazla tercih sayısı</label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
   <label>Sertifika / belgelerin</label>
@@ -140,6 +131,18 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
   <input id="not" placeholder="İstersen yaz; kılavuzdaki şartları senin kontrol etmen gerekir.">
   <p class="soluk" id="rekabet"></p>
 </section>
+
+<section class="kart" id="autoKpss">
+<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
+<p class="soluk">Sistem önce mezuniyet programını, sonra kadronun istediği diğer nitelik kodlarının tamamını kontrol eder. Karşılanmayan veya bilinmeyen şartı olan kadro uygun tercihler listesine alınmaz.</p>
+<div class="auto-actions">
+<button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
+<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
+</div>
+<div id="autoSummary" class="uyari">Önce profilini doldur. Karşıladığın özel nitelik kodlarını da gir; ardından gerçek kadroları getir.</div>
+<div id="autoResults"></div>
+</section>
+
 
 <section class="kart" id="s2">
   <h2>2) Araştırma taslağını oluştur</h2>
