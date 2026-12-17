@@ -60,6 +60,7 @@ try {
     const programName = data.catalogs.programs[level][mappedProgramCode];
     assert(programName, level + " mapped sample program name missing");
     await page.locator("#bolum").fill(programName);
+    await page.locator("#puan").fill("80");
     await page.locator("#autoBuild").click();
     await page.waitForTimeout(1000);
     const summary = await page.locator("#autoSummary").innerText();
@@ -83,6 +84,7 @@ try {
   await page.locator("#guvenlik").selectOption("silahsiz");
   await page.locator("#ekKosulKodlari").fill("7303");
   await page.locator('#sert input[data-s="bil"]').check();
+  await page.locator("#puan").fill("80");
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
   let specialText = await page.locator("#autoResults").innerText();
