@@ -238,6 +238,13 @@ a{color:#087f78;text-underline-offset:3px}
 #autoKpss #autoClear{display:none}
 @media(max-width:560px){#s1 .wizard-shell{padding:15px;margin:12px -2px 5px}#s1 .wizard-step-fields{min-height:150px}#s1 .wizard-step-fields .auto-plan-grid{grid-template-columns:1fr}#s1 .wizard-nav button{flex:1}}
 
+
+/* Öncelik: tercih sihirbazı ve sonuç listesi sayfanın üstünde */
+main>#s1{margin-top:16px}
+main>#autoKpss{margin-top:14px}
+main>#s1 .wizard-shell{margin-top:8px}
+main>#autoKpss #autoResults{scroll-margin-top:24px}
+
 </style>
 </head>
 <body>
@@ -248,6 +255,84 @@ a{color:#087f78;text-underline-offset:3px}
 
 <main>
 <h1>Bilgilerini gir, sana özel KPSS tercih listeni oluştur</h1>
+
+<section class="kart" id="s1">
+  <h2>1) Aday bilgilerini doldur</h2>
+  <div class="form-guide"><strong>Nasıl dolduracağım?</strong><span><i class="guide-dot required-dot"></i> Kırmızı etiketli alanlar zorunlu — mutlaka doldur.</span><span><i class="guide-dot optional-dot"></i> Gri etiketli alanlar isteğe bağlı — bilmiyorsan boş bırakabilirsin.</span></div>
+
+  <div class="wizard-shell" id="kpssWizard">
+    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL TERCİH ASİSTANI</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
+    <div class="wizard-progress" id="wizardProgress"><i></i></div>
+    <div class="wizard-content" id="wizardContent">
+      <div class="wizard-step-fields" id="wizardStep0"></div>
+      <div class="wizard-step-fields" id="wizardStep1" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep2" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep3" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep4" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep5" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep6" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep7" hidden></div>
+    </div>
+    <div class="wizard-nav"><button type="button" class="btn ikinci" id="wizardBack" hidden>← Geri</button><button type="button" class="btn" id="wizardNext">Devam et →</button></div>
+    <p class="wizard-hint">Bilgilerini adım adım gir. İsteğe bağlı alanları boş bırakabilir veya atlayabilirsin.</p>
+  </div>
+  <div class="grid">
+    <div><label for="ogr">Öğrenim düzeyi <span class="field-tag required-tag">ZORUNLU</span></label>
+      <select id="ogr"><option value="">Öğrenim düzeyini seç</option><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
+    <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span> <span class="field-tag required-tag">ZORUNLU</span></label>
+      <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
+    <div><label for="sira">Genel sıralaman <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
+    <div><label for="bolum">Mezuniyet programın <span class="field-tag required-tag">ZORUNLU</span></label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk">Yalnızca seçtiğin öğrenim düzeyine ait ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
+    <div><label for="nitelik">Mezuniyet / nitelik kodların <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
+    <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
+    <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
+    <div><label for="vatandas">T.C. vatandaşlığı</label><select id="vatandas"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="askerlik">Askerlik durumu</label><select id="askerlik"><option value="">Belirtilmedi / uygulanmaz</option><option value="yapildi">Yapıldı</option><option value="muaf">Muaf</option><option value="tecilli">Tecilli</option><option value="yapilmadi">Yapılmadı</option></select></div>
+    <div><label for="guvenlik">Özel güvenlik kimlik kartı</label><select id="guvenlik"><option value="">Belirtilmedi</option><option value="yok">Kimlik kartım yok</option><option value="silahsiz">Silahsız</option><option value="silahli">Silahlı</option></select></div>
+    <div><label for="ehliyetSiniflari">Sahip olduğun sürücü belgesi sınıfları (isteğe bağlı)</label><input id="ehliyetSiniflari" placeholder="Örn. B, C1, CE, D1"></div>
+    <div><label for="ehliyetYil">İstenilen ehliyet sınıfına en az 5 yıldır sahip misin?</label><select id="ehliyetYil"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="vardiya">Vardiyalı çalışmayı kabul ediyor musun?</label><select id="vardiya"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="seyahat">Seyahat / arazi çalışmasını kabul ediyor musun?</label><select id="seyahat"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="il">Gitmek istediğin iller <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
+    <div><label for="limit">En fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
+  </div>
+  <label>Sertifika / belgelerin</label>
+  <div class="chips" id="sert"></div>
+  <label for="not">Dikkat etmem gereken özel şart (askerlik, boy-kilo, engel durumu vb.)</label>
+  <input id="not" placeholder="İstersen yaz; kılavuzdaki şartları senin kontrol etmen gerekir.">
+  <p class="soluk" id="rekabet"></p>
+</section>
+
+<section class="kart" id="autoKpss">
+<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
+<p class="soluk">Sistem ÖSYM’nin resmî program ve nitelik kodu listelerini kullanır. Bilgilerinle doğrulanabilen şartları otomatik kontrol eder; eksik veya yoruma açık koşulları ayrı inceleme listesine taşır.</p>
+<div class="auto-actions">
+<button class="btn auto-build-btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
+<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
+</div>
+<div class="auto-plan">
+ <h3>30 tercihi kendin bölümlendir</h3>
+ <p class="soluk">Her bölümün sayısını sen belirle. Üç sayının toplamı 30 olmalı.</p>
+ <div class="auto-plan-grid">
+  <label>1. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum1" type="number" min="0" max="30" value="10"></label>
+  <label>2. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum2" type="number" min="0" max="30" value="10"></label>
+  <label>3. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum3" type="number" min="0" max="30" value="10"></label>
+ </div>
+ <label for="riskSirasi">Bölümlerin zorluk düzeni</label>
+ <select id="riskSirasi">
+  <option value="zor_kolay">Zordan kolaya (zor · orta · kolay)</option>
+  <option value="kolay_zor">Kolaydan zora (kolay · orta · zor)</option>
+  <option value="hepsi_zor">Hepsi zor</option>
+  <option value="hepsi_orta">Hepsi orta</option>
+  <option value="hepsi_kolay">Hepsi kolay</option>
+ </select>
+ <p id="dagilimToplam" class="soluk">Toplam: 30 / 30</p>
+ <p class="soluk">Zor/orta/kolay sınıflandırması, girilen KPSS puanının aynı unvanın geçmiş en düşük–en yüksek puan aralığıyla karşılaştırılmasıdır. Bu, gerçek yerleşme olasılığı değildir. Geçmiş verisi bulunmayan kadrolar yanlış sınıflandırılmamak için bölümlere eklenmez.</p>
+</div>
+<div id="autoSummary" class="uyari">Önce profilini doldur. Karşıladığın özel nitelik kodlarını da gir; ardından gerçek kadroları getir.</div>
+<div id="autoResults"></div>
+</section>
+
 <h2 style="margin-top:14px">Bu araç ne işe yarar?</h2>
 <div class="kartlar">
  <div class="mk"><span>🎯</span><b>Sana özel en fazla 30 tercih</b><p>Her ziyaretçi kendi öğrenim, bölüm ve karşıladığı özel koşullara göre ayrı bir liste alır. Uygun kadro sayısı 30’dan azsa eksik sayı uydurulmaz.</p></div>
@@ -340,82 +425,9 @@ a{color:#087f78;text-underline-offset:3px}
 </style>
 
 
-<section class="kart" id="s1">
-  <h2>1) Aday bilgilerini doldur</h2>
-  <div class="form-guide"><strong>Nasıl dolduracağım?</strong><span><i class="guide-dot required-dot"></i> Kırmızı etiketli alanlar zorunlu — mutlaka doldur.</span><span><i class="guide-dot optional-dot"></i> Gri etiketli alanlar isteğe bağlı — bilmiyorsan boş bırakabilirsin.</span></div>
 
-  <div class="wizard-shell" id="kpssWizard">
-    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL TERCİH ASİSTANI</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
-    <div class="wizard-progress" id="wizardProgress"><i></i></div>
-    <div class="wizard-content" id="wizardContent">
-      <div class="wizard-step-fields" id="wizardStep0"></div>
-      <div class="wizard-step-fields" id="wizardStep1" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep2" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep3" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep4" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep5" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep6" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep7" hidden></div>
-    </div>
-    <div class="wizard-nav"><button type="button" class="btn ikinci" id="wizardBack" hidden>← Geri</button><button type="button" class="btn" id="wizardNext">Devam et →</button></div>
-    <p class="wizard-hint">Bilgilerini adım adım gir. İsteğe bağlı alanları boş bırakabilir veya atlayabilirsin.</p>
-  </div>
-  <div class="grid">
-    <div><label for="ogr">Öğrenim düzeyi <span class="field-tag required-tag">ZORUNLU</span></label>
-      <select id="ogr"><option value="">Öğrenim düzeyini seç</option><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
-    <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span> <span class="field-tag required-tag">ZORUNLU</span></label>
-      <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
-    <div><label for="sira">Genel sıralaman <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
-    <div><label for="bolum">Mezuniyet programın <span class="field-tag required-tag">ZORUNLU</span></label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk">Yalnızca seçtiğin öğrenim düzeyine ait ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
-    <div><label for="nitelik">Mezuniyet / nitelik kodların <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
-    <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
-    <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
-    <div><label for="vatandas">T.C. vatandaşlığı</label><select id="vatandas"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
-    <div><label for="askerlik">Askerlik durumu</label><select id="askerlik"><option value="">Belirtilmedi / uygulanmaz</option><option value="yapildi">Yapıldı</option><option value="muaf">Muaf</option><option value="tecilli">Tecilli</option><option value="yapilmadi">Yapılmadı</option></select></div>
-    <div><label for="guvenlik">Özel güvenlik kimlik kartı</label><select id="guvenlik"><option value="">Belirtilmedi</option><option value="yok">Kimlik kartım yok</option><option value="silahsiz">Silahsız</option><option value="silahli">Silahlı</option></select></div>
-    <div><label for="ehliyetSiniflari">Sahip olduğun sürücü belgesi sınıfları (isteğe bağlı)</label><input id="ehliyetSiniflari" placeholder="Örn. B, C1, CE, D1"></div>
-    <div><label for="ehliyetYil">İstenilen ehliyet sınıfına en az 5 yıldır sahip misin?</label><select id="ehliyetYil"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
-    <div><label for="vardiya">Vardiyalı çalışmayı kabul ediyor musun?</label><select id="vardiya"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
-    <div><label for="seyahat">Seyahat / arazi çalışmasını kabul ediyor musun?</label><select id="seyahat"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
-    <div><label for="il">Gitmek istediğin iller <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
-    <div><label for="limit">En fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
-  </div>
-  <label>Sertifika / belgelerin</label>
-  <div class="chips" id="sert"></div>
-  <label for="not">Dikkat etmem gereken özel şart (askerlik, boy-kilo, engel durumu vb.)</label>
-  <input id="not" placeholder="İstersen yaz; kılavuzdaki şartları senin kontrol etmen gerekir.">
-  <p class="soluk" id="rekabet"></p>
-</section>
 
-<section class="kart" id="autoKpss">
-<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
-<p class="soluk">Sistem ÖSYM’nin resmî program ve nitelik kodu listelerini kullanır. Bilgilerinle doğrulanabilen şartları otomatik kontrol eder; eksik veya yoruma açık koşulları ayrı inceleme listesine taşır.</p>
-<div class="auto-actions">
-<button class="btn auto-build-btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
-<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
-</div>
-<div class="auto-plan">
- <h3>30 tercihi kendin bölümlendir</h3>
- <p class="soluk">Her bölümün sayısını sen belirle. Üç sayının toplamı 30 olmalı.</p>
- <div class="auto-plan-grid">
-  <label>1. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum1" type="number" min="0" max="30" value="10"></label>
-  <label>2. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum2" type="number" min="0" max="30" value="10"></label>
-  <label>3. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum3" type="number" min="0" max="30" value="10"></label>
- </div>
- <label for="riskSirasi">Bölümlerin zorluk düzeni</label>
- <select id="riskSirasi">
-  <option value="zor_kolay">Zordan kolaya (zor · orta · kolay)</option>
-  <option value="kolay_zor">Kolaydan zora (kolay · orta · zor)</option>
-  <option value="hepsi_zor">Hepsi zor</option>
-  <option value="hepsi_orta">Hepsi orta</option>
-  <option value="hepsi_kolay">Hepsi kolay</option>
- </select>
- <p id="dagilimToplam" class="soluk">Toplam: 30 / 30</p>
- <p class="soluk">Zor/orta/kolay sınıflandırması, girilen KPSS puanının aynı unvanın geçmiş en düşük–en yüksek puan aralığıyla karşılaştırılmasıdır. Bu, gerçek yerleşme olasılığı değildir. Geçmiş verisi bulunmayan kadrolar yanlış sınıflandırılmamak için bölümlere eklenmez.</p>
-</div>
-<div id="autoSummary" class="uyari">Önce profilini doldur. Karşıladığın özel nitelik kodlarını da gir; ardından gerçek kadroları getir.</div>
-<div id="autoResults"></div>
-</section>
+
 
 
 <section class="kart" id="s2">
