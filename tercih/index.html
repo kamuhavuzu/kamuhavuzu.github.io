@@ -152,6 +152,33 @@ footer p{border-top:1px solid #dce9e6;padding-top:12px}
 a{color:#087f78;text-underline-offset:3px}
 @media(max-width:760px){main{padding:19px 14px 34px}.kart{padding:17px;margin:14px 0;border-radius:16px}.kartlar{grid-template-columns:1fr;gap:10px}.mk{padding:14px}.mk:hover{transform:none}.grid{grid-template-columns:1fr;gap:8px}.ust div{padding:10px 14px;min-height:56px}h1{font-size:27px}}
 @media(max-width:420px){.ust b{font-size:14px}.ana-link{font-size:12px;padding:8px 10px}.btn{width:100%;justify-content:center}#autoKpss .auto-actions{display:grid;grid-template-columns:1fr}.kart{padding:15px}}
+
+/* Zorunlu alanlar ve hata bildirimi */
+#autoKpss #autoBuild.auto-build-btn,
+#autoKpss .auto-actions #autoBuild{
+ background:linear-gradient(120deg,#f07818 0%,#ffad36 100%) !important;
+ color:#fff !important;border:1px solid #d9650b !important;
+ box-shadow:0 6px 16px rgba(225,105,12,.28) !important;
+ font-weight:850 !important
+}
+#autoKpss #autoBuild.auto-build-btn:hover,
+#autoKpss .auto-actions #autoBuild:hover{
+ background:linear-gradient(120deg,#d95d08 0%,#f28b1d 100%) !important;
+ color:#fff !important
+}
+#autoKpss .validation-alert{
+ display:block;background:#fff0f0;border:2px solid #d71920;border-left:7px solid #c8101e;
+ color:#8f1018;border-radius:13px;padding:14px 16px;margin:12px 0;
+ font-size:15px;font-weight:700;box-shadow:0 5px 16px rgba(190,20,30,.12)
+}
+#autoKpss .validation-alert strong{display:block;font-size:17px;margin-bottom:4px}
+#autoKpss .validation-alert p{margin:0}
+#autoKpss .input-error{
+ border:2px solid #d71920 !important;background:#fff0f0 !important;
+ color:#8f1018 !important;box-shadow:0 0 0 4px rgba(215,25,32,.13) !important
+}
+#autoKpss .input-error-label{color:#c8101e !important}
+
 </style>
 </head>
 <body>
@@ -287,7 +314,7 @@ a{color:#087f78;text-underline-offset:3px}
 <h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
 <p class="soluk">Sistem ÖSYM’nin resmî program ve nitelik kodu listelerini kullanır. Bilgilerinle doğrulanabilen şartları otomatik kontrol eder; eksik veya yoruma açık koşulları ayrı inceleme listesine taşır.</p>
 <div class="auto-actions">
-<button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
+<button class="btn auto-build-btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
 <button class="btn ikinci" id="autoClear">Listeyi temizle</button>
 </div>
 <div class="auto-plan">
