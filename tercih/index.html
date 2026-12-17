@@ -57,7 +57,7 @@ button{font:inherit;cursor:pointer}
 .ibre{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--zor);border-radius:12px;padding:12px;background:var(--zor-bg)}
 .ibre input{width:22px;height:22px;margin-top:2px;flex:none}
 pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);border-radius:10px;padding:12px;font-size:13px;max-height:260px;overflow:auto}
-footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font-size:13px}
+#s2,#s2b{display:none!important} .otomatik-tercih{border:1px solid var(--cizgi);border-radius:14px;padding:14px;margin-top:12px;background:var(--ana2)} .otomatik-tercih h3{margin:0 0 8px;font-size:17px} footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font-size:13px}
 .say{display:flex;gap:10px;flex-wrap:wrap}.say div{flex:1 1 140px;background:var(--bg);border-radius:12px;padding:10px;text-align:center}.say b{display:block;font-size:22px}
 @media print{.ust,.noprint,.ok{display:none!important}body{background:#fff}}
 </style>
@@ -96,6 +96,7 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
   <div id="kpssGuideStatus" class="uyari">Yalnızca ÖSYM KPSS-2026/2 kılavuzunun Ortaöğretim, Ön Lisans ve Lisans kadro tabloları gösterilir.</div>
   <div id="kpssGuideFiles"></div>
   <div id="kpssGuidePositions"></div>
+  <div class="otomatik-tercih" id="otomatikTercih"><h3>🎯 Sana özel tercih listesi</h3><p>ÖSYM tablolarındaki üç öğrenim düzeyinin kadro satırları ve nitelik koşulları doğrulanınca, bölümüne ve KPSS puanına uyan gerçek kadrolar burada otomatik listelenecek. Kurum, şehir, tercih kodu ve nitelik kodlarını senin elle yazman gerekmeyecek.</p><p><b>Şu an:</b> Otomatik kişisel tercih listesi henüz hazır değil. Eksik veya doğrulanmamış kadroları sana uygunmuş gibi göstermiyoruz.</p></div>
 </section>
 
 <section class="kart" id="s1">
@@ -120,7 +121,7 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
 
 <section class="kart" id="s2">
   <h2>2) Araştırma taslağını oluştur</h2>
-  <p class="soluk">Bu adım yalnızca geçmiş verideki unvanları araştırma listene ekler. Kurum/il/kadro kodu ve nitelik şartı belirlemez; bunları güncel ÖSYM kılavuzuyla eşleştirmelisin.</p>
+  <p class="soluk">Eski unvan bazlı araştırma taslağı, kişisel tercih listesi olmadığı için geçici olarak devre dışıdır.</p>
   <div class="hazir"><button class="btn ikinci" data-hazir="dengeli">⚖️ Dengeli taslak</button> <button class="btn ikinci" data-hazir="cesur">🚀 Alt aralığı da dahil et</button> <button class="btn ikinci" data-hazir="guvenli">🛡️ Üst aralığı öncele</button></div>
   <div id="plan"></div>
   <p><button class="btn" id="olustur">Unvan araştırma taslağını oluştur</button></p>
@@ -129,7 +130,7 @@ footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font
 
 <section class="kart" id="s2b">
   <h2>3) Tercih listen</h2>
-  <p class="soluk">Her satıra güncel kılavuzdaki gerçek kadro/tercih kodunu, kurum-il bilgisini ve nitelik kodlarını ekleyebilirsin. Bu araç kodların uygunluğunu henüz otomatik doğrulamaz. Tercih sırasını kendi gerçek önceliğine göre düzenle.</p>
+  <p class="soluk">Bu eski elle giriş ekranı, otomatik kadro eşleştirmesi tamamlanana kadar gizlenmiştir.</p>
   <div id="liste"></div>
   <p><button class="btn ikinci" id="ekle">+ Tercih ekle</button> <button class="btn ikinci" id="temizle">Listeyi temizle</button></p>
 </section>
