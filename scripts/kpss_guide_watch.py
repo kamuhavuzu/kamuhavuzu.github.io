@@ -112,11 +112,13 @@ def parse_positions(data, education):
                 rec[field]=" ".join(w[4] for w in row if left<=w[0]<right).strip()
             rec["qualification_codes"]=sorted(set(re.findall(r"(?<!\d)\d{3,4}(?!\d)",rec.pop("qualifications"))))
             if not rec["quota"].isdigit():
-                raise RuntimeError(f"{education}: kontenjan okunamadı, kod={rec['program_code']} satır={rec['quota']!r}")
+                dump=" | ".join(f"{w[0]:.1f}:{w[4]}" for w in row)
+                raise RuntimeError(f"{education}: kontenjan okunamadı, kod={rec['program_code']} sayfa={page_no} y={y:.1f} satır={rec['quota']!r}; HAM SATIR: {dump}")
             rec["quota"]=int(rec["quota"])
             for field in ("institution","title","city"):
                 if not rec[field]:
-                    raise RuntimeError(f"{education}: {field} alanı boş, kod={rec['program_code']} sayfa={page_no}")
+                    dump=" | ".join(f"{w[0]:.1f}:{w[4]}" for w in row)
+                    raise RuntimeError(f"{education}: {field} alanı boş, kod={rec['program_code']} sayfa={page_no} y={y:.1f}; HAM SATIR: {dump}")
             if not rec["qualification_codes"]:
                 raise RuntimeError(f"{education}: nitelik kodu bulunamadı, kod={rec['program_code']}")
             rec.update({"education":education,"period":"2026/2","source":"ÖSYM"})
