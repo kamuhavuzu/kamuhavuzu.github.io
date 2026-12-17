@@ -124,7 +124,7 @@ function build(){
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
   var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value};
-  var codes=resolveProgramCodes(edu,name,manual),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
+  var resolved=resolveProgramCodes(edu,name,manual),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
   var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
   var matches=base.map(function(r){
