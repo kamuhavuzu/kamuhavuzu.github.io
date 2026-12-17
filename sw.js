@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v76";
+const CACHE_NAME="kamuhavuzu-shell-v77";
 const SHELL=["./","./index.html","./bilgi.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./app.js","./hesap.js","./bildirim.js","./basvuru-takip.js","./tur.js","./uygulama.css","./uygulama.js","./tercih/index.html","./tercih/app.js","./tercih/auto.js","./tercih/guide.js","./tercih/data.js","./tercih/data/kilavuz-2026-2.json"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -25,6 +25,14 @@ self.addEventListener("fetch",event=>{
    if(cached)return cached;
    return (await network)||new Response("Veri şu an alınamıyor.",{status:503});
   }));
+  return;
+ }
+ if(url.pathname.endsWith("/tercih/data/kilavuz-2026-2.json")){
+  const key="./tercih/data/kilavuz-2026-2.json";
+  event.respondWith(fetch(req,{cache:"no-store"}).then(res=>{
+   if(res.ok){const copy=res.clone();caches.open(CACHE_NAME).then(cache=>cache.put(key,copy));return res;}
+   return caches.match(key).then(cached=>cached||res);
+  }).catch(()=>caches.match(key).then(cached=>cached||new Response("KPSS verisi şu an alınamıyor.",{status:503}))));
   return;
  }
  if(url.pathname.endsWith(".js")){
