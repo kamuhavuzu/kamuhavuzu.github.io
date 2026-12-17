@@ -1,32 +1,129 @@
 (function(){
 "use strict";
-var $=function(id){return document.getElementById(id)},chosen=[],review=[];
-var PROGRAMS=[{code:"3249",names:["bilgisayar programlama","bilgisayar programciligi","bilgisayar programcılığı","bilgisayar teknolojisi ve programlama","web teknolojileri ve programlama","bilgisayar bilimleri","computer programming"]},{code:"3248",names:["bilgisayar teknolojisi","bilgisayar teknolojileri"]}];
+var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function codesOf(s){return (String(s||"").match(/\b\d{4}\b/g)||[]).filter(function(v,i,a){return a.indexOf(v)===i})}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function isEduCode(code,edu){var n=Number(code);return edu==="ortaogretim"?n>=2000&&n<=2999:edu==="onlisans"?n>=3000&&n<=3999:edu==="lisans"?n>=4000&&n<=4999:false}
-function eduCodes(edu,name,manual){var out=manual.filter(function(c){return isEduCode(c,edu)});if(edu==="onlisans")PROGRAMS.forEach(function(p){if(p.names.some(function(n){return norm(name).indexOf(norm(n))>=0})&&out.indexOf(p.code)<0)out.push(p.code)});var generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];if(generic&&out.indexOf(generic)<0)out.push(generic);return out}
+function eduName(k){return{ortaogretim:"Ortaöğretim",onlisans:"Ön lisans",lisans:"Lisans"}[k]||k}
+function resolveProgramCodes(edu,name,manual){
+ var found=manual.filter(function(c){return isEduCode(c,edu)&&c!==({ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu])});
+ var table=(catalogs.programs&&catalogs.programs[edu])||{},needle=norm(name),names=Object.keys(table);
+ if(needle)names.forEach(function(code){var candidate=norm(table[code]);if(candidate===needle||candidate.indexOf(needle)>=0||needle.indexOf(candidate)>=0){if(found.indexOf(code)<0)found.push(code)}});
+ return found;
+}
+function profileCodes(p,extraDescriptions){
+ var manual=codesOf(p.ekKosulKodlari),auto=[],unknown=[];
+ function add(c){if(auto.indexOf(c)<0)auto.push(c)}
+ if(p.cinsiyet==="erkek")add("1101");
+ if(p.cinsiyet==="kadin")add("1103");
+ if(p.guvenlik==="silahsiz"||p.guvenlik==="silahli")add("6551");
+ var checked=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});
+ if(checked.indexOf("b")>=0)add("6506");
+ if(checked.indexOf("bil")>=0)add("6225");
+ return{manual:manual,auto:auto,checked:checked};
+}
+function evaluateCode(code,p,ctx){
+ var desc=(catalogs.special_conditions&&catalogs.special_conditions[code])||
+          (catalogs.qualifications&&catalogs.qualifications[p.ogr]&&catalogs.qualifications[p.ogr][code])||"";
+ var t=norm(desc),age=Number(p.yas);
+ if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti.",desc:desc};
+ if(ctx.auto.indexOf(code)>=0){
+  if(code==="6551"&&p.guvenlik==="yok")return{state:"no",why:"Özel güvenlik kimlik kartı bulunmadığı belirtildi.",desc:desc};
+  return{state:"yes",why:"Profildeki bilgiyle eşleşti.",desc:desc};
+ }
+ if(code==="1101"||t.indexOf("erkek")>=0&&t.indexOf("cinsiyet")>=0){
+  if(!p.cinsiyet)return{state:"unknown",why:"Cinsiyet bilgisi belirtilmedi.",desc:desc};
+  return{state:p.cinsiyet==="erkek"?"yes":"no",why:p.cinsiyet==="erkek"?"Cinsiyet koşulu eşleşti.":"Bu kadro erkek aday koşulu içeriyor.",desc:desc};
+ }
+ if(code==="1103"||t.indexOf("kadin")>=0&&t.indexOf("cinsiyet")>=0){
+  if(!p.cinsiyet)return{state:"unknown",why:"Cinsiyet bilgisi belirtilmedi.",desc:desc};
+  return{state:p.cinsiyet==="kadin"?"yes":"no",why:p.cinsiyet==="kadin"?"Cinsiyet koşulu eşleşti.":"Bu kadro kadın aday koşulu içeriyor.",desc:desc};
+ }
+ if(t.indexOf("vatandasi")>=0||t.indexOf("vatandas olmak")>=0){
+  if(!p.vatandas)return{state:"unknown",why:"Vatandaşlık bilgisi belirtilmedi.",desc:desc};
+  return{state:p.vatandas==="evet"?"yes":"no",why:p.vatandas==="evet"?"Vatandaşlık koşulu eşleşti.":"Vatandaşlık koşulu karşılanmıyor.",desc:desc};
+ }
+ if(t.indexOf("yas")>=0&&/\d/.test(desc)){
+  var m=desc.match(/(\d{1,2})\s*yaşını\s*doldurmamış/i)||desc.match(/(\d{1,2})\s*yaşından\s*gün\s*almamış/i)||desc.match(/(\d{1,2})\s*yaşından\s*büyük\s*olmamak/i);
+  var min=desc.match(/en az\s*(\d{1,2})\s*yaş/i)||desc.match(/(\d{1,2})\s*yaşını\s*doldurmuş/i);
+  if(!p.yas)return{state:"unknown",why:"Yaş sınırı var; adayın yaşı belirtilmedi.",desc:desc};
+  if(m)return{state:age<Number(m[1])?"yes":"no",why:age<Number(m[1])?"Yaş koşulu eşleşti.":"Yaş sınırı karşılanmıyor.",desc:desc};
+  if(min)return{state:age>=Number(min[1])?"yes":"no",why:age>=Number(min[1])?"Asgari yaş koşulu eşleşti.":"Asgari yaş koşulu karşılanmıyor.",desc:desc};
+ }
+ if(t.indexOf("askerlik")>=0){
+  if(!p.askerlik)return{state:"unknown",why:"Askerlik bilgisi belirtilmedi.",desc:desc};
+  if(t.indexOf("yapmis")>=0)return{state:(p.askerlik==="yapildi"||p.askerlik==="muaf")?"yes":"no",why:"Askerlik şartı aday bilgisiyle karşılaştırıldı.",desc:desc};
+  if(t.indexOf("ilisigi bulunmamak")>=0||t.indexOf("ilisigi olmamak")>=0)return{state:(p.askerlik==="yapildi"||p.askerlik==="muaf"||p.askerlik==="tecilli")?"yes":"no",why:"Askerlikle ilişik şartı aday bilgisiyle karşılaştırıldı.",desc:desc};
+ }
+ if(t.indexOf("vardiya")>=0||t.indexOf("nobet")>=0||t.indexOf("gece calismasi")>=0){
+  if(!p.vardiya)return{state:"unknown",why:"Vardiyalı çalışma tercihi belirtilmedi.",desc:desc};
+  return{state:p.vardiya==="evet"?"yes":"no",why:"Vardiyalı çalışma şartı karşılaştırıldı.",desc:desc};
+ }
+ if(t.indexOf("seyahat")>=0||t.indexOf("arazi")>=0||t.indexOf("saha calismasi")>=0){
+  if(!p.seyahat)return{state:"unknown",why:"Seyahat/arazi çalışma tercihi belirtilmedi.",desc:desc};
+  return{state:p.seyahat==="evet"?"yes":"no",why:"Seyahat/arazi çalışma şartı karşılaştırıldı.",desc:desc};
+ }
+ if(t.indexOf("ozel guvenlik kimlik")>=0||t.indexOf("guvenlik gorevlisi kimlik")>=0){
+  if(!p.guvenlik||p.guvenlik==="yok")return{state:p.guvenlik==="yok"?"no":"unknown",why:"Özel güvenlik kimlik kartı bilgisi eksik veya yok.",desc:desc};
+  if(t.indexOf("silahli")>=0&&p.guvenlik!=="silahli")return{state:"no",why:"Silahlı kimlik kartı şartı karşılanmıyor.",desc:desc};
+  return{state:"yes",why:"Özel güvenlik kimlik kartı bilgisi eşleşti.",desc:desc};
+ }
+ if(t.indexOf("b sinifi surucu")>=0||t.indexOf("b sinif")>=0&&t.indexOf("surucu")>=0){
+  return{state:ctx.auto.indexOf("6506")>=0?"yes":"unknown",why:"B sınıfı sürücü belgesi kontrolü.",desc:desc};
+ }
+ if(t.indexOf("bilgisayar isletmen")>=0||t.indexOf("meb onayli")>=0&&t.indexOf("bilgisayar")>=0){
+  return{state:ctx.auto.indexOf("6225")>=0?"yes":"unknown",why:"MEB onaylı bilgisayar sertifikası kontrolü.",desc:desc};
+ }
+ return{state:"unknown",why:desc?"Bu koşul profil alanlarından otomatik doğrulanamadı.":"ÖSYM kod açıklaması veri kataloğunda bulunamadı; kılavuzdan kontrol edilmeli.",desc:desc};
+}
+function codeInfo(code,p,ctx){return{code:code,result:evaluateCode(code,p,ctx)}}
+function card(x,i,mode){
+ var r=x.r,desc=x.extra.map(function(c){var z=x.checks[c];return '<li><b>'+esc(c)+'</b>: '+esc(z.result.desc||z.result.why)+' <span class="soluk">('+esc(z.result.why)+')</span></li>'}).join("");
+ var status=mode==="eligible"?"Profil bilgileriyle doğrulanabildi.":mode==="excluded"?"Profil bilgileriyle uyuşmuyor.":"Aday bilgisi eksik veya otomatik doğrulanamıyor.";
+ return '<article class="auto-card"><h3>'+ (i+1)+'. '+esc(r.institution)+' — '+esc(r.title)+'</h3><div class="auto-meta"><b>'+esc(r.city)+(r.district?" / "+esc(r.district):"")+'</b> · Kontenjan: <b>'+Number(r.quota)+'</b> · ÖSYM tercih kodu: <b>'+esc(r.program_code)+'</b></div><div class="auto-meta">'+esc(r.employment_type||"-")+' · '+esc(r.organization||"-")+'</div><div class="auto-meta">Eşleşen öğrenim kodu: <b>'+esc(x.hit.join(", "))+'</b></div><div class="auto-meta">Diğer özel koşul kodları: <b>'+esc(x.extra.join(", ")||"Yok")+'</b></div><div class="auto-warn"><b>'+status+'</b>'+(desc?'<ul>'+desc+'</ul>':"")+'</div>'+(mode==="eligible"?'<div class="auto-order"><button data-move="up" data-i="'+i+'" '+(i===0?"disabled":"")+'>↑ Yukarı</button><button data-move="down" data-i="'+i+'" '+(i===chosen.length-1?"disabled":"")+'>↓ Aşağı</button><button data-remove="'+i+'">Listeden çıkar</button></div>':"")+'</article>';
+}
+function render(){
+ var out=chosen.map(function(x,i){return card(x,i,"eligible")}).join("");
+ if(review.length)out+='<h3>Ek koşul bilgisi eksik / inceleme gerekli</h3><p class="soluk">Bunlar doğrulanmış tercih önerisi değildir. Her kodun ÖSYM açıklamasını kontrol et.</p>'+review.map(function(x,i){return card(x,i,"review")}).join("");
+ if(excluded.length)out+='<h3>Profil koşuluyla uyuşmayan kadrolar</h3>'+excluded.slice(0,15).map(function(x,i){return card(x,i,"excluded")}).join("");
+ $("autoResults").innerHTML=out||'<p class="soluk">Bu profile göre doğrulanabilir kadro bulunamadı. Mezuniyet programı ve aday koşullarını kontrol et.</p>';
+}
 function build(){
- var special=codesOf($("ekKosulKodlari").value),certs=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});if(certs.indexOf("b")>=0&&special.indexOf("6506")<0)special.push("6506");if(certs.indexOf("bil")>=0&&special.indexOf("6225")<0)special.push("6225");var edu=$("ogr").value,name=$("bolum").value,manual=codesOf($("nitelik").value),wanted=norm($("il").value),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30)),education=eduCodes(edu,name,manual);
- if(!name&&!education.length){$("autoSummary").textContent="Önce mezuniyet programını veya resmî öğrenim kodunu gir.";return}
- if(!education.length){$("autoSummary").textContent="Bu program için otomatik kod eşleşmesi yok. ÖSYM mezun olunan program tablosundan kodunu bulup nitelik alanına gir.";return}
- $("autoSummary").textContent="ÖSYM KPSS-2026/2 kadroları taranıyor…";
+ chosen=[];review=[];excluded=[];
+ var edu=$("ogr").value,name=$("bolum").value.trim(),manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30));
+ if(!edu){$("autoSummary").textContent="Önce öğrenim düzeyini seç.";return}
+ if(!name&&!manual.some(function(c){return isEduCode(c,edu)})){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
+ $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
  fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){
- if(d.period!=="2026/2"||!Array.isArray(d.records)||!d.structured_positions_ready||Number(d.record_count)!==d.records.length)throw Error("Kılavuz veri doğrulaması başarısız; tercih listesi oluşturulmadı.");
- var base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
- var matches=base.map(function(r){var all=r.qualification_codes.map(String),ed=all.filter(function(c){return isEduCode(c,edu)}),extra=all.filter(function(c){return !isEduCode(c,edu)}),hit=ed.filter(function(c){return education.indexOf(c)>=0});if(!hit.length)return null;var missing=extra.filter(function(c){return special.indexOf(c)<0});return{r:r,hit:hit,ed:ed,extra:extra,missing:missing,ref:extra.some(function(c){return /^73\d\d$/.test(c)})}}).filter(Boolean);
- var eligible=matches.filter(function(x){return !x.missing.length&&!x.ref}),needs=matches.filter(function(x){return x.missing.length||x.ref});
- function sort(a,b){return Number(norm(b.r.city).indexOf(wanted)>=0)-Number(norm(a.r.city).indexOf(wanted)>=0)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code)}
- eligible.sort(sort);needs.sort(sort);chosen=eligible.slice(0,limit);review=needs.slice(0,30);render();
- var quota=eligible.reduce(function(s,x){return s+Number(x.r.quota)},0);
- $("autoSummary").innerHTML="<b>"+base.length+" "+eduName(edu)+" kadro satırı kontrol edildi.</b><br>Mezuniyet kodunla "+matches.length+" kadro eşleşti. Ek şart kodlarının tamamı da girilen kodlarla eşleşen ve 73xx özel başvuru referansı taşımayan <b>"+eligible.length+" kadro</b> bulundu (kontenjan toplamı "+quota+").<br><b>"+chosen.length+" gerçek ÖSYM kadrosu</b> listelendi."+(chosen.length<limit?" "+(limit-chosen.length)+" eksik; sahte kayıt eklenmedi.":"")+(needs.length?"<br>"+needs.length+" kadro ek şartı karşılanmadığı/belirtilmediği veya ayrıntılı özel koşul içerdiği için uygun listesine alınmadı.":"")+"<br><span class='soluk'>KPSS puanı uygunluk filtresi ya da yerleşme olasılığı olarak kullanılmadı. Tercih sırasını kendi önceliğine göre düzenle.</span><br><b>Not:</b> 73xx kodları özel başvuru maddelerine yönlendirir; bu kadrolar otomatik uygun kabul edilmez. ÖSYM kılavuzundaki tüm açıklamaları son kez kontrol et.";
+  if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
+  catalogs=d.catalogs||{};
+  var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value};
+  var codes=resolveProgramCodes(edu,name,manual),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
+  if(generic&&codes.indexOf(generic)<0)codes.push(generic);
+  var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
+  var matches=base.map(function(r){
+   var all=r.qualification_codes.map(String),ed=all.filter(function(c){return isEduCode(c,edu)}),extra=all.filter(function(c){return !isEduCode(c,edu)}),hit=ed.filter(function(c){return codes.indexOf(c)>=0});
+   if(!hit.length)return null;
+   var checks={},yes=[],unknown=[],no=[];
+   extra.forEach(function(c){var result=evaluateCode(c,p,ctx);checks[c]={result:result};if(result.state==="yes")yes.push(c);else if(result.state==="no")no.push(c);else unknown.push(c)});
+   return{r:r,hit:hit,ed:ed,extra:extra,checks:checks,yes:yes,unknown:unknown,no:no};
+  }).filter(Boolean);
+  chosen=matches.filter(function(x){return !x.no.length&&!x.unknown.length}).sort(sortRows).slice(0,limit);
+  review=matches.filter(function(x){return !x.no.length&&x.unknown.length}).sort(sortRows).slice(0,40);
+  excluded=matches.filter(function(x){return x.no.length}).sort(sortRows);
+  render();
+  var q=chosen.reduce(function(s,x){return s+Number(x.r.quota)},0),programCount=codes.filter(function(c){return c!==generic}).length;
+  var warning=programCount?"Resmî program kataloğunda "+programCount+" mezuniyet kodu eşleşti.":"Mezuniyet programın resmî program kataloğunda eşleşmedi; yalnızca genel öğrenim koduyla açılan kadrolar değerlendirildi.";
+  $("autoSummary").innerHTML="<b>"+base.length+" "+eduName(edu)+" kadro satırı kontrol edildi.</b><br>Mezuniyet programı için eşleşen kodlar: "+esc(codes.join(", "))+".<br><b>"+chosen.length+" doğrulanabilir kadro</b> bulundu (kontenjan toplamı "+q+"). "+(chosen.length<limit?(limit-chosen.length)+" eksik; sahte kayıt eklenmedi.":"")+"<br>"+review.length+" kadroda eksik / otomatik doğrulanamayan koşul var; "+excluded.length+" kadro profil bilgisiyle uyuşmuyor.<br><span class='soluk'>"+esc(warning)+" KPSS puanı uygunluk filtresi veya yerleşme olasılığı olarak kullanılmadı.</span>";
  }).catch(function(e){$("autoSummary").textContent=e.message;$("autoResults").innerHTML=""});
 }
-function eduName(k){return{ortaogretim:"Ortaöğretim",onlisans:"Ön lisans",lisans:"Lisans"}[k]||k}
-function card(x,i,blocked){var r=x.r;return '<article class="auto-card"><h3>'+(i+1)+'. '+esc(r.institution)+' — '+esc(r.title)+'</h3><div class="auto-meta"><b>'+esc(r.city)+(r.district?" / "+esc(r.district):"")+'</b> · Kontenjan: <b>'+Number(r.quota)+'</b> · ÖSYM tercih kodu: <b>'+esc(r.program_code)+'</b></div><div class="auto-meta">'+esc(r.employment_type||"-")+' · '+esc(r.organization||"-")+'</div><div class="auto-meta">Eşleşen öğrenim kodu: <b>'+esc(x.hit.join(", "))+'</b> · Diğer öğrenim alternatifleri: '+esc(x.ed.filter(function(c){return x.hit.indexOf(c)<0}).join(", ")||"Yok")+'</div><div class="auto-meta">Ek şart kodları: <b>'+esc(x.extra.join(", ")||"Yok")+'</b></div><div class="auto-warn">'+(blocked?'<b>Uygun tercihler listesinde değil.</b> '+(x.missing.length?"Karşılandığı belirtilmeyen kodlar: "+esc(x.missing.join(", "))+ ". ":"")+(x.ref?"Ayrıca 73xx özel başvuru şartı var; genel bilgiler PDF\'indeki ilgili maddeyi incele.":""):'<b>Girilen kodlara göre ek şartlar eşleşti.</b> Bu sonuç resmî atama garantisi değildir; belge geçerlilik tarihlerini ve kurum özel şartlarını kılavuzdan doğrula.')+'</div>'+(blocked?"":'<div class="auto-order"><button data-move="up" data-i="'+i+'" '+(i===0?"disabled":"")+'>↑ Yukarı</button><button data-move="down" data-i="'+i+'" '+(i===chosen.length-1?"disabled":"")+'>↓ Aşağı</button><button data-remove="'+i+'">Listeden çıkar</button></div>')+'</article>'}
-function render(){var out=chosen.map(function(x,i){return card(x,i,false)}).join("");if(review.length)out+='<h3>Ek şart nedeniyle uygun listesine alınmayan kadrolar</h3><p class="soluk">Bunlar tercih önerisi değildir; eksik kodları kontrol etmen için gösterilir.</p>'+review.map(function(x,i){return card(x,i,true)}).join("");$("autoResults").innerHTML=out||'<p class="soluk">Girilen profile göre doğrulanabilir kadro bulunamadı. Program kodunu ve karşıladığın ek koşul kodlarını kontrol et.</p>'}
+function sortRows(a,b){
+ var wanted=String($("il").value||"").split(",").map(norm).filter(Boolean);
+ var score=function(x){return wanted.some(function(w){return norm(x.r.city).indexOf(w)>=0})?1:0};
+ return score(b)-score(a)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code);
+}
 $("autoBuild").addEventListener("click",build);
-$("autoClear").addEventListener("click",function(){chosen=[];review=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
+$("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
 })();
