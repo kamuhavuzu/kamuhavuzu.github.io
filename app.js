@@ -1169,6 +1169,12 @@ function zilZaman(t){
  const sa=Math.round(dk/60); if(sa<24) return sa+' sa önce';
  const g=Math.round(sa/24); return g===1?'dün':g+' gün önce';
 }
+function zilIlanSatir(i){
+ const k=zilKisa(String(i.institution||'').toLocaleLowerCase('tr').replace(/(^|\s|\()(\S)/g,(m,a,c)=>a+c.toLocaleUpperCase('tr')),42), u=zilKisa(i.title||'Personel alımı',48);
+ let son=''; const d=String(i.deadline||'').slice(0,10);
+ if(/^\d{4}-\d{2}-\d{2}$/.test(d)){const t=new Date(d+'T12:00:00'); son='<small>Son başvuru: '+esc(t.getDate()+' '+['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'][t.getMonth()])+'</small>'}
+ return '<b>'+esc(k||'Kamu kurumu')+'</b> · '+esc(u)+son;
+}
 function zilCiz(){
  const L=bildirimGorunur(), sayi=L.filter(b=>!bildirimOkundu(b)).length;
  const s=$('zilSayi'); s.hidden=!sayi; s.textContent=sayi>9?'9+':String(sayi);
@@ -1176,7 +1182,7 @@ function zilCiz(){
  if($('zilPanel').hidden) return;
  $('zilListe').innerHTML=L.length?L.slice(0,30).map(b=>{
   const ok=bildirimOkundu(b), ils=bildirimIlanlari(b);
-  const alt=ils.length>1?'<div class="zil-ilanlar">'+ils.slice(0,4).map(i=>'<button type="button" class="zil-ilan'+(gorulen.has(String(i.id))?' okundu':'')+'" data-zil-ilan="'+esc(i.id)+'">'+esc(zilKisa(i.title||i.institution,70))+'</button>').join('')+(ils.length>4?'<span class="zil-daha">+'+(ils.length-4)+' ilan daha</span>':'')+'</div>':'';
+  const alt=ils.length>1?'<div class="zil-ilanlar">'+ils.slice(0,4).map(i=>'<button type="button" class="zil-ilan'+(gorulen.has(String(i.id))?' okundu':'')+'" data-zil-ilan="'+esc(i.id)+'">'+zilIlanSatir(i)+'</button>').join('')+(ils.length>4?'<span class="zil-daha">+'+(ils.length-4)+' ilan daha</span>':'')+'</div>':'';
   return '<div class="zil-oge '+(ok?'okundu':'yeni')+'"><button type="button" class="zil-ana" data-zil-ac="'+esc(b.id)+'"><span class="zil-nokta"></span><span class="zil-metin"><b>'+esc(b.baslik)+'</b><span>'+esc(b.govde)+'</span><small>'+esc(zilZaman(b.t))+'</small></span></button>'+alt+'</div>';
  }).join(''):'<div class="zil-bos">Henüz bildirim yok. Yeni ilanlar ve son gün hatırlatmaları burada da görünür.</div>';
 }
