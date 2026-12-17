@@ -14,7 +14,7 @@ fetch("data/kilavuz-2026-2.json",{cache:"no-store"})
  current=data;
  status.className="uyari";
  status.innerHTML="<b>ÖSYM KPSS-2026/2 kılavuz PDF'leri bulundu.</b><br>"+esc(data.note||"Kaynak PDF'leri otomatik kontrol edildi.")+"<br><b>Yapılandırılmış kadro verisi:</b> "+(data.structured_positions_ready?"Üç öğrenim düzeyinde doğrulandı":"Henüz tüm öğrenim düzeylerinde doğrulanmadı");
- files.innerHTML="<p><b>ÖSYM duyurusu:</b> <a href='"+safeUrl(data.announcement_url)+"' target='_blank' rel='noopener'>Resmî duyuruyu aç</a></p>"+data.documents.map(function(d){return '<p>📄 <a href="'+safeUrl(d.url)+'" target="_blank" rel="noopener">'+esc(d.label||"ÖSYM kılavuz PDF")+'</a> <span class="soluk">('+Number(d.pages||0)+' sayfa · '+Number(d.preference_code_count||0)+' tercih kodu kontrol edildi)</span></p>'}).join("");
+ files.innerHTML="<p><b>ÖSYM duyurusu:</b> <a href='"+safeUrl(data.announcement_url)+"' target='_blank' rel='noopener'>Resmî duyuruyu aç</a></p>"+data.documents.map(function(d){return '<p>📄 <a href="'+safeUrl(d.url)+'" target="_blank" rel="noopener">'+esc(d.label||"ÖSYM kılavuz PDF")+'</a> <span class="soluk">('+Number(d.pages||0)+' sayfa'+(d.preference_code_count?' · '+Number(d.preference_code_count)+' tercih kodu':'')+')</span></p>'}).join("");
  render();
 })
 .catch(function(){
