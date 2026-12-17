@@ -275,6 +275,16 @@ def main():
         for qualification_code, description in catalogs["qualifications"].get(level, {}).items():
             for program_code in set(re.findall(r"(?<!\d)\d{4}(?!\d)", description)) & program_codes:
                 mapped.setdefault(program_code, []).append(qualification_code)
+        if level == "ortaogretim":
+            for program_code, program_name in program_catalog.items():
+                label = re.sub(r"[^a-z0-9 ]", " ", _norm(re.split(r"\d", program_name, maxsplit=1)[0]))
+                label = _clean(label)
+                if len(label) < 8 and len(label.split()) < 2:
+                    continue
+                for qualification_code, description in catalogs["qualifications"].get(level, {}).items():
+                    normalized_description = re.sub(r"[^a-z0-9 ]", " ", _norm(description))
+                    if label and label in normalized_description:
+                        mapped.setdefault(program_code, []).append(qualification_code)
         program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
     program_qualification_map={}
     for level, program_catalog in catalogs["programs"].items():
