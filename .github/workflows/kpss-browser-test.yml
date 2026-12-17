@@ -1,0 +1,48 @@
+name: KPSS Tercih Analizi uçtan uca testi
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tercih/**"
+      - "scripts/kpss_guide_watch.py"
+      - "scripts/kpss_browser_test.mjs"
+      - ".github/workflows/kpss-browser-test.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: PDF ayrıştırma bağımlılığını kur
+        run: python -m pip install --upgrade pymupdf
+      - name: Resmî ÖSYM kılavuzlarını ve kod kataloglarını yeniden oluştur
+        run: python scripts/kpss_guide_watch.py
+      - name: Resmî veri bütünlüğünü doğrula
+        run: python scripts/test_kpss_data.py
+      - name: Tarayıcı test aracını kur
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Siteyi yerel test sunucusunda başlat
+        run: |
+          python -m http.server 8000 >/tmp/kamuhavuzu-http.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/tercih/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/kamuhavuzu-http.log
+          exit 1
+      - name: Üç öğrenim düzeyini gerçek tarayıcıda test et
+        run: node scripts/kpss_browser_test.mjs
