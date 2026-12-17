@@ -236,7 +236,6 @@ def main():
         if not item_education:
             label_norm = _norm(item["label"])
             extracted_catalog = extract_code_catalog(data)
-            print("CATALOG DEBUG", item["label"], "first_lines=", fitz.open(stream=data, filetype="pdf")[0].get_text("text", sort=True).splitlines()[:24], "entries=", len(extracted_catalog))
             if "mezun olunan" in label_norm:
                 level = ("ortaogretim" if "ortaogretim" in label_norm else
                          "onlisans" if "on lisans" in label_norm or "onlisans" in label_norm else
@@ -269,6 +268,14 @@ def main():
         parse_errors.append("KPSS-2026/2 için ortaöğretim, ön lisans ve lisans tablolarının üçü de tekil olarak bulunamadı.")
     if not any(d["preference_code_count"]>=3 for d in docs):
         parse_errors.append("PDF bağlantıları bulundu ancak tercih kodu içeren kadro tablosu tespit edilemedi.")
+    program_qualification_map={}
+    for level, program_catalog in catalogs["programs"].items():
+        program_codes=set(program_catalog)
+        mapped={}
+        for qualification_code, description in catalogs["qualifications"].get(level, {}).items():
+            for program_code in set(re.findall(r"(?<!\d)\d{4}(?!\d)", description)) & program_codes:
+                mapped.setdefault(program_code, []).append(qualification_code)
+        program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
     counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
     structured=len(parsed_levels)==3 and not parse_errors and len(records)>0
     result={
@@ -283,8 +290,8 @@ def main():
         "parse_errors":parse_errors,
         "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
                 if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
-        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,
-        "catalog_counts":{"programs":{k:len(v) for k,v in catalogs["programs"].items()},"qualifications":{k:len(v) for k,v in catalogs["qualifications"].items()},"special_conditions":len(catalogs["special_conditions"])}
+        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,"program_qualification_map":program_qualification_map,
+        "catalog_counts":{"programs":{k:len(v) for k,v in catalogs["programs"].items()},"qualifications":{k:len(v) for k,v in catalogs["qualifications"].items()},"special_conditions":len(catalogs["special_conditions"]),"program_qualification_map":{k:len(v) for k,v in program_qualification_map.items()}}
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
