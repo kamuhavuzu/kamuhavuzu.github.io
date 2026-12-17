@@ -45,6 +45,7 @@ try {
     await page.waitForFunction(() => /kadro satırı kontrol edildi/.test(document.querySelector("#autoSummary").textContent), { timeout: 10000 });
     const summary = await page.locator("#autoSummary").innerText();
     assert(summary.includes(String(exp.rows)), level + " scan count missing: " + summary);
+    assert(summary.includes("mezuniyet kodu eşleşti"), level + " official program-code crosswalk was not used: " + summary);
     assert(await page.locator("#autoResults").locator("article").count() > 0, level + " no matched/review cards");
     assert((await page.locator("#autoResults").innerText()).includes("ÖSYM tercih kodu"), level + " cards lack official preference codes");
     await page.evaluate(() => localStorage.removeItem("khr_durum_v2"));
