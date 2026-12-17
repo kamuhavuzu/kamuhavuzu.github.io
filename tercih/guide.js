@@ -8,7 +8,9 @@ var current=null;
 fetch("data/kilavuz-2026-2.json",{cache:"no-store"})
 .then(function(r){if(!r.ok)throw new Error("not-published");return r.json()})
 .then(function(data){
- if(data.period!=="2026/2"||!Array.isArray(data.documents))throw new Error("invalid-data");
+ if(data.period!=="2026/2"||!Array.isArray(data.documents)||data.documents.length!==3||!Array.isArray(data.records))throw new Error("invalid-data");
+ var levels=data.documents.map(function(d){return d.education;}).sort().join(",");
+ if(levels!=="lisans,onlisans,ortaogretim")throw new Error("incomplete-education-tables");
  current=data;
  status.className="uyari";
  status.innerHTML="<b>ÖSYM KPSS-2026/2 kılavuz PDF'leri bulundu.</b><br>"+esc(data.note||"Kaynak PDF'leri otomatik kontrol edildi.")+"<br><b>Yapılandırılmış kadro verisi:</b> "+(data.structured_positions_ready?"Üç öğrenim düzeyinde doğrulandı":"Henüz tüm öğrenim düzeylerinde doğrulanmadı");
@@ -49,7 +51,7 @@ function render(){
   ' '+(current.structured_positions_ready?"Üç öğrenim düzeyi için tablo verisi doğrulandı.":"Veri kısmi olabilir; tüm öğrenim düzeyleri doğrulanmadı.")+'</p>'+
   visible.slice(0,100).map(function(x){
    var r=x.r,full=profile.length&&x.missing.length===0;
-   return '<article class="blok"><div class="blok-bas"><b>'+esc(r.title)+'</b><span class="rozet '+(full?"r-kesin":"r-yok")+'">'+(full?"Girilen kodların tamamı listede":profile.length?"Kısmi kod örtüşmesi":"Kod karşılaştırılmadı")+'</span></div><div style="padding:10px 12px"><b>'+esc(r.institution)+'</b> · '+esc(r.city)+'<br>Tercih kodu: <b>'+esc(r.program_code)+'</b> · Kontenjan: '+Number(r.quota||0)+'<br>Nitelik kodları: '+esc((r.qualification_codes||[]).join(", "))+(profile.length&&x.missing.length?'<br><span class="soluk">Profilinde bulunmayan kodlar: '+esc(x.missing.join(", "))+'</span>':"")+'<p><button class="btn ikinci" type="button" data-add="'+x.index+'">Tercih listeme ekle</button></p></div></article>';
+   return '<article class="blok"><div class="blok-bas"><b>'+esc(r.title)+'</b><span class="rozet '+(full?"r-kesin":"r-yok")+'">'+(full?"Kodların tamamı tabloda":profile.length?"Kısmi kod örtüşmesi":"Kod karşılaştırılmadı")+'</span></div><div style="padding:10px 12px"><b>'+esc(r.institution)+'</b> · '+esc(r.city)+'<br>Tercih kodu: <b>'+esc(r.program_code)+'</b> · Kontenjan: '+Number(r.quota||0)+'<br>Nitelik kodları: '+esc((r.qualification_codes||[]).join(", "))+(profile.length&&x.missing.length?'<br><span class="soluk">Profilinde bulunmayan kodlar: '+esc(x.missing.join(", "))+'</span>':"")+'<p><button class="btn ikinci" type="button" data-add="'+x.index+'">Tercih listeme ekle</button></p></div></article>';
   }).join("")+(visible.length>100?'<p class="soluk">İlk 100 kayıt gösteriliyor. Şehir veya nitelik kodu alanını daraltarak listeyi küçültebilirsin.</p>':"")+
   (!visible.length?'<p class="soluk">Bu öğrenim ve şehir filtresinde kodlarınla örtüşen kadro bulunamadı. Kodların ve filtrelerin doğruluğunu kontrol et.</p>':"");
 }
