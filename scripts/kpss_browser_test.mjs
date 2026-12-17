@@ -37,8 +37,9 @@ try {
   assert.deepEqual(defaults, { education: "", score: "", program: "" }, "page must not prefill personal data");
   for (const [level, exp] of Object.entries(expected)) {
     await page.locator("#ogr").selectOption(level);
-    const programName = Object.values(data.catalogs.programs[level])[0];
-    assert(programName, level + " sample program name missing");
+    const mappedProgramCode = Object.keys(data.program_qualification_map[level] || {})[0];
+    const programName = data.catalogs.programs[level][mappedProgramCode];
+    assert(programName, level + " mapped sample program name missing");
     await page.locator("#bolum").fill(programName);
     await page.locator("#autoBuild").click();
     await page.waitForFunction(() => /kadro satırı kontrol edildi/.test(document.querySelector("#autoSummary").textContent), { timeout: 10000 });
