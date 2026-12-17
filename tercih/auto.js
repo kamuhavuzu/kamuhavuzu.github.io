@@ -176,7 +176,7 @@ function build(){
  if(plan.total!==30){showInputError(["bolum1","bolum2","bolum3"],"Üç bölümün tercih sayıları toplamı 30 olmalı. Şu an toplam: "+plan.total+". Sayıları düzelterek toplamı 30 yap.");return}
  var scoreRaw=String($("puan").value||"").trim(),scoreValue=Number(scoreRaw.replace(",", "."));if(!scoreRaw||!Number.isFinite(scoreValue)||scoreValue<0||scoreValue>100){showInputError("puan","Geçerli bir KPSS puanı girmedin. 0 ile 100 arasında puan yaz.");return}
  if((!selectedProgram||selectedProgram==="__manual__"&&!name)&&!manual.length){showInputError(selectedProgram==="__manual__"?"bolumManual":"bolum","Mezuniyet programını seçmedin. Listeden bölümünü seç; listede yoksa “Bölümümü kendim yazacağım” seçeneğini seçip bölüm adını yaz.");return}
- $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
+ $("autoKpss").style.display="block";$("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
  dataPromise.then(function(d){
   if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
@@ -207,17 +207,63 @@ function build(){
   var resultArea=$("autoResults");if(resultArea)resultArea.scrollIntoView({behavior:"smooth",block:"start"});
  }).catch(function(e){$("autoSummary").textContent=e.message;$("autoResults").innerHTML=""});
 }
+
+function initWizard(){
+ var shell=$("kpssWizard"),grid=document.querySelector("#s1 .grid"),steps=8,current=0;
+ if(!shell||!grid)return;
+ var groups=[
+  ["ogr"],
+  ["puan","sira"],
+  ["bolum"],
+  ["nitelik","ekKosulKodlari"],
+  ["cinsiyet","yas","vatandas","askerlik","guvenlik"],
+  ["ehliyetSiniflari","ehliyetYil","vardiya","seyahat"],
+  ["il","limit"],
+  ["bolum1","bolum2","bolum3","riskSirasi"]
+ ];
+ groups.forEach(function(ids,index){
+  ids.forEach(function(id){var el=$(id);if(!el)return;var wrap=el.closest("#s1 .grid>div")||el.closest("#autoKpss .auto-plan")||el.closest("#autoKpss label")||el.parentElement;if(wrap)$("wizardStep"+index).appendChild(wrap)});
+ });
+ var cert=$("sert");if(cert){var label=Array.prototype.find.call(document.querySelectorAll("#s1>label"),function(x){return x.textContent.toLowerCase().indexOf("sertifika")>=0});if(label)$("wizardStep5").appendChild(label);$("wizardStep5").appendChild(cert)}
+ var note=$("not");if(note){var noteLabel=document.querySelector('#s1 label[for="not"]');if(noteLabel)$("wizardStep5").appendChild(noteLabel);$("wizardStep5").appendChild(note)}
+ var rek=$("rekabet");if(rek)$("wizardStep5").appendChild(rek);
+ var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
+ var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";$("wizardStep7").appendChild(build)}
+ var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belgelerini ve çalışma koşullarını belirt","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
+ function show(index){
+  current=Math.max(0,Math.min(steps-1,index));
+  for(var i=0;i<steps;i++)$("wizardStep"+i).hidden=i!==current;
+  $("wizardStepName").textContent=names[current];$("wizardStepCount").textContent=(current+1)+" / "+steps;
+  $("wizardProgress").firstElementChild.style.width=((current+1)/steps*100)+"%";
+  $("wizardBack").hidden=current===0;
+  $("wizardNext").hidden=current===steps-1;
+  if(current===steps-1){$("autoBuild").hidden=false;$("autoBuild").style.display="block";$("autoBuild").classList.add("btn","auto-build-btn")}
+  var first=$("wizardStep"+current).querySelector("input,select");if(first&&current!==0)first.focus({preventScroll:true});
+ }
+ function validate(index){
+  if(index===0&&!$("ogr").value){showInputError("ogr","Önce öğrenim düzeyini seçmelisin.");return false}
+  if(index===1){var v=String($("puan").value||"").trim(),n=Number(v.replace(",","."));if(!v||!Number.isFinite(n)||n<0||n>100){showInputError("puan","0 ile 100 arasında geçerli bir KPSS puanı gir.");return false}}
+  if(index===2){var p=$("bolum").value,m=$("bolumManual").value.trim(),codes=codesOf($("nitelik").value);if((!p||p==="__manual__"&&!m)&&!codes.length){showInputError(p==="__manual__"?"bolumManual":"bolum","Bölümünü seç veya listede yoksa kendin yaz. Nitelik kodu girdiysen bu alanı atlayabilirsin.");return false}}
+  return true;
+ }
+ $("wizardNext").addEventListener("click",function(){if(validate(current))show(current+1)});
+ $("wizardBack").addEventListener("click",function(){show(current-1)});
+ $("ogr").addEventListener("change",function(){refreshPrograms()});
+ show(0);
+}
+
 function sortRows(a,b){
  var wanted=String($("il").value||"").split(",").map(norm).filter(Boolean);
  var score=function(x){return wanted.some(function(w){return norm(x.r.city).indexOf(w)>=0})?1:0};
  return score(b)-score(a)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code);
 }
-$("ogr").addEventListener("change",refreshPrograms);
+
 $("bolum").addEventListener("change",function(){var manual=this.value==="__manual__";$("bolumManualWrap").hidden=!manual;if(manual)$("bolumManual").focus()});
 $("autoBuild").addEventListener("click",build);
 ["ogr","puan","bolum","bolumManual","bolum1","bolum2","bolum3"].forEach(function(id){var el=$(id);if(el)el.addEventListener("input",clearInputErrors),el.addEventListener("change",clearInputErrors)});
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 ["bolum1","bolum2","bolum3","riskSirasi"].forEach(function(id){$(id).addEventListener("change",function(){var p=preferencePlan();$("dagilimToplam").textContent="Toplam: "+p.total+" / 30";$("dagilimToplam").style.color=p.total===30?"#087f78":"#c94b58"})});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
+initWizard();
 window.KHAutoReport=function(){var main=chosen.map(function(x,i){var r=x.r,labels={zor:"Zor",orta:"Orta",kolay:"Kolay"};return (i+1)+". ["+(x.section+1)+". Bölüm / "+labels[x.level]+"] "+r.institution+" — "+r.title+" | "+r.city+" | Kontenjan: "+r.quota+" | Tercih kodu: "+r.program_code+" | Nitelik kodları: "+r.qualification_codes.join(", ")}).join("\n");var pending=review.map(function(x){return x.r.program_code+" "+x.r.institution+" — "+x.r.title+" | Kontrol edilecek: "+x.unknown.join(", ")}).join("\n");return "UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR\n"+(main||"Henüz doğrulanmış kadro yok.")+"\n\nEK KOŞUL İNCELEMESİ GEREKENLER\n"+(pending||"Yok.")};
 })();
