@@ -286,14 +286,6 @@ def main():
                     if label and label in normalized_description:
                         mapped.setdefault(program_code, []).append(qualification_code)
         program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
-    program_qualification_map={}
-    for level, program_catalog in catalogs["programs"].items():
-        program_codes=set(program_catalog)
-        mapped={}
-        for qualification_code, description in catalogs["qualifications"].get(level, {}).items():
-            for program_code in set(re.findall(r"(?<!\d)\d{4}(?!\d)", description)) & program_codes:
-                mapped.setdefault(program_code, []).append(qualification_code)
-        program_qualification_map[level]={k:sorted(set(v)) for k,v in mapped.items()}
     counts={level:sum(1 for r in records if r["education"]==level) for level in parsed_levels}
     structured=len(parsed_levels)==3 and not parse_errors and len(records)>0
     result={
