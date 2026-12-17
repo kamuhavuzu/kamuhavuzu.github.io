@@ -1,6 +1,10 @@
 (function(){
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
+var dataPromise=dataPromise.then(function(d){
+  if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
+function refreshPrograms(){var list=$("programSecenekleri"),edu=$("ogr").value;if(!list)return;var table=(catalogs.programs&&catalogs.programs[edu])||{};list.innerHTML=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))}).map(function(code){return '<option value="'+esc(table[code])+'"></option>'}).join("")}
+
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function codesOf(s){return (String(s||"").match(/\b\d{4}\b/g)||[]).filter(function(v,i,a){return a.indexOf(v)===i})}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -144,6 +148,7 @@ function sortRows(a,b){
  var score=function(x){return wanted.some(function(w){return norm(x.r.city).indexOf(w)>=0})?1:0};
  return score(b)-score(a)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code);
 }
+$("ogr").addEventListener("change",refreshPrograms);
 $("autoBuild").addEventListener("click",build);
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
