@@ -33,7 +33,11 @@ positions.addEventListener("click",function(e){
  if(window.KHAddPosition&&window.KHAddPosition(r)){b.textContent="Eklendi ✓";b.disabled=true}
 });
 function render(){
- if(!current||!Array.isArray(current.records)||!current.records.length){
+ if(!current)return;
+ if(!current.structured_positions_ready){
+  positions.innerHTML='<p class="soluk">Üç öğrenim düzeyindeki kadro tablolarının tamamı doğrulanmadan otomatik kadro eşleşmesi gösterilmiyor. Resmî PDF bağlantılarını açıp şartları doğrudan kontrol et.</p>';return;
+ }
+ if(!Array.isArray(current.records)||!current.records.length){
   positions.innerHTML='<p class="soluk">ÖSYM PDF arşivi hazır; kadro satırları henüz güvenilir biçimde ayrıştırılamadı. Sistem yanlış kadro üretmemek için otomatik eşleşme göstermiyor.</p>';return;
  }
  var edu=val("ogr")||"lisans",profile=codes(val("nitelik")),wanted=val("il").toLocaleLowerCase("tr");
