@@ -7,7 +7,7 @@ function codesOf(s){return (String(s||"").match(/\b\d{4}\b/g)||[]).filter(functi
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function eduCodes(edu,name,manual){var out=manual.filter(function(c){return Number(c)>=3000&&Number(c)<=3999});PROGRAMS.forEach(function(p){if(p.names.some(function(n){return norm(name).indexOf(norm(n))>=0})&&out.indexOf(p.code)<0)out.push(p.code)});if(edu==="onlisans"&&out.indexOf("3001")<0)out.push("3001");return out}
 function build(){
- var edu=$("ogr").value,name=$("bolum").value,manual=codesOf($("nitelik").value),special=codesOf($("ekKosulKodlari").value),wanted=norm($("il").value),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30)),education=eduCodes(edu,name,manual);
+ var certs=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});if(certs.indexOf("b")>=0&&special.indexOf("6506")<0)special.push("6506");if(certs.indexOf("bil")>=0&&special.indexOf("6225")<0)special.push("6225");var edu=$("ogr").value,name=$("bolum").value,manual=codesOf($("nitelik").value),special=codesOf($("ekKosulKodlari").value),wanted=norm($("il").value),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30)),education=eduCodes(edu,name,manual);
  if(!name&&!education.length){$("autoSummary").textContent="Önce mezuniyet programını veya resmî öğrenim kodunu gir.";return}
  if(!education.length){$("autoSummary").textContent="Bu program için otomatik kod eşleşmesi yok. ÖSYM mezun olunan program tablosundan kodunu bulup nitelik alanına gir.";return}
  $("autoSummary").textContent="ÖSYM KPSS-2026/2 kadroları taranıyor…";

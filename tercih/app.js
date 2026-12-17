@@ -2,7 +2,7 @@
 "use strict";
 var V=window.VERI||{},$=function(id){return document.getElementById(id)};
 var OGR={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
-var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["e","E sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik sertifikası"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım / itfaiye belgesi"],["bil","Bilgisayar işletmenliği belgesi"],["yd","Yabancı dil belgesi"],["ask","Askerlik yapıldı / muaf"]];
+var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["e","E sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik sertifikası"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım / itfaiye belgesi"],["bil","MEB onaylı bilgisayar işletmenliği sertifikası"],["yd","Yabancı dil belgesi"],["ask","Askerlik yapıldı / muaf"]];
 var HAZIR={dengeli:["zor","zor","orta","orta","kesin","kesin"],cesur:["zor","zor","zor","orta","orta","kesin"],guvenli:["zor","orta","orta","kesin","kesin","kesin"]};
 var AD={zor:"Altında",orta:"Aralıkta",kesin:"Üstünde"};
 var ST={plan:HAZIR.dengeli.slice(),p:{ogr:"lisans",puan:"",sira:"",bolum:"",nitelik:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
