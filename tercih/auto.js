@@ -162,9 +162,10 @@ function render(){
  $("autoResults").innerHTML=out||'<p class="soluk">Bu profile göre doğrulanabilir kadro bulunamadı. Mezuniyet programı ve aday koşullarını kontrol et.</p>';
 }
 function showInputError(ids,message){
- document.querySelectorAll("#autoKpss .input-error").forEach(function(el){el.classList.remove("input-error");el.removeAttribute("aria-invalid")});
- document.querySelectorAll("#autoKpss .input-error-label").forEach(function(el){el.classList.remove("input-error-label")});
- var first=null;(Array.isArray(ids)?ids:[ids]).forEach(function(id){var el=$(id);if(el){el.classList.add("input-error");el.setAttribute("aria-invalid","true");if(!first)first=el;var label=document.querySelector('#autoKpss label[for="'+id+'"]');if(label)label.classList.add("input-error-label")}});
+ $("autoKpss").style.display="block";
+ document.querySelectorAll("#s1 .input-error,#autoKpss .input-error").forEach(function(el){el.classList.remove("input-error");el.removeAttribute("aria-invalid")});
+ document.querySelectorAll("#s1 .input-error-label,#autoKpss .input-error-label").forEach(function(el){el.classList.remove("input-error-label")});
+ var first=null;(Array.isArray(ids)?ids:[ids]).forEach(function(id){var el=$(id);if(el){el.classList.add("input-error");el.setAttribute("aria-invalid","true");if(!first)first=el;var label=document.querySelector('label[for="'+id+'"]');if(label)label.classList.add("input-error-label")}});
  $("autoSummary").innerHTML='<div class="validation-alert" role="alert" aria-live="assertive"><strong>⚠️ Eksik veya hatalı bilgi!</strong><p>'+esc(message)+'</p><p>Lütfen kırmızı ile işaretlenen alanı düzeltip tekrar deneyin.</p></div>';
  if(first){first.scrollIntoView({behavior:"smooth",block:"center"});first.focus({preventScroll:true})}
 }
@@ -219,7 +220,7 @@ function initWizard(){
   ["cinsiyet","yas","vatandas","askerlik","guvenlik"],
   ["ehliyetSiniflari","ehliyetYil","vardiya","seyahat"],
   ["il","limit"],
-  ["bolum1","bolum2","bolum3","riskSirasi"]
+  []
  ];
  groups.forEach(function(ids,index){
   ids.forEach(function(id){var el=$(id);if(!el)return;var wrap=el.closest("#s1 .grid>div")||el.closest("#autoKpss .auto-plan")||el.closest("#autoKpss label")||el.parentElement;if(wrap)$("wizardStep"+index).appendChild(wrap)});
@@ -228,7 +229,7 @@ function initWizard(){
  var note=$("not");if(note){var noteLabel=document.querySelector('#s1 label[for="not"]');if(noteLabel)$("wizardStep5").appendChild(noteLabel);$("wizardStep5").appendChild(note)}
  var rek=$("rekabet");if(rek)$("wizardStep5").appendChild(rek);
  var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
- var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";$("wizardStep7").appendChild(build)}
+ var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";build.hidden=true;$("wizardStep7").appendChild(build)}
  var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belgelerini ve çalışma koşullarını belirt","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
  function show(index){
   current=Math.max(0,Math.min(steps-1,index));
@@ -237,7 +238,8 @@ function initWizard(){
   $("wizardProgress").firstElementChild.style.width=((current+1)/steps*100)+"%";
   $("wizardBack").hidden=current===0;
   $("wizardNext").hidden=current===steps-1;
-  if(current===steps-1){$("autoBuild").hidden=false;$("autoBuild").style.display="block";$("autoBuild").classList.add("btn","auto-build-btn")}
+  $("autoBuild").hidden=current!==steps-1;
+  if(current===steps-1){$("autoBuild").style.display="block";$("autoBuild").classList.add("btn","auto-build-btn")}
   var first=$("wizardStep"+current).querySelector("input,select");if(first&&current!==0)first.focus({preventScroll:true});
  }
  function validate(index){
