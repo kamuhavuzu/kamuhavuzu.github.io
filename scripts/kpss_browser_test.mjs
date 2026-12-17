@@ -81,12 +81,13 @@ try {
   await page.locator("#bolum").fill("İnsan Kaynakları");
   await page.locator("#cinsiyet").selectOption("erkek");
   await page.locator("#guvenlik").selectOption("silahsiz");
+  await page.locator("#ekKosulKodlari").fill("7303");
   await page.locator('#sert input[data-s="bil"]').check();
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
   let specialText = await page.locator("#autoResults").innerText();
   assert(specialText.includes("202010234"), "MEB computer-operator certificate was not applied to the matching position");
-  assert(specialText.includes("7303"), "complex security condition was not retained for manual review");
+  assert(specialText.includes("7303") && specialText.includes("73xx kodu ayrıntılı özel başvuru koşulu içerir"), "manual entry must not bypass the detailed 73xx review");
   await page.locator("#cinsiyet").selectOption("kadin");
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
