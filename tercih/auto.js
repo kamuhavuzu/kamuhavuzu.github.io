@@ -114,7 +114,7 @@ function build(){
  chosen=[];review=[];excluded=[];
  var edu=$("ogr").value,name=$("bolum").value.trim(),manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),limit=Math.max(1,Math.min(30,parseInt($("limit").value,10)||30));
  if(!edu){$("autoSummary").textContent="Önce öğrenim düzeyini seç.";return}
- if(!name&&!manual.some(function(c){return isEduCode(c,edu)||(window.KPSS_PROGRAM_MAP&&window.KPSS_PROGRAM_MAP[edu]&&window.KPSS_PROGRAM_MAP[edu][c])})){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
+ if(!name&&!manual.length){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
  $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
  fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
