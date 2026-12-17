@@ -204,6 +204,36 @@ a{color:#087f78;text-underline-offset:3px}
 #autoKpss .auto-plan-grid input{margin-top:7px;border-color:#e5a56b!important}
 @media(max-width:600px){#s1 .form-guide{display:grid;gap:8px}#s1 .grid>div{padding:10px}#s1 input,#s1 select{min-height:49px}}
 
+
+/* Adım adım KPSS tercih sihirbazı */
+#s1 .form-guide{display:none!important}
+#s1 .wizard-shell{background:linear-gradient(145deg,#f7fcfb,#fff);border:1px solid #d5e9e3;border-radius:20px;padding:20px;max-width:760px;margin:16px auto 8px;box-shadow:0 12px 34px rgba(16,94,82,.08)}
+#s1 .wizard-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+#s1 .wizard-kicker{display:block;font-size:10px;letter-spacing:1.2px;color:#0b8a80;font-weight:850}
+#s1 .wizard-top strong{display:block;color:#244b48;font-size:17px;margin-top:2px}
+#s1 .wizard-top>b{font-size:13px;color:#58716e;background:#e8f5f1;padding:7px 10px;border-radius:9px;white-space:nowrap}
+#s1 .wizard-progress{height:7px;background:#e5efec;border-radius:99px;overflow:hidden;margin:13px 0 23px}
+#s1 .wizard-progress i{display:block;height:100%;width:12.5%;background:linear-gradient(90deg,#087f78,#21b4a3);border-radius:99px;transition:width .25s}
+#s1 .wizard-step-fields{min-height:170px}
+#s1 .wizard-step-fields>div{background:#fff;border:1px solid #dceae6;border-radius:13px;padding:14px;margin:10px 0}
+#s1 .wizard-step-fields label{font-size:14px;color:#294c48;margin:0 0 8px}
+#s1 .wizard-step-fields input:not([type=checkbox]),#s1 .wizard-step-fields select{min-height:50px;font-size:16px}
+#s1 .wizard-step-fields .chips{margin-top:10px}
+#s1 .wizard-step-fields>label{display:block;margin:14px 0 7px}
+#s1 .wizard-step-fields .auto-plan{background:#f4faf8;border:1px solid #d5e9e3;border-radius:14px;padding:15px;margin-top:14px}
+#s1 .wizard-step-fields .auto-plan h3{margin-top:0}
+#s1 .wizard-step-fields .auto-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+#s1 .wizard-step-fields .auto-plan-grid label{background:#fff8f1;border:1px solid #f0c79e;border-radius:11px;padding:10px;color:#7d4517}
+#s1 .wizard-step-fields .auto-plan-grid input{margin-top:7px}
+#s1 .wizard-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+#s1 .wizard-nav button{min-height:48px}
+#s1 #wizardNext{background:linear-gradient(120deg,#e97818,#f5a12e);border-color:#df7417;box-shadow:0 5px 13px rgba(226,119,25,.24);font-weight:850}
+#s1 #wizardNext:hover{background:linear-gradient(120deg,#d96810,#eb8c1d)}
+#s1 .wizard-hint{text-align:center;font-size:12px;color:#718583;margin:13px 0 0}
+#autoKpss{display:none}
+#autoKpss #autoClear{display:none}
+@media(max-width:560px){#s1 .wizard-shell{padding:15px;margin:12px -2px 5px}#s1 .wizard-step-fields{min-height:150px}#s1 .wizard-step-fields .auto-plan-grid{grid-template-columns:1fr}#s1 .wizard-nav button{flex:1}}
+
 </style>
 </head>
 <body>
@@ -309,6 +339,23 @@ a{color:#087f78;text-underline-offset:3px}
 <section class="kart" id="s1">
   <h2>1) Aday bilgilerini doldur</h2>
   <div class="form-guide"><strong>Nasıl dolduracağım?</strong><span><i class="guide-dot required-dot"></i> Kırmızı etiketli alanlar zorunlu — mutlaka doldur.</span><span><i class="guide-dot optional-dot"></i> Gri etiketli alanlar isteğe bağlı — bilmiyorsan boş bırakabilirsin.</span></div>
+
+  <div class="wizard-shell" id="kpssWizard">
+    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL TERCİH ASİSTANI</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
+    <div class="wizard-progress" id="wizardProgress"><i></i></div>
+    <div class="wizard-content" id="wizardContent">
+      <div class="wizard-step-fields" id="wizardStep0"></div>
+      <div class="wizard-step-fields" id="wizardStep1" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep2" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep3" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep4" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep5" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep6" hidden></div>
+      <div class="wizard-step-fields" id="wizardStep7" hidden></div>
+    </div>
+    <div class="wizard-nav"><button type="button" class="btn ikinci" id="wizardBack" hidden>← Geri</button><button type="button" class="btn" id="wizardNext">Devam et →</button></div>
+    <p class="wizard-hint">Bilgilerini adım adım gir. İsteğe bağlı alanları boş bırakabilir veya atlayabilirsin.</p>
+  </div>
   <div class="grid">
     <div><label for="ogr">Öğrenim düzeyi <span class="field-tag required-tag">ZORUNLU</span></label>
       <select id="ogr"><option value="">Öğrenim düzeyini seç</option><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
