@@ -20,6 +20,7 @@ function profileCodes(p,extraDescriptions){
  if(p.guvenlik==="silahsiz"||p.guvenlik==="silahli")add("6551");
  var checked=Array.prototype.slice.call(document.querySelectorAll("#sert input[data-s]:checked")).map(function(x){return x.dataset.s});
  if(checked.indexOf("b")>=0)add("6506");
+ if(checked.indexOf("guv")>=0)add("6551");
  if(checked.indexOf("bil")>=0)add("6225");
  return{manual:manual,auto:auto,checked:checked};
 }
@@ -69,6 +70,11 @@ function evaluateCode(code,p,ctx){
   if(t.indexOf("silahli")>=0&&p.guvenlik!=="silahli")return{state:"no",why:"Silahlı kimlik kartı şartı karşılanmıyor.",desc:desc};
   return{state:"yes",why:"Özel güvenlik kimlik kartı bilgisi eşleşti.",desc:desc};
  }
+ if(t.indexOf("d sinifi surucu")>=0&&ctx.checked.indexOf("d")>=0)return{state:"yes",why:"D sınıfı sürücü belgesi bildirildi.",desc:desc};
+ if(t.indexOf("e sinifi surucu")>=0&&ctx.checked.indexOf("e")>=0)return{state:"yes",why:"E sınıfı sürücü belgesi bildirildi.",desc:desc};
+ if(t.indexOf("src")>=0&&ctx.checked.indexOf("src")>=0)return{state:"yes",why:"SRC belgesi bildirildi.",desc:desc};
+ if(t.indexOf("is makinesi operator")>=0&&ctx.checked.indexOf("op")>=0)return{state:"yes",why:"İş makinesi operatör belgesi bildirildi.",desc:desc};
+ if((t.indexOf("ilk yardim")>=0||t.indexOf("itfaiye")>=0)&&ctx.checked.indexOf("ilk")>=0)return{state:"yes",why:"İlk yardım/itfaiye belgesi bildirildi.",desc:desc};
  if(t.indexOf("b sinifi surucu")>=0||t.indexOf("b sinif")>=0&&t.indexOf("surucu")>=0){
   return{state:ctx.auto.indexOf("6506")>=0?"yes":"unknown",why:"B sınıfı sürücü belgesi kontrolü.",desc:desc};
  }
