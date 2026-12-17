@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#0b2a4a">
+<meta name="theme-color" content="#087f78">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kişiye Özel KPSS Tercih Danışmanı | KamuHavuzu</title>
 <meta name="description" content="Öğrenim düzeyin, bölümün, KPSS puanın ve koşullarına göre güncel ÖSYM kadrolarından kişiye özel tercih listesi oluştur.">
@@ -60,6 +60,32 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
 #s2,#s2b{display:none!important} .otomatik-tercih{border:1px solid var(--cizgi);border-radius:14px;padding:14px;margin-top:12px;background:var(--ana2)} .otomatik-tercih h3{margin:0 0 8px;font-size:17px} footer{max-width:880px;margin:auto;padding:8px 16px 40px;color:var(--soluk);font-size:13px}
 .say{display:flex;gap:10px;flex-wrap:wrap}.say div{flex:1 1 140px;background:var(--bg);border-radius:12px;padding:10px;text-align:center}.say b{display:block;font-size:22px}
 @media print{.ust,.noprint,.ok{display:none!important}body{background:#fff}}
+
+/* KamuHavuzu Turkuaz & Beyaz arayüz */
+:root{color-scheme:light;--bg:#f4fbf9;--kart:#ffffff;--yazi:#26383a;--soluk:#647879;--cizgi:#dcebe7;--ana:#087f78;--ana2:#e4f5f1;--zor:#d94b59;--orta:#c17a28;--kesin:#07877f;--zor-bg:#fff0f1;--orta-bg:#fff6e9;--kesin-bg:#e5f6f2;--yok:#849796}
+@media(prefers-color-scheme:dark){:root:not([data-tema="acik"]){color-scheme:light;--bg:#f4fbf9;--kart:#ffffff;--yazi:#26383a;--soluk:#647879;--cizgi:#dcebe7;--ana:#087f78;--ana2:#e4f5f1;--zor-bg:#fff0f1;--orta-bg:#fff6e9;--kesin-bg:#e5f6f2}}
+body{background:var(--bg);color:var(--yazi)}
+.ust{background:linear-gradient(115deg,#087f78,#16a394);border-bottom:0;box-shadow:0 2px 12px rgba(8,127,120,.12)}
+.ana-link{background:#fff;color:#087f78}
+main{max-width:920px;padding:20px 16px}
+h1{color:#204748;letter-spacing:-.45px}
+h2{color:#245451}
+.kart{border-color:var(--cizgi);border-radius:18px;box-shadow:0 5px 18px rgba(25,91,82,.045)}
+.mk{border-color:var(--cizgi);border-radius:16px;background:#fff}
+.mk.z,.mk.o,.mk.k{border-width:1px}
+input,select,textarea{background:#fbfefd;border-color:#d5e7e2;border-radius:11px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(8,127,120,.18);border-color:#0b988d}
+.chips label{background:#f7fcfa;border-color:#dcebe7}
+.btn{background:#07877f;color:#fff;border-radius:12px;box-shadow:0 3px 8px rgba(8,127,120,.13)}
+.btn:hover{background:#066f69}
+.btn.ikinci{background:#e3f4f0;color:#08756f;box-shadow:none}
+.blok-bas{background:#e8f6f2}
+.plan-sat,.auto-card{border-color:var(--cizgi);border-radius:14px}
+.say div{background:#eaf7f4}
+.otomatik-tercih{background:#edf8f5;border-color:#cfe9e2}
+.uyari{border-radius:13px}
+footer{max-width:920px}
+@media(max-width:560px){main{padding:14px 12px}.kart{padding:14px;margin:12px 0}.ust div{padding:10px 12px}}
 </style>
 </head>
 <body>
