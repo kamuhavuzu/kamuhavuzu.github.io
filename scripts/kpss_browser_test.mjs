@@ -72,6 +72,7 @@ try {
     await page.locator("#rapor").click();
     const report = await page.locator("#cikti").innerText();
     assert(report.includes("OTOMATİK ÖSYM KADRO LİSTESİ"), level + " generated positions are missing from the report");
+    assert(report.includes("UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR"), level + " automatic candidate results were not included in the report");
     await page.evaluate(() => localStorage.removeItem("khr_durum_v2"));
     await page.reload({ waitUntil: "networkidle" });
   }
