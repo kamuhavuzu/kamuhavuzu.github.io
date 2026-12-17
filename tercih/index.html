@@ -189,6 +189,14 @@ a{color:#087f78;text-underline-offset:3px}
 
 <style>
 #autoKpss .auto-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.auto-plan{background:#f4fbf9;border:1px solid #dcebe7;border-radius:14px;padding:15px;margin:14px 0}
+.auto-plan h3{margin:0 0 5px;color:#245451}
+.auto-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.auto-plan-grid label{margin-top:6px}
+.auto-group{padding:12px 14px;margin:16px 0 6px;border-radius:12px;background:#eaf7f4;border-left:4px solid #087f78}
+.auto-group h3{margin:0;color:#245451}
+.auto-group p{margin:3px 0 0}
+@media(max-width:560px){.auto-plan-grid{grid-template-columns:1fr 1fr}}
 #autoKpss .auto-actions button{border:0;border-radius:10px;padding:11px 15px;font-weight:700}
 #autoKpss .auto-card{border:1px solid var(--cizgi);border-radius:12px;padding:12px;margin:10px 0;background:var(--kart)}
 #autoKpss .auto-card h3{font-size:16px;margin:0 0 5px}
@@ -234,6 +242,25 @@ a{color:#087f78;text-underline-offset:3px}
 <div class="auto-actions">
 <button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
 <button class="btn ikinci" id="autoClear">Listeyi temizle</button>
+</div>
+<div class="auto-plan">
+ <h3>30 tercihi kendin bölümlendir</h3>
+ <p class="soluk">Her bölümün sayısını sen belirle. Üç sayının toplamı 30 olmalı.</p>
+ <div class="auto-plan-grid">
+  <label>1. Bölüm<input id="bolum1" type="number" min="0" max="30" value="10"></label>
+  <label>2. Bölüm<input id="bolum2" type="number" min="0" max="30" value="10"></label>
+  <label>3. Bölüm<input id="bolum3" type="number" min="0" max="30" value="10"></label>
+ </div>
+ <label for="riskSirasi">Bölümlerin zorluk düzeni</label>
+ <select id="riskSirasi">
+  <option value="zor_kolay">Zordan kolaya (zor · orta · kolay)</option>
+  <option value="kolay_zor">Kolaydan zora (kolay · orta · zor)</option>
+  <option value="hepsi_zor">Hepsi zor</option>
+  <option value="hepsi_orta">Hepsi orta</option>
+  <option value="hepsi_kolay">Hepsi kolay</option>
+ </select>
+ <p id="dagilimToplam" class="soluk">Toplam: 30 / 30</p>
+ <p class="soluk">Zor/orta/kolay sınıflandırması, girilen KPSS puanının aynı unvanın geçmiş en düşük–en yüksek puan aralığıyla karşılaştırılmasıdır. Bu, gerçek yerleşme olasılığı değildir. Geçmiş verisi bulunmayan kadrolar yanlış sınıflandırılmamak için bölümlere eklenmez.</p>
 </div>
 <div id="autoSummary" class="uyari">Önce profilini doldur. Karşıladığın özel nitelik kodlarını da gir; ardından gerçek kadroları getir.</div>
 <div id="autoResults"></div>
