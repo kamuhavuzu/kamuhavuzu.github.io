@@ -64,15 +64,17 @@ function evaluateCode(code,p,ctx){
   return{state:p.vatandas==="evet"?"yes":"no",why:p.vatandas==="evet"?"Vatandaşlık koşulu eşleşti.":"Vatandaşlık koşulu karşılanmıyor.",desc:desc};
  }
  if(t.indexOf("yas")>=0&&/\d/.test(desc)){
-  var m=desc.match(/(\d{1,2})\s*yaşını\s*doldurmamış/i)||desc.match(/(\d{1,2})\s*yaşından\s*gün\s*almamış/i)||desc.match(/(\d{1,2})\s*yaşından\s*büyük\s*olmamak/i);
+  var inclusive=desc.match(/(\d{1,2})\s*yaşından\s*büyük\s*olmamak/i);
+  var m=desc.match(/(\d{1,2})\s*yaşını\s*doldurmamış/i)||desc.match(/(\d{1,2})\s*yaşından\s*gün\s*almamış/i);
   var min=desc.match(/en az\s*(\d{1,2})\s*yaş/i)||desc.match(/(\d{1,2})\s*yaşını\s*doldurmuş/i);
   if(!p.yas)return{state:"unknown",why:"Yaş sınırı var; adayın yaşı belirtilmedi.",desc:desc};
   if(m)return{state:age<Number(m[1])?"yes":"no",why:age<Number(m[1])?"Yaş koşulu eşleşti.":"Yaş sınırı karşılanmıyor.",desc:desc};
+  if(inclusive)return{state:age<=Number(inclusive[1])?"yes":"no",why:age<=Number(inclusive[1])?"Azami yaş koşulu eşleşti.":"Azami yaş sınırı karşılanmıyor.",desc:desc};
   if(min)return{state:age>=Number(min[1])?"yes":"no",why:age>=Number(min[1])?"Asgari yaş koşulu eşleşti.":"Asgari yaş koşulu karşılanmıyor.",desc:desc};
  }
  if(t.indexOf("askerlik")>=0){
   if(!p.askerlik)return{state:"unknown",why:"Askerlik bilgisi belirtilmedi.",desc:desc};
-  if(t.indexOf("yapmis")>=0)return{state:(p.askerlik==="yapildi"||p.askerlik==="muaf")?"yes":"no",why:"Askerlik şartı aday bilgisiyle karşılaştırıldı.",desc:desc};
+  if(t.indexOf("yapmis")>=0){var militaryOK=t.indexOf("muaf")>=0?(p.askerlik==="yapildi"||p.askerlik==="muaf"):p.askerlik==="yapildi";return{state:militaryOK?"yes":"no",why:"Askerlik şartı aday bilgisiyle karşılaştırıldı.",desc:desc};}
   if(t.indexOf("ilisigi bulunmamak")>=0||t.indexOf("ilisigi olmamak")>=0)return{state:(p.askerlik==="yapildi"||p.askerlik==="muaf"||p.askerlik==="tecilli")?"yes":"no",why:"Askerlikle ilişik şartı aday bilgisiyle karşılaştırıldı.",desc:desc};
  }
  if(t.indexOf("vardiya")>=0||t.indexOf("nobet")>=0||t.indexOf("gece calismasi")>=0){
