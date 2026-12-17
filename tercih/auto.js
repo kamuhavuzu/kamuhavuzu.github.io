@@ -54,12 +54,12 @@ function evaluateCode(code,p,ctx){
  var desc=(catalogs.special_conditions&&catalogs.special_conditions[code])||
           (catalogs.qualifications&&catalogs.qualifications[p.ogr]&&catalogs.qualifications[p.ogr][code])||"";
  var t=norm(desc),age=Number(p.yas);
- if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti.",desc:desc};
  if(/^73\d\d$/.test(code)&&code!=="7300")return{state:"unknown",why:"Bu 73xx kodu ayrıntılı özel başvuru koşulu içerir; tüm alt şartlar otomatik doğrulanamıyor.",desc:desc};
  if(code==="7300"){
   if(!p.vardiya)return{state:"unknown",why:"Vardiyalı çalışma şartı için yanıt verilmedi.",desc:desc};
   return{state:p.vardiya==="evet"?"yes":"no",why:"Vardiyalı çalışma şartı karşılaştırıldı.",desc:desc};
  }
+ if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti.",desc:desc};
  if(ctx.auto.indexOf(code)>=0){
   if(code==="6551"&&p.guvenlik==="yok")return{state:"no",why:"Özel güvenlik kimlik kartı bulunmadığı belirtildi.",desc:desc};
   return{state:"yes",why:"Profildeki bilgiyle eşleşti.",desc:desc};
