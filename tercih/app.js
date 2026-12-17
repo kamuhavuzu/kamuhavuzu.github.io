@@ -5,8 +5,8 @@ var OGR={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
 var SERT=[["b","B sınıfı ehliyet"],["d","D sınıfı ehliyet"],["e","E sınıfı ehliyet"],["src","SRC belgesi"],["guv","Özel güvenlik sertifikası"],["op","İş makinesi operatör belgesi"],["ilk","İlk yardım / itfaiye belgesi"],["bil","MEB onaylı bilgisayar işletmenliği sertifikası"],["yd","Yabancı dil belgesi"],["ask","Askerlik yapıldı / muaf"]];
 var HAZIR={dengeli:["zor","zor","orta","orta","kesin","kesin"],cesur:["zor","zor","zor","orta","orta","kesin"],guvenli:["zor","orta","orta","kesin","kesin","kesin"]};
 var AD={zor:"Altında",orta:"Aralıkta",kesin:"Üstünde"};
-var ST={plan:HAZIR.dengeli.slice(),p:{ogr:"lisans",puan:"",sira:"",bolum:"",nitelik:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
-try{var old=JSON.parse(localStorage.getItem("khr_durum")||"null");if(old&&old.p&&Array.isArray(old.l)){ST=old;ST.plan=ST.plan||HAZIR.dengeli.slice();ST.p.nitelik=ST.p.nitelik||"";ST.p.sert=ST.p.sert||[];ST.l.forEach(function(x){x.kod=x.kod||"";x.nit=x.nit||""})}}catch(e){}
+var ST={plan:HAZIR.dengeli.slice(),p:{ogr:"lisans",puan:"",sira:"",bolum:"",nitelik:"",ekKosulKodlari:"",il:"",limit:"30",not:"",sert:[]},l:[],b:{}};
+try{var old=JSON.parse(localStorage.getItem("khr_durum")||"null");if(old&&old.p&&Array.isArray(old.l)){ST=old;ST.plan=ST.plan||HAZIR.dengeli.slice();ST.p.nitelik=ST.p.nitelik||"";ST.p.ekKosulKodlari=ST.p.ekKosulKodlari||"";ST.p.sert=ST.p.sert||[];ST.l.forEach(function(x){x.kod=x.kod||"";x.nit=x.nit||""})}}catch(e){}
 function save(){try{localStorage.setItem("khr_durum",JSON.stringify(ST))}catch(e){}}
 function score(s){var v=String(s==null?"":s).trim().replace(",",".");if(!/^\d{1,3}(?:\.\d{1,5})?$/.test(v))return null;var n=Number(v);return n>=0&&n<=100?n:null}
 function fmt(n){return Number(n).toFixed(2).replace(".",",")}
@@ -18,7 +18,7 @@ function periodsFor(title){var out=[];Object.keys(rows()).sort().reverse().forEa
 function compare(row){var p=score(ST.p.puan);if(p===null||!row.u||row.u==="__diger")return null;var history=periodsFor(row.u);if(!history.length)return null;var r=history[0],lv=p<r.min?"zor":p<=r.max?"orta":"kesin";return{lv:lv,d:r.d,kont:r.kont,min:r.min,max:r.max,history:history,metin:r.d+" verisinde bu unvan grubundaki "+r.kont+" yerleştirme kaydı için en küçük–en büyük puan "+fmt(r.min)+"–"+fmt(r.max)+". Senin puanın bu unvan aralığının "+(lv==="zor"?"altında":lv==="orta"?"içinde":"üstünde")+". Bu unvan toplamıdır; kurum/il/kadro kodu karşılaştırması değildir."}}
 function status(row){if(row.m)return row.m;var t=compare(row);return t?t.lv:null}
 function profile(){
- var p=ST.p;$("ogr").value=p.ogr;$("puan").value=p.puan;$("sira").value=p.sira;$("bolum").value=p.bolum;$("nitelik").value=p.nitelik;$("il").value=p.il;$("limit").value=p.limit;$("not").value=p.not;$("puanTuru").textContent="("+puanTuru()+")";
+ var p=ST.p;$("ogr").value=p.ogr;$("puan").value=p.puan;$("sira").value=p.sira;$("bolum").value=p.bolum;$("nitelik").value=p.nitelik;$("ekKosulKodlari").value=p.ekKosulKodlari||"";$("il").value=p.il;$("limit").value=p.limit;$("not").value=p.not;$("puanTuru").textContent="("+puanTuru()+")";
  $("sert").innerHTML=SERT.map(function(x){return '<label><input type="checkbox" data-s="'+x[0]+'"'+(p.sert.indexOf(x[0])>=0?" checked":"")+'> '+x[1]+'</label>'}).join("");
  $("kaynak").textContent=V.kaynak||"Kaynak bilgisi belirtilmemiş";
  var resmi=V.resmi2026_1||{},donemler=Object.keys(rows()).sort();
@@ -76,7 +76,7 @@ function titleOf(r){return r.u==="__diger"?(r.k||"Elle girilen unvan"):r.u||"Unv
 function report(){
  var p=ST.p,lines=ST.l.map(function(r,i){var t=compare(r);return (i+1)+". "+titleOf(r)+(r.x?" | "+r.x:"")+(r.kod?" | Tercih kodu: "+r.kod:"")+(r.nit?" | Nitelik kodları: "+r.nit:"")+" | "+(status(r)?AD[status(r)]:"Veri yok")+(t?" | "+t.metin:"")}).join("\n");
  var cert=p.sert.map(function(c){var x=SERT.filter(function(z){return z[0]===c})[0];return x?x[1]:c}).join(", ")||"Belirtilmedi";
- return "KAMUHAVUZU KPSS TERCİH ANALİZİ (resmî değildir; yerleşme garantisi/olasılığı vermez)\nÖğrenim: "+OGR[p.ogr]+" | Puan türü: "+puanTuru()+" | Puan: "+(p.puan||"-")+" | Sıralama: "+(p.sira||"-")+"\nMezuniyet programı: "+(p.bolum||"-")+" | Mezuniyet/nitelik kodları: "+(p.nitelik||"-")+" | İller: "+(p.il||"-")+"\nBelgeler: "+cert+" | Not: "+(p.not||"-")+"\n\nVERİ KAPSAMI\nOtomatik geçmiş puan karşılaştırması şu dönemleri kullanır: "+Object.keys(rows()).sort().join(", ")+". Veriler unvan bazında toplu aralıktır; kurum, il ve tercih kodu düzeyinde yerleşme olasılığı göstermez. Resmî KPSS-2026/1 tabloları araç içindeki bağlantılardan ayrıca açılabilir.\n\nARAŞTIRMA LİSTESİ\n"+(lines||"Henüz satır yok")+"\n\nKONTROL NOTU\n"+advice().out.map(function(x){return "- "+x[1].replace(/<[^>]+>/g,"")}).join("\n")+"\n\nGeçmiş puan aralıkları geleceği garanti etmez. Güncel ÖSYM kılavuzundaki tüm koşulları kontrol et; tercih sırasını gerçek önceliğine göre belirle.";
+ return "KAMUHAVUZU KPSS TERCİH ANALİZİ (resmî değildir; yerleşme garantisi/olasılığı vermez)\nÖğrenim: "+OGR[p.ogr]+" | Puan türü: "+puanTuru()+" | Puan: "+(p.puan||"-")+" | Sıralama: "+(p.sira||"-")+"\nMezuniyet programı: "+(p.bolum||"-")+ " | Mezuniyet/nitelik kodları: "+(p.nitelik||"-")+" | Karşıladığı özel koşul kodları: "+(p.ekKosulKodlari||"-")+" | İller: "+(p.il||"-")+"\nBelgeler: "+cert+" | Not: "+(p.not||"-")+"\n\nVERİ KAPSAMI\nOtomatik geçmiş puan karşılaştırması şu dönemleri kullanır: "+Object.keys(rows()).sort().join(", ")+". Veriler unvan bazında toplu aralıktır; kurum, il ve tercih kodu düzeyinde yerleşme olasılığı göstermez. Resmî KPSS-2026/1 tabloları araç içindeki bağlantılardan ayrıca açılabilir.\n\nARAŞTIRMA LİSTESİ\n"+(lines||"Henüz satır yok")+"\n\nKONTROL NOTU\n"+advice().out.map(function(x){return "- "+x[1].replace(/<[^>]+>/g,"")}).join("\n")+"\n\nGeçmiş puan aralıkları geleceği garanti etmez. Güncel ÖSYM kılavuzundaki tüm koşulları kontrol et; tercih sırasını gerçek önceliğine göre belirle.";
 }
 function copy(t,btn){var old=btn.textContent;function done(){btn.textContent="Kopyalandı ✓";setTimeout(function(){btn.textContent=old},1400)}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,function(){fallback(t,done)});else fallback(t,done)}
 function fallback(t,done){var x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();try{document.execCommand("copy");done()}catch(e){}x.remove()}
@@ -97,7 +97,7 @@ function build(){
  $("s2b").scrollIntoView({behavior:"smooth"});
 }
 document.addEventListener("input",function(e){
- var t=e.target,fields={ogr:"ogr",puan:"puan",sira:"sira",bolum:"bolum",nitelik:"nitelik",il:"il",limit:"limit",not:"not"};
+ var t=e.target,fields={ogr:"ogr",puan:"puan",sira:"sira",bolum:"bolum",nitelik:"nitelik",ekKosulKodlari:"ekKosulKodlari",il:"il",limit:"limit",not:"not"};
  if(fields[t.id]){ST.p[fields[t.id]]=t.value;if(t.id==="ogr"){ST.l=[];profile();plan()}if(t.id==="limit")plan();if(t.id==="puan")t.setCustomValidity(score(t.value)===null&&t.value.trim()?"0 ile 100 arasında geçerli puan gir.":"");save();renderList();return}
  if(t.dataset&&t.dataset.s){var at=ST.p.sert.indexOf(t.dataset.s);if(t.checked&&at<0)ST.p.sert.push(t.dataset.s);if(!t.checked&&at>=0)ST.p.sert.splice(at,1);save();return}
  if(t.dataset&&t.dataset.i!==undefined){var row=ST.l[Number(t.dataset.i)];if(!row)return;var key=t.dataset.a==="x"?"x":t.dataset.a==="kod"?"kod":t.dataset.a==="nit"?"nit":t.dataset.a==="k"?"k":"";if(key){row[key]=t.value;save()}}
