@@ -99,6 +99,28 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
   <div class="otomatik-tercih" id="otomatikTercih"><h3>🎯 Her adaya özel tercih listesi</h3><p>Bu araç tüm ziyaretçiler için aynı listeyi göstermez. Her adayın öğrenim düzeyi, mezuniyet programı, KPSS puanı, puan türü, sertifika ve diğer koşulları ayrı değerlendirilir.</p><p><b>Geliştirme durumu:</b> Otomatik kadro uygunluğu tamamlanıyor. Doğrulanmamış kadrolar sonuçlara eklenmeyecek; 30 uygun kadro bulunamazsa gerçek sayı gösterilecek.</p></div>
 </section>
 
+
+<style>
+#autoKpss .auto-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#autoKpss .auto-actions button{border:0;border-radius:10px;padding:11px 15px;font-weight:700}
+#autoKpss .auto-card{border:1px solid var(--cizgi);border-radius:12px;padding:12px;margin:10px 0;background:var(--kart)}
+#autoKpss .auto-card h3{font-size:16px;margin:0 0 5px}
+#autoKpss .auto-meta{font-size:13px;color:var(--soluk);margin:4px 0}
+#autoKpss .auto-warn{font-size:13px;background:var(--orta-bg);padding:8px;border-radius:8px;margin-top:8px}
+#autoKpss .auto-order{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin-top:8px}
+#autoKpss .auto-order button{border:1px solid var(--cizgi);background:var(--bg);border-radius:7px;padding:5px 9px;color:var(--yazi)}
+</style>
+<section class="kart" id="autoKpss">
+<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
+<p class="soluk">Sistem ÖSYM'nin güncel kadro kodlarını kullanır. Mezuniyet programı eşleşmesi ile diğer özel koşullar ayrı değerlendirilir. Kontrol edilmemiş şartı olan kadro kesin uygun diye gösterilmez.</p>
+<div class="auto-actions">
+<button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
+<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
+</div>
+<div id="autoSummary" class="uyari">Öğrenim düzeyini ve mezuniyet programını girip “gerçek kadroları getir” düğmesine bas.</div>
+<div id="autoResults"></div>
+</section>
+
 <section class="kart" id="s1">
   <h2>1) Profilin</h2>
   <div class="grid">
@@ -157,6 +179,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="guide.js"></script>
+<script src="auto.js"></script>
 
 </body>
 </html>
