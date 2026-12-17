@@ -1,8 +1,7 @@
 (function(){
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
-var dataPromise=dataPromise.then(function(d){
-  if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
+var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
 function refreshPrograms(){var list=$("programSecenekleri"),edu=$("ogr").value;if(!list)return;var table=(catalogs.programs&&catalogs.programs[edu])||{};list.innerHTML=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))}).map(function(code){return '<option value="'+esc(table[code])+'"></option>'}).join("")}
 
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
@@ -120,7 +119,8 @@ function build(){
  if(!edu){$("autoSummary").textContent="Önce öğrenim düzeyini seç.";return}
  if(!name&&!manual.length){$("autoSummary").textContent="Diplomadaki mezuniyet programını yaz. Program kodunu bilmiyorsan boş bırakabilirsin; sistem resmî ÖSYM listesinden bulmayı deneyecek.";return}
  $("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
- fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){
+ dataPromise.then(function(d){
+  if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
   var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value};
