@@ -91,7 +91,7 @@ try {
   await page.locator("#autoBuild").click();
   await page.waitForTimeout(1000);
   specialText = await page.locator("#autoResults").innerText();
-  assert(specialText.includes("Cinsiyet koşulu karşılanmıyor"), "gender mismatch was not excluded");
+  assert(specialText.includes("Bu kadro erkek aday koşulu içeriyor."), "gender mismatch was not excluded");
 
   // Synthetic high-school profile: B-license match and mismatch.
   await page.locator("#ogr").selectOption("ortaogretim");
