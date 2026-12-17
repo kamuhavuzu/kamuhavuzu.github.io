@@ -116,13 +116,20 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
   <h2>1) Profilin</h2>
   <div class="grid">
     <div><label for="ogr">Öğrenim düzeyi</label>
-      <select id="ogr"><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
+      <select id="ogr"><option value="">Öğrenim düzeyini seç</option><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
     <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span></label>
       <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
     <div><label for="sira">Genel sıralaman (isteğe bağlı)</label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
     <div><label for="bolum">Mezuniyet programın</label><input id="bolum" placeholder="Diplomadaki tam program adı"></div>
     <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
-    <div><label for="ekKosulKodlari">Karşıladığın diğer özel koşul kodları</label><input id="ekKosulKodlari" placeholder="Örn. 1101, 6551 (yalnızca gerçekten taşıdıkların)"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
+    <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları (isteğe bağlı)</label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
+    <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
+    <div><label for="vatandas">T.C. vatandaşlığı</label><select id="vatandas"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="askerlik">Askerlik durumu</label><select id="askerlik"><option value="">Belirtilmedi / uygulanmaz</option><option value="yapildi">Yapıldı</option><option value="muaf">Muaf</option><option value="tecilli">Tecilli</option><option value="yapilmadi">Yapılmadı</option></select></div>
+    <div><label for="guvenlik">Özel güvenlik kimlik kartı</label><select id="guvenlik"><option value="">Yok / belirtilmedi</option><option value="silahsiz">Silahsız</option><option value="silahli">Silahlı</option></select></div>
+    <div><label for="vardiya">Vardiyalı çalışmayı kabul ediyor musun?</label><select id="vardiya"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="seyahat">Seyahat / arazi çalışmasını kabul ediyor musun?</label><select id="seyahat"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
+    <div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
     <div><label for="limit">En fazla tercih sayısı</label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
   <label>Sertifika / belgelerin</label>
@@ -134,7 +141,7 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--cizgi);bord
 
 <section class="kart" id="autoKpss">
 <h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
-<p class="soluk">Sistem önce mezuniyet programını, sonra kadronun istediği diğer nitelik kodlarının tamamını kontrol eder. Karşılanmayan veya bilinmeyen şartı olan kadro uygun tercihler listesine alınmaz.</p>
+<p class="soluk">Sistem ÖSYM’nin resmî program ve nitelik kodu listelerini kullanır. Bilgilerinle doğrulanabilen şartları otomatik kontrol eder; eksik veya yoruma açık koşulları ayrı inceleme listesine taşır.</p>
 <div class="auto-actions">
 <button class="btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
 <button class="btn ikinci" id="autoClear">Listeyi temizle</button>
