@@ -13,6 +13,8 @@ var STEPS=[
  {id:"video",s:"#khVideoBtn",top:1,t:"Günün ilanı videosu",d:"Öne çıkan ilanı kısa bir videoyla öğrenebilirsin."},
  {id:"ara",s:"#q",hizli:1,t:"İlan ara",d:"Kurum, unvan veya şehir yaz; örneğin “zabıta” ya da “Ankara”."},
  {id:"puan",s:".kr-quick-match",hizli:1,t:"Sana uygun ilanları bul",d:"Eğitim, bölüm ve KPSS puanını gir; uygun ilanları renklerle gösterelim. Bilgiler tarayıcında hesaplanır."},
+ {id:"tercih",s:"#btnRehber",ac:1,top:1,hizli:1,t:"KPSS Tercih Analizi",d:"Merkezi atama tercihlerini planla: puanını, bölümünü ve sertifikalarını gir, 30 tercihini zor, orta ve kesin diye değerlendir. Son karar sende."},
+ {id:"iller",s:"#mnIller",ac:1,top:1,t:"Şehirlere göre ilanlar",d:"Yaşamak istediğin ili seç, sadece o şehirdeki alımları gör."},
  {id:"takip",s:".detay",hizli:1,t:"Başvurularını takip et",d:"İlanın detayını aç, “Başvurularımda takip et” ile ekle. Durumunu sayfadaki Başvurularım bölümünden izlersin."},
  {id:"filtre",s:".kr-stats",t:"Hızlı filtreler",d:"Son günü yaklaşan, yakında açılacak ve yeni eklenen ilanlara buradan tek dokunuşla ulaş."},
  {id:"fav",s:".fav",t:"Favoriye ekle",d:"Yıldıza dokun, ilanı kaydet. Favorilerine menüden tekrar ulaşırsın."},
@@ -41,7 +43,8 @@ function css(){
 function vis(el){if(!el)return false;var r=el.getBoundingClientRect();return r.width>4&&r.height>4&&getComputedStyle(el).visibility!=="hidden"&&!el.hidden}
 function bul(sel){var a=document.querySelectorAll(sel);for(var i=0;i<a.length;i++)if(vis(a[i]))return a[i];return null}
 function isaretle(){var g=gorulen();STEPS.forEach(function(s){if(g.indexOf(s.id)<0)g.push(s.id)});ss(G,JSON.stringify(g));ss(K,"1")}
-function bitir(){isaretle();if(ov){ov.remove();tip.remove();ov=null}cur=null;window.removeEventListener("resize",yer);window.removeEventListener("scroll",yer,true);document.removeEventListener("keydown",tus)}
+function menuAc(ac){var d=document.querySelector("header details");if(d)d.open=!!ac}
+function bitir(){menuAc(false);isaretle();if(ov){ov.remove();tip.remove();ov=null}cur=null;window.removeEventListener("resize",yer);window.removeEventListener("scroll",yer,true);document.removeEventListener("keydown",tus)}
 function tus(e){if(e.key==="Escape")bitir();else if(e.key==="Enter"||e.key==="ArrowRight")ileri();else if(e.key==="ArrowLeft")geri()}
 function ileri(){idx++;goster(1)}
 function geri(){if(idx>0){idx--;goster(-1)}}
@@ -69,7 +72,7 @@ function kaydir(st){
 function goster(yon){
  if(idx<0)idx=0;
  if(idx>=list.length){bitir();return}
- var st=list[idx];cur=bul(st.s);
+ var st=list[idx];menuAc(!!st.ac);cur=bul(st.s);
  if(!vis(cur)){if(yon<0&&idx>0)idx--;else{yon=1;idx++}return goster(yon)}
  kaydir(st);
  var son=idx===list.length-1,nok="";
@@ -90,7 +93,7 @@ function secim(m){
  return STEPS.filter(function(s){
   if(m==="hizli"&&!s.hizli)return false;
   if(m==="yeni"&&g.indexOf(s.id)>-1)return false;
-  return !!bul(s.s);
+  return s.ac?!!document.querySelector(s.s):!!bul(s.s);
  });
 }
 function dokunBas(e){var t=e.changedTouches[0];tx=t.clientX;ty=t.clientY}
