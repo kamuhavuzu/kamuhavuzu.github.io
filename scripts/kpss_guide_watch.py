@@ -97,36 +97,69 @@ def infer_education(label, url, text):
         return "lisans"
     return None
 
+HEADER_MAP = {"kodu": "program_code", "sbb": "sbb_no", "kurum": "institution", "istihdam": "employment_type",
+              "kadro": "title", "il": "city", "ilce": "district", "birim": "unit", "teskilat": "organization",
+              "hizmet": "class", "derece": "grade", "adet": "quota"}
+
+def _norm(v):
+    v = str(v or "").replace("İ", "i").replace("I", "ı").lower()
+    return re.sub(r"\s+", " ", v.replace("ı", "i").replace("ö", "o").replace("ü", "u").replace("ş", "s").replace("ğ", "g").replace("ç", "c")).strip()
+
+def _clean(v):
+    return re.sub(r"\s+", " ", str(v or "")).strip()
+
+def _column_map(header):
+    cols = {}
+    nit = []
+    for i, cell in enumerate(header):
+        n = _norm(cell)
+        if re.fullmatch(r"nit\s*\d+", n):
+            nit.append(i); continue
+        if n.startswith("osym"):
+            cols[i] = "program_code"; continue
+        for key, field in HEADER_MAP.items():
+            if field != "program_code" and re.match(r"^" + key + r"\b", n):
+                cols[i] = field; break
+    return cols, nit
+
 def parse_positions(data, education):
-    columns=EDUCATION[education]["columns"]
-    doc=fitz.open(stream=data,filetype="pdf")
-    records=[]
-    for page_no,page in enumerate(doc,1):
-        words=page.get_text("words")
-        codewords=[w for w in words if re.fullmatch(r"\d{9}",w[4]) and w[0]<60]
-        for codeword in codewords:
-            y=codeword[1]
-            row=sorted([w for w in words if abs(w[1]-y)<1.5],key=lambda w:w[0])
-            rec={"program_code":codeword[4]}
-            for field,(left,right) in columns.items():
-                rec[field]=" ".join(w[4] for w in row if left<=w[0]<right).strip()
-            rec["qualification_codes"]=sorted(set(re.findall(r"(?<!\d)\d{3,4}(?!\d)",rec.pop("qualifications"))))
-            if not rec["quota"].isdigit():
-                dump=" | ".join(f"{w[0]:.1f}:{w[4]}" for w in row)
-                raise RuntimeError(f"{education}: kontenjan okunamadı, kod={rec['program_code']} sayfa={page_no} y={y:.1f} satır={rec['quota']!r}; HAM SATIR: {dump}")
-            rec["quota"]=int(rec["quota"])
-            for field in ("institution","title","city"):
-                if not rec[field]:
-                    dump=" | ".join(f"{w[0]:.1f}:{w[4]}" for w in row)
-                    raise RuntimeError(f"{education}: {field} alanı boş, kod={rec['program_code']} sayfa={page_no} y={y:.1f}; HAM SATIR: {dump}")
-            if not rec["qualification_codes"]:
-                raise RuntimeError(f"{education}: nitelik kodu bulunamadı, kod={rec['program_code']}")
-            rec.update({"education":education,"period":"2026/2","source":"ÖSYM"})
-            records.append(rec)
-    codes=[r["program_code"] for r in records]
+    """PyMuPDF find_tables ile başlık adlarına göre okur (sabit koordinat kullanmaz)."""
+    doc = fitz.open(stream=data, filetype="pdf")
+    records = []
+    for page_no, page in enumerate(doc, 1):
+        for table in page.find_tables().tables:
+            rows = table.extract()
+            cols = nit = None
+            for row in rows:
+                if cols is None:
+                    if any(_norm(c).startswith("osym") for c in row if c):
+                        cols, nit = _column_map(row)
+                    continue
+                code = _clean(row[0]) if row else ""
+                if not re.fullmatch(r"\d{9}", code):
+                    continue
+                rec = {f: "" for f in ("sbb_no", "institution", "employment_type", "title", "city", "district", "unit", "organization", "class", "grade")}
+                for i, field in cols.items():
+                    if i < len(row):
+                        rec[field] = _clean(row[i])
+                rec["program_code"] = code
+                q = rec.pop("quota", None)
+                quota = next((_clean(row[i]) for i, f in cols.items() if f == "quota" and i < len(row)), "")
+                if not quota.isdigit():
+                    raise RuntimeError(f"{education}: kontenjan okunamadı, kod={code} sayfa={page_no} hücre={quota!r}")
+                rec["quota"] = int(quota)
+                rec["qualification_codes"] = sorted({c for c in (_clean(row[i]) for i in nit if i < len(row)) if re.fullmatch(r"\d{3,4}", c)})
+                for field in ("institution", "title", "city"):
+                    if not rec[field]:
+                        raise RuntimeError(f"{education}: {field} alanı boş, kod={code} sayfa={page_no}")
+                if rec["unit"] in ("-", "–"):
+                    rec["unit"] = ""
+                rec.update({"education": education, "period": "2026/2", "source": "ÖSYM"})
+                records.append(rec)
+    codes = [r["program_code"] for r in records]
     if not records:
         raise RuntimeError(f"{education}: tercih satırı bulunamadı")
-    if len(codes)!=len(set(codes)):
+    if len(codes) != len(set(codes)):
         raise RuntimeError(f"{education}: yinelenen tercih kodu bulundu")
     return records
 
@@ -172,6 +205,9 @@ def main():
                 if len(codes)<3:
                     raise RuntimeError(f"{item_education}: tabloda yeterli tercih kodu bulunamadı: {final_url}")
                 parsed=parse_positions(data,item_education)
+                pdf_kodlari={c for c in codes if c.startswith({'ortaogretim':'1','onlisans':'2','lisans':'3'}[item_education]+'0')}
+                if len(parsed)<len(pdf_kodlari)*0.98:
+                    raise RuntimeError(f"{item_education}: ayrıştırılan satır ({len(parsed)}) PDF'deki tercih kodundan ({len(pdf_kodlari)}) az")
                 if item_education in parsed_levels:
                     raise RuntimeError(f"{item_education}: birden fazla tablo PDF'si bulundu; otomatik birleştirme yapılmadı")
                 records.extend(parsed); parsed_levels.add(item_education)
