@@ -39,11 +39,12 @@ function profileCodes(p){
   if(t.indexOf("src")>=0&&checked.indexOf("src")>=0)add(code);
   if(t.indexOf("ozel guvenlik gorevlisi kimlik karti")>=0&&checked.indexOf("guv")>=0)add(code);
   if(t.indexOf("is makinesi operator")>=0&&checked.indexOf("op")>=0)add(code);
-  if((t.indexOf("ilk yardim")>=0||t.indexOf("itfaiye")>=0)&&checked.indexOf("ilk")>=0)add(code);
+  if(t.indexOf("ilk yardim")>=0&&checked.indexOf("ilk")>=0)add(code);
+  if(t.indexOf("itfaiye")>=0&&checked.indexOf("itfaiye")>=0)add(code);
   if(t.indexOf("bilgisayar isletmenligi")>=0&&checked.indexOf("bil")>=0)add(code);
   if(t.indexOf("ascilik sertifikasi")>=0&&checked.indexOf("asc")>=0)add(code);
   if(t.indexOf("dogalgaz kalorifer atesciligi")>=0&&checked.indexOf("dog")>=0)add(code);
-  if(t.indexOf("kalorifer atesciligi")>=0&&checked.indexOf("kal")>=0)add(code);
+  else if(t.indexOf("kalorifer atesciligi")>=0&&checked.indexOf("kal")>=0)add(code);
  });
  if(checked.indexOf("b")>=0)add("6506");
  if(checked.indexOf("bil")>=0)add("6225");
@@ -102,8 +103,9 @@ function evaluateCode(code,p,ctx){
   if(t.indexOf("silahli")>=0&&p.guvenlik!=="silahli")return{state:"no",why:"Silahlı kimlik kartı şartı karşılanmıyor.",desc:desc};
   return{state:"yes",why:"Özel güvenlik kimlik kartı bilgisi eşleşti.",desc:desc};
  }
- if(t.indexOf("d sinifi surucu")>=0&&ctx.checked.indexOf("d")>=0)return{state:"yes",why:"D sınıfı sürücü belgesi bildirildi.",desc:desc};
- if(t.indexOf("e sinifi surucu")>=0&&ctx.checked.indexOf("e")>=0)return{state:"yes",why:"E sınıfı sürücü belgesi bildirildi.",desc:desc};
+ var driver=desc.match(/\b(M|A1|A2|A|B1|B|BE|C1E|C1|C|CE|D1E|D1|D|DE|F|G)\s*Sınıfı\s*Sürücü\s*Belgesi/i);
+ if(driver){if(!ctx.classes.length)return{state:"unknown",why:"Sürücü belgesi sınıfı bilgisi belirtilmedi.",desc:desc};var hasClass=ctx.classes.indexOf(driver[1].toLowerCase())>=0;return{state:hasClass?"yes":"no",why:hasClass?"İstenen sürücü belgesi sınıfı mevcut.":"İstenen sürücü belgesi sınıfı profilde bulunmuyor.",desc:desc};}
+ if(t.indexOf("en az 5 yildir")>=0&&t.indexOf("surucu belgesi")>=0){if(!p.ehliyetYil)return{state:"unknown",why:"Ehliyet sahiplik süresi belirtilmedi.",desc:desc};return{state:p.ehliyetYil==="evet"?"yes":"no",why:"Ehliyet sahiplik süresi karşılaştırıldı.",desc:desc};}
  if(t.indexOf("src")>=0&&ctx.checked.indexOf("src")>=0)return{state:"yes",why:"SRC belgesi bildirildi.",desc:desc};
  if(t.indexOf("is makinesi operator")>=0&&ctx.checked.indexOf("op")>=0)return{state:"yes",why:"İş makinesi operatör belgesi bildirildi.",desc:desc};
  if((t.indexOf("ilk yardim")>=0||t.indexOf("itfaiye")>=0)&&ctx.checked.indexOf("ilk")>=0)return{state:"yes",why:"İlk yardım/itfaiye belgesi bildirildi.",desc:desc};
