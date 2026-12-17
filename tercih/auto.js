@@ -29,6 +29,11 @@ function evaluateCode(code,p,ctx){
           (catalogs.qualifications&&catalogs.qualifications[p.ogr]&&catalogs.qualifications[p.ogr][code])||"";
  var t=norm(desc),age=Number(p.yas);
  if(ctx.manual.indexOf(code)>=0)return{state:"yes",why:"Aday bu kodu karşıladığını beyan etti.",desc:desc};
+ if(/^73\d\d$/.test(code)&&code!=="7300")return{state:"unknown",why:"Bu 73xx kodu ayrıntılı özel başvuru koşulu içerir; tüm alt şartlar otomatik doğrulanamıyor.",desc:desc};
+ if(code==="7300"){
+  if(!p.vardiya)return{state:"unknown",why:"Vardiyalı çalışma şartı için yanıt verilmedi.",desc:desc};
+  return{state:p.vardiya==="evet"?"yes":"no",why:"Vardiyalı çalışma şartı karşılaştırıldı.",desc:desc};
+ }
  if(ctx.auto.indexOf(code)>=0){
   if(code==="6551"&&p.guvenlik==="yok")return{state:"no",why:"Özel güvenlik kimlik kartı bulunmadığı belirtildi.",desc:desc};
   return{state:"yes",why:"Profildeki bilgiyle eşleşti.",desc:desc};
@@ -132,4 +137,5 @@ function sortRows(a,b){
 $("autoBuild").addEventListener("click",build);
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
+window.KHAutoReport=function(){var main=chosen.map(function(x,i){var r=x.r;return (i+1)+". "+r.institution+" — "+r.title+" | "+r.city+" | Kontenjan: "+r.quota+" | Tercih kodu: "+r.program_code+" | Nitelik kodları: "+r.qualification_codes.join(", ")}).join("\n");var pending=review.map(function(x){return x.r.program_code+" "+x.r.institution+" — "+x.r.title+" | Kontrol edilecek: "+x.unknown.join(", ")}).join("\n");return "UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR\n"+(main||"Henüz doğrulanmış kadro yok.")+"\n\nEK KOŞUL İNCELEMESİ GEREKENLER\n"+(pending||"Yok.")};
 })();
