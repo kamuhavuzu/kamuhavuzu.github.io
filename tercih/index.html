@@ -179,6 +179,31 @@ a{color:#087f78;text-underline-offset:3px}
 }
 #autoKpss .input-error-label{color:#c8101e !important}
 
+
+/* Form alanlarını ilk bakışta anlaşılır kıl */
+#s1 .form-guide{display:flex;flex-wrap:wrap;gap:9px 16px;align-items:center;background:#f1f7fb;border:1px solid #d4e4ef;border-radius:13px;padding:13px 15px;margin:12px 0 18px;color:#344b5c;font-size:13px}
+#s1 .form-guide strong{width:100%;font-size:14px;color:#173b55}
+#s1 .form-guide span{display:flex;align-items:center;gap:7px}
+#s1 .guide-dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+#s1 .required-dot{background:#d92332}#s1 .optional-dot{background:#8493a0}
+#s1 .field-tag{display:inline-flex;vertical-align:middle;align-items:center;border-radius:5px;padding:3px 7px;margin-left:5px;font-size:10px;line-height:1.2;font-weight:850;letter-spacing:.25px}
+#s1 .required-tag{background:#fff0f0;color:#b71926;border:1px solid #e9a8ad}
+#s1 .optional-tag{background:#eef1f4;color:#647381;border:1px solid #d8dfe5}
+#s1 .grid>div{background:#f8fbfd;border:1px solid #dce6ed;border-radius:12px;padding:12px;min-width:0;transition:border-color .15s,box-shadow .15s,background .15s}
+#s1 .grid>div:focus-within{background:#fff;border-color:#2384bd;box-shadow:0 0 0 3px rgba(35,132,189,.12)}
+#s1 .grid>div:has(.required-tag){background:#fffafa;border-color:#edc9cc}
+#s1 .grid>div:has(.required-tag):focus-within{background:#fff;border-color:#d92332;box-shadow:0 0 0 3px rgba(217,35,50,.1)}
+#s1 input,#s1 select,#autoKpss .auto-plan input,#autoKpss #riskSirasi{width:100%;min-height:47px;border:1.5px solid #aebfcb!important;border-radius:9px!important;background-color:#fff!important;padding:11px 12px!important;color:#203747!important;font-size:15px!important;font-weight:600;box-shadow:inset 0 1px 2px rgba(20,50,70,.04)}
+#s1 input::placeholder{color:#8998a3;opacity:1;font-weight:400}
+#s1 input:focus,#s1 select:focus,#autoKpss .auto-plan input:focus,#autoKpss #riskSirasi:focus{outline:none;border-color:#1681bd!important;box-shadow:0 0 0 3px rgba(22,129,189,.15)!important}
+#s1 .grid>div:has(.required-tag) input,#s1 .grid>div:has(.required-tag) select{border-color:#d99a9f!important;background:#fff!important}
+#s1 .grid>div:has(.required-tag) input:focus,#s1 .grid>div:has(.required-tag) select:focus{border-color:#d92332!important}
+#s1 label{display:block;margin-bottom:8px;font-weight:800;color:#263e50;line-height:1.5}
+#s1 small{display:block;margin-top:7px;line-height:1.5}
+#autoKpss .auto-plan-grid label{display:block;background:#fff8f1;border:1px solid #f0c79e;border-radius:11px;padding:11px;font-weight:800;color:#7d4517}
+#autoKpss .auto-plan-grid input{margin-top:7px;border-color:#e5a56b!important}
+@media(max-width:600px){#s1 .form-guide{display:grid;gap:8px}#s1 .grid>div{padding:10px}#s1 input,#s1 select{min-height:49px}}
+
 </style>
 </head>
 <body>
@@ -282,16 +307,17 @@ a{color:#087f78;text-underline-offset:3px}
 
 
 <section class="kart" id="s1">
-  <h2>1) Profilin</h2>
+  <h2>1) Aday bilgilerini doldur</h2>
+  <div class="form-guide"><strong>Nasıl dolduracağım?</strong><span><i class="guide-dot required-dot"></i> Kırmızı etiketli alanlar zorunlu — mutlaka doldur.</span><span><i class="guide-dot optional-dot"></i> Gri etiketli alanlar isteğe bağlı — bilmiyorsan boş bırakabilirsin.</span></div>
   <div class="grid">
-    <div><label for="ogr">Öğrenim düzeyi</label>
+    <div><label for="ogr">Öğrenim düzeyi <span class="field-tag required-tag">ZORUNLU</span></label>
       <select id="ogr"><option value="">Öğrenim düzeyini seç</option><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
-    <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span></label>
+    <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span> <span class="field-tag required-tag">ZORUNLU</span></label>
       <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
-    <div><label for="sira">Genel sıralaman (isteğe bağlı)</label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
-    <div><label for="bolum">Mezuniyet programın</label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk">Yalnızca seçtiğin öğrenim düzeyine ait ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
-    <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
-    <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları (isteğe bağlı)</label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
+    <div><label for="sira">Genel sıralaman <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
+    <div><label for="bolum">Mezuniyet programın <span class="field-tag required-tag">ZORUNLU</span></label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk">Yalnızca seçtiğin öğrenim düzeyine ait ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
+    <div><label for="nitelik">Mezuniyet / nitelik kodların <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
+    <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
     <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
     <div><label for="vatandas">T.C. vatandaşlığı</label><select id="vatandas"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
     <div><label for="askerlik">Askerlik durumu</label><select id="askerlik"><option value="">Belirtilmedi / uygulanmaz</option><option value="yapildi">Yapıldı</option><option value="muaf">Muaf</option><option value="tecilli">Tecilli</option><option value="yapilmadi">Yapılmadı</option></select></div>
@@ -300,8 +326,8 @@ a{color:#087f78;text-underline-offset:3px}
     <div><label for="ehliyetYil">İstenilen ehliyet sınıfına en az 5 yıldır sahip misin?</label><select id="ehliyetYil"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
     <div><label for="vardiya">Vardiyalı çalışmayı kabul ediyor musun?</label><select id="vardiya"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
     <div><label for="seyahat">Seyahat / arazi çalışmasını kabul ediyor musun?</label><select id="seyahat"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
-    <div><label for="il">Gitmek istediğin iller (isteğe bağlı)</label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
-    <div><label for="limit">En fazla tercih sayısı</label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
+    <div><label for="il">Gitmek istediğin iller <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
+    <div><label for="limit">En fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
   <label>Sertifika / belgelerin</label>
   <div class="chips" id="sert"></div>
@@ -321,9 +347,9 @@ a{color:#087f78;text-underline-offset:3px}
  <h3>30 tercihi kendin bölümlendir</h3>
  <p class="soluk">Her bölümün sayısını sen belirle. Üç sayının toplamı 30 olmalı.</p>
  <div class="auto-plan-grid">
-  <label>1. Bölüm<input id="bolum1" type="number" min="0" max="30" value="10"></label>
-  <label>2. Bölüm<input id="bolum2" type="number" min="0" max="30" value="10"></label>
-  <label>3. Bölüm<input id="bolum3" type="number" min="0" max="30" value="10"></label>
+  <label>1. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum1" type="number" min="0" max="30" value="10"></label>
+  <label>2. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum2" type="number" min="0" max="30" value="10"></label>
+  <label>3. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum3" type="number" min="0" max="30" value="10"></label>
  </div>
  <label for="riskSirasi">Bölümlerin zorluk düzeni</label>
  <select id="riskSirasi">
