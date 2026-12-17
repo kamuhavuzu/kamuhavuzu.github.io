@@ -12,7 +12,7 @@ function build(){
  if(!education.length){$("autoSummary").textContent="Bu program için otomatik kod eşleşmesi yok. ÖSYM mezun olunan program tablosundan kodunu bulup nitelik alanına gir.";return}
  $("autoSummary").textContent="ÖSYM KPSS-2026/2 kadroları taranıyor…";
  fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){
- if(d.period!=="2026/2"||!Array.isArray(d.records)||d.records.length!==1822)throw Error("Kılavuz veri doğrulaması başarısız; tercih listesi oluşturulmadı.");
+ if(d.period!=="2026/2"||!Array.isArray(d.records)||!d.structured_positions_ready||Number(d.record_count)!==d.records.length)throw Error("Kılavuz veri doğrulaması başarısız; tercih listesi oluşturulmadı.");
  var base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
  var matches=base.map(function(r){var all=r.qualification_codes.map(String),ed=all.filter(function(c){return Number(c)>=3000&&Number(c)<=3999}),extra=all.filter(function(c){return !(Number(c)>=3000&&Number(c)<=3999)}),hit=ed.filter(function(c){return education.indexOf(c)>=0});if(!hit.length)return null;var missing=extra.filter(function(c){return special.indexOf(c)<0});return{r:r,hit:hit,ed:ed,extra:extra,missing:missing,ref:extra.some(function(c){return /^73\d\d$/.test(c)})}}).filter(Boolean);
  var eligible=matches.filter(function(x){return !x.missing.length&&!x.ref}),needs=matches.filter(function(x){return x.missing.length||x.ref});
