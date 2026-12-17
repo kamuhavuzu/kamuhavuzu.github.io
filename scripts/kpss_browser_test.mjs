@@ -55,11 +55,12 @@ try {
   assert.deepEqual(defaults, { education: "", score: "", program: "" }, "page must not prefill personal data");
   for (const [level, exp] of Object.entries(expected)) {
     await page.locator("#ogr").selectOption(level);
-    await page.waitForFunction(() => document.querySelector("#programSecenekleri").options.length > 0, null, { timeout: 10000 });
+    await page.waitForFunction(() => document.querySelector("#bolum").options.length > 2, null, { timeout: 10000 });
+    assert.equal(await page.locator("#bolum option").count(), Object.keys(data.catalogs.programs[level]).length + 2, level + " program dropdown must contain every official program plus manual entry");
     const mappedProgramCode = Object.keys(data.program_qualification_map[level] || {})[0];
     const programName = data.catalogs.programs[level][mappedProgramCode];
     assert(programName, level + " mapped sample program name missing");
-    await page.locator("#bolum").fill(programName);
+    await page.locator("#bolum").selectOption(mappedProgramCode);
     await page.locator("#puan").fill("80");
     await page.locator("#autoBuild").click();
     await page.waitForTimeout(1000);
@@ -79,7 +80,8 @@ try {
   }
   // Synthetic associate-degree profile: gender, security ID, and MEB certificate checks.
   await page.locator("#ogr").selectOption("onlisans");
-  await page.locator("#bolum").fill("İnsan Kaynakları");
+  await page.locator("#bolum").selectOption("__manual__");
+  await page.locator("#bolumManual").fill("İnsan Kaynakları");
   await page.locator("#cinsiyet").selectOption("erkek");
   await page.locator("#guvenlik").selectOption("silahsiz");
   await page.locator("#ekKosulKodlari").fill("7303");
