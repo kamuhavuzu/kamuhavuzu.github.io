@@ -102,7 +102,7 @@ document.addEventListener("input",function(e){
  if(t.dataset&&t.dataset.s){var at=ST.p.sert.indexOf(t.dataset.s);if(t.checked&&at<0)ST.p.sert.push(t.dataset.s);if(!t.checked&&at>=0)ST.p.sert.splice(at,1);save();return}
  if(t.dataset&&t.dataset.i!==undefined){var row=ST.l[Number(t.dataset.i)];if(!row)return;var key=t.dataset.a==="x"?"x":t.dataset.a==="kod"?"kod":t.dataset.a==="nit"?"nit":t.dataset.a==="k"?"k":"";if(key){row[key]=t.value;save()}}
 });
-document.addEventListener("change",function(e){var t=e.target;if(t.dataset&&t.dataset.a==="u"){var r=ST.l[Number(t.dataset.i)];if(r){r.u=t.value;r.m="";save();renderList()}}});
+document.addEventListener("change",function(e){var t=e.target;if(["cinsiyet","yas","vatandas","askerlik","guvenlik","vardiya","seyahat","ehliyetSiniflari","ehliyetYil"].indexOf(t.id)>=0){ST.p[t.id]=t.value;save();return}if(t.dataset&&t.dataset.a==="u"){var r=ST.l[Number(t.dataset.i)];if(r){r.u=t.value;r.m="";save();renderList()}}});
 document.addEventListener("click",function(e){
  var b=e.target.closest("button[data-a]");if(!b)return;var a=b.dataset.a,i=Number(b.dataset.i),row=ST.l[i];
  if(a==="plan"){ST.plan[Number(b.dataset.n)]=b.dataset.v;save();plan();return}
