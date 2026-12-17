@@ -140,8 +140,8 @@ function build(){
   review=matches.filter(function(x){return !x.no.length&&x.unknown.length}).sort(sortRows).slice(0,40);
   excluded=matches.filter(function(x){return x.no.length}).sort(sortRows);
   render();
-  var q=chosen.reduce(function(s,x){return s+Number(x.r.quota)},0),programCount=codes.filter(function(c){return c!==generic}).length;
-  var warning=programCount?"Resmî program kataloğunda "+programCount+" mezuniyet kodu eşleşti.":"Mezuniyet programın resmî program kataloğunda eşleşmedi; yalnızca genel öğrenim koduyla açılan kadrolar değerlendirildi.";
+  var q=chosen.reduce(function(s,x){return s+Number(x.r.quota)},0),programCount=resolved.programCodes.length,qualificationCount=codes.filter(function(c){return c!==generic}).length;
+  var warning=programCount?(qualificationCount?"Resmî program kataloğunda "+programCount+" program kodu eşleşti ve "+qualificationCount+" nitelik koduna bağlandı.":"Program kataloğunda eşleşti ancak karşılık gelen nitelik kodu bulunamadı; yalnızca genel öğrenim kodlu kadrolar değerlendirildi."):qualificationCount?"Girilen nitelik kodları kullanıldı; program adı katalogda eşleşmedi.":"Mezuniyet programın resmî program kataloğunda eşleşmedi; yalnızca genel öğrenim koduyla açılan kadrolar değerlendirildi.";
   $("autoSummary").innerHTML="<b>"+base.length+" "+eduName(edu)+" kadro satırı kontrol edildi.</b><br>Mezuniyet programı için eşleşen kodlar: "+esc(codes.join(", "))+".<br><b>"+chosen.length+" doğrulanabilir kadro</b> bulundu (kontenjan toplamı "+q+"). "+(chosen.length<limit?(limit-chosen.length)+" eksik; sahte kayıt eklenmedi.":"")+"<br>"+review.length+" kadroda eksik / otomatik doğrulanamayan koşul var; "+excluded.length+" kadro profil bilgisiyle uyuşmuyor.<br><span class='soluk'>"+esc(warning)+" KPSS puanı uygunluk filtresi veya yerleşme olasılığı olarak kullanılmadı.</span>";
  }).catch(function(e){$("autoSummary").textContent=e.message;$("autoResults").innerHTML=""});
 }
