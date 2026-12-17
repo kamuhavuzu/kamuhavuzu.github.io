@@ -43,7 +43,7 @@ function profileCodes(p){
   if(t.indexOf("itfaiye")>=0&&checked.indexOf("itfaiye")>=0)add(code);
   if(t.indexOf("bilgisayar isletmenligi")>=0&&checked.indexOf("bil")>=0)add(code);
   if(t.indexOf("ascilik sertifikasi")>=0&&checked.indexOf("asc")>=0)add(code);
-  if(t.indexOf("dogalgaz kalorifer atesciligi")>=0&&checked.indexOf("dog")>=0)add(code);
+  if(t.indexOf("dogalgaz kalorifer atesciligi")>=0){if(checked.indexOf("dog")>=0)add(code)}
   else if(t.indexOf("kalorifer atesciligi")>=0&&checked.indexOf("kal")>=0)add(code);
  });
  if(checked.indexOf("b")>=0)add("6506");
