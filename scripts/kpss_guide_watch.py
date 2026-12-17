@@ -126,12 +126,12 @@ def extract_code_catalog(data):
         line = _clean(line)
         if not line:
             continue
-        match = re.match(r"^(\\d{4})\\s*(?:[-–.)])?\\s+(.+)$", line)
+        match = re.match(r"^(\d{4})\s*(?:[-–.)])?\s+(.+)$", line)
         if match:
             flush()
             current = match.group(1)
             parts = [match.group(2)]
-        elif current and not re.fullmatch(r"(?:sayfa\\s*)?\\d+", line, re.I):
+        elif current and not re.fullmatch(r"(?:sayfa\s*)?\d+", line, re.I):
             parts.append(line)
     flush()
     return catalog
