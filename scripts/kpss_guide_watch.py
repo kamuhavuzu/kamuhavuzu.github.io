@@ -60,11 +60,14 @@ def is_osym(url):
 def infer_education(label, url, text):
     token=" ".join((label,url)).lower()
     token=token.replace("ı","i").replace("İ","i").replace("ö","o").replace("ü","u").replace("ş","s").replace("ğ","g").replace("ç","c")
-    if re.search(r"orta.?ogretim|ortaogretim|tablo.?1",token):
+    # Nitelik kodu, özel koşul ve genel bilgi PDF'lerini kadro tablosu sanma.
+    if re.search(r"nitelik|ozel.?kosul|genel.?bilgi|mezun.?olunan",token):
+        return None
+    if re.search(r"tablo.?1",token) and re.search(r"orta.?ogretim",token):
         return "ortaogretim"
-    if re.search(r"on.?lisans|onlisans|tablo.?2",token):
+    if re.search(r"tablo.?2",token) and re.search(r"on.?lisans",token):
         return "onlisans"
-    if re.search(r"lisans|tablo.?3",token):
+    if re.search(r"tablo.?3",token) and re.search(r"lisans",token):
         return "lisans"
     # Fall back only to an explicit table heading, not generic mentions in guide text.
     body=text[:5000].lower().replace("ı","i").replace("ö","o").replace("ü","u").replace("ş","s").replace("ğ","g").replace("ç","c")
