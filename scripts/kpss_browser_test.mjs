@@ -60,8 +60,9 @@ try {
     assert(programName, level + " mapped sample program name missing");
     await page.locator("#bolum").fill(programName);
     await page.locator("#autoBuild").click();
-    await page.waitForFunction(() => /kadro satırı kontrol edildi/.test(document.querySelector("#autoSummary").textContent), { timeout: 10000 });
+    await page.waitForTimeout(1000);
     const summary = await page.locator("#autoSummary").innerText();
+    assert(summary.includes("kadro satırı kontrol edildi"), level + " build did not complete. Summary: " + summary + " | program options: " + await page.locator("#programSecenekleri option").count() + " | runtime: " + errors.join("; "));
     assert(summary.includes(String(exp.rows)), level + " scan count missing: " + summary);
     assert(summary.includes("mezuniyet kodu eşleşti"), level + " official program-code crosswalk was not used: " + summary);
     assert(await page.locator("#autoResults").locator("article").count() > 0, level + " no matched/review cards");
