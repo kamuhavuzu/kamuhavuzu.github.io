@@ -14,6 +14,6 @@ for level, (count, quota) in expected.items():
     assert all(r.get("qualification_codes") for r in rows)
     assert d["catalogs"]["programs"][level], "missing program catalog: " + level
     assert d["catalogs"]["qualifications"][level], "missing qualification catalog: " + level
-assert d["catalogs"]["special_conditions"]
     assert d["program_qualification_map"][level], "missing program-to-qualification map: " + level
+assert d["catalogs"]["special_conditions"]
 print("Official 2026/2 KPSS tables and all three candidate catalogs passed.")
