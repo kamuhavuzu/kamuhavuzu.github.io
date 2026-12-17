@@ -188,6 +188,7 @@ a{color:#087f78;text-underline-offset:3px}
 
 
 <style>
+#autoKpss [hidden]{display:none!important}
 #autoKpss .auto-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .auto-plan{background:#f4fbf9;border:1px solid #dcebe7;border-radius:14px;padding:15px;margin:14px 0}
 .auto-plan h3{margin:0 0 5px;color:#245451}
@@ -215,7 +216,7 @@ a{color:#087f78;text-underline-offset:3px}
     <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span></label>
       <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
     <div><label for="sira">Genel sıralaman (isteğe bağlı)</label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
-    <div><label for="bolum">Mezuniyet programın</label><input id="bolum" list="programSecenekleri" placeholder="Diplomadaki tam program adını yaz veya listeden seç"><datalist id="programSecenekleri"></datalist></div>
+    <div><label for="bolum">Mezuniyet programın</label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk">Yalnızca seçtiğin öğrenim düzeyine ait ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
     <div><label for="nitelik">Mezuniyet / nitelik kodların (isteğe bağlı)</label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
     <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları (isteğe bağlı)</label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
     <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
