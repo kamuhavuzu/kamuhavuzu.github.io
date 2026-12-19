@@ -153,6 +153,7 @@ function hazirla(i,bugun){
   return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')+' '+kisaltmaEk(i.institution)),fark:0,durum:'notr'};
 }
 /* Taban puanı ilanda yazmayanlar için: aynı kurumun / aynı türdeki kurumların geçmiş ilanlarından emsal puan (tahmini). */
+let emsalAcik=(()=>{try{return localStorage.getItem('k_emsal')!=='0'}catch(e){return true}})();
 function emsalHesapla(liste){
   const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
   const eg=i=>norm((i.egitimler&&i.egitimler[0])||i.education_level||'');
@@ -183,7 +184,7 @@ function durumHesapla(i,puan,tur){
   let taban=i.minP;
   if(taban<=0){
     if(i.kpssVar===false){i.durum='yesil';i.fark=0;i.gerekmez=true;return} /* KPSS şartı yok: puan engel değil */
-    if(i.emsal>0){taban=i.emsal;i.tahminDurum=true}
+    if(i.emsal>0&&emsalAcik){taban=i.emsal;i.tahminDurum=true}
     else{i.durum='bilinmiyor';return}
   }
   i.fark=taban-puan;
@@ -561,9 +562,9 @@ function fitRozet(i){
   const ft=i.fark.toFixed(2).replace('.',',');
   if(i.gerekmez) return '<span class="rozet r-yesil">🟢 KPSS puanı gerekmiyor</span>';
   if(i.tahminDurum){
-    if(i.durum==='yesil') return '<span class="rozet r-yesil">🟢 Büyük ihtimalle yetiyor (emsal)</span>';
-    if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ~${ft} puan eksik (emsal)</span>`;
-    return `<span class="rozet r-kirmizi">🔴 ~${ft} puan eksik (emsal)</span>`;
+    if(i.durum==='yesil') return '<span class="rozet r-yesil r-emsal">🟢 Büyük ihtimalle yetiyor (emsal)</span>';
+    if(i.durum==='sari') return `<span class="rozet r-sari r-emsal">🟡 ~${ft} puan eksik (emsal)</span>`;
+    return `<span class="rozet r-kirmizi r-emsal">🔴 ~${ft} puan eksik (emsal)</span>`;
   }
   if(i.durum==='yesil') return '<span class="rozet r-yesil">🟢 Puanın yetiyor</span>';
   if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ${ft} puan eksik</span>`;
@@ -577,7 +578,7 @@ function kart(i,idx){
   const pk_=Object.keys(i.puanlar);
   if(pk_.length) rz.push(...pk_.slice(0,2).map(t=>`<span class="rozet r-mavi">${esc(t)} ≥ ${virg(i.puanlar[t])}</span>`));
   else if(i.minP>0) rz.push(`<span class="rozet r-mavi">Taban ${virg(i.minP)}${i.pk==='tahmin'?' (tahmin)':i.pk==='manuel'?' (elle)':''}</span>`);
-  else if(i.emsal>0) rz.push(`<span class="rozet r-mavi">Emsal taban ~${virg(i.emsal)}</span>`);
+  else if(i.emsal>0) rz.push(`<span class="rozet r-mavi r-emsal">Emsal taban ~${virg(i.emsal)}</span>`);
   if(i.alesAkd) rz.push('<span class="rozet">ALES / akademik</span>');
   else if(i.kpssVar===false) rz.push('<span class="rozet r-yesil">KPSS şartı görünmüyor</span>');
   if(i.egitimler.length) rz.push(`<span class="rozet">🎓 ${esc(i.egitimler.join(' / '))}</span>`);
@@ -755,6 +756,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-oz]');if(!
   if(a==='uygun')sekmeAc('uygun');else if(a==='yeni')sekmeAc('yeni7');else if(a==='fav'){const m=$('mnFav');if(m)m.click()}
   else if(a==='takip'){const t=document.getElementById('khTrack');if(t)t.scrollIntoView({behavior:'smooth'})}
   else if(a==='puan'){const q=$('krQuickScore');if(q){q.scrollIntoView({behavior:'smooth',block:'center'});q.focus()}}});
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='emsalSw'){emsalAcik=e.target.checked;try{localStorage.setItem('k_emsal',emsalAcik?'1':'0')}catch(x){};listele()}});
 function listele(){
   const d=durum(), bugun=new Date(); bugun.setHours(0,0,0,0);
   tum.forEach(i=>{
@@ -784,7 +786,7 @@ function listele(){
   if(d.puan>0){
     const say=k=>aday.filter(i=>i.durum===k).length;
     const B=[['hepsi','Hepsi',aday.length],['yesil','🟢 Sana uygun',say('yesil')],['sari','🟡 Çok yakın',say('sari')],['kirmizi','🔴 Düşük',say('kirmizi')],['bilinmiyor','⚪ Puan bilinmiyor',say('bilinmiyor')]];
-    $('durumAlani').innerHTML='<div class="durumlar">'+B.map(([k,a,n])=>`<button type="button" class="durum-btn d-${k} ${durumFiltre===k?'aktif':''}" data-durum="${k}">${a}<b>${n}</b></button>`).join('')+'</div>';
+    $('durumAlani').innerHTML='<div class="durumlar">'+B.map(([k,a,n])=>`<button type="button" class="durum-btn d-${k} ${durumFiltre===k?'aktif':''}" data-durum="${k}">${a}<b>${n}</b></button>`).join('')+'</div><label class="emsal-sw"><input type="checkbox" id="emsalSw"'+(emsalAcik?' checked':'')+'> Emsal tahminleri dahil et <small>(ilanda taban puan yazmayanlar için geçmiş ilanlara göre ~tahmin)</small></label>';
   } else {
     durumFiltre='hepsi';
     $('durumAlani').innerHTML='<div class="ipucu">💡 <b>Eğitim durumunu</b> seçip <b>KPSS puanını</b> yaz; ilanlar 🟢 uygun / 🟡 yakın / 🔴 düşük diye renklenir.</div>';
@@ -795,6 +797,7 @@ function listele(){
   sonuc=[...sonuc].sort((a,b)=>{
     if(sekme==='son') return (a.kalan??99999)-(b.kalan??99999);
     if(sekme==='yeni7'){const x=yeniAnahtar(a),y=yeniAnahtar(b);return (y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])}
+    if(d.puan>0&&(a.durum==='bilinmiyor')!==(b.durum==='bilinmiyor')) return a.durum==='bilinmiyor'?1:-1; /* puanı bilinmeyenler her zaman en altta */
     if(sira==='uygun'&&oncelik[a.durum]!==oncelik[b.durum]) return oncelik[a.durum]-oncelik[b.durum];
     if(sira==='uygun'){const x=profilSiralamaPuani(a,d),y=profilSiralamaPuani(b,d);if(x!==null&&y!==null&&x!==y)return y-x;}
     if(sekme==='yakin') return (a.bas||0)-(b.bas||0);
