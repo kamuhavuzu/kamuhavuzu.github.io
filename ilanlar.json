@@ -1,38 +1,38 @@
 {
- "guncelleme": "2026-12-19T22:46:00+00:00",
- "son_kontrol": "2026-12-19T22:46:00+00:00",
+ "guncelleme": "2026-12-19T23:05:08+00:00",
+ "son_kontrol": "2026-12-19T23:05:08+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 10,
-   "son_basari": "2026-12-19T22:29:47+00:00",
-   "son_deneme": "2026-12-19T22:29:47+00:00",
+   "son_basari": "2026-12-19T22:48:19+00:00",
+   "son_deneme": "2026-12-19T22:48:19+00:00",
    "sayi": 358
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 11,
-   "son_basari": "2026-12-19T22:29:49+00:00",
-   "son_deneme": "2026-12-19T22:29:49+00:00",
+   "son_basari": "2026-12-19T22:48:21+00:00",
+   "son_deneme": "2026-12-19T22:48:21+00:00",
    "sayi": 87
   },
   "MSB Personel Temin": {
    "durum": "hata",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://personeltemin.msb.gov.tr/AnaSayfa/Duyurular",
-   "son_deneme": "2026-12-19T22:29:52+00:00",
+   "son_deneme": "2026-12-19T22:48:23+00:00",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "HTTPError: HTTP Error 403: ",
-   "son_deneme": "2026-12-19T22:29:55+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T22:48:59+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:29:57+00:00",
-   "son_deneme": "2026-12-19T22:29:57+00:00",
+   "son_basari": "2026-12-19T22:49:01+00:00",
+   "son_deneme": "2026-12-19T22:49:01+00:00",
    "bulunan_baglanti": 16,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -41,12 +41,12 @@
   "İŞKUR e-Şube Kamu Açık İş İlanları": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:30:37+00:00",
-   "son_deneme": "2026-12-19T22:30:37+00:00",
+   "son_basari": "2026-12-19T22:49:48+00:00",
+   "son_deneme": "2026-12-19T22:49:48+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
-   "sonraki_sayfa": 3,
-   "son_taranan_sayfa": 2,
+   "sonraki_sayfa": 1,
+   "son_taranan_sayfa": 6,
    "sayfa_sayisi": 6,
    "toplam_kayit": 79,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -55,8 +55,8 @@
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:30:41+00:00",
-   "son_deneme": "2026-12-19T22:30:41+00:00",
+   "son_basari": "2026-12-19T22:49:50+00:00",
+   "son_deneme": "2026-12-19T22:49:50+00:00",
    "bulunan_baglanti": 168,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -64,26 +64,24 @@
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:32:24+00:00",
-   "son_deneme": "2026-12-19T22:32:24+00:00",
+   "son_basari": "2026-12-19T22:51:42+00:00",
+   "son_deneme": "2026-12-19T22:51:42+00:00",
    "bulunan_baglanti": 444,
    "eslesen_baslik": 41,
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:32:29+00:00",
-   "son_deneme": "2026-12-19T22:32:29+00:00",
-   "bulunan_baglanti": 228,
-   "eslesen_baslik": 19,
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-19T22:14:37+00:00",
+   "son_deneme": "2026-12-19T22:52:18+00:00",
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-19T22:32:33+00:00",
-   "son_deneme": "2026-12-19T22:32:33+00:00",
+   "son_basari": "2026-12-19T22:52:22+00:00",
+   "son_deneme": "2026-12-19T22:52:22+00:00",
    "bulunan_baglanti": 128,
    "eslesen_baslik": 6,
    "sayi": 9
@@ -91,8 +89,8 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:32:34+00:00",
-   "son_deneme": "2026-12-19T22:32:34+00:00",
+   "son_basari": "2026-12-19T22:52:23+00:00",
+   "son_deneme": "2026-12-19T22:52:23+00:00",
    "bulunan_baglanti": 360,
    "eslesen_baslik": 6,
    "sayi": 8
@@ -100,91 +98,83 @@
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:32:36+00:00",
-   "son_deneme": "2026-12-19T22:32:36+00:00",
+   "son_basari": "2026-12-19T22:52:25+00:00",
+   "son_deneme": "2026-12-19T22:52:25+00:00",
    "bulunan_baglanti": 220,
    "eslesen_baslik": 2,
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:32:39+00:00",
-   "son_deneme": "2026-12-19T22:32:39+00:00",
-   "bulunan_baglanti": 193,
-   "eslesen_baslik": 12,
-   "sayi": 8
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-19T22:14:44+00:00",
+   "son_deneme": "2026-12-19T22:53:01+00:00",
+   "sayi": 6
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:32:40+00:00",
-   "son_deneme": "2026-12-19T22:32:40+00:00",
+   "son_basari": "2026-12-19T22:53:02+00:00",
+   "son_deneme": "2026-12-19T22:53:02+00:00",
    "bulunan_baglanti": 51,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "Gelir İdaresi Başkanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:32:41+00:00",
-   "son_deneme": "2026-12-19T22:32:41+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "hata",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T22:54:51+00:00",
    "sayi": 0
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-19T22:32:44+00:00",
-   "son_deneme": "2026-12-19T22:32:44+00:00",
-   "bulunan_baglanti": 108,
-   "eslesen_baslik": 8,
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-19T22:14:48+00:00",
+   "son_deneme": "2026-12-19T22:55:28+00:00",
    "sayi": 7
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 19114 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-19T22:33:46+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T22:56:48+00:00",
    "sayi": 1
   },
   "TPAO Resmî Duyurular": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-19T22:34:39+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T22:57:37+00:00",
    "sayi": 0
   },
   "PTT": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-19T22:35:59+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T22:58:58+00:00",
    "sayi": 0
   },
   "Eti Maden": {
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-19T15:21:06+00:00",
-   "son_deneme": "2026-12-19T22:36:03+00:00",
+   "son_deneme": "2026-12-19T22:59:03+00:00",
    "sayi": 12
   },
   "BOTAŞ": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 19999 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-19T22:37:24+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-19T23:00:24+00:00",
    "sayi": 0
   },
   "EÜAŞ": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-19T22:37:31+00:00",
+   "son_deneme": "2026-12-19T23:00:35+00:00",
    "sayi": 0
   },
   "Et ve Süt Kurumu (ESK)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:37:32+00:00",
-   "son_deneme": "2026-12-19T22:37:32+00:00",
+   "son_basari": "2026-12-19T23:00:37+00:00",
+   "son_deneme": "2026-12-19T23:00:37+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 4,
    "sayi": 4
@@ -192,278 +182,219 @@
   "Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB)": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-19T22:37:35+00:00",
+   "son_deneme": "2026-12-19T23:00:39+00:00",
    "sayi": 0
   },
   "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:36+00:00",
-   "son_deneme": "2026-12-19T22:37:36+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 68,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar",
+   "son_basari": "2026-12-19T22:19:56+00:00",
+   "son_deneme": "2026-12-19T23:00:40+00:00",
    "sayi": 48
   },
   "Rekabet Kurumu Sınav Duyuruları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-19T22:37:37+00:00",
-   "son_deneme": "2026-12-19T22:37:37+00:00",
+   "son_basari": "2026-12-19T23:00:41+00:00",
+   "son_deneme": "2026-12-19T23:00:41+00:00",
    "bulunan_baglanti": 95,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 2 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:37+00:00",
-   "son_deneme": "2026-12-19T22:37:37+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 70,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=2",
+   "son_basari": "2026-12-19T22:19:57+00:00",
+   "son_deneme": "2026-12-19T23:00:41+00:00",
    "sayi": 52
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:38+00:00",
-   "son_deneme": "2026-12-19T22:37:38+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 70,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=3",
+   "son_basari": "2026-12-19T22:19:58+00:00",
+   "son_deneme": "2026-12-19T23:00:42+00:00",
    "sayi": 32
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-19T22:37:38+00:00",
-   "son_deneme": "2026-12-19T22:37:38+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 60,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 32
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=4",
+   "son_basari": "2026-12-19T22:19:58+00:00",
+   "son_deneme": "2026-12-19T23:00:42+00:00",
+   "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 5 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-19T22:37:39+00:00",
-   "son_deneme": "2026-12-19T22:37:39+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 70,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=5",
+   "son_basari": "2026-12-19T22:19:58+00:00",
+   "son_deneme": "2026-12-19T23:00:42+00:00",
    "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 6 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:39+00:00",
-   "son_deneme": "2026-12-19T22:37:39+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 68,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=6",
+   "son_basari": "2026-12-19T22:19:58+00:00",
+   "son_deneme": "2026-12-19T23:00:42+00:00",
    "sayi": 24
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:40+00:00",
-   "son_deneme": "2026-12-19T22:37:40+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 50,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=7",
+   "son_basari": "2026-12-19T22:19:59+00:00",
+   "son_deneme": "2026-12-19T23:00:42+00:00",
    "sayi": 45
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 8 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:40+00:00",
-   "son_deneme": "2026-12-19T22:37:40+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 62,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=8",
+   "son_basari": "2026-12-19T22:19:59+00:00",
+   "son_deneme": "2026-12-19T23:00:43+00:00",
    "sayi": 53
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:41+00:00",
-   "son_deneme": "2026-12-19T22:37:41+00:00",
-   "bulunan_baglanti": 133,
-   "eslesen_baslik": 56,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=9",
+   "son_basari": "2026-12-19T22:19:59+00:00",
+   "son_deneme": "2026-12-19T23:00:43+00:00",
    "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 10 (CC BY 4.0)": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:37:42+00:00",
-   "son_deneme": "2026-12-19T22:37:42+00:00",
-   "bulunan_baglanti": 85,
-   "eslesen_baslik": 12,
-   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
+   "durum": "eski",
+   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=10",
+   "son_basari": "2026-12-19T22:19:59+00:00",
+   "son_deneme": "2026-12-19T23:00:43+00:00",
    "sayi": 6
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 1": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:36+00:00",
-   "son_deneme": "2026-12-19T22:38:12+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15051 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
+   "son_basari": "2026-12-19T20:18:05+00:00",
+   "son_deneme": "2026-12-19T23:01:13+00:00",
    "sayi": 32
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:36+00:00",
-   "son_deneme": "2026-12-19T22:38:42+00:00",
+   "son_basari": "2026-12-19T20:18:05+00:00",
+   "son_deneme": "2026-12-19T23:01:43+00:00",
    "sayi": 25
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 3": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:37+00:00",
-   "son_deneme": "2026-12-19T22:39:12+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
+   "son_basari": "2026-12-19T20:18:05+00:00",
+   "son_deneme": "2026-12-19T23:02:13+00:00",
    "sayi": 19
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 4": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:37+00:00",
-   "son_deneme": "2026-12-19T22:39:42+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:06+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 22
   },
   "memurlar.net KPSS-B ilanları - Sayfa 1": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:37+00:00",
-   "son_deneme": "2026-12-19T22:40:12+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:06+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 3
   },
   "memurlar.net KPSS-B ilanları - Sayfa 2": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:38+00:00",
-   "son_deneme": "2026-12-19T22:40:42+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:06+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "memurlar.net KPSS-B ilanları - Sayfa 3": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:38+00:00",
-   "son_deneme": "2026-12-19T22:41:12+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:07+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 3
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 1": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:38+00:00",
-   "son_deneme": "2026-12-19T22:41:42+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:07+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 16
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 2": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T20:35:38+00:00",
-   "son_deneme": "2026-12-19T22:42:12+00:00",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T20:18:07+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 18
   },
   "ASELSAN Kariyer": {
    "durum": "eski",
-   "mesaj": "DNSError: Failed to perform, curl: (6) Could not resolve host: kariyer.aselsan.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:42:13+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TUSAŞ Kariyer": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:15+00:00",
-   "son_deneme": "2026-12-19T22:42:15+00:00",
-   "bulunan_baglanti": 110,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T22:24:32+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "ROKETSAN Kariyer": {
    "durum": "eski",
-   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.roketsan.com.tr/tr/kariyer",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:42:19+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "HAVELSAN Kariyer": {
    "durum": "eski",
-   "mesaj": "ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:42:22+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Savunma Sanayii Başkanlığı (SSB)": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:25+00:00",
-   "son_deneme": "2026-12-19T22:42:25+00:00",
-   "bulunan_baglanti": 186,
-   "eslesen_baslik": 3,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T22:24:41+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 2
   },
   "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T22:24:42+00:00",
-   "son_deneme": "2026-12-19T22:24:42+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:27+00:00",
-   "son_deneme": "2026-12-19T22:42:27+00:00",
-   "bulunan_baglanti": 96,
-   "eslesen_baslik": 3,
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T22:24:43+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:28+00:00",
-   "son_deneme": "2026-12-19T22:42:28+00:00",
-   "bulunan_baglanti": 93,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T22:24:44+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Sağlık Bakanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:30+00:00",
-   "son_deneme": "2026-12-19T22:42:30+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T21:42:34+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:53+00:00",
-   "son_deneme": "2026-12-19T22:42:53+00:00",
-   "bulunan_baglanti": 246,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
-   "sayi": 0
-  },
-  "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-19T22:42:55+00:00",
-   "son_deneme": "2026-12-19T22:42:55+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T21:42:40+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
@@ -479,512 +410,519 @@
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-19T21:43:03+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
+   "sayi": 0
+  },
+  "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-18T17:29:05+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-18T04:45:10+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:13+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:17+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 5
   },
   "Hazine ve Maliye Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:14+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:19+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T15:58:54+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:20+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:25+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 3
   },
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:23+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:27+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:25+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:30+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TBMM": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:39:26+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:22:32+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Devlet Su İşleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T16:24:15+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T17:01:43+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:15+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:23:21+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "TCDD": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:21+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:23:30+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "DHMİ": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:26+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T12:25:43+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Orman Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:28+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T12:25:44+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TÜİK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:31+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T12:30:08+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Merkez Bankası": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:36:20+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T20:19:11+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TEİAŞ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T12:26:29+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 4
   },
   "TÜRASAŞ": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:40:55+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T11:49:34+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 7
   },
   "Türkiye Kömür İşletmeleri (TKİ)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:41:13+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T11:49:53+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Türkiye Şeker Fabrikaları (TÜRKŞEKER)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:41:14+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T09:55:15+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:41:16+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T08:24:00+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 11
   },
   "İkincil ilan keşfi – Künbilge (resmî gazete ilanları)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 138
   },
   "İkincil ilan keşfi – Memurlar.net": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:41:17+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T08:24:01+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 11
   },
   "İŞKUR Resmî Duyurular": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T20:41:19+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_basari": "2026-12-19T08:24:02+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "KariyerİBB – İBB ve iştirakleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:17+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:18+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Jandarma Personel Temin Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:20+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:21+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 5
   },
   "Polis Akademisi Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-15T22:59:56+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TÜBİTAK Kariyer Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Kıyı Emniyeti Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T02:21:25+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 9
   },
   "Makine ve Kimya Endüstrisi (MKE) Hizmet Alımı İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:53+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TİKA Personel Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T03:45:55+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Ziraat Bankası İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:59+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Halkbank Kariyer Fırsatları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "VakıfBank Kariyer İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:24:52+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "BDDK İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "RTÜK Personel ve Sınav Duyuruları": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:25:05+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 3
   },
   "İçişleri Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:44+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "Cumhurbaşkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Anayasa Mahkemesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Danıştay": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:46+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Hâkimler ve Savcılar Kurulu (HSK)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:47+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "EPDK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:48+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "BTK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:49+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Meteoroloji Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T20:34:13+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Türk Standartları Enstitüsü (TSE)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Türk Patent ve Marka Kurumu": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "KOSGEB": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TOKİ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Göç İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "KYK (Yurtlar Genel Müdürlüğü)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Maden Tetkik ve Arama (MTA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Yurtdışı Türkler ve Akraba Topluluklar (YTB)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Ulusal Ajans": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "TRT Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Türksat Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Halkbank İnsan Kaynakları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Ankara Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "İzmir Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Bursa Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Antalya Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "İstanbul Kalkınma Ajansı (İSTKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "İzmir Kalkınma Ajansı (İZKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Ankara Kalkınma Ajansı (ANKARAKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "İkincil ilan keşfi – Kariyer Ağacı (belediye ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T14:16:24+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 62
   },
   "İkincil ilan keşfi – Kariyer Ağacı (kamu işçi ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:18+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 78
   },
   "İkincil ilan keşfi – Devlet.tc": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:19+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 1
   },
   "İkincil ilan keşfi – Kadro Atlası": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:20+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 56
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T00:09:16+00:00",
-   "son_deneme": "2026-12-19T22:43:23+00:00",
+   "son_deneme": "2026-12-19T23:02:12+00:00",
    "sayi": 0
   },
   "ÖSYM Duyurular": {
@@ -1007,9 +945,11 @@
   "Lisans": [
    "Anomali Tespiti ve Zaman Serisi Analitiği",
    "Arapça",
+   "Arapça Mütercim ve Tercümanlık",
    "Arşiv",
    "Arşivcilik",
    "B) Bilgisayarlı Görü",
+   "Basın ve Yayın",
    "Bilgi Teknolojileri",
    "Bilgisayar Bilimi ve Mühendisliği",
    "Bilgisayar Bilimleri",
@@ -1058,8 +998,12 @@
    "Endüstriyel Elektronik Teknikerliği",
    "Endüstriyel Yönetim",
    "Enformasyon Teknolojileri",
+   "Fakülte Adına Bakılmaksızın Medya ve İletişim",
    "Fizik",
+   "Fransız Dili ve Edebiyatı",
+   "Fransızca Mütercim ve Tercümanlık",
    "Gaz ve Tesisatı Teknolojisi",
+   "Gazetecilik",
    "Genel İşletme",
    "Girişimcilik ve Proje Yönetim",
    "Girişimcilik ve Proje Yönetim Asistanlığı",
@@ -1091,14 +1035,21 @@
    "Moleküler Biyoloji ve Genetik",
    "Muhasebe",
    "Mühendislik",
+   "Mütercim-tercümanlık",
    "Ofis Teknolojileri ve Yönetimi",
    "Otomotiv Mühendisliği",
    "Personel Yönetimi",
    "Psikoloji",
+   "Radyo",
+   "Reklamcılık",
+   "Rus Dili ve Edebiyatı",
+   "Rusça Mütercim ve Tercümanlık",
    "Sekreterlik",
    "Sevk ve İdare",
    "Siber Güvenlik",
    "Siber Güvenlik Mühendisliği",
+   "Sinema ve Dijital Medya",
+   "Sinema ve Televizyon",
    "Sinirbilim veya Uygulamalı Psikoloji",
    "Siyaset Bilimi ve Kamu Yönetimi",
    "Talaşlı Üretim",
@@ -1120,6 +1071,8 @@
    "Yazılım Geliştirme",
    "Yazılım Mühendisliği",
    "Yazılım ve Bilgisayar Mühendisliği",
+   "Yeni Medya",
+   "Yeni Medya ve İletişim",
    "Yönetici Asistanlığı ve Ofis Yönetimi",
    "Yöneticilik",
    "Yönetim",
@@ -1134,14 +1087,17 @@
    "Üyesi Bilgisayar Mühendisliği",
    "İktisat",
    "İletişim Tasarımı",
+   "İletişim ve Tasarım",
    "İletişim ve Tasarımı",
    "İmalat Mühendisliği",
    "İngilizce Mütercim ve Tercümanlık",
    "İnsan Kaynakları",
    "İnsan Kaynakları Yönetimi",
    "İnşaat Mühendisliği",
+   "İspanyolca Mütercim ve Tercümanlık",
    "İstatistik",
    "İstatistik ve Bilgisayar",
+   "İç Mimarlık",
    "İş Makineleri",
    "İş İdaresi",
    "İşletme",
@@ -5940,11 +5896,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "2",
     "ozel_sartlar": [
-     "Türk vatandaşı olmak",
-     "Kamu haklarından mahrum bulunmamak",
-     "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
-     "Görevini yapmaya engel akıl hastalığı bulunmamak",
-     "Askerlikle ilişiği bulunmamak"
+     "Türkiye Cumhuriyeti vatandaşı olmak.",
+     "Kamu haklarından mahrum bulunmamak.",
+     "Güvenlik soruşturması ve arşiv araştırması yapılmış olmak.",
+     "Askerlik ile ilişiği bulunmamak.",
+     "Görevini yapmaya engel akıl hastalığı bulunmamak."
     ],
     "belge_zorunlu": [
      "Adli sicil kaydı belgesi"
@@ -5976,7 +5932,7 @@
        "Sosyoloji"
       ],
       "zorunlu_sartlar": [
-       "YDS veya e-YDS İngilizce dilinden en az 70 puan almış olmak"
+       "YDS veya e-YDS İngilizce dilinden en az 70 puan almış olmak."
       ]
      },
      {
@@ -6011,7 +5967,7 @@
        "Fotoğraf ve Video"
       ],
       "zorunlu_sartlar": [
-       "Belirtilen lisans bölümlerinden mezun olmak"
+       "İlanda belirtilen lisans bölümlerinden mezun olmak."
       ]
      }
     ],
@@ -6019,8 +5975,8 @@
    },
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 180165981,
@@ -7541,7 +7497,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312494/kamu-akademik-personel-akademik-personel-alimlari-bandirma-onyedi-eylul-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T05:52:57+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:41+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -18518,11 +18474,10 @@
     "kontenjan": "76",
     "ozel_sartlar": [
      "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
-     "Aktif örgün eğitim öğrencisi olmamak",
-     "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "5188 sayılı Kanun'un 10. maddesindeki şartları taşımak",
+     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
+     "Boy ve kilo uyumuna sahip olmak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirtilen boy ve kilo kriterlerini karşılamak"
+     "Aktif örgün eğitim öğrencisi olmamak"
     ],
     "belge_zorunlu": [
      "Silahlı özel güvenlik görevlisi kimlik kartı",
@@ -18540,11 +18495,11 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 170 cm olması",
-       "Kilo kriterine uygun olmak",
-       "Sağlık kurulu raporu almak",
-       "29/12/1991 ve sonrası doğumlu olmak"
+       "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+       "En az 170 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      },
      {
@@ -18557,11 +18512,11 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "Boy uzunluğunun en az 160 cm olması",
-       "Kilo kriterine uygun olmak",
-       "Sağlık kurulu raporu almak",
-       "29/12/1991 ve sonrası doğumlu olmak"
+       "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+       "En az 160 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak",
+       "Aktif örgün eğitim öğrencisi olmamak"
       ]
      }
     ],
@@ -22527,7 +22482,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/1973572/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-2026-yili-aktuerlik-sinavlari-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU 2026 YILI AKTÜERLİK SINAVLARI İLANI 15/08/2007 tarihli ve 26614 sayılı Resmi Gazete’de yayımlanarak 01/01/2008 tarihinde yürürlüğe giren Aktüerler Yönetmeliği, birinci, ikinci ve üçüncü seviye sınavlarının bir takvim yılında en az bir kez açılmasına hükmetmektedir. Bu kapsamda, aktüerlik birinci seviye sınavları, Ankara ve İstanbul’da, ikinci, üçüncü ve dördüncü seviye sınavları ise sadece İstanbul’da aşağıda belirtilen tarihlerde yapılacaktır. Birinci Sınav Dönemi İkinci Sınav Dönemi Birinci Seviye Sınavları Finansal Matematik 18 Nisan 2026 / Sabah 19 Eylül 2026 / Sabah İstatistik ve Olasılık 18 Nisan 2026 / Öğleden Sonra 19 Eylül 2026 / Öğleden Sonra Matematik 19 Nisan 2026 / Sabah 20 Eylül 2026/ Sabah Temel Sigortacılık ve Ekonomi 19 Nisan 2026 / Öğleden Sonra 20 Eylül 2026 / Öğleden Sonra İkinci Seviye Sınavları Muhasebe ve Finansal Raporlama 27 Haziran 2026 / Sabah 24 Ekim 2026 / Sabah Sigorta Matematiği(Hayat ve Hayatdışı) 27 Haziran 2026 / Öğleden Sonra 24 Ekim 2026 / Öğleden Sonra Risk Analizi ve Aktüeryal Modelleme 28 Haziran 2026 / Sabah 25 Ekim 2026 / Sabah Finans Teorisi ve Uygulamaları 28 Haziran 2026 / Öğleden Sonra 25 Ekim 2026 / Öğleden Sonra Üçüncü Seviye Sınavları Finans Yatırım ve Risk Yönetimi 28 Kasım 2026 / Öğleden Sonra Emeklilik Sistemleri 29 Kasım 2026 / Öğleden Sonra Hayat Sigortaları 5 Aralık 2026 / Öğleden Sonra Sağlık Sigortaları 6 Aralık 2026 / Öğleden Sonra Hayat-Dışı Sigortalar 12 Aralık 2026 / Öğleden Sonra Dördüncü Seviye Sınavları Türk Sigortacılık Uygulamaları ve Yasal Çerçeve 12 Aralık 2026 / Öğleden Sonra Birinci, İkinci ve Üçüncü Seviye Sınavlarına, yurt içinde veya dışında bir yüksek öğretim kurumuna lisans derecesi almak üzere devam edenler veya bu yüksek öğretim kurumlarından mezun olarak lisans derecesi almış olanlar başvurabilecektir. Sınav sonuçlarının geçerli olabilmesi için yurtdışında öğrenim görenlerden, Yüksek Öğretim Kurumu’ndan alınacak denklik belgesi talep edilecektir. Dördüncü Seviye Sınavlarına, Uluslararası kabul görmüş sınavlar veya usullerle aktüer unvanını alanlar başvurabilecektir. Sınavlar hakkında daha ayrıntılı bilgi, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (www.seddk.gov.tr), Türkiye Sigorta Birliği (www.tsb.org.tr), Aktüerler Derneği (www.aktuerlerdernegi.org) ve Sigortacılık Eğitim Merkezi (www.segem.org.tr) internet sayfalarında yayımlanan “2026 Yılı Aktüerlik Sınavları Başvuru ve Uygulama Kılavuzu” ve “2026 Yılı Aktüerlik Sınavları Kapsamı” adlı dokümanlardan edinilebilir. Kamuoyuna duyurulur. .ilan-baslik { text-align:center; font-size:16pt !important; column-span:all; font-weight:bold; } | ilan.gov.tr - Türkiye'nin İlan Portalı Hoşgeldiniz! İlan.gov.tr'ye hoş geldiniz! Resmi İlan Portalı Kapat -->\n | table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU 2026 YILI AKTÜERLİK SINAVLARI İLANI 15/08/2007 tarihli ve 26614 sayılı Resmi Gazete’de yayımlanarak 01/01/2008 tarihinde yürürlüğe giren Aktüerler Yönetmeliği, birinci, ikinci ve üçüncü seviye sınavlarının bir takvim yılında en az bir kez açılmasına hükmetmektedir. Bu kapsamda, aktüerlik birinci seviye sınavları, Ankara ve İstanbul’da, ikinci, üçüncü ve dördüncü seviye sınavları ise sadece İstanbul’da aşağıda belirtilen tarihlerde yapılacaktır. Birinci Sınav Dönemi İkinci Sınav Dönemi Birinci Seviye Sınavları Finansal Matematik 18 Nisan 2026 / Sabah 19 Eylül 2026 / Sabah İstatistik ve Olasılık 18 Nisan 2026 / Öğleden Sonra 19 Eylül 2026 / Öğleden Sonra Matematik 19 Nisan 2026 / Sabah 20 Eylül 2026/ Sabah Temel Sigortacılık ve Ekonomi 19 Nisan 2026 / Öğleden Sonra 20 Eylül 2026 / Öğleden Sonra İkinci Seviye Sınavları Muhasebe ve Finansal Raporlama 27 Haziran 2026 / Sabah 24 Ekim 2026 / Sabah Sigorta Matematiği(Hayat ve Hayatdışı) 27 Haziran 2026 / Öğleden Sonra 24 Ekim 2026 / Öğleden Sonra Risk Analizi ve Aktüeryal Modelleme 28 Haziran 2026 / Sabah 25 Ekim 2026 / Sabah Finans Teorisi ve Uygulamaları 28 Haziran 2026 / Öğleden Sonra 25 Ekim 2026 / Öğleden Sonra Üçüncü Seviye Sınavları Finans Yatırım ve Risk Yönetimi 28 Kasım 2026 / Öğleden Sonra Emeklilik Sistemleri 29 Kasım 2026 / Öğleden Sonra Hayat Sigortaları 5 Aralık 2026 / Öğleden Sonra Sağlık Sigortaları 6 Aralık 2026 / Öğleden Sonra Hayat-Dışı Sigortalar 12 Aralık 2026 / Öğleden Sonra Dördüncü Seviye Sınavları Türk Sigortacılık Uygulamaları ve Yasal Çerçeve 12 Aralık 2026 / Öğleden Sonra Birinci, İkinci ve Üçüncü Seviye Sınavlarına, yurt içinde veya dışında bir yüksek öğretim kurumuna lisans derecesi almak üzere devam edenler veya bu yüksek öğretim kurumlarından mezun olarak lisans derecesi almış olanlar başvurabilecektir. Sınav sonuçlarının geçerli olabilmesi için yurtdışında öğrenim görenlerden, Yüksek Öğretim Kurumu’ndan alınacak denklik belgesi talep edilecektir. Dördüncü Seviye Sınavlarına, Uluslararası kabul görmüş sınavlar veya usullerle aktüer unvanını alanlar başvurabilecektir. Sınavlar hakkında daha ayrıntılı bilgi, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (www.seddk.gov.tr), Türkiye Sigorta Birliği (www.tsb.org.tr), Aktüerler Derneği (www.aktuerlerdernegi.org) ve Sigortacılık Eğitim Merkezi (www.segem.org.tr) internet sayfalarında yayımlanan “2026 Yılı Aktüerlik Sınavları Başvuru ve Uygulama Kılavuzu” ve “2026 Yılı Aktüerlik Sınavları Kapsamı” adlı dokümanlardan edinilebilir. Kamuoyuna duyurulur. .ilan-baslik { text-align:center; font-size:16pt !important; column-span:all; font-weight:bold; }\n | table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZ | \n | \n",
+   "description": "table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU 2026 YILI AKTÜERLİK SINAVLARI İLANI 15/08/2007 tarihli ve 26614 sayılı Resmi Gazete’de yayımlanarak 01/01/2008 tarihinde yürürlüğe giren Aktüerler Yönetmeliği, birinci, ikinci ve üçüncü seviye sınavlarının bir takvim yılında en az bir kez açılmasına hükmetmektedir. Bu kapsamda, aktüerlik birinci seviye sınavları, Ankara ve İstanbul’da, ikinci, üçüncü ve dördüncü seviye sınavları ise sadece İstanbul’da aşağıda belirtilen tarihlerde yapılacaktır. Birinci Sınav Dönemi İkinci Sınav Dönemi Birinci Seviye Sınavları Finansal Matematik 18 Nisan 2026 / Sabah 19 Eylül 2026 / Sabah İstatistik ve Olasılık 18 Nisan 2026 / Öğleden Sonra 19 Eylül 2026 / Öğleden Sonra Matematik 19 Nisan 2026 / Sabah 20 Eylül 2026/ Sabah Temel Sigortacılık ve Ekonomi 19 Nisan 2026 / Öğleden Sonra 20 Eylül 2026 / Öğleden Sonra İkinci Seviye Sınavları Muhasebe ve Finansal Raporlama 27 Haziran 2026 / Sabah 24 Ekim 2026 / Sabah Sigorta Matematiği(Hayat ve Hayatdışı) 27 Haziran 2026 / Öğleden Sonra 24 Ekim 2026 / Öğleden Sonra Risk Analizi ve Aktüeryal Modelleme 28 Haziran 2026 / Sabah 25 Ekim 2026 / Sabah Finans Teorisi ve Uygulamaları 28 Haziran 2026 / Öğleden Sonra 25 Ekim 2026 / Öğleden Sonra Üçüncü Seviye Sınavları Finans Yatırım ve Risk Yönetimi 28 Kasım 2026 / Öğleden Sonra Emeklilik Sistemleri 29 Kasım 2026 / Öğleden Sonra Hayat Sigortaları 5 Aralık 2026 / Öğleden Sonra Sağlık Sigortaları 6 Aralık 2026 / Öğleden Sonra Hayat-Dışı Sigortalar 12 Aralık 2026 / Öğleden Sonra Dördüncü Seviye Sınavları Türk Sigortacılık Uygulamaları ve Yasal Çerçeve 12 Aralık 2026 / Öğleden Sonra Birinci, İkinci ve Üçüncü Seviye Sınavlarına, yurt içinde veya dışında bir yüksek öğretim kurumuna lisans derecesi almak üzere devam edenler veya bu yüksek öğretim kurumlarından mezun olarak lisans derecesi almış olanlar başvurabilecektir. Sınav sonuçlarının geçerli olabilmesi için yurtdışında öğrenim görenlerden, Yüksek Öğretim Kurumu’ndan alınacak denklik belgesi talep edilecektir. Dördüncü Seviye Sınavlarına, Uluslararası kabul görmüş sınavlar veya usullerle aktüer unvanını alanlar başvurabilecektir. Sınavlar hakkında daha ayrıntılı bilgi, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (www.seddk.gov.tr), Türkiye Sigorta Birliği (www.tsb.org.tr), Aktüerler Derneği (www.aktuerlerdernegi.org) ve Sigortacılık Eğitim Merkezi (www.segem.org.tr) internet sayfalarında yayımlanan “2026 Yılı Aktüerlik Sınavları Başvuru ve Uygulama Kılavuzu” ve “2026 Yılı Aktüerlik Sınavları Kapsamı” adlı dokümanlardan edinilebilir. Kamuoyuna duyurulur. .ilan-baslik { text-align:center; font-size:16pt !important; column-span:all; font-weight:bold; } | ilan.gov.tr - Türkiye'nin İlan Portalı Hoşgeldiniz! İlan.gov.tr'ye hoş geldiniz! Resmi İlan Portalı Kapat -->\n | table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZEL EMEKLİLİK DÜZENLEME VE DENETLEME KURUMU 2026 YILI AKTÜERLİK SINAVLARI İLANI 15/08/2007 tarihli ve 26614 sayılı Resmi Gazete’de yayımlanarak 01/01/2008 tarihinde yürürlüğe giren Aktüerler Yönetmeliği, birinci, ikinci ve üçüncü seviye sınavlarının bir takvim yılında en az bir kez açılmasına hükmetmektedir. Bu kapsamda, aktüerlik birinci seviye sınavları, Ankara ve İstanbul’da, ikinci, üçüncü ve dördüncü seviye sınavları ise sadece İstanbul’da aşağıda belirtilen tarihlerde yapılacaktır. Birinci Sınav Dönemi İkinci Sınav Dönemi Birinci Seviye Sınavları Finansal Matematik 18 Nisan 2026 / Sabah 19 Eylül 2026 / Sabah İstatistik ve Olasılık 18 Nisan 2026 / Öğleden Sonra 19 Eylül 2026 / Öğleden Sonra Matematik 19 Nisan 2026 / Sabah 20 Eylül 2026/ Sabah Temel Sigortacılık ve Ekonomi 19 Nisan 2026 / Öğleden Sonra 20 Eylül 2026 / Öğleden Sonra İkinci Seviye Sınavları Muhasebe ve Finansal Raporlama 27 Haziran 2026 / Sabah 24 Ekim 2026 / Sabah Sigorta Matematiği(Hayat ve Hayatdışı) 27 Haziran 2026 / Öğleden Sonra 24 Ekim 2026 / Öğleden Sonra Risk Analizi ve Aktüeryal Modelleme 28 Haziran 2026 / Sabah 25 Ekim 2026 / Sabah Finans Teorisi ve Uygulamaları 28 Haziran 2026 / Öğleden Sonra 25 Ekim 2026 / Öğleden Sonra Üçüncü Seviye Sınavları Finans Yatırım ve Risk Yönetimi 28 Kasım 2026 / Öğleden Sonra Emeklilik Sistemleri 29 Kasım 2026 / Öğleden Sonra Hayat Sigortaları 5 Aralık 2026 / Öğleden Sonra Sağlık Sigortaları 6 Aralık 2026 / Öğleden Sonra Hayat-Dışı Sigortalar 12 Aralık 2026 / Öğleden Sonra Dördüncü Seviye Sınavları Türk Sigortacılık Uygulamaları ve Yasal Çerçeve 12 Aralık 2026 / Öğleden Sonra Birinci, İkinci ve Üçüncü Seviye Sınavlarına, yurt içinde veya dışında bir yüksek öğretim kurumuna lisans derecesi almak üzere devam edenler veya bu yüksek öğretim kurumlarından mezun olarak lisans derecesi almış olanlar başvurabilecektir. Sınav sonuçlarının geçerli olabilmesi için yurtdışında öğrenim görenlerden, Yüksek Öğretim Kurumu’ndan alınacak denklik belgesi talep edilecektir. Dördüncü Seviye Sınavlarına, Uluslararası kabul görmüş sınavlar veya usullerle aktüer unvanını alanlar başvurabilecektir. Sınavlar hakkında daha ayrıntılı bilgi, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (www.seddk.gov.tr), Türkiye Sigorta Birliği (www.tsb.org.tr), Aktüerler Derneği (www.aktuerlerdernegi.org) ve Sigortacılık Eğitim Merkezi (www.segem.org.tr) internet sayfalarında yayımlanan “2026 Yılı Aktüerlik Sınavları Başvuru ve Uygulama Kılavuzu” ve “2026 Yılı Aktüerlik Sınavları Kapsamı” adlı dokümanlardan edinilebilir. Kamuoyuna duyurulur. .ilan-baslik { text-align:center; font-size:16pt !important; column-span:all; font-weight:bold; }\n | table { border:1px solid #B96F00; margin-top:10px; margin-bottom:10px; background-color:white; } td { border:1px solid #B96F00; font-size: 12pt; padding:1 3 1 5; } SİGORTACILIK VE ÖZ | \n | \n | \n",
    "checked_at": "2026-11-19T09:20:02+00:00",
    "akademik": false,
    "puanlar": {},
@@ -22547,7 +22502,7 @@
    ],
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
-   "puan_kontrol_at": "2026-12-15T04:58:50+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:20+00:00",
    "ai": {
     "ozet": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu tarafından 2026 yılı için düzenlenen aktüerlik sınavlarına ilişkin başvuru ve uygulama esasları duyurulmuştur.",
     "bolum": "belirtilmemis",
@@ -22818,16 +22773,9 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1193/2026-yılı-öğretmen-alımı-(kurum-içi)-sınavı-sonuç-duyurusu",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": true,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
@@ -24630,7 +24578,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T05:23:38+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:21+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -26648,7 +26596,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Diğer",
-   "description": "Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n",
+   "description": "Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda yer alan “Gebze Teknik Üniversitesi Akademik Yükseltme ve Atama Koşulları Yönergesi”ne haiz adaylar başvuru yapabilir. İLAN EDİLEN KADROLARA AİT BİLGİLER MÜHENDİSLİK FAKÜLTESİ İlan No Bölüm Anabilim Dalı Unvan Adet Özel Şartlar 20261201 Elektronik Mühendisliği Elektromanyetik Alanlar ve Mikrodalga Tekniği Profesör 1 -Elektrik-Elektronik Mühendisliği alanında doçent unvanına sahip olmak -Elektromanyetik saçılma problemlerinin nümerik ve yarı-analitik çözüm yöntemleri ile incelenmesi konularında çalışmaları bulunmak. -Bu konularda uluslararası SCI-E kapsamındaki dergilerde yayın yapmış ve bilimsel araştırma projelerinde görev almış olmak (*) 20261202 Harita Mühendisliği Fotogrametri ve Uzaktan Algılama Profesör 1 -Harita Mühendisliği bilim alanında doçent unvanına sahip olmak -Uzaktan algılamada yapay zekâ tabanlı görüntü analizi, çevresel izleme ve tematik haritalama konularında uluslararası yayınlar yapmış olmak. -Bu alanlarda ulusal araştırma projelerinde yürütücü olarak görev yapmış olmak (*) 20261203 Biyomühendislik Biyomalzeme Doçent 1 -Biyomühendisik veya Malzeme ve Metalurji Mühendisliği alanında doçent unvanına sahip olmak -Biyomalzeme, dental kompozitler ve antibakteriyal fonksiyonel nanoyapılar alanlarında SCI-E kapsamında yayınlar yapmış olmak -Ulusal ve uluslararası destekli projelerde yürütücü veya araştırmacı olarak görev almış olmak (*) 20261204 Kimya Mühendisliği Kimyasal Teknolojiler Doçent 1 -Kimya Mühendisliği alanında Doçent unvanına sahip olmak -Süperkritik akışkan prosesleri, ısı yalıtım malzemeleri ve elektrokataliz konularında çalışmalar yapmış olmak -Ulusal veya uluslararası araştırma projelerinde yürütücü ya da araştırmacı olarak görev almış olmak (*) 20261205 Malzeme Bilimi ve Mühendisliği Polimer Malzemeler Doktor Öğretim Üyesi 1 - Metalürji ve Malzeme Mühendisliği alanında lisans mezunu olmak - Malzeme Bilimi ve Mühendisliği alanında doktora mezunu olmak - Polimerlerin eklemeli imalatı ve gözenekli polimerler konularında bilimsel çalışmalar yapmış olmak -Bu alanlarda SCI/SCI-E kapsamındaki uluslararası indeksli dergilerde yayımlanmış çalışmaları bulunmak. -Araştırma projelerinde yürütücü veya araştırmacı olarak görev almış ya da alıyor olmak (*) *23.03.2016 tarih ve 29662 sayılı Resmi Gazete’de yayımlanan “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dilde Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik” in 8. maddesinin 7. fıkrası uyarınca İngilizce ders verebiliyor olmak. ÖNEMLİ BİLGİ: Temmuz 2024 itibariyle, Üniversitemiz Öğretim Üyesi Kadro Başvuruları, GTÜ Personel Atama ve Yükseltme Sistemi’nden (PAYS) kabul edilmekte olup tüm başvuru süreçleri (AYDEK, seminer, bilim jürisi vb.) PAYS üzerinden yürütülecektir. Kadro Başvurusu için PAYS uzantısı: https://pays.gtu.edu.tr *Adaylar kadro başvurularını, PAYS üzerinden “e-Devlet” kullanıcı adı ve şifresini kullanarak yapabileceklerdir. BAŞVURUDA DİKKAT EDİLMESİ GEREKEN ÖNEMLİ HUSUSLAR 1- Başvuru sırasında istenilen belgeler, Personel Atama ve Yükseltme Sistemi’nde (PAYS) yer almakta olup söz konusu belgeler PAYS üzerinden yüklenecektir. 2- Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) başvuruları, kadro başvurusu ile eş zamanlı olarak PAYS üzerinden yapılacaktır. “AYDEK Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile Rektör Yardımcılığı’na şahsen ya da posta yoluyla ulaştırılacaktır. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 3- Kadro ilanına yapılan başvurunun geçerli olabilmesi için GTÜ Akademik Yükseltme ve Değerlendirme Kurulu (AYDEK) Çalışma Usul ve Esasları uyarınca, adayın ilgili kadronun asgari koşullarını sağladığına dair Akademik Yükseltme ve Değerlendirme Kurulu’nun (AYDEK) olumlu görüşü gerekmektedir. AYDEK değerlendirmeleri, sadece güncel kadro ilanı için geçerlidir. 4- Başvuru süresi, Resmî Gazete’de yayımlandığı tarihten itibaren 15 (onbeş) gün olup mesai bitimine (17:00) kadardır. Son başvuru tarihinin resmî tatile denk gelmesi halinde adaylar, bir sonraki iş gününün mesai saati bitimine kadar PAYS üzerinden başvuru yapabilecektir. 5- Personel Atama ve Yükseltme Sistemi’ne (PAYS) yüklenen belgeler arasında yer alan “Başvuru Dilekçesi”, başvuru süresi içerisinde, ıslak imzalı olmak koşulu ile ilgili birime şahsen ya da posta yoluyla ulaştırılacaktır. Doçent ve Profesör adayları dilekçelerini, Personel Dairesi Başkanlığı’na; Doktor Öğretim Üyesi adayları ise dilekçelerini ilgili Fakülte Dekanlığı ya da Enstitü Müdürlükleri’ne teslim edecektir. Dilekçe ekindeki diğer evraklar ise PAYS üzerinden yüklenecektir. 6- Profesör adayları, “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin 14. maddesi gereğince dilekçelerinde “başlıca araştırma eserlerini” belirteceklerdir. 7- Doçent ve Profesör adaylarının başvuru süreci Personel Dairesi Başkanlığınca; Doktor Öğretim Üyesi adaylarının başvuru süreci ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüklerince PAYS üzerinden takip edilecektir. 8- Adaylar, başvurularıyla ilgili süreci PAYS “Başvurularım” modülünden takip edebilecektir. İhtiyaç duyulması halinde, Doçent ve Profesör adayları Personel Dairesi Başkanlığı ile Doktor Öğretim Üyesi adayları ise ilgili Fakülte Dekanlığı ya da Enstitü Müdürlüğü ile iletişime geçebilecektir. İletişim bilgileri üniversitemiz web sayfasında yer almaktadır. 9- İhtiyaç duyulması halinde, AYDEK sürecine ilişkin tüm bilgilendirmeler için Üniversitemiz Rektör Yardımcılığı ile iletişime geçilmelidir. İrtibat numarası: (0262) 605 15 35-(0262) 605 29 97 DİĞER AÇIKLAMALAR VE ÖNEMLİ BİLGİLER 1- Adaylar son başvuru tarihi olarak belirtilen günün mesai saati bitimine kadar, PAYS’a belgelerini yüklemekle ve başvuru dilekçesini ilgili birime ulaştırmakla mükelleftir. Yaşanan gecikmelerden Üniversitemiz sorumlu değildir. İlanda belirtilen koşulları taşımayan, PAYS’a yüklenmeyen veya süresi içinde yapılmayan ya da eksik belgeyle yapılan başvurular işleme alınmayacaktır. 2- İhtiyaç duyulması halinde; adayları ilgilendiren başvuru ve atama süreci ile ilgili tüm bilgilendirmeler Üniversitemizin web sayfasından ( https://www.gtu.edu.tr ) yapılacak olup ayrıca yazılı bildirim yapılmayacaktır. ADRES: Gebze Teknik Üniversitesi Rektörlüğü Cumhuriyet mah. 2254. Sk. P.K. 41400 Gebze/KOCAELİ\n | Gebze Teknik Üniversitesi Rektörlüğünden ÖĞRETİM ÜYESİ ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan kadrolarda istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu uyarınca, Öğretim Üyesi alımı yapılacaktır. İlgili kanunun 23., 24. ve 26. maddelerinde belirtilen şartlar için web sayfamızda y",
    "checked_at": "2026-12-07T07:01:11+00:00",
    "puanlar": {},
    "akademik": true,
@@ -26665,7 +26613,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze-teknik-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T05:23:39+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:22+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -28830,10 +28778,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "1",
     "ozel_sartlar": [
-     "Lisans düzeyinde ilgili mühendislik bölümlerinden mezun olmak",
-     "En az B sınıfı sürücü belgesine sahip olmak",
-     "2026 yılı KPSS P3 puan türünden en az 75 puan almış olmak",
-     "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
+     "Lisans düzeyinde ilgili mühendislik bölümlerinden mezun olmak.",
+     "En az B sınıfı sürücü belgesine sahip olmak.",
+     "2026 yılı KPSS P3 puan türünden en az 75 puan almış olmak.",
+     "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak.",
+     "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak."
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [],
@@ -35003,7 +34952,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T05:37:58+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:39+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -40030,7 +39979,7 @@
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.egm.gov.tr/egm-sozlesmeli-destek-personeli-hizmetli-alimi-sozluuygulamali-sinav-sonucu-2025---5-donem",
-   "puan_kontrol_at": "2026-12-15T05:37:58+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:41+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -50752,16 +50701,9 @@
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
      "link": "https://kamupersonel.com.tr/ilan/470-giresun-universitesi-memur/",
      "source_url": "https://kamupersonel.com.tr/ilanlar/?sayfa=4"
-    },
-    {
-     "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
-     "link": "https://kamupersonel.com.tr/ilan/474-giresun-universitesi-ogretim-uyesi-memur/",
-     "source_url": "https://kamupersonel.com.tr/ilanlar/?sayfa=4"
     }
    ],
-   "diger_kaynaklar": [
-    "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)"
-   ],
+   "diger_kaynaklar": [],
    "egitim_tahmin": false
   },
   {
@@ -75417,7 +75359,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara-haci-bayram-veli-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T04:58:48+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:19+00:00",
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
     {
@@ -84507,7 +84449,7 @@
    "source_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "source_name": "ilan.gov.tr",
    "employment_type": "Sözleşmeli personel",
-   "description": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n",
+   "description": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek adayların 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesindeki genel şartlar ile ilgili Kanun ve Yönetmelikte belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte şahsen veya posta yoluyla ilanda belirtilen adrese başvurmaları gerekmektedir. Başvuru süresi ilanın Resmî Gazete ’de yayımlandığı tarihten itibaren 15 (on beş) gündür. İlan No Birimi Bölümü/Anabilim Dalı /Program/ Kadro Ünvanı Adedi ALES Y. Dil Özel Şartlar 2026-78 Avrupa Meslek Yüksekokulu Bilgisayar Programcılığı Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Bilgisayar Mühendisliği Lisans mezunu olup, Bilgisayar Mühendisliği alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-79 Avrupa Meslek Yüksekokulu. Hibrid ve Elektrikli Taşıtlar Teknolojisi Pr Öğr.Gör. (Ders Verecek) 1 SAY./70 Otomotiv Öğretmenliği Bölümü Lisans mezunu olmak. Makine Eğitimi alanında tezli yüksek lisansını yapmış olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-80 Gebze OSB Meslek Yüksekokulu Diş Protez Teknolojisi Pr. Öğr.Gör. (Ders Verecek) 2 SAY./70 Diş Hekimliği Fakültesi mezunu olmak. Belgelendirmek kaydıyla Yükseköğretim Kurumlarında en az bir yıl çalışmış olmak. 2026-81 Gebze OSB Meslek Yüksekokulu Elektrik Pr. Öğr.Gör. (Ders Verecek) 1 SAY./70 Elektrik ve Elektronik Mühendisliği alanından Lisans mezunu olmak. İlgili alanda tezli yüksek lisansını yapmış olmak. 2026-82 Diş Hekimliği Fak. Protetik Diş Tedavisi A.D. Arş.Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. 2026-83 Diş Hekimliği Fak. Diş Hastalıkları ve Tedavisi A.D. Arş. Gör. 1 SAY./70 50 Diş Hekimliği Fakültesi mezunu olmak. İSTENİLEN BELGELER 1- Kadroya başvuru formu. (Web sayfasında mevcut) 2- YÖK Formatında Özgeçmiş, ekinde yayın listesi 3- Lisans, yüksek lisans mezuniyet belgesinin aslı veya ıslak imzalı mühürlü sureti veya e-Devlet üzerinden alınan kare kodlu mezuniyet belgesi 4- Lisans/Lisansüstü öğrenimlerini yurt dışında tamamlayan adaylar için Yükseköğretim Kurulu’nca onaylanmış denklik belgesinin aslı veya ıslak imzalı mühürlü sureti 5- Lisans ve yüksek lisans not döküm belgesi (Transkript) veya ıslak imzalı mühürlü sureti) 6- ALES Belgesi, (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 7- Nüfus Cüzdan Fotokopisi 8- Son altı ay içinde çekilmiş 1 adet biyometrik fotoğraf 9- Yerleşim Yeri ve Adres Belgesi (Kare kodlu e-Devlet çıktısı kabul edilmektedir.) 10- Adli Sicil kaydı ve Adli Sicil Arşiv kaydı olmadığına dair belge (e-Devlet çıktısı “Resmi Kuruma” hitaben alınmalıdır.) 11- Erkek adayları askerlik durumlarını gösterir belge 12- Herhangi bir kamu kurumu ya da kamu hizmeti sunan bir kurumda çalışanlardan (daha önce çalışıp ayrılanlar da dahil) çalıştığı kurumdan alacakları onaylı hizmet belgesi. 13- Araştırma Görevlisi kadrolarına başvuracak adayların Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından (İngilizce) en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan alındığına dair bir sınava ait sonuç belgesinin çıktısı. AÇIKLAMALAR: 1.Eksik belge ile yapılan başvurular kabul edilmeyecektir. 2.İdare gerekli gördüğü takdirde ilanın her aşamasını ve ilan edilen her pozisyonu iptal edebilir. 3.Üniversitemizin ilan ve ilan takviminde değişikli yapma hakkı saklıdır. Duyuru Başlama Tarihi 10 Aralık 2026 Son Başvuru Tarihi 24 Aralık 2026 Ön Değerlendirme Tarihi 04 Ocak 2027 Giriş Sınav Tarihi 08 Ocak 2027 Nihai Değerlendirme Sonuç Tarihi 14 Ocak 2027 Kabul Edilecek Başvuru Şekli Şahsen veya Posta ile Başvuru Adresi Kocaeli Sağlık ve Teknoloji Üniversitesi Personel Daire Başkanlığı Yeniköy Merkez Mh. Ilıca Cadde Bizim Sokak NO.29 Başiskele/KOCAELİ Sonuçların Açıklanacağı İnternet Adresi www.kocaelisaglik.edu.tr -Öğretim Görevlisi ve Araştırma Görevlisi kadro başvuruları, ilgili Fakülte Dekanlıklarına ve Meslek Yüksekokulu Müdürlüklerine yapılacaktır.\n | Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile ‘’Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’ hükümleri uyarınca aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi sözleşmeli statüde tam zamanlı öğretim elemanı alınacaktır. İlan edilen kadrolara müracaat edecek",
    "checked_at": "2026-12-10T07:31:08+00:00",
    "puanlar": {},
    "akademik": true,
@@ -84524,7 +84466,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320976/kamu-akademik-personel-akademik-personel-alimlari-kocaeli-saglik-ve-teknoloji-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T06:22:50+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:42+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -84864,14 +84806,14 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-12-15T05:02:16+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/214881cb-730a-4f36-89a5-7c9b33081566.png",
    "akademik": false,
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
-   "puan_kontrol_at": "2026-12-15T05:08:00+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:21+00:00",
    "personel_alimi": true,
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
@@ -84943,11 +84885,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "5",
     "ozel_sartlar": [
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
-     "Arşiv araştırması sonucu olumlu olmak",
-     "Erkek adaylar için askerlik ile ilişiği bulunmamak",
-     "Nöbet usulü çalışmaya engel durumu bulunmamak",
-     "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak"
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak.",
+     "Arşiv araştırması sonucu olumlu olmak.",
+     "Erkek adaylar için askerlik ile ilişiği bulunmamak.",
+     "Nöbet usulü çalışmaya engel durumu bulunmamak.",
+     "Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak."
     ],
     "belge_zorunlu": [
      "Klinik Psikoloji Alanında Yüksek Lisans belgesi"
@@ -106200,7 +106142,7 @@
    "egitim_tahmin": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk-ili-safranbolu-belediye-baskanligindan-sozlesmeli-personel-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T04:58:50+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:20+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
@@ -108430,7 +108372,7 @@
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=b40dd0e6-81b6-4871-ac2b-97d9fbd0bd70",
-   "puan_kontrol_at": "2026-12-19T22:44:24+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:18+00:00",
    "ai": {
     "ozet": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı bünyesinde 2027 yılı için uzman erbaş temin ilanı yayımlanmıştır.",
     "bolum": "belirtilmemis",
@@ -111962,7 +111904,7 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3d77e559-3036-4ce5-8131-0d7adae39f48",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
-   "description": "TÜRK AKREDİTASYON KURUMU GENEL SEKRETERLİĞİ - TÜRK AKREDİTASYON KURUMU SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ  GİRİŞ SINAVI DUYURUSU (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başla | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "description": "TÜRK AKREDİTASYON KURUMU GENEL SEKRETERLİĞİ - TÜRK AKREDİTASYON KURUMU SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ  GİRİŞ SINAVI DUYURUSU (Sözleşmeli Personel İlanları) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başla | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
    "checked_at": "2026-11-22T21:15:56+00:00",
    "akademik": false,
    "puanlar": {},
@@ -111992,7 +111934,7 @@
    },
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3d77e559-3036-4ce5-8131-0d7adae39f48",
-   "puan_kontrol_at": "2026-12-15T04:58:49+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:19+00:00",
    "personel_alimi": true
   },
   {
@@ -113467,16 +113409,9 @@
      "source_name": "Diyanet İşleri Başkanlığı",
      "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
      "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
-    },
-    {
-     "source_name": "Diyanet İşleri Başkanlığı",
-     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1190/2026-yılı-isteğe-bağlı-nakil-talebinde-bulunacak-kadrolu-kur’an-kursu-öğreticilerinin-başvuru-tercih-ve-yerleştirme-işlemleri",
-     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
     }
    ],
-   "diger_kaynaklar": [
-    "Diyanet İşleri Başkanlığı"
-   ],
+   "diger_kaynaklar": [],
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1191/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-(taşra)-alımı-sınavı-yer-ve-tarih-duyurusu",
@@ -114578,7 +114513,7 @@
    "source_url": "https://tika.gov.tr/announcement/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-tika-sozlesmeli-alan-uzmani-alim-ilani/",
    "source_name": "TİKA Personel Duyuruları",
    "employment_type": "Sözleşmeli 4/B Alan Uzmanı",
-   "description": "Toplam 20 sözleşmeli alan uzmanı alınacaktır: Alan Uzmanı 1: 10, Alan Uzmanı 2: 3, Alan Uzmanı 3: 3, Alan Uzmanı 4: 4. KPSS puanı aranmaz. Başvurular 14.12.2026 saat 09.00 ile 23.12.2026 saat 23.59 arasında Kariyer Kapısı üzerinden yapılır. Alan gruplarına göre lisans mezuniyeti, 1-5 yıl mesleki deneyim ve yabancı dil şartları bulunur; Alan Uzmanı 2 için YDS/eşdeğer en az 90, diğer gruplar için en az 80 puan gerekir. 18 yaş şartı ve diğer tüm özel şartlar için resmî TİKA ilanı esas alınmalıdır.",
+   "description": "Toplam 20 sözleşmeli alan uzmanı alınacaktır: Alan Uzmanı 1: 10, Alan Uzmanı 2: 3, Alan Uzmanı 3: 3, Alan Uzmanı 4: 4. KPSS puanı aranmaz. Başvurular 14.12.2026 saat 09.00 ile 23.12.2026 saat 23.59 arasında Kariyer Kapısı üzerinden yapılır. Alan gruplarına göre lisans mezuniyeti, 1-5 yıl mesleki deneyim ve yabancı dil şartları bulunur; Alan Uzmanı 2 için YDS/eşdeğer en az 90, diğer gruplar için en az 80 puan gerekir. 18 yaş şartı ve diğer tüm özel şartlar için resmî TİKA ilanı esas alınmalıdır. | Türk İşbirliği ve Koordinasyon Ajansı Başkanlığından (TİKA): SÖZLEŞMELİ ALAN UZMANI ALIM İLANI Türk İşbirliği ve Koordinasyon Ajansı Başkanlığında istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanununun 4 üncü maddesinin (B) fıkrası ile 6/6/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 2 nci maddesine 9938 sayılı Cumhurbaşkanı Kararıyla eklenen hüküm ve Esasların eki 4 sayılı Cetvel uyarınca yazılı ve sözlü sınavla 20 sözleşmeli alan uzmanı alınacaktır. Kamu Personel Seçme Sınavı (KPSS) puanı aranmayacaktır. A) BAŞVURU ŞARTLARI 1. Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahiplerine tanınan haklardan yararlanmak. 2. 657 sayılı Kanunun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartları taşımak. Askerlik şartı, Mavi Kart kapsamında başvuran adaylar için aranmaz. 3. Son ön başvuru tarihi itibarıyla 18 yaşını doldurmuş olmak. 4. Herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak. 5. Son ön başvuru tarihi itibarıyla başvurulan pozisyon grubu için belirtilen en az dört yıllık lisans öğrenimi, mesleki tecrübe ve yabancı dil şartlarını taşımak. Yurt dışındaki yükseköğretim kurumlarının ilgili programlarından mezun olanlardan denklik şartını sağlayanlar da başvurabilir. 6. 657 sayılı Kanunun 4 üncü maddesinin (B) fıkrası ve Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 1 inci maddesi uyarınca yeniden istihdama engel bir durumu bulunmamak. Bir yıllık bekleme süresi, hizmet sözleşmesine aykırılık nedeniyle sözleşmesi kurumunca feshedilenler ile sözleşme dönemi içinde sözleşmesini tek taraflı feshedenler için fesih tarihinden, sözleşmesini yenilemeyenler için sözleşmenin bitiminden itibaren hesaplanır. Esasların ek 1 inci maddesinde düzenlenen istisnalar saklıdır. 7. Görevin gerektirdiği yurt içi ve yurt dışı saha çalışmalarına ve seyahatlere katılabilmek. Pozisyon grupları ve özel şartlar Alan Uzmanı 1 (10 kişi) Mezuniyet Hukuk, İktisadi ve İdari Bilimler, Siyasal Bilgiler, İktisat veya İşletme fakültelerinden birinin lisans programından mezun olmak. Fakülte adına bakılmaksızın Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Ekonomi, Uluslararası İlişkiler, Ekonometri, İktisadi ve İdari Bilimler Programları, Çalışma Ekonomisi ve Endüstri İlişkileri, İktisat, Maliye, İşletme, Siyaset Bilimi ve Kamu Yönetimi, Hukuk veya Siyaset Bilimi lisans programlarından birinden mezun olmak. Mesleki tecrübe Uluslararası kalkınma iş birliği, insani yardım, proje veya program yönetimi, dış ilişkiler, uluslararası kuruluşlarla ilişkiler, sosyal ve ekonomik kalkınma, mesleki ve teknik eğitim, üretim ve istihdam, kültürel iş birliği, kapasite geliştirme, izleme ve değerlendirme, saha koordinasyonu veya raporlama alanlarında toplam en az 3 (üç) yıl mesleki tecrübeye sahip olmak. Alan Uzmanı 2 (3 kişi) Mezuniyet Arap Dili ve Edebiyatı, Arapça Mütercim ve Tercümanlık, Fransız Dili ve Edebiyatı, Fransızca Mütercim ve Tercümanlık, İspanyol Dili ve Edebiyatı, İspanyolca Mütercim ve Tercümanlık, Rus Dili ve Edebiyatı, Rusça Mütercim ve Tercümanlık, Mütercim-Tercümanlık, Çeviribilim, Çeviribilimi lisans programlarından birinden mezun olmak. Mesleki tecrübe Mezuniyete ve başvuruya esas dilde yazılı veya sözlü çeviri, editörlük, uluslararası yazışma ve iletişim, içerik hazırlama veya raporlama alanlarında toplam en az 1 (bir) yıl mesleki tecrübeye sahip olmak. Alan Uzmanı 3 (3 kişi) Mezuniyet İletişim veya İletişim Bilimleri fakültelerinden birinin lisans programından mezun olmak. Fakülte adına bakılmaksızın Medya ve İletişim, Reklamcılık, Halkla İlişkiler ve Tanıtım, İletişim Tasarımı, Görsel İletişim Tasarımı, Yeni Medya, Basın ve Yayın, Sinema ve Dijital Medya, İletişim ve Tasarımı, İletişim ve Tasarım, Sinema ve Televizyon, Televizyon Haberciliği ve Programcılığı, Gazetecilik, Yeni Medya ve İletişim, Radyo, Televizyon ve Sinema veya İletişim Tasarımı ve Yönetimi lisans programlarından birinden mezun olmak. Mesleki tecrübe Kurumsal iletişim, basın ve halkla ilişkiler, medya ve içerik üretimi, dijital iletişim ve sosyal medya, yayıncılık, haber üretimi, fotoğraf veya video prodüksiyonu, tanıtım, medya planlama, medya izleme ve analiz veya iletişim kampanyaları alanlarında toplam en az 3 (üç) yıl mesleki tecrübeye sahip olmak. Alan Uzmanı 4 (4 kişi) Mezuniyet Elektrik Mühendisliği, Bilişim Sistemleri Mühendisliği, Kültür Varlıklarını Koruma ve Onarım, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Siber Güvenlik Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, İç Mimarlık, Makine Mühendisliği, İç Mimarlık ve Çevre Tasarımı, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Yapay Zekâ Mühendisliği, Yapay Zekâ ve Veri Mühendisliği, Bilgisayar Mühendisliği veya Yazılım Mühendisliği lisans programlarından birinden mezun olmak. Mesleki tecrübe Etüt ve proje, teknik şartname hazırlama, keşif ve metraj, altyapı ve üstyapı, yapım ve saha uygulamaları, kontrol, restorasyon ve konservasyon, teknik proje yönetimi ve raporlama, yazılım, bilişim, siber güvenlik, yapay zekâ veya veri analizi alanlarında az 5 (beş) yıl mesleki tecrübeye sahip olmak Yabancı dil şartı Alan Uzmanı 2 için Rusça, Fransızca, İspanyolca veya Arapçadan en az 90; diğer gruplar için bu dillerden birinden veya İngilizceden en az 80 YDS/e-YDS puanı veya ÖSYM tarafından kabul edilen eşdeğer puanı almak. YDS/e-YDS sonuçlarının geçerlilik süresi son başvuru tarihi itibarıyla beş yıldır. Eşdeğer sınavlarda ÖSYM'nin geçerlilik ve eşdeğerlik hükümleri uygulanır; bu belgeler için de beş yılı aşan sonuçlar kabul edilmez. B) BAŞVURU VE SINAV TAKVİMİ İşlem Tarih ve saat Kariyer Kapısı ön başvurusu 14 Aralık 2026 saat 09.00 – 23 Aralık 2026 saat 23.59 Ön inceleme sonuçlarının açıklanması 28 Aralık 2026 Ön inceleme sonucuna itiraz 29 Aralık 2026 saat 09.00 – 5 Ocak 2027 saat 17.00 Kesin kayıt hakkı kazananların duyurulması 8 Ocak 2027 Ankara Üniversitesinde kesin kayıt 18 Ocak 2027 saat 10.00 – 24 Ocak 2027 saat 23.59 Sınava giriş belgesi 3–7 Şubat 2027 Ankara'da yazılı sınav 7 Şubat 2027 Pazar Test 10.00–12.00 Kompozisyon 14.00–16.00 Başvuru ve belgeler 1. Ön başvurular, e-Devlet Kapısı’ndaki “TİKA – Kariyer Kapısı Kamu İşe Alım” hizmeti veya https://kariyerkapisi.gov.tr/isealim adresi üzerinden yapılır. Adaylar yalnızca bir pozisyon grubu, bir mezuniyet ve bir yabancı dil seçebilir. Ön başvurunun süresi içinde tamamlanması ve başvuru durumunun sistemden kontrol edilmesi adayın sorumluluğundadır. Şahsen, posta veya e-posta yoluyla ön başvuru kabul edilmez. İlanda belirtilen saatler Türkiye saatidir. 2. Adaylar, sistemden doğrulanamayan mezuniyet ve yabancı dil bilgilerini gösteren belgeleri başvuru sırasında yükler. Yurt dışından alınan ve mezuniyet şartına esas olan diplomalar için Yükseköğretim Kurulu (YÖK) denklik belgesi veya ilgili mevzuat ya da uluslararası anlaşma uyarınca denklikten muafiyeti gösteren belge sunulur. Programların eşdeğerliğinde YÖK kayıtları esas alınır. Başvuruya esas çeviri dili veya eğitim dili diplomadan anlaşılamıyorsa bu bilgiyi gösteren transkript, diploma eki veya eğitim kurumundan alınmış belge yüklenir. Başvuru sırasında kimlik numarası bildirilir. Mavi Kart kapsamında başvuranlar, 5901 sayılı Kanunun 28 inci maddesi uyarınca kendilerine verilen kimlik numarasını kullanır. Mavi Kartın ibraz edilemediği hâllerde aynı maddenin yedinci fıkrası uygulanır. Adres, adli sicil, sağlık ve emeklilik durumu ile askerlik yükümlülüğü bulunanların askerlik durumu için başvuru formundaki beyanları esas alınır. İstihdam öncesinde gerekli belgelerle bu bilgiler teyit edilir. 3. Mesleki tecrübe, çalışılan kurum veya işverenden alınan ve adayın görevini, yaptığı işleri ve çalışma tarihlerini gösteren onaylı çalışma belgesiyle tevsik edilir. Bu şart yurt dışındaki çalışmalar için de geçerlidir. Yurt içindeki özel sektör ve sivil toplum kuruluşlarında geçen süreler için ayrıca e-Devlet'ten alınan barkodlu SGK hizmet dökümü yüklenir. Serbest çalışmaya veya kapanmış iş yerlerinde geçen hizmetlere ilişkin tecrübe, yapılan işi ve çalışma tarihlerini doğrulayan resmî kayıt ve iş belgeleriyle gösterilir. Yabancı dilde düzenlenmiş öğrenim ve mesleki tecrübe belgeleri, yeminli tercüman tarafından hazırlanmış Türkçe çevirileriyle birlikte sunulur. 4. Daha önce 4/B kapsamında çalışan adaylar, ayrılış tarihini ve nedenini gösteren hizmet ve ayrılış belgelerini, varsa bekleme süresi istisnasına ilişkin belgelerle birlikte yükler. Sınavda özel düzenlemeye ihtiyaç duyan adaylar taleplerini ilgili belgelerle birlikte bildirir. Sonradan doğan ihtiyaçlar Başkanlığa ve sınav merkezine iletilir. 5. Ön başvurusu uygun bulunan adaylar, kesin kayıtlarını B bölümünde belirtilen tarihlerde Ankara Üniversitesi Sürekli Eğitim Merkezinin (ANKÜSEM) semsinav.ankara.edu.tr adresinden yaptırır. Süresinde kesin kayıt yaptırmayan adaylar sınava alınmaz. Belgelenen sistem hataları düzeltilir. 6. Adaylar her oturumdan en az 30 dakika önce sınava giriş belgesi ve geçerli fotoğraflı kimlik belgesiyle sınav yerinde hazır bulunmalıdır. Oturum başladıktan sonra aday alınmaz. Kimlik usulsüzlüğü, kopya veya yasak cihaz kullanımı tutanakla tespit edilen adayın yazılı sınavı geçersiz sayılır. C) SINAV KONULARI VE DEĞERLENDİRME Sabah testine giren tüm adayların, test sonuçlarını beklemeden aynı gün öğleden sonraki kompozisyon oturumuna da katılmaları zorunludur. Birinci oturum – Test Sınav, beş seçenekli 80 ortak sorudan oluşur. Doğru cevap sayısı geçerli soru sayısına bölünerek 100 ile çarpılır. Yanlışlar doğruları azaltmaz. Boş veya birden çok seçeneği işaretli cevaplar puan getirmez. İptal edilen sorular hesap dışı bırakılır. Test sorularının kapsamı Genel yetenek ve genel kültür (25 soru): Türkçe anlam ve anlatım, sözel/sayısal muhakeme; Türkiye’nin yakın tarihi ve coğrafyası, vatandaşlık bilgisi ve güncel gelişmeler. TİKA ve kamu yönetimi (15 soru): 4 sayılı Cumhurbaşkanlığı Kararnamesinin TİKA’ya ilişkin hükümleri; Başkanlığın görevleri, teşkilatı ve faaliyetleri; kamu hizmeti, kamu görevlilerinin temel yükümlülükleri ve etik ilkeleri. Uluslararası kalkınma iş birliği (20 soru): Resmî kalkınma yardımları, insani yardım, sürdürülebilir kalkınma amaçları, kalkınma aktörleri ve uluslararası kuruluşlar; Türkiye’nin kalkınma iş birliği yaklaşımı ve güncel gelişmeler. Proje ve program yönetimi (20 soru): İhtiyaç analizi, amaç ve sonuç ilişkisi, paydaş analizi, proje döngüsü, faaliyet ve kaynak planlaması, risk, izleme ve değerlendirme, göstergeler, raporlama ve temel veri yorumlama. İkinci oturum – Kompozisyon ve alan sorusu İki soru 50'şer puandır. Ortak kalkınma iş birliği veya proje örnek olayı Türkçe, aşağıdaki alan sorusu başvuruda seçilen yabancı dilde cevaplanır. Alan sorularının kapsamı Alan Uzmanı 1: Uluslararası kalkınma iş birliği, sosyal ve ekonomik kalkınma, insani yardım, ortaklık ve kapasite geliştirme, proje tasarımı, uygulama, izleme ve değerlendirme veya saha koordinasyonuna ilişkin analiz ve çözüm önerisi. Alan Uzmanı 2: Türkçeden başvuru diline çeviri (25 puan) ve aynı dilde TİKA’nın faaliyetlerine ilişkin kısa kompozisyon (25 puan). Alan Uzmanı 3: Kurumsal iletişim, basın ve halkla ilişkiler, medya ve içerik üretimi, dijital iletişim ve sosyal medya, görsel-işitsel üretim, medya izleme veya iletişim kampanyası tasarımı hakkında örnek olay. Alan Uzmanı 4: Aday, lisans alanına uygun tek teknik soruyu cevaplar. Alanlar elektrik/elektronik, makine, bilişim, iç mimarlık ve kültür varlıklarını koruma ve onarımdır. Teknik ihtiyaç ve çözüm analizi, etüt/proje, teknik şartname, uygulama ve kalite kontrolü, risk ve güvenlik ile teknik raporlama ilgili alan kapsamında ele alınır. Bilişim alanı yazılım, veri, ağ ve sistem, siber güvenlik ve yapay zekâyı içerir. İç mimarlıkta mekân, malzeme ve uygulama, koruma-onarımda belgeleme, koruma ilkeleri, bozulma, müdahale ve konservasyon ele alınır. Ortak soru ile 1, 3 ve 4 üncü grupların alan sorusunda konu ve alan bilgisi 20, analiz ve gerekçeli çözüm 15, kurgu ve tutarlılık 10, dil ve yazım 5 puandır. Dil grubunda çeviri için anlam ve terminoloji 15, dil doğruluğu 10 puandır. Kısa kompozisyonda konu 10, analiz ve kurgu 10, dil doğruluğu 5 puandır. Kompozisyonların okunması ve sözlü sınava çağrı 1. Her iki oturumu geçerli olup testten en az 70 puan alan adaylar, kendi gruplarında test puanı en yüksek olandan başlanarak sıralanır. Her grupta kontenjanın 20 katı kadar adayın ve son sıradaki adayla aynı test puanını alanların kompozisyonları okunur. Diğer adaylar için yazılı başarı puanı hesaplanmaz. 2. Yazılı başarı puanı, test puanının %40’ı ile kompozisyon puanının %60’ının toplamıdır. En az 70 puan alanlar arasından her grubun kontenjanının dört katı kadar aday, yazılı başarı puanı sırasıyla sözlü sınava çağrılır. Son sıradaki adayla aynı yazılı başarı puanı alanların tamamı çağrılır. Her iki sıralamada da yeterli aday yoksa şartları taşıyanların tamamı alınır. Aynı gruptaki diller ve mezuniyet alanları ortak kontenjanı paylaşır. Ara hesaplar yuvarlanmaz. Baraj, sıralama ve eşitlikte puanın virgülden sonraki ilk iki basamağı esas alınır. D) SÖZLÜ SINAV VE NİHAİ BAŞARI SIRASI 1. Sözlü sınava çağrılanlar yazılı sonuçların kesinleşmesini izleyen en geç beş iş gününde duyurulur. Ankara’da yapılacak sınavın yeri, günü ve saati en az yedi takvim günü önce açıklanır. Sınava katılmayan aday değerlendirilmez. 2. Sözlü sınav 100 puandır. Yazılı sınav konularına ilişkin bilgi 30, kavrama, özetleme, ifade ve muhakeme 15, liyakat, temsil ve mesleğe uygun davranış 15, özgüven, ikna ve inandırıcılık 15, genel yetenek ve genel kültür 15, bilimsel ve teknolojik gelişmelere açıklık 10 puandır. Alan Uzmanı 2’de başvuru dilindeki mesleki iletişim de bilgi ve ifade ölçütleri içinde değerlendirilir. 3. Komisyon üyelerinin verdiği puanlar tutanağa geçirilir. Bu puanların aritmetik ortalaması en az 70 olan adaylar başarılı sayılır. Her pozisyon grubunda sözlü sınav puanı esas alınarak kontenjan sayısı kadar asıl aday belirlenir. Başkanlıkça ihtiyaç duyulması hâlinde, kontenjan sayısını aşmamak üzere başarı sırasına göre yedek aday belirlenebilir. Eşitlikte sırasıyla yazılı başarı puanı ve kompozisyon puanı yüksek olana öncelik verilir. Eşitlik sürerse ilgililere duyurularak komisyon huzurunda kura çekilir. Boş kontenjan başka gruba aktarılmaz. E) SONUÇLAR VE İTİRAZ 1. Başkanlığımıza ilişkin duyurular tika.gov.tr ve Kariyer Kapısı üzerinden yapılır. Yazılı sınava ilişkin duyurular ANKÜSEM’in semsinav.ankara.edu.tr adresinden yapılır. Adaylar sonuçlarını ve kendilerine ilişkin değerlendirme bilgilerini ilgili sistem üzerinden takip eder. 2. Yazılı sınav sonucu Ankara Üniversitesi tarafından duyurulur. Teste ilişkin itirazlar sonuçlandırıldıktan sonra kesin test sıralaması belirlenir ve kompozisyon değerlendirmesine geçilir. 3. Ön başvuru sonuçlarına ilişkin itirazlar B bölümünde belirtilen süre içinde; sözlü sınav sonuçlarına ilişkin itirazlar ise ilgili duyuruyu izleyen ilk iş gününden itibaren beş iş günü içinde (son gün saat 17.00’ye kadar) Başkanlığımıza yapılır. İtirazlar, adayın kimlik veya başvuru numarası, adı, soyadı, adresi, pozisyon grubu ve gerekçesini içeren imzalı dilekçeyle elden veya posta yoluyla yapılır. Dilekçenin süresi içinde Başkanlığımıza ulaşması gerekir. 4. Ön başvuru itirazları B bölümündeki takvime göre, sözlü sınav itirazları ise itiraz süresinin bitimini izleyen on iş günü içinde gerekçeli olarak sonuçlandırılır. Yazılı sınava ilişkin itirazlar Ankara Üniversitesinin duyuracağı usul ve süreler çerçevesinde ANKÜSEM tarafından alınır ve sonuçlandırılır. Sonuçlar adaylara bildirilir ve Başkanlığımıza iletilir. Ortak hatalar ilgili tüm adaylar için düzeltilir; test sıralamasının değişmesi hâlinde gerekli kompozisyonlar değerlendirilir. Sonucu değişen adaya yeniden beş iş günü itiraz süresi tanınır. İlgili itirazlar sonuçlandırılmadan bir sonraki aşamaya ilişkin sıralama kesinleştirilmez. Gerekli takvim değişiklikleri ilgili internet sitelerinden duyurulur. F) İSTİHDAM 1. Asıl adaylar, istenen belgeleri bildirimi izleyen on iş günü içinde teslim eder. 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca arşiv araştırması, Kanunda öngörülen hâllerde ise güvenlik soruşturması ve arşiv araştırması birlikte yapılır. Göreve başlama işlemleri Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 11 inci maddesine göre yürütülür. 2. Şartları taşımayan, belgelerini süresinde teslim etmeyen, görevi kabul etmeyen veya mazeretsiz olarak süresinde göreve başlamayan adayların yerine, yedek liste oluşturulmuş olması ve Başkanlıkça ihtiyaç duyulması hâlinde, aynı grubun yedekleri başarı sırasına göre çağrılabilir. Kesin sonuç ilanından itibaren bir yıl içinde aynı grupta boşalan ve kullanım izni bulunan pozisyonlar için de aynı usulle yedek aday çağrılabilir. 3. Gerçeğe aykırı beyanda bulunduğu veya gerçeğe aykırı belge sunduğu tespit edilen adayların başvuruları, varsa sınav sonuçları ve atamaları iptal edilir. Bu kişiler hakkında yasal işlem yapılır. İtiraz ve iletişim TİKA Personel ve Destek Hizmetleri Dairesi Başkanlığı Gazi Mustafa Kemal Bulvarı No. 140, Anadolu Meydanı, 06570 Çankaya/Ankara 0 (312) 939 70 00 • tika@hs01.kep.tr Ankara Üniversitesi Sürekli Eğitim Merkezi (ANKÜSEM) 0 (312) 381 67 26 • ankusem@ankara.edu.tr 12834/1-1\n",
    "checked_at": "2026-12-11T08:01:17+00:00",
    "puanlar": {},
    "akademik": false,
@@ -114598,7 +114533,7 @@
    "basvuru_tur": "ozel",
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-   "puan_kontrol_at": "2026-12-15T05:23:40+00:00",
+   "puan_kontrol_at": "2026-12-19T23:03:38+00:00",
    "durum": "aktif",
    "kaynak_baglantilari": [
     {
