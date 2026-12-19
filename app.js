@@ -152,12 +152,41 @@ function hazirla(i,bugun){
   const deney=/(?:\d+|BIR|IKI|UC|DORT|BES) *(?:\(\d+\))? *YIL[^.]{0,60}(?:DENEYIM|TECRUBE|CALISMIS)|DENEYIM SAHIBI|FIILEN[^.]{0,30}CALISMIS/.test(metin);
   return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')+' '+kisaltmaEk(i.institution)),fark:0,durum:'notr'};
 }
+/* Taban puanı ilanda yazmayanlar için: aynı kurumun / aynı türdeki kurumların geçmiş ilanlarından emsal puan (tahmini). */
+function emsalHesapla(liste){
+  const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+  const eg=i=>norm((i.egitimler&&i.egitimler[0])||i.education_level||'');
+  const G={};
+  const ekle=(k,v)=>{(G[k]=G[k]||[]).push(v)};
+  for(const i of liste){
+    if(!(i.minP>0)||i.pk!=='ilan'||i.alesAkd) continue;
+    const k=norm(i.institution||''),e=eg(i),t=i.tur,c=norm(i.employment_type||'');
+    ekle('k|'+k+'|'+e,i.minP);ekle('k|'+k,i.minP);ekle('t|'+t+'|'+e+'|'+c,i.minP);ekle('t|'+t+'|'+e,i.minP);
+  }
+  const al=(k,min)=>{const a=G[k];return a&&a.length>=min?Math.round(med(a)*10)/10:0};
+  for(const i of liste){
+    i.emsal=0;i.emsalK='';
+    if(i.minP>0||i.kpssVar===false||i.alesAkd) continue;
+    const k=norm(i.institution||''),e=eg(i),t=i.tur,c=norm(i.employment_type||'');
+    let v;
+    if(v=al('k|'+k+'|'+e,2)){i.emsal=v;i.emsalK='kurum'}
+    else if(v=al('k|'+k,2)){i.emsal=v;i.emsalK='kurum'}
+    else if(v=al('t|'+t+'|'+e+'|'+c,4)){i.emsal=v;i.emsalK='tür'}
+    else if(v=al('t|'+t+'|'+e,5)){i.emsal=v;i.emsalK='tür'}
+  }
+}
 function durumHesapla(i,puan,tur){
   const k=Object.keys(i.puanlar);
   if(k.length){i.minP=(puan>0&&tur&&i.puanlar[tur])?i.puanlar[tur]:Math.min(...Object.values(i.puanlar))}
+  i.gerekmez=false;i.tahminDurum=false;
   if(!(puan>0)){i.durum='notr';return}
-  if(i.minP<=0){i.durum='bilinmiyor';return}
-  i.fark=i.minP-puan;
+  let taban=i.minP;
+  if(taban<=0){
+    if(i.kpssVar===false){i.durum='yesil';i.fark=0;i.gerekmez=true;return} /* KPSS şartı yok: puan engel değil */
+    if(i.emsal>0){taban=i.emsal;i.tahminDurum=true}
+    else{i.durum='bilinmiyor';return}
+  }
+  i.fark=taban-puan;
   i.durum=i.fark<=0?'yesil':(i.fark<=SARI_ARALIK?'sari':'kirmizi');
 }
 
@@ -529,10 +558,17 @@ function pozisyonAnalizHtml(i,d){
 }
 
 function fitRozet(i){
+  const ft=i.fark.toFixed(2).replace('.',',');
+  if(i.gerekmez) return '<span class="rozet r-yesil">🟢 KPSS puanı gerekmiyor</span>';
+  if(i.tahminDurum){
+    if(i.durum==='yesil') return '<span class="rozet r-yesil">🟢 Büyük ihtimalle yetiyor (emsal)</span>';
+    if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ~${ft} puan eksik (emsal)</span>`;
+    return `<span class="rozet r-kirmizi">🔴 ~${ft} puan eksik (emsal)</span>`;
+  }
   if(i.durum==='yesil') return '<span class="rozet r-yesil">🟢 Puanın yetiyor</span>';
-  if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ${i.fark.toFixed(2).replace('.',',')} puan eksik</span>`;
-  if(i.durum==='kirmizi') return `<span class="rozet r-kirmizi">🔴 ${i.fark.toFixed(2).replace('.',',')} puan eksik</span>`;
-  if(i.durum==='bilinmiyor') return '<span class="rozet">⚪ Taban puan okunamadı</span>';
+  if(i.durum==='sari') return `<span class="rozet r-sari">🟡 ${ft} puan eksik</span>`;
+  if(i.durum==='kirmizi') return `<span class="rozet r-kirmizi">🔴 ${ft} puan eksik</span>`;
+  if(i.durum==='bilinmiyor') return i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'<span class="rozet">⚪ Taban puan ilanda yazmıyor</span>':'<span class="rozet">⚪ Taban puan okunamadı</span>';
   return '';
 }
 function kart(i,idx){
@@ -541,6 +577,7 @@ function kart(i,idx){
   const pk_=Object.keys(i.puanlar);
   if(pk_.length) rz.push(...pk_.slice(0,2).map(t=>`<span class="rozet r-mavi">${esc(t)} ≥ ${virg(i.puanlar[t])}</span>`));
   else if(i.minP>0) rz.push(`<span class="rozet r-mavi">Taban ${virg(i.minP)}${i.pk==='tahmin'?' (tahmin)':i.pk==='manuel'?' (elle)':''}</span>`);
+  else if(i.emsal>0) rz.push(`<span class="rozet r-mavi">Emsal taban ~${virg(i.emsal)}</span>`);
   if(i.alesAkd) rz.push('<span class="rozet">ALES / akademik</span>');
   else if(i.kpssVar===false) rz.push('<span class="rozet r-yesil">KPSS şartı görünmüyor</span>');
   if(i.egitimler.length) rz.push(`<span class="rozet">🎓 ${esc(i.egitimler.join(' / '))}</span>`);
@@ -657,10 +694,12 @@ function modalAc(id){
   const d=durum();
   let fit;
   if(d.puan>0&&i.durum!=='notr'){
-    const m={yesil:['r-yesil','🟢 Puanın yetiyor',`Taban ${virg(i.minP)}, senin puanın ${virg(d.puan)}.`],
-      sari:['r-sari','🟡 Çok yakın',`${i.fark.toFixed(2).replace('.',',')} puan eksik (taban ${virg(i.minP)}).`],
-      kirmizi:['r-kirmizi','🔴 Puanın düşük',`${i.fark.toFixed(2).replace('.',',')} puan eksik (taban ${virg(i.minP)}).`],
-      bilinmiyor:['','⚪ Taban puan henüz okunamadı','Sistem resmî ilanı ve PDF eklerini yeniden tarıyor. İlanda puan belirtilmemişse tahmin edilmez.']}[i.durum];
+    const em=i.tahminDurum, tb=em?i.emsal:i.minP, on=em?'~':'';
+    const emNot=em?` Bu bir tahmin: ilan taban puanı yazmıyor; ${i.emsalK==='kurum'?'bu kurumun':'benzer kurumların'} geçmiş ilanlarına göre hesaplandı. Resmî ilanı kontrol et.`:'';
+    const m=i.gerekmez?['r-yesil','🟢 KPSS puanı gerekmiyor','Bu ilanda KPSS şartı görünmüyor; başvuru şartlarını yine de ilan metninden kontrol et.']:{yesil:['r-yesil',em?'🟢 Büyük ihtimalle yetiyor':'🟢 Puanın yetiyor',`Taban ${on}${virg(tb)}, senin puanın ${virg(d.puan)}.${emNot}`],
+      sari:['r-sari','🟡 Çok yakın',`${on}${i.fark.toFixed(2).replace('.',',')} puan eksik (taban ${on}${virg(tb)}).${emNot}`],
+      kirmizi:['r-kirmizi','🔴 Puanın düşük',`${on}${i.fark.toFixed(2).replace('.',',')} puan eksik (taban ${on}${virg(tb)}).${emNot}`],
+      bilinmiyor:['',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'⚪ Taban puan ilanda yazmıyor':'⚪ Taban puan henüz okunamadı',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'Alım puan sırasına göre yapılıyor olabilir. Benzer geçmiş ilan bulunamadığı için tahmin yok; biliyorsan aşağıya yaz.':'Sistem resmî ilanı ve PDF eklerini yeniden tarıyor.']}[i.durum];
     fit=`<div class="mfit ${m[0]}"><b>${m[1]}</b><br>${m[2]}</div>`;
   } else fit='<div class="mfit"><b>Sana göre değerlendirme</b><br>Soldaki filtrelerden eğitim durumunu ve KPSS puanını girersen burada uygun olup olmadığını görürsün.</div>';
   const analizKart='';
@@ -721,11 +760,16 @@ function listele(){
   tum.forEach(i=>{
     i.kalan=i.bitis?Math.round((i.bitis-bugun)/864e5):null;
     durumHesapla(i,d.puan,d.tur);
+    const baz=i.durum;
     if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length){
       const es=pozisyonDurumlari(i,d)||[];
       if(es.some(x=>x.durum==='uygun'))i.durum='yesil';
-      else if(es.some(x=>x.durum==='kontrol'))i.durum='bilinmiyor';
+      else if(es.some(x=>x.durum==='kontrol'))i.durum=(baz==='yesil'||baz==='sari'||baz==='kirmizi')?baz:'bilinmiyor'; /* pozisyon şartı belirsizse bile taban puan biliniyorsa puana göre göster */
       else if(es.length)i.durum='kirmizi';
+    }
+    if(i.durum==='bilinmiyor'){
+      if(i.alesAkd)i.durum='notr'; /* ALES/akademik ilanlar KPSS puanıyla değerlendirilmez */
+      else if(i.kpssVar===false){i.durum='yesil';i.fark=0;i.gerekmez=true}
     }
   });
   const aday=tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,sekme));
@@ -912,7 +956,7 @@ async function veriYenile(ilk){
   if(!j){ $('canli').innerHTML='⚠ Veri dosyası okunamadı. Sayfayı yenile veya biraz sonra tekrar dene.'; if(ilk)tum=[]; return}
   const bugun=new Date();bugun.setHours(0,0,0,0);
   bolumBirlestir(j.bolumler); bolumDoldur($('fBolum').value);
-  tum=(j.ilanlar||[]).map(i=>hazirla(i,bugun)); veriMeta=j;
+  tum=(j.ilanlar||[]).map(i=>hazirla(i,bugun)); emsalHesapla(tum); veriMeta=j;
   const g=(j.son_kontrol||j.guncelleme)?new Date(j.son_kontrol||j.guncelleme):null;
   const dk=g?Math.max(0,Math.round((Date.now()-g)/6e4)):null;
   $('canli').innerHTML=g?`İlanlar en son <b>${dk<60?dk+' dk':dk<1440?Math.round(dk/60)+' saat':Math.round(dk/1440)+' gün'} önce</b> kontrol edildi · sayfa 5 dakikada bir kendiliğinden yenilenir`:'Henüz veri toplanmadı.';
