@@ -1,0 +1,58 @@
+name: Sonuc ozeti
+
+# ilanlar-site.json icindeki "sonuc_ilani" kayitlarindan kucuk bir sonuclar.json uretir.
+# Duyuru bekcisi (Cloudflare Worker) buyuk dosyayi indirmeden bunu okur.
+on:
+  schedule:
+    - cron: "4-59/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kamuhavuzu-main-publisher
+  cancel-in-progress: false
+
+jobs:
+  ozet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: sonuclar.json uret
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open('ilanlar-site.json', encoding='utf8'))
+          cikti, goruldu = [], set()
+          for x in d.get('ilanlar', []):
+              if not x.get('sonuc_ilani') or x.get('archived_at'):
+                  continue
+              i = str(x.get('id'))
+              if i in goruldu:
+                  continue
+              goruldu.add(i)
+              cikti.append({
+                  'id': i,
+                  'kurum': (x.get('institution') or '')[:120],
+                  'baslik': (x.get('title') or '')[:300],
+                  'link': x.get('link') or '',
+              })
+          cikti.sort(key=lambda r: r['id'])
+          with open('sonuclar.json', 'w', encoding='utf8') as f:
+              json.dump({'sonuclar': cikti}, f, ensure_ascii=False, separators=(',', ':'))
+          print(len(cikti), 'sonuc ilani')
+          PY
+      - name: Degisiklik varsa kaydet
+        run: |
+          if [ -n "$(git status --porcelain sonuclar.json)" ]; then
+            git config user.name "kamuhavuzu-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add sonuclar.json
+            git commit -q -m "Sonuc ozeti guncellendi"
+            git pull --rebase -q origin main
+            git push -q origin HEAD:main
+          fi
