@@ -33,7 +33,7 @@ jobs:
           node-version: "22"
       - name: Resmî veri bütünlüğünü doğrula
         run: python scripts/test_kpss_data.py
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-chromium-v1259
