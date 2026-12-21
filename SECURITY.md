@@ -4,9 +4,9 @@ KamuHavuzu güvenlik bildirimlerini ciddiye alır.
 
 ## Güvenlik açığı bildirimi
 
-Bir güvenlik açığı, yanlışlıkla yayımlanmış gizli bilgi veya yetkisiz erişim şüphesi fark ederseniz lütfen ayrıntıları herkese açık GitHub issue veya sosyal medya paylaşımı olarak yayımlamayın. Bunun yerine **kamuhavuzu@gmail.com** adresine özel olarak bildirin.
+Bir güvenlik açığı, yanlışlıkla yayımlanmış gizli bilgi veya yetkisiz erişim şüphesi fark ederseniz ayrıntıları herkese açık GitHub issue veya sosyal medya paylaşımı olarak yayımlamayın.
 
-Bildirimde etkilenen bileşeni, mümkünse yeniden üretme adımlarını ve etkiyi belirtin. Gerçek kullanıcı verilerini, parolaları, erişim belirteçlerini veya gizli anahtarları e-postaya eklemeyin.
+Öncelikle GitHub deposunda **Security / Report a vulnerability** seçeneği üzerinden özel bildirim yapın (özellik etkinse). Bu seçenek kullanılamıyorsa depo sahibine GitHub profilindeki iletişim kanallarından özel olarak ulaşın. Gerçek kullanıcı verilerini, parolaları, erişim belirteçlerini veya gizli anahtarları bildirimlere eklemeyin.
 
 ## Kapsam ve sorumlu kullanım
 
