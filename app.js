@@ -613,13 +613,20 @@ function ilanSoruCevap(i,k){
  if(k==="belge")return (ai.ozel_sartlar||[]).length?ai.ozel_sartlar.join("; "):"Belgeler için ilanın başvuru kılavuzunu ve eklerini incele. Sistem belge listesi uydurmaz.";
  return "Bu yanıtlar ilandan çıkarılan mevcut verilere dayanır; kesin başvuru şartı için resmî ilanı aç.";
 }
-function ilanlaraKaydir(){
- /* #ilanlar sayfanın tüm ana kapsayıcısıdır (üstünü gösterir); asıl liste "Yayındaki ilanlar" bölümündedir */
+function hedefeKaydir(hedefSecici){
  setTimeout(()=>{
-  const hedef=document.querySelector('.kr-results')||$('liste'); if(!hedef)return;
-  const ust=document.querySelector('header.ust'), pay=(ust?ust.offsetHeight:0)+8;
+  const hedef=document.querySelector(hedefSecici); if(!hedef)return;
+  const ust=document.querySelector('header.ust'), pay=(ust?ust.offsetHeight:0)+12;
   window.scrollTo({top:Math.max(0,hedef.getBoundingClientRect().top+window.scrollY-pay),behavior:'smooth'});
- },60);
+ },100);
+}
+function ilanlaraKaydir(){
+ /* Şehir seçildikten sonra doğrudan ilan kartlarının başına in. */
+ hedefeKaydir('#liste');
+}
+function sehirSecimineKaydir(){
+ /* Menüden şehirler açıldığında şehir düğmelerini görünür alana getir. */
+ hedefeKaydir('#iller');
 }
 function hizliProfilDoldur(){
  const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value,age=$("krQuickAge").value,license=$("krQuickLicense").value;
@@ -1119,7 +1126,7 @@ $('yeniler').addEventListener('click',e=>{
   if(ok){kyKaydir($('yeniler').querySelector('.ky-yol'),+ok.dataset.ky);return}
   listeTik(e);
 });
-$('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)ilanlaraKaydir()});
+$('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)sehirSecimineKaydir()});
 /* Şehir kartına dokunulduğunda ilgili ilin ilanlarını doğrudan filtrele. */
 document.addEventListener('click',e=>{
   const sec=e.target.closest('#iller [data-il]');if(!sec)return;
