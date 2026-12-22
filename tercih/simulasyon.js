@@ -10,7 +10,7 @@ function fmt(v){return Number(v).toLocaleString("tr-TR",{minimumFractionDigits:3
 function tcase(s){return String(s||"").toLocaleLowerCase("tr").replace(/(^|[\s\/(.-])([a-zçğıöşü])/g,function(m,a,b){return a+b.toLocaleUpperCase("tr")})}
 function isEduCode(code,edu){var n=Number(code);return edu==="ortaogretim"?n>=2000&&n<=2999:edu==="onlisans"?n>=3000&&n<=3999:edu==="lisans"?n>=4000&&n<=4999:false}
 $("city").innerHTML='<option value="">Tüm şehirler</option>'+cities.map(function(c){return '<option>'+c+'</option>'}).join("");
-function setTitleLabels(v){$("khTitlePicker").textContent=v||"Tüm unvanlar (istersen bir unvan seç)";$("khTitleSelected").textContent=v?"Seçilen unvan: "+v:"Unvan seçmezsen bölümüne uygun tüm unvanlar listelenir."}
+function setTitleLabels(v){$("khTitlePicker").textContent=v||"Tüm unvanlar (istersen bir unvan seç)";$("khTitleSelected").textContent=v?"Seçilen unvan: "+v:"Örn. Hemşire, Mühendis, Büro Personeli. Boş bırakırsan bölümüne uygun tüm unvanlar listelenir."}
 function titles(){var level=$("level").value,src=data&&data[level]||{},all={};Object.keys(src).forEach(function(period){(src[period]||[]).forEach(function(row){all[row[0]]=1})});var arr=Object.keys(all).sort(function(a,b){return a.localeCompare(b,"tr")});$("title").innerHTML='<option value="">Tüm unvanlar</option>'+arr.map(function(t){return '<option value="'+esc(t)+'">'+esc(t)+'</option>'}).join("");setTitleLabels("")}
 function programs(){var catalog=window.KPSS_DATA_CACHE&&window.KPSS_DATA_CACHE.catalogs&&window.KPSS_DATA_CACHE.catalogs.programs,level=$("level").value,rows=catalog&&catalog[level]||{},select=$("program");var list=Object.keys(rows).map(function(code){return{code:code,name:rows[code]}}).sort(function(a,b){return a.name.localeCompare(b.name,"tr")});select.innerHTML='<option value="">Mezuniyet bölümünü seç</option>'+list.map(function(x){return '<option value="'+esc(x.code)+'">'+esc(x.name)+' · '+esc(x.code)+'</option>'}).join("");$("khProgramPicker").textContent="Mezuniyet bölümünü seçmek için dokun";$("khProgramSelected").textContent="Henüz bölüm seçilmedi."}
 window.addEventListener("kpssCatalogReady",programs);
@@ -27,7 +27,8 @@ function eligibleRecords(level,programCode){
 function kadroKey(r){return norm(r.institution)+"|"+norm(r.city)+"|"+norm(r.title)}
 function build(level,score,programCode,city,title){
  var recs=eligibleRecords(level,programCode);if(recs===null)return{error:"Güncel kılavuz verisi yüklenemedi. Sayfayı yenileyip tekrar dene."};
- var totalElig=recs.length;
+ var totalElig=recs.length,cityCounts={};
+ if(title){var t0=norm(title);recs.forEach(function(r){if(norm(r.title)===t0)cityCounts[r.city]=(cityCounts[r.city]||0)+1})}else recs.forEach(function(r){cityCounts[r.city]=(cityCounts[r.city]||0)+1});
  if(city){var c=norm(city);recs=recs.filter(function(r){return norm(r.city)===c})}
  if(title){var t=norm(title);recs=recs.filter(function(r){return norm(r.title)===t})}
  var idx=histIndex(level),kg=kadroGecmis&&kadroGecmis[level]||null,groups={};
@@ -44,7 +45,7 @@ function build(level,score,programCode,city,title){
   g.range=range;g.source=source;g.status=classify(score,range.min,range.max);out[g.status.key].push(g)});
  ["orta","zor","kolay"].forEach(function(s){out[s].sort(function(a,b){return a.status.dist-b.status.dist||b.quota-a.quota||a.display.localeCompare(b.display,"tr")})});
  out.yok.sort(function(a,b){return b.quota-a.quota||a.display.localeCompare(b.display,"tr")});
- return{sections:out,eligibleCount:totalElig,filteredCount:recs.length,groupCount:Object.keys(groups).length,shown:{orta:PAGE,zor:PAGE,kolay:PAGE}}
+ return{sections:out,cityCounts:cityCounts,eligibleCount:totalElig,filteredCount:recs.length,groupCount:Object.keys(groups).length,shown:{orta:PAGE,zor:PAGE,kolay:PAGE}}
 }
 function kadroLine(x,score){var r=x.r,extra="";
  if(x.kh){var s=classify(score,x.kh.min,x.kh.max);extra=' · <span class="'+s.cls+'-txt">geçmiş '+fmt(x.kh.min)+'–'+fmt(x.kh.max)+' ('+s.label.toLowerCase()+')</span>'}
@@ -55,7 +56,7 @@ var SEC=[["orta","Puanın geçmiş puan aralığına denk gelenler"],["zor","Pua
 function render(){
  var out=$("output"),b=state.sections;if(!b)return;var score=b.score,html="<h2>Karşılaştırma sonucu</h2><p class='muted'>Mezuniyet bölümü: <b>"+esc(b.programText)+"</b> · Öğrenim düzeyi: <b>"+esc(names[b.level])+"</b> · Şehir: <b>"+esc(b.city||"Tüm şehirler")+"</b>"+(b.title?" · Unvan: <b>"+esc(b.title)+"</b>":"")+" · KPSS puanı: <b>"+fmt(score)+"</b></p>";
  if(!b.eligibleCount){html+="<p>Bu bölüm için KPSS-2026/2 kılavuzunda eşleşen kadro bulunamadı. Bölümün listede olduğundan ve öğrenim düzeyinin doğru seçildiğinden emin ol.</p>";out.innerHTML=html;return}
- if(!b.filteredCount){html+="<p>Seçtiğin şehir/unvan filtresiyle eşleşen kadro yok. Bölümüne uygun toplam <b>"+b.eligibleCount+"</b> kadro var; şehri veya unvanı değiştirmeyi dene.</p>";out.innerHTML=html;return}
+ if(!b.filteredCount){var cc=Object.keys(b.cityCounts).sort(function(a,c){return b.cityCounts[c]-b.cityCounts[a]||a.localeCompare(c,"tr")});html+="<p class='notice'><b>"+esc(b.city?b.city+" ilinde":"Seçtiğin filtreyle")+" bölümüne uygun kadro yok.</b> Bölümüne uygun toplam "+b.eligibleCount+" kadro var"+(cc.length?"; bulunduğu iller (dokunup listele):":".")+"</p>";if(cc.length)html+="<div class='chipbar' style='position:static'>"+cc.map(function(c){return "<button type='button' class='fchip' data-city='"+esc(c)+"'>"+esc(tcase(c))+" ("+b.cityCounts[c]+")</button>"}).join("")+"<button type='button' class='fchip on' data-city=''>Tüm şehirleri göster</button></div>";out.innerHTML=html;return}
  var s=b.sections,withHist=s.orta.length+s.zor.length+s.kolay.length;
  html+="<p>Bölümüne uygun <b>"+b.filteredCount+"</b> kadro, <b>"+b.groupCount+"</b> unvan altında bulundu. <b>"+withHist+"</b> unvanın geçmiş puan verisi var, <b>"+s.yok.length+"</b> unvanın yok.</p><p class='notice'>Bölüm eşleşmesi ÖSYM nitelik kodlarına göre yapılır. Cinsiyet, yaş, askerlik, sertifika gibi özel şartlar dahil değildir; tercih etmeden önce ana tercih ekranındaki aday profiliyle ve kılavuzla kontrol et.</p>";
  html+='<div class="chipbar">'+[["hepsi","Tümü",withHist],["orta","Aralıkta",s.orta.length],["zor","Altında",s.zor.length],["kolay","Üstünde",s.kolay.length]].map(function(c){return '<button type="button" class="fchip'+(state.filter===c[0]?' on':'')+'" data-filter="'+c[0]+'">'+c[1]+' ('+c[2]+')</button>'}).join('')+'</div>';
@@ -71,14 +72,14 @@ function run(){
  if(!program){out.innerHTML="<h2>Karşılaştırma sonucu</h2><p>Önce mezuniyet bölümünü seç; uygun kadrolar bölümüne göre bulunur.</p>";return}
  var b=build(level,score,program,city,title);
  if(b.error){out.innerHTML="<h2>Karşılaştırma sonucu</h2><p>"+esc(b.error)+"</p>";return}
- state.filter="hepsi";b.score=score;b.level=level;b.programText=programText;b.city=city;b.title=title;state.sections=b;render();
- if(out.scrollIntoView)out.scrollIntoView({behavior:"smooth",block:"start"});
+ state.filter="hepsi";$("runInfo").textContent=b.filteredCount?b.filteredCount+" kadro bulundu, sonuçlar aşağıda ↓":"Bu filtreyle kadro bulunamadı, ayrıntı aşağıda ↓";b.score=score;b.level=level;b.programText=programText;b.city=city;b.title=title;state.sections=b;render();
+ setTimeout(function(){var y=out.getBoundingClientRect().top+window.pageYOffset-8;window.scrollTo({top:y,behavior:"smooth"})},60);
 }
 $("level").addEventListener("change",function(){titles();programs()});
 $("title").addEventListener("change",function(){setTitleLabels($("title").value)});
 $("program").addEventListener("change",function(){var o=$("program").selectedOptions[0],v=o&&o.value;$("khProgramPicker").textContent=v?o.textContent:"Mezuniyet bölümünü seçmek için dokun";$("khProgramSelected").textContent=v?"Seçilen bölüm: "+o.textContent:"Henüz bölüm seçilmedi."});
 var clear=$("clearTitle");if(clear)clear.addEventListener("click",function(){$("title").value="";setTitleLabels("")});
-$("output").addEventListener("click",function(e){var f=e.target.closest&&e.target.closest("[data-filter]");if(f&&state.sections){state.filter=f.dataset.filter;render();return}var m=e.target.closest&&e.target.closest("[data-more]");if(!m||!state.sections)return;state.sections.shown[m.dataset.more]+=PAGE;render()});
+$("output").addEventListener("click",function(e){var cb=e.target.closest&&e.target.closest("[data-city]");if(cb){var want=norm(cb.dataset.city),sel=$("city");sel.value="";Array.prototype.forEach.call(sel.options,function(o){if(want&&norm(o.value)===want)sel.value=o.value});run();return}var f=e.target.closest&&e.target.closest("[data-filter]");if(f&&state.sections){state.filter=f.dataset.filter;render();return}var m=e.target.closest&&e.target.closest("[data-more]");if(!m||!state.sections)return;state.sections.shown[m.dataset.more]+=PAGE;render()});
 $("run").addEventListener("click",run);$("score").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();run()}});
 $("reset").addEventListener("click",function(){$("score").value="";$("city").value="";$("title").value="";setTitleLabels("");$("program").value="";$("khProgramPicker").textContent="Mezuniyet bölümünü seçmek için dokun";$("khProgramSelected").textContent="Henüz bölüm seçilmedi.";state.sections=null;state.filter="hepsi";$("output").innerHTML="<h2>Karşılaştırma sonucu</h2><p class='muted'>Aday bilgilerini doldurduktan sonra sonuçlar burada görüntülenecek.</p>";window.scrollTo({top:0,behavior:"smooth"})});
 if(!data){$("output").innerHTML="<h2>Veri yüklenemedi</h2><p>Geçmiş sonuç dosyası okunamadı. Lütfen daha sonra tekrar dene.</p>";$("run").disabled=true}else titles();
