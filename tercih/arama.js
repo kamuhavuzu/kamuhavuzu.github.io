@@ -7,13 +7,13 @@ function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").r
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function add(type,title,detail,edu,code,extra){items.push({type:type,title:title,detail:detail||"",edu:edu||"",code:code||"",extra:extra||""})}
 function build(d){
- data=d;items=[];
+ data=d;window.KPSS_DATA_CACHE=window.KPSS_DATA_CACHE||d;items=[];
  var names={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
  Object.keys(d.catalogs.programs||{}).forEach(function(edu){Object.keys(d.catalogs.programs[edu]||{}).forEach(function(code){add("program",d.catalogs.programs[edu][code],names[edu]+" · Program kodu "+code,edu,code)})});
  Object.keys(d.catalogs.qualifications||{}).forEach(function(edu){Object.keys(d.catalogs.qualifications[edu]||{}).forEach(function(code){add("condition",d.catalogs.qualifications[edu][code],"Nitelik kodu "+code+" · "+names[edu],edu,code)})});
  Object.keys(d.catalogs.special_conditions||{}).forEach(function(code){var desc=d.catalogs.special_conditions[code],n=norm(desc),type=/sertifika|belge|ehliyet|diploma|kurs|operat|ilk yardim|yabanci dil/.test(n)?"certificate":"condition";add(type,desc,"Özel koşul kodu "+code,"",code)});
  var hist=window.VERI&&window.VERI.kayit||{};
- Object.keys(hist).forEach(function(edu){Object.keys(hist[edu]||{}).forEach(function(period){(hist[edu][period]||[]).forEach(function(r){add("profession",r[0],names[edu]+" · Geçmiş yerleştirme "+period,edu,"",r[0])})})});
+ Object.keys(hist).forEach(function(edu){Object.keys(hist[edu]||{}).forEach(function(period){(hist[edu][period]||[]).forEach(function(r){add("profession",r[0],names[edu]+" · Geçmiş yerleştirme "+period,edu,"",r[0])})})});window.dispatchEvent(new Event("kpssCatalogReady"));
  (d.records||[]).forEach(function(r){add("profession",r.title,(r.institution||"")+" · "+(r.city||"")+" · "+names[r.education]+" · "+(r.quota||0)+" kontenjan",r.education,r.program_code,r)});
 }
 function render(){
@@ -34,7 +34,7 @@ function choose(x){
  if(x.type==="condition"||x.type==="certificate")detail+='<p><b>Önemli:</b> Bu açıklama şartın içeriğini gösterir; adayın bu şartı taşıdığı anlamına gelmez. Kılavuzdaki tam metni ve belge geçerliliğini kontrol et.</p>';
  if(x.type==="program")detail+='<p>Program kodunu ve mezuniyet adını diploma/kılavuz üzerinden doğrula.</p>';
  if(x.type==="profession"&&x.extra&&typeof x.extra==="object")detail+='<p>Tercih kodu: '+esc(x.extra.program_code)+' · Kontenjan: '+esc(x.extra.quota)+'</p>';
- if(x.type==="profession"&&document.getElementById("title")){var t=document.getElementById("title");t.value=x.title;t.dispatchEvent(new Event("change",{bubbles:true}));}
+ if(x.type==="profession"&&document.getElementById("title")){var t=document.getElementById("title");if(!Array.prototype.some.call(t.options,function(o){return o.value===x.title})){var opt=document.createElement("option");opt.value=x.title;opt.textContent=x.title+" · güncel kılavuz";t.appendChild(opt)}t.value=x.title;t.dispatchEvent(new Event("change",{bubbles:true}));}
  if(x.type==="profession"&&document.getElementById("autoResults")){detail+='<p>Bu unvanla eşleşen güncel kadrolar ana tercih ekranındaki gerçek kadro listesinde kontrol edilir.</p>';}
  if(x.type==="program"&&document.getElementById("bolum")){var edu=document.getElementById("ogr");if(edu&&x.edu){edu.value=x.edu;edu.dispatchEvent(new Event("change",{bubbles:true}));setTimeout(function(){var s=document.getElementById("bolumSearch"),b=document.getElementById("bolum");if(s){s.value=x.title;s.dispatchEvent(new Event("input",{bubbles:true}))}if(b){b.value=x.code;b.dispatchEvent(new Event("change",{bubbles:true}))}var target=document.getElementById("bolum");if(target)target.scrollIntoView({behavior:"smooth",block:"center"});},180)}}
  if((x.type==="condition"||x.type==="certificate")&&document.getElementById("ekKosulKodlari")){var el=document.getElementById("ekKosulKodlari");detail+='<p>İlgili kod: <b>'+esc(x.code)+'</b>. Kodu yalnızca şartı gerçekten karşılıyorsan aday profiline kendin ekle.</p>';var field=document.getElementById("ekKosulKodlari");field.scrollIntoView({behavior:"smooth",block:"center"});}
