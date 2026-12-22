@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087f78">
+<title>KPSS Tercih Simülasyonu | KamuHavuzu</title>
+<meta name="description" content="KPSS puanını meslek ve öğrenim düzeyine göre geçmiş ÖSYM yerleştirme taban puanlarıyla karşılaştır.">
+<link rel="canonical" href="https://kamuhavuzu.github.io/tercih/simulasyon.html">
+<style>
+:root{--bg:#f3f8f7;--card:#fff;--ink:#203638;--muted:#667d7d;--line:#dce9e6;--green:#087f78;--soft:#e7f5f1;--amber:#b97725;--red:#c94b58}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#eaf6f2,#f5faf8 260px);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(110deg,#075e59,#07877f);color:#fff;padding:14px 18px}header div,main,footer{max-width:900px;margin:auto}header a{color:#fff;text-decoration:none;font-weight:750}
+main{padding:22px 16px 40px}h1{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:8px 0}h2{font-size:19px;margin:0 0 12px}.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin:15px 0;box-shadow:0 6px 22px rgba(26,82,75,.045)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:13px;font-weight:750;margin:8px 0 5px}input,select{width:100%;min-height:45px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fbfefd;color:var(--ink);font:inherit}
+button{border:0;border-radius:11px;background:var(--green);color:white;font-weight:800;padding:12px 18px;font:inherit;cursor:pointer;margin-top:14px}
+.notice{background:#fff8eb;border:1px solid #efd9b4;border-left:4px solid var(--amber);border-radius:12px;padding:13px;font-size:14px}
+.result{border:1px solid var(--line);border-radius:13px;padding:14px;margin:10px 0;background:#fff}.result h3{margin:0 0 8px;font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f2f8f6;border-radius:10px;padding:10px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:17px}
+.status{padding:8px 10px;border-radius:9px;font-size:13px;font-weight:800;display:inline-block;margin-top:9px}.below{background:#fff0f1;color:var(--red)}.inside{background:#fff5e8;color:#9b641d}.above{background:#e5f5f0;color:var(--green)}
+footer{padding:0 16px 35px;color:var(--muted);font-size:13px}a{color:var(--green)}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.card{padding:14px}}
+</style>
+</head>
+<body>
+<header><div><a href="./">← KPSS Tercih Analizi</a></div></header>
+<main>
+<p class="muted">KAMUHAVUZU · GEÇMİŞ VERİ KARŞILAŞTIRMASI</p>
+<h1>KPSS Tercih Simülasyonu</h1>
+<p class="muted">Mesleğini, öğrenim düzeyini, tercih etmek istediğin şehri ve KPSS puanını seç. Geçmiş yerleştirme sonuçlarıyla karşılaştırmanı gösterelim.</p>
+<section class="card">
+<h2>Aday bilgileri</h2>
+<div class="grid">
+<div><label for="level">Öğrenim düzeyi</label><select id="level"><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
+<div><label for="title">Meslek / unvan</label><select id="title"><option value="">Veriler yükleniyor…</option></select></div>
+<div><label for="city">Tercih etmek istediğin şehir</label><select id="city"></select></div>
+<div><label for="score">KPSS puanın</label><input id="score" type="number" min="0" max="100" step="0.001" placeholder="Örn. 82,450"></div>
+</div>
+<button id="run">Geçmiş sonuçlarla karşılaştır</button>
+</section>
+<section id="output" class="card" aria-live="polite"><h2>Karşılaştırma sonucu</h2><p class="muted">Bilgilerini girip karşılaştırmayı başlat.</p></section>
+<section class="notice"><b>Önemli veri notu:</b> Mevcut geçmiş veri seti şehir/kurum bazında değil, öğrenim düzeyi ve unvan bazında özetlenmiştir. Bu nedenle seçtiğin şehir için ayrı bir geçmiş taban puan veya kontenjan uydurulmaz. Sonuçlar yerleşme olasılığı değildir; geçmiş puanlar geleceği garanti etmez. Tercih koşullarını güncel ÖSYM kılavuzundan ve ÖSYM AİS'ten doğrula.</section>
+<p class="muted"><a href="https://www.osym.gov.tr/SinavGrubu/Menu/338" target="_blank" rel="noopener">ÖSYM KPSS duyuruları</a> · <a href="https://ais.osym.gov.tr" target="_blank" rel="noopener">ÖSYM AİS</a></p>
+</main>
+<footer>Bu araç ÖSYM'nin resmî hizmeti değildir. Profil bilgileri bu sayfada sunucuya gönderilmeden tarayıcıda işlenir.</footer>
+<script src="data.js"></script><script src="simulasyon.js"></script>
+</body></html>
