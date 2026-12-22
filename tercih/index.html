@@ -217,7 +217,7 @@ a{color:#087f78;text-underline-offset:3px}
 #s1 .wizard-top strong{display:block;color:#244b48;font-size:17px;margin-top:2px}
 #s1 .wizard-top>b{font-size:13px;color:#58716e;background:#e8f5f1;padding:7px 10px;border-radius:9px;white-space:nowrap}
 #s1 .wizard-progress{height:7px;background:#e5efec;border-radius:99px;overflow:hidden;margin:13px 0 23px}
-#s1 .wizard-progress i{display:block;height:100%;width:12.5%;background:linear-gradient(90deg,#087f78,#21b4a3);border-radius:99px;transition:width .25s}
+#s1 .wizard-progress i{display:block;height:100%;width:14.3%;background:linear-gradient(90deg,#087f78,#21b4a3);border-radius:99px;transition:width .25s}
 #s1 .wizard-step-fields{min-height:170px}
 #s1 .wizard-step-fields>div{background:#fff;border:1px solid #dceae6;border-radius:13px;padding:14px;margin:10px 0}
 #s1 .wizard-step-fields label{font-size:14px;color:#294c48;margin:0 0 8px}
@@ -302,7 +302,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 
   <div id="relevantQuestions" class="relevant-questions">Önce öğrenim düzeyini ve mezuniyet programını seç. Sorular, eşleşen gerçek kadroların koşullarına göre gösterilecek.</div>
   <div class="wizard-shell" id="kpssWizard">
-    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL KPSS ADAY ANALİZİ</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
+    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL KPSS ADAY ANALİZİ</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 7</b></div>
     <div class="wizard-progress" id="wizardProgress"><i></i></div>
     <div class="wizard-content" id="wizardContent">
       <div class="wizard-step-fields" id="wizardStep0"></div>
@@ -312,7 +312,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
       <div class="wizard-step-fields" id="wizardStep4" hidden></div>
       <div class="wizard-step-fields" id="wizardStep5" hidden></div>
       <div class="wizard-step-fields" id="wizardStep6" hidden></div>
-      <div class="wizard-step-fields" id="wizardStep7" hidden></div>
+      
     </div>
     <div class="wizard-nav"><button type="button" class="btn ikinci" id="wizardBack" hidden>← Geri</button><button type="button" class="btn" id="wizardNext">Devam et →</button></div>
     <p class="wizard-hint">Bilgilerini adım adım gir. İsteğe bağlı alanları boş bırakabilir veya atlayabilirsin.</p>
@@ -335,7 +335,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
     <div><label for="vardiya">Vardiyalı çalışmayı kabul ediyor musun?</label><select id="vardiya"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
     <div><label for="seyahat">Seyahat / arazi çalışmasını kabul ediyor musun?</label><select id="seyahat"><option value="">Belirtilmedi</option><option value="evet">Evet</option><option value="hayir">Hayır</option></select></div>
     <div><label for="il">Gitmek istediğin iller <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
-    <div><label for="limit">En fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
+    <div hidden><label for="limit">Eski tercih listesi için en fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
   <div id="certWrap"><label>Sertifika / belgelerin</label>
   <div class="chips" id="sert"></div></div>
@@ -370,15 +370,15 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 
 <h2 style="margin-top:14px">Bu araç ne işe yarar?</h2>
 <div class="kartlar">
- <div class="mk"><span>🎯</span><b>Sana özel en fazla 30 tercih</b><p>Her ziyaretçi kendi öğrenim, bölüm ve karşıladığı özel koşullara göre ayrı bir liste alır. Uygun kadro sayısı 30’dan azsa eksik sayı uydurulmaz.</p></div>
+ <div class="mk"><span>🎯</span><b>Sana özel en fazla 30 tercih</b><p>Her ziyaretçi kendi öğrenim, bölüm ve karşıladığı özel koşullara göre ayrı analiz alır. Sistem tercih sıralaması veya yerleşme olasılığı üretmez.</p></div>
  <div class="mk"><span>📊</span><b>Gerçek kadroları tarar</b><p>Güncel ÖSYM kılavuzundaki kurum, şehir, kontenjan, tercih kodu ve nitelik şartlarını esas alır.</p></div>
  <div class="mk"><span>🧩</span><b>Uygunluk ve puan analizi</b><p>Şartlarını karşılamadığın kadroları eler; geçmiş yerleştirme verilerini ayrı bir karşılaştırma olarak kullanır.</p></div>
 </div>
 <h2 style="margin-top:14px">Nasıl kullanılır?</h2>
 <div class="kartlar">
  <div class="mk"><span>1️⃣</span><b>Profilini gir</b><p>Her ziyaretçi kendi bilgilerini girer. Profil bilgileri tercih listesi oluşturmak için kullanılır.</p></div>
- <div class="mk"><span>2️⃣</span><b>Planını seç</b><p>Sistem güncel kılavuzdan koşulları girilen bilgilerle eşleşen en fazla 30 gerçek kadro gösterir; sayı 30’dan az olabilir.</p></div>
- <div class="mk"><span>3️⃣</span><b>Oluştur ve kontrol et</b><p>Listeyi incele, gerçek tercih önceliğine göre sırala ve her kadronun koşullarını kontrol et.</p></div>
+ <div class="mk"><span>2️⃣</span><b>Planını seç</b><p>Sistem güncel kılavuzdaki gerçek kadroları aday profiliyle karşılaştırır; eksik veya belirsiz şartları ayrıca işaretler.</p></div>
+ <div class="mk"><span>3️⃣</span><b>Oluştur ve kontrol et</b><p>Analiz raporunu incele; tüm kadro koşullarını güncel ÖSYM kılavuzundan doğrula.</p></div>
 </div>
 <div class="kartlar">
  <div class="mk z"><span>🔴</span><b>Geçmiş aralığın altında</b><p>Puanın, mevcut veri setindeki ilgili unvanın en düşük puanının altında.</p></div>
