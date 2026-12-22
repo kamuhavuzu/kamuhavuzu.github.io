@@ -17,7 +17,7 @@ function selectedTargetRows(){
 }
 function updateRelevantQuestions(){
  var data=window.KPSS_DATA_CACHE,edu=$("ogr").value;
- if(!data||!edu)return;
+ if(!data||!edu){["cinsiyet","yas","vatandas","askerlik","guvenlik","ehliyetSiniflari","ehliyetYil","vardiya","seyahat"].forEach(function(id){setFieldVisible(id,false)});var c=$("certWrap");if(c)c.hidden=true;var d=$("dynamicCodeChecks");if(d)d.innerHTML="";var n=$("noteWrap");if(n)n.hidden=true;return;}
  var rows=selectedTargetRows(),codes={},descs=data.catalogs&&data.catalogs.special_conditions||{},qual=(data.catalogs&&data.catalogs.qualifications&&data.catalogs.qualifications[edu])||{};
  rows.forEach(function(r){(r.qualification_codes||[]).forEach(function(c){if(!isEduCode(String(c),edu))codes[String(c)]=1})});
  var keys=Object.keys(codes),texts=keys.map(function(c){return norm(descs[c]||qual[c]||"")}),all=texts.join(" ");
@@ -298,7 +298,7 @@ function initWizard(){
 
  var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
  var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";build.hidden=true;$("wizardStep7").appendChild(build)}
- var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belgelerini ve çalışma koşullarını belirt","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
+ var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Mesleğine özel belgeler ve şartlar","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
  function show(index,direction){
   current=Math.max(0,Math.min(steps-1,index));var dir=direction||1;
   while((current===4||current===5)&&!Array.prototype.some.call($("wizardStep"+current).children,function(x){return !x.hidden&&x.textContent.trim()})&&current>0&&current<steps-1)current+=dir;
@@ -339,6 +339,6 @@ $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=
 ["bolum1","bolum2","bolum3","riskSirasi"].forEach(function(id){$(id).addEventListener("change",function(){var p=preferencePlan();$("dagilimToplam").textContent="Toplam: "+p.total+" / 30";$("dagilimToplam").style.color=p.total===30?"#087f78":"#c94b58"})});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
 initWizard();
-if(window.KPSS_DATA_CACHE)updateRelevantQuestions();
+updateRelevantQuestions();
 window.KHAutoReport=function(){var main=chosen.map(function(x,i){var r=x.r,labels={zor:"Zor",orta:"Orta",kolay:"Kolay"};return (i+1)+". ["+(x.section+1)+". Bölüm / "+labels[x.level]+"] "+r.institution+" — "+r.title+" | "+r.city+" | Kontenjan: "+r.quota+" | Tercih kodu: "+r.program_code+" | Nitelik kodları: "+r.qualification_codes.join(", ")}).join("\n");var pending=review.map(function(x){return x.r.program_code+" "+x.r.institution+" — "+x.r.title+" | Kontrol edilecek: "+x.unknown.join(", ")}).join("\n");return "UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR\n"+(main||"Henüz doğrulanmış kadro yok.")+"\n\nEK KOŞUL İNCELEMESİ GEREKENLER\n"+(pending||"Yok.")};
 })();
