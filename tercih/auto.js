@@ -47,8 +47,11 @@ function updateRelevantQuestions(){
   var recognized=(c==="1101"||c==="1103"||c==="7300"||c==="7257"||c==="6519"||c==="6551"||/^65(0[1-9]|1[0-7])$/.test(c)||["6205","6225","6251","6297"].indexOf(c)>=0||t.indexOf("askerlik")>=0||t.indexOf("vatandas")>=0||t.indexOf("cinsiyet")>=0||t.indexOf("yas")>=0||t.indexOf("guvenlik gorevlisi kimlik")>=0||t.indexOf("vardiya")>=0||t.indexOf("seyahate")>=0||t.indexOf("arazide")>=0);
   if(!recognized&&!(Number(c)>=7300&&Number(c)<=7399&&c!=="7300"))manualCodes.push({code:c,desc:descs[c]||qual[c]});
  });
+ var manualOnly=keys.filter(function(c){return Number(c)>=7300&&Number(c)<=7399&&c!=="7300"}).map(function(c){return{code:c,desc:descs[c]||qual[c]||"Özel koşul açıklaması bulunamadı."}});
  if(dynamic){
-  dynamic.innerHTML=manualCodes.length?'<p class="soluk"><b>Bu bölüm/programla eşleşen diğer özel şartlar</b><br>Yalnızca aşağıdaki şartları gerçekten taşıyorsan işaretle. Belirsiz 73xx ve kurum özel şartları ayrıca kılavuz kontrolü gerektirir.</p>'+manualCodes.map(function(x){return '<label class="dynamic-code-option"><input type="checkbox" data-dynamic-code="'+esc(x.code)+'"> <b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</label>'}).join(""):"";
+  var otherHtml=manualCodes.length?'<p class="soluk"><b>Bu bölüm/programla eşleşen diğer özel şartlar</b><br>Yalnızca aşağıdaki şartları gerçekten taşıyorsan işaretle.</p>'+manualCodes.map(function(x){return '<label class="dynamic-code-option"><input type="checkbox" data-dynamic-code="'+esc(x.code)+'"> <b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</label>'}).join(""):"";
+  var manualHtml=manualOnly.length?'<div class="uyari"><b>ÖSYM kılavuzundan elle kontrol edilmesi gereken kurum/meslek şartları</b>'+manualOnly.map(function(x){return '<p><b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</p>'}).join("")+'</div>':"";
+  dynamic.innerHTML=otherHtml+manualHtml;
  }
  var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return Number(c)>=7300&&Number(c)<=7399&&c!=="7300"});
  var info=$("relevantQuestions");
