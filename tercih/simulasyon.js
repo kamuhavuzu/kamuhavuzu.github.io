@@ -3,7 +3,7 @@
 var data=window.VERI&&window.VERI.kayit;
 var cities="Adana,Adıyaman,Afyonkarahisar,Ağrı,Aksaray,Amasya,Ankara,Antalya,Ardahan,Artvin,Aydın,Balıkesir,Bartın,Batman,Bayburt,Bilecik,Bingöl,Bitlis,Bolu,Burdur,Bursa,Çanakkale,Çankırı,Çorum,Denizli,Diyarbakır,Düzce,Edirne,Elazığ,Erzincan,Erzurum,Eskişehir,Gaziantep,Giresun,Gümüşhane,Hakkari,Hatay,Iğdır,Isparta,İstanbul,İzmir,Kahramanmaraş,Karabük,Karaman,Kars,Kastamonu,Kayseri,Kilis,Kırıkkale,Kırklareli,Kırşehir,Kocaeli,Konya,Kütahya,Malatya,Manisa,Mardin,Mersin,Muğla,Muş,Nevşehir,Niğde,Ordu,Osmaniye,Rize,Sakarya,Samsun,Şanlıurfa,Siirt,Sinop,Sivas,Şırnak,Tekirdağ,Tokat,Trabzon,Tunceli,Uşak,Van,Yalova,Yozgat,Zonguldak".split(",");
 var $=function(id){return document.getElementById(id)},names={lisans:"Lisans",onlisans:"Ön lisans",ortaogretim:"Ortaöğretim"};
-var PAGE=20,state={sections:null},kadroGecmis=null;
+var PAGE=20,state={sections:null,filter:"hepsi"},kadroGecmis=null;
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function fmt(v){return Number(v).toLocaleString("tr-TR",{minimumFractionDigits:3,maximumFractionDigits:3})}
@@ -58,7 +58,8 @@ function render(){
  if(!b.filteredCount){html+="<p>Seçtiğin şehir/unvan filtresiyle eşleşen kadro yok. Bölümüne uygun toplam <b>"+b.eligibleCount+"</b> kadro var; şehri veya unvanı değiştirmeyi dene.</p>";out.innerHTML=html;return}
  var s=b.sections,withHist=s.orta.length+s.zor.length+s.kolay.length;
  html+="<p>Bölümüne uygun <b>"+b.filteredCount+"</b> kadro, <b>"+b.groupCount+"</b> unvan altında bulundu. <b>"+withHist+"</b> unvanın geçmiş puan verisi var, <b>"+s.yok.length+"</b> unvanın yok.</p><p class='notice'>Bölüm eşleşmesi ÖSYM nitelik kodlarına göre yapılır. Cinsiyet, yaş, askerlik, sertifika gibi özel şartlar dahil değildir; tercih etmeden önce ana tercih ekranındaki aday profiliyle ve kılavuzla kontrol et.</p>";
- SEC.forEach(function(x){var arr=s[x[0]];if(!arr.length)return;html+="<h3 style='margin-top:18px'>"+x[1]+" ("+arr.length+")</h3>";arr.slice(0,b.shown[x[0]]).forEach(function(g){html+=card(g,score)});if(arr.length>b.shown[x[0]])html+='<button type="button" class="more" data-more="'+x[0]+'">Daha fazla göster ('+(arr.length-b.shown[x[0]])+' unvan)</button>'});
+ html+='<div class="chipbar">'+[["hepsi","Tümü",withHist],["orta","Aralıkta",s.orta.length],["zor","Altında",s.zor.length],["kolay","Üstünde",s.kolay.length]].map(function(c){return '<button type="button" class="fchip'+(state.filter===c[0]?' on':'')+'" data-filter="'+c[0]+'">'+c[1]+' ('+c[2]+')</button>'}).join('')+'</div>';
+ SEC.forEach(function(x){var arr=s[x[0]];if(!arr.length||(state.filter!=="hepsi"&&state.filter!==x[0]))return;html+="<h3 style='margin-top:18px'>"+x[1]+" ("+arr.length+")</h3>";arr.slice(0,b.shown[x[0]]).forEach(function(g){html+=card(g,score)});if(arr.length>b.shown[x[0]])html+='<button type="button" class="more" data-more="'+x[0]+'">Daha fazla göster ('+(arr.length-b.shown[x[0]])+' unvan)</button>'});
  if(!withHist)html+="<p>Bu bölümün kadrolarında geçmiş puan verisi bulunan unvan yok; puan karşılaştırması yapılamadı. Aşağıdaki unvanlar için yalnızca güncel kontenjan görünüyor.</p>";
  if(s.yok.length){html+="<details style='margin-top:16px'><summary><b>Geçmiş puan verisi olmayan unvanlar ("+s.yok.length+")</b></summary><ul class='kadro-list'>"+s.yok.slice(0,60).map(function(g){return "<li>"+esc(g.display)+" · <b>"+g.quota+"</b> kontenjan · "+g.kadros.length+" kadro</li>"}).join("")+(s.yok.length>60?"<li class='muted'>…ve "+(s.yok.length-60)+" unvan daha</li>":"")+"</ul></details>"}
  html+='<p class="muted" style="margin-top:16px">Geçmiş puanlar: '+esc(periodsText(b.level))+' yerleştirme sonuçlarının unvan bazlı özetidir (aynı unvandaki tüm kurumların en düşük/en yüksek puanı). Belirli bir kurum veya şehir için taban puan anlamına gelmez.</p><p><b>Bu bir olasılık hesabı değildir.</b> Kontenjan, aday tercihleri, nitelik şartları ve başvuranların puan dağılımı dönemden döneme değişir.</p>';
@@ -70,15 +71,16 @@ function run(){
  if(!program){out.innerHTML="<h2>Karşılaştırma sonucu</h2><p>Önce mezuniyet bölümünü seç; uygun kadrolar bölümüne göre bulunur.</p>";return}
  var b=build(level,score,program,city,title);
  if(b.error){out.innerHTML="<h2>Karşılaştırma sonucu</h2><p>"+esc(b.error)+"</p>";return}
- b.score=score;b.level=level;b.programText=programText;b.city=city;b.title=title;state.sections=b;render();
+ state.filter="hepsi";b.score=score;b.level=level;b.programText=programText;b.city=city;b.title=title;state.sections=b;render();
  if(out.scrollIntoView)out.scrollIntoView({behavior:"smooth",block:"start"});
 }
 $("level").addEventListener("change",function(){titles();programs()});
 $("title").addEventListener("change",function(){setTitleLabels($("title").value)});
 $("program").addEventListener("change",function(){var o=$("program").selectedOptions[0],v=o&&o.value;$("khProgramPicker").textContent=v?o.textContent:"Mezuniyet bölümünü seçmek için dokun";$("khProgramSelected").textContent=v?"Seçilen bölüm: "+o.textContent:"Henüz bölüm seçilmedi."});
 var clear=$("clearTitle");if(clear)clear.addEventListener("click",function(){$("title").value="";setTitleLabels("")});
-$("output").addEventListener("click",function(e){var m=e.target.closest&&e.target.closest("[data-more]");if(!m||!state.sections)return;state.sections.shown[m.dataset.more]+=PAGE;render()});
-$("run").addEventListener("click",run);
+$("output").addEventListener("click",function(e){var f=e.target.closest&&e.target.closest("[data-filter]");if(f&&state.sections){state.filter=f.dataset.filter;render();return}var m=e.target.closest&&e.target.closest("[data-more]");if(!m||!state.sections)return;state.sections.shown[m.dataset.more]+=PAGE;render()});
+$("run").addEventListener("click",run);$("score").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();run()}});
+$("reset").addEventListener("click",function(){$("score").value="";$("city").value="";$("title").value="";setTitleLabels("");$("program").value="";$("khProgramPicker").textContent="Mezuniyet bölümünü seçmek için dokun";$("khProgramSelected").textContent="Henüz bölüm seçilmedi.";state.sections=null;state.filter="hepsi";$("output").innerHTML="<h2>Karşılaştırma sonucu</h2><p class='muted'>Aday bilgilerini doldurduktan sonra sonuçlar burada görüntülenecek.</p>";window.scrollTo({top:0,behavior:"smooth"})});
 if(!data){$("output").innerHTML="<h2>Veri yüklenemedi</h2><p>Geçmiş sonuç dosyası okunamadı. Lütfen daha sonra tekrar dene.</p>";$("run").disabled=true}else titles();
 /* Varsa kadro bazlı geçmiş sonuçlar (kurum|il|unvan): {lisans:{anahtar:[min,max,yerleşen,dönem]}} */
 fetch("data/gecmis-kadro.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){kadroGecmis=j}).catch(function(){});
