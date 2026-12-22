@@ -1,7 +1,60 @@
 (function(){
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
-var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
+var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_DATA_CACHE=d;window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
+var questionState={records:[],codes:[],labels:[]};
+function fieldWrap(id){var el=$(id);return el&&el.closest("#s1 .grid>div")}
+function setFieldVisible(id,visible){var w=fieldWrap(id);if(w)w.hidden=!visible}
+function selectedTargetRows(){
+ var edu=$("ogr").value,selected=$("bolum").value,name=selected==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value);
+ if(!edu)return [];
+ var resolved=resolveProgramCodes(edu,name,manual,selected),codes=resolved.codes.slice(),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
+ if(generic&&codes.indexOf(generic)<0)codes.push(generic);
+ if(!codes.length)return [];
+ return (window.KPSS_DATA_CACHE&&window.KPSS_DATA_CACHE.records||[]).filter(function(r){
+  if(r.education!==edu||!Array.isArray(r.qualification_codes))return false;
+  return r.qualification_codes.some(function(c){return isEduCode(String(c),edu)&&codes.indexOf(String(c))>=0});
+ });
+}
+function updateRelevantQuestions(){
+ var data=window.KPSS_DATA_CACHE,edu=$("ogr").value;
+ if(!data||!edu)return;
+ var rows=selectedTargetRows(),codes={},descs=data.catalogs&&data.catalogs.special_conditions||{},qual=(data.catalogs&&data.catalogs.qualifications&&data.catalogs.qualifications[edu])||{};
+ rows.forEach(function(r){(r.qualification_codes||[]).forEach(function(c){if(!isEduCode(String(c),edu))codes[String(c)]=1})});
+ var keys=Object.keys(codes),texts=keys.map(function(c){return norm(descs[c]||qual[c]||"")}),all=texts.join(" ");
+ var needs={
+  cinsiyet:keys.some(function(c){return c==="1101"||c==="1103"})||all.indexOf("cinsiyet")>=0,
+  yas:all.indexOf("yas")>=0&&/\\d/.test(texts.join(" ")),
+  vatandas:all.indexOf("vatandasi")>=0||all.indexOf("vatandas olmak")>=0,
+  askerlik:all.indexOf("askerlik")>=0,
+  guvenlik:keys.some(function(c){return ["6551","7303","7304","7774"].indexOf(c)>=0})||all.indexOf("guvenlik gorevlisi kimlik")>=0,
+  ehliyetSiniflari:keys.some(function(c){return /^65(0[1-9]|1[0-7])$/.test(c)})||all.indexOf("surucu belgesi")>=0,
+  ehliyetYil:keys.indexOf("6519")>=0||all.indexOf("en az 5 yildir sahip olmak")>=0,
+  vardiya:keys.indexOf("7300")>=0||all.indexOf("vardiya")>=0||all.indexOf("nobet")>=0,
+  seyahat:keys.indexOf("7257")>=0||all.indexOf("seyahate")>=0||all.indexOf("arazide calismaya")>=0
+ };
+ Object.keys(needs).forEach(function(id){setFieldVisible(id,needs[id])});
+ var certMap={b:["6506"],d:["6514"],de:["6517"],src:[],guv:["6551"],op:[],ilk:[],itfaiye:["7307","7359","7776"],bil:["6225"],asc:["6205","7353"],dog:["6251"],kal:["6297"],yd:[]};
+ document.querySelectorAll("#sert label").forEach(function(label){
+  var input=label.querySelector("input[data-s]"),key=input&&input.dataset.s,related=certMap[key]||[];
+  var visible=related.some(function(c){return !!codes[c]});
+  if(["op","ilk","src","yd"].indexOf(key)>=0)visible=keys.some(function(c){var t=norm(descs[c]||qual[c]||"");return key==="op"?t.indexOf("operator belgesi")>=0:key==="ilk"?t.indexOf("ilk yardim")>=0:key==="src"?t.indexOf("src")>=0:t.indexOf("yabanci dil")>=0||/^69\\d\\d$/.test(c)||/^70\\d\\d$/.test(c)||/^71\\d\\d$/.test(c)});
+  label.hidden=!visible;
+ });
+ var certWrap=$("certWrap");if(certWrap)certWrap.hidden=!Array.prototype.some.call(document.querySelectorAll("#sert label"),function(x){return !x.hidden});
+ var dynamic=$("dynamicCodeChecks"),manualCodes=[];
+ keys.forEach(function(c){var t=norm(descs[c]||qual[c]||"");if(!t)return;
+  var recognized=(c==="1101"||c==="1103"||c==="7300"||c==="7257"||c==="6519"||c==="6551"||/^65(0[1-9]|1[0-7])$/.test(c)||["6205","6225","6251","6297"].indexOf(c)>=0||t.indexOf("askerlik")>=0||t.indexOf("vatandas")>=0||t.indexOf("cinsiyet")>=0||t.indexOf("yas")>=0||t.indexOf("guvenlik gorevlisi kimlik")>=0||t.indexOf("vardiya")>=0||t.indexOf("seyahate")>=0||t.indexOf("arazide")>=0);
+  if(!recognized)manualCodes.push({code:c,desc:descs[c]||qual[c]});
+ });
+ if(dynamic){
+  dynamic.innerHTML=manualCodes.length?'<p class="soluk"><b>Bu bölüm/programla eşleşen diğer özel şartlar</b><br>Yalnızca aşağıdaki şartları gerçekten taşıyorsan işaretle. Belirsiz 73xx ve kurum özel şartları ayrıca kılavuz kontrolü gerektirir.</p>'+manualCodes.map(function(x){return '<label class="dynamic-code-option"><input type="checkbox" data-dynamic-code="'+esc(x.code)+'"> <b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</label>'}).join(""):"";
+ }
+ var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return /^73\\d\\d$/.test(c)});
+ var info=$("relevantQuestions");
+ if(info)info.innerHTML=rows.length?'<b>'+rows.length+' eşleşen kadro satırında</b> gerekli olabilecek sorular belirlendi. Yalnızca bu kadroların nitelik/özel koşullarında geçen alanlar gösterilir. Başka bir bölüm seçersen sorular yeniden düzenlenir.':"Bu bölüm için kılavuzda eşleşen kadro bulunamadı. Bölüm/program kodunu kontrol et; eşleşme olmadan ilgisiz sorular gösterilmeyecek.";
+ questionState={records:rows,codes:keys,labels:manualCodes};
+}
 function refreshPrograms(){
  var list=$("bolum"),edu=$("ogr").value;if(!list)return;
  var table=(catalogs.programs&&catalogs.programs[edu])||{},keys=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))});
@@ -194,7 +247,7 @@ function build(){
   if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
   if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
-  var p={ogr:edu,ekKosulKodlari:$("ekKosulKodlari").value,cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
+  var dynamicCodes=Array.prototype.slice.call(document.querySelectorAll("[data-dynamic-code]:checked")).map(function(x){return x.dataset.dynamicCode});var p={ogr:edu,ekKosulKodlari:[$("ekKosulKodlari").value].concat(dynamicCodes).join(","),cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
   var resolved=resolveProgramCodes(edu,name,manual,selectedProgram),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
   var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
@@ -272,13 +325,16 @@ function sortRows(a,b){
  return score(b)-score(a)||Number(b.r.quota)-Number(a.r.quota)||a.r.program_code.localeCompare(b.r.program_code);
 }
 
-$("bolum").addEventListener("change",function(){var manual=this.value==="__manual__";$("bolumManualWrap").hidden=!manual;if(manual)$("bolumManual").focus()});
+$("bolum").addEventListener("change",function(){var manual=this.value==="__manual__";$("bolumManualWrap").hidden=!manual;if(manual)$("bolumManual").focus();updateRelevantQuestions()});
 $("bolumSearch").addEventListener("input",function(){filterPrograms()});
+["nitelik","bolumManual"].forEach(function(id){$(id).addEventListener("input",updateRelevantQuestions)});
+$("ogr").addEventListener("change",function(){updateRelevantQuestions()});
 $("autoBuild").addEventListener("click",build);
 ["ogr","puan","bolum","bolumManual","bolum1","bolum2","bolum3"].forEach(function(id){var el=$(id);if(el)el.addEventListener("input",clearInputErrors),el.addEventListener("change",clearInputErrors)});
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
 ["bolum1","bolum2","bolum3","riskSirasi"].forEach(function(id){$(id).addEventListener("change",function(){var p=preferencePlan();$("dagilimToplam").textContent="Toplam: "+p.total+" / 30";$("dagilimToplam").style.color=p.total===30?"#087f78":"#c94b58"})});
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
 initWizard();
+if(window.KPSS_DATA_CACHE)updateRelevantQuestions();
 window.KHAutoReport=function(){var main=chosen.map(function(x,i){var r=x.r,labels={zor:"Zor",orta:"Orta",kolay:"Kolay"};return (i+1)+". ["+(x.section+1)+". Bölüm / "+labels[x.level]+"] "+r.institution+" — "+r.title+" | "+r.city+" | Kontenjan: "+r.quota+" | Tercih kodu: "+r.program_code+" | Nitelik kodları: "+r.qualification_codes.join(", ")}).join("\n");var pending=review.map(function(x){return x.r.program_code+" "+x.r.institution+" — "+x.r.title+" | Kontrol edilecek: "+x.unknown.join(", ")}).join("\n");return "UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR\n"+(main||"Henüz doğrulanmış kadro yok.")+"\n\nEK KOŞUL İNCELEMESİ GEREKENLER\n"+(pending||"Yok.")};
 })();
