@@ -38,11 +38,12 @@ footer{padding:0 16px 35px;color:var(--muted);font-size:13px}a{color:var(--green
 <main>
 <p class="muted">KAMUHAVUZU · GEÇMİŞ VERİ KARŞILAŞTIRMASI</p>
 <h1>KPSS Tercih Simülasyonu</h1>
-<p class="muted">Mesleğini, öğrenim düzeyini, tercih etmek istediğin şehri ve KPSS puanını seç. Geçmiş yerleştirme sonuçlarıyla karşılaştırmanı gösterelim.</p>
+<p class="muted">Mezuniyet bölümünü, meslek/unvanını, öğrenim düzeyini, tercih etmek istediğin şehri ve KPSS puanını seç. Geçmiş yerleştirme sonuçlarıyla karşılaştırmanı gösterelim.</p>
 <section class="card">
 <h2>Aday bilgileri</h2>
 <div class="grid">
 <div><label for="level">Öğrenim düzeyi</label><select id="level"><option value="lisans">Lisans</option><option value="onlisans">Ön lisans</option><option value="ortaogretim">Ortaöğretim</option></select></div>
+<div><label for="khProgramPicker">Mezuniyet bölümü</label><button type="button" id="khProgramPicker" class="kh-open-picker" data-kh-open>Mezuniyet bölümünü seçmek için dokun</button><select id="program" hidden><option value="">ÖSYM program kataloğu yükleniyor…</option></select><small class="muted" id="khProgramSelected">Henüz bölüm seçilmedi.</small></div>
 <div><label for="khTitlePicker">Meslek / unvan</label><button type="button" id="khTitlePicker" class="kh-open-picker" data-kh-open>Meslek / unvan seçmek için dokun</button><select id="title" hidden><option value="">Veriler yükleniyor…</option></select><small class="muted" id="khTitleSelected">Henüz unvan seçilmedi.</small></div>
 <div><label for="city">Tercih etmek istediğin şehir</label><select id="city"></select></div>
 <div><label for="score">KPSS puanın</label><input id="score" type="number" min="0" max="100" step="0.001" placeholder="Örn. 82,450"></div>
