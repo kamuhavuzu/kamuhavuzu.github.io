@@ -1,38 +1,38 @@
 {
- "guncelleme": "2026-12-22T07:54:53+00:00",
- "son_kontrol": "2026-12-22T07:54:53+00:00",
+ "guncelleme": "2026-12-22T08:16:27+00:00",
+ "son_kontrol": "2026-12-22T08:16:27+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
-   "yeni": 16,
-   "son_basari": "2026-12-22T07:37:36+00:00",
-   "son_deneme": "2026-12-22T07:37:36+00:00",
+   "yeni": 15,
+   "son_basari": "2026-12-22T07:57:21+00:00",
+   "son_deneme": "2026-12-22T07:57:21+00:00",
    "sayi": 385
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 13,
-   "son_basari": "2026-12-22T07:37:38+00:00",
-   "son_deneme": "2026-12-22T07:37:38+00:00",
-   "sayi": 95
+   "yeni": 14,
+   "son_basari": "2026-12-22T07:57:22+00:00",
+   "son_deneme": "2026-12-22T07:57:22+00:00",
+   "sayi": 96
   },
   "MSB Personel Temin": {
    "durum": "hata",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://personeltemin.msb.gov.tr/AnaSayfa/Duyurular",
-   "son_deneme": "2026-12-22T07:37:39+00:00",
+   "son_deneme": "2026-12-22T07:57:23+00:00",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: HTTP Error 403: ",
-   "son_deneme": "2026-12-22T07:37:41+00:00",
+   "son_deneme": "2026-12-22T07:57:25+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:37:42+00:00",
-   "son_deneme": "2026-12-22T07:37:42+00:00",
+   "son_basari": "2026-12-22T07:57:26+00:00",
+   "son_deneme": "2026-12-22T07:57:26+00:00",
    "bulunan_baglanti": 17,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -40,15 +40,15 @@
   },
   "İŞKUR e-Şube Kamu Açık İş İlanları": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 30000 milliseconds with 31833 out of 37640 bytes received. See https://curl.se/libcurl/c/libcur",
-   "son_deneme": "2026-12-22T07:38:12+00:00",
+   "mesaj": "ConnectionError: Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-22T07:57:28+00:00",
    "sayi": 142
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:38:15+00:00",
-   "son_deneme": "2026-12-22T07:38:15+00:00",
+   "son_basari": "2026-12-22T07:57:30+00:00",
+   "son_deneme": "2026-12-22T07:57:30+00:00",
    "bulunan_baglanti": 168,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -56,8 +56,8 @@
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:08+00:00",
-   "son_deneme": "2026-12-22T07:40:08+00:00",
+   "son_basari": "2026-12-22T08:00:31+00:00",
+   "son_deneme": "2026-12-22T08:00:31+00:00",
    "bulunan_baglanti": 444,
    "eslesen_baslik": 41,
    "sayi": 37
@@ -65,8 +65,8 @@
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:09+00:00",
-   "son_deneme": "2026-12-22T07:40:09+00:00",
+   "son_basari": "2026-12-22T08:00:34+00:00",
+   "son_deneme": "2026-12-22T08:00:34+00:00",
    "bulunan_baglanti": 228,
    "eslesen_baslik": 19,
    "sayi": 16
@@ -74,8 +74,8 @@
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-22T07:40:12+00:00",
-   "son_deneme": "2026-12-22T07:40:12+00:00",
+   "son_basari": "2026-12-22T08:00:37+00:00",
+   "son_deneme": "2026-12-22T08:00:37+00:00",
    "bulunan_baglanti": 128,
    "eslesen_baslik": 7,
    "sayi": 10
@@ -83,8 +83,8 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:14+00:00",
-   "son_deneme": "2026-12-22T07:40:14+00:00",
+   "son_basari": "2026-12-22T08:00:38+00:00",
+   "son_deneme": "2026-12-22T08:00:38+00:00",
    "bulunan_baglanti": 360,
    "eslesen_baslik": 6,
    "sayi": 8
@@ -92,8 +92,8 @@
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:15+00:00",
-   "son_deneme": "2026-12-22T07:40:15+00:00",
+   "son_basari": "2026-12-22T08:00:39+00:00",
+   "son_deneme": "2026-12-22T08:00:39+00:00",
    "bulunan_baglanti": 220,
    "eslesen_baslik": 2,
    "sayi": 2
@@ -101,8 +101,8 @@
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:16+00:00",
-   "son_deneme": "2026-12-22T07:40:16+00:00",
+   "son_basari": "2026-12-22T08:00:40+00:00",
+   "son_deneme": "2026-12-22T08:00:40+00:00",
    "bulunan_baglanti": 193,
    "eslesen_baslik": 12,
    "sayi": 8
@@ -110,8 +110,8 @@
   "Millî Eğitim Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:17+00:00",
-   "son_deneme": "2026-12-22T07:40:17+00:00",
+   "son_basari": "2026-12-22T08:00:41+00:00",
+   "son_deneme": "2026-12-22T08:00:41+00:00",
    "bulunan_baglanti": 51,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -119,8 +119,8 @@
   "Gelir İdaresi Başkanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:40:18+00:00",
-   "son_deneme": "2026-12-22T07:40:18+00:00",
+   "son_basari": "2026-12-22T08:00:41+00:00",
+   "son_deneme": "2026-12-22T08:00:41+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -129,8 +129,8 @@
   "Kalkınma Ajansları Duyuruları (DİKA)": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-22T07:40:20+00:00",
-   "son_deneme": "2026-12-22T07:40:20+00:00",
+   "son_basari": "2026-12-22T08:00:44+00:00",
+   "son_deneme": "2026-12-22T08:00:44+00:00",
    "bulunan_baglanti": 108,
    "eslesen_baslik": 4,
    "sayi": 7
@@ -138,45 +138,45 @@
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
    "mesaj": "HTTPError: HTTP Error 403: Forbidden Request",
-   "son_deneme": "2026-12-22T07:41:23+00:00",
+   "son_deneme": "2026-12-22T08:01:26+00:00",
    "sayi": 1
   },
   "TPAO Resmî Duyurular": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T07:42:16+00:00",
+   "son_deneme": "2026-12-22T08:02:19+00:00",
    "sayi": 0
   },
   "PTT": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T07:43:37+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-22T08:03:39+00:00",
    "sayi": 0
   },
   "Eti Maden": {
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-19T15:21:06+00:00",
-   "son_deneme": "2026-12-22T07:43:40+00:00",
+   "son_deneme": "2026-12-22T08:03:42+00:00",
    "sayi": 12
   },
   "BOTAŞ": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T07:45:01+00:00",
+   "son_deneme": "2026-12-22T08:05:03+00:00",
    "sayi": 0
   },
   "EÜAŞ": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-22T07:45:05+00:00",
+   "son_deneme": "2026-12-22T08:05:14+00:00",
    "sayi": 0
   },
   "Et ve Süt Kurumu (ESK)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:07+00:00",
-   "son_deneme": "2026-12-22T07:45:07+00:00",
+   "son_basari": "2026-12-22T08:05:16+00:00",
+   "son_deneme": "2026-12-22T08:05:16+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 4,
    "sayi": 4
@@ -185,14 +185,14 @@
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-20T01:46:15+00:00",
-   "son_deneme": "2026-12-22T07:45:09+00:00",
+   "son_deneme": "2026-12-22T08:05:19+00:00",
    "sayi": 0
   },
   "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:10+00:00",
-   "son_deneme": "2026-12-22T07:45:10+00:00",
+   "son_basari": "2026-12-22T08:05:20+00:00",
+   "son_deneme": "2026-12-22T08:05:20+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 60,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -201,8 +201,8 @@
   "Rekabet Kurumu Sınav Duyuruları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:11+00:00",
-   "son_deneme": "2026-12-22T07:45:11+00:00",
+   "son_basari": "2026-12-22T08:05:21+00:00",
+   "son_deneme": "2026-12-22T08:05:21+00:00",
    "bulunan_baglanti": 95,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -210,8 +210,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 2 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:11+00:00",
-   "son_deneme": "2026-12-22T07:45:11+00:00",
+   "son_basari": "2026-12-22T08:05:21+00:00",
+   "son_deneme": "2026-12-22T08:05:21+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -220,8 +220,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:11+00:00",
-   "son_deneme": "2026-12-22T07:45:11+00:00",
+   "son_basari": "2026-12-22T08:05:22+00:00",
+   "son_deneme": "2026-12-22T08:05:22+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -230,8 +230,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-22T07:45:12+00:00",
-   "son_deneme": "2026-12-22T07:45:12+00:00",
+   "son_basari": "2026-12-22T08:05:22+00:00",
+   "son_deneme": "2026-12-22T08:05:22+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 60,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -240,8 +240,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 5 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:12+00:00",
-   "son_deneme": "2026-12-22T07:45:12+00:00",
+   "son_basari": "2026-12-22T08:05:23+00:00",
+   "son_deneme": "2026-12-22T08:05:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -250,8 +250,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 6 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:12+00:00",
-   "son_deneme": "2026-12-22T07:45:12+00:00",
+   "son_basari": "2026-12-22T08:05:23+00:00",
+   "son_deneme": "2026-12-22T08:05:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 66,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -259,41 +259,41 @@
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)": {
    "durum": "tamam",
-   "yeni": 4,
-   "son_basari": "2026-12-22T07:45:12+00:00",
-   "son_deneme": "2026-12-22T07:45:12+00:00",
+   "yeni": 2,
+   "son_basari": "2026-12-22T08:05:23+00:00",
+   "son_deneme": "2026-12-22T08:05:23+00:00",
    "bulunan_baglanti": 132,
-   "eslesen_baslik": 60,
+   "eslesen_baslik": 50,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
-   "sayi": 67
+   "sayi": 68
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 8 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:13+00:00",
-   "son_deneme": "2026-12-22T07:45:13+00:00",
+   "son_basari": "2026-12-22T08:05:24+00:00",
+   "son_deneme": "2026-12-22T08:05:24+00:00",
    "bulunan_baglanti": 132,
-   "eslesen_baslik": 46,
+   "eslesen_baslik": 44,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 56
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:13+00:00",
-   "son_deneme": "2026-12-22T07:45:13+00:00",
+   "son_basari": "2026-12-22T08:05:24+00:00",
+   "son_deneme": "2026-12-22T08:05:24+00:00",
    "bulunan_baglanti": 132,
-   "eslesen_baslik": 58,
+   "eslesen_baslik": 68,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 10 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:13+00:00",
-   "son_deneme": "2026-12-22T07:45:13+00:00",
-   "bulunan_baglanti": 90,
-   "eslesen_baslik": 16,
+   "son_basari": "2026-12-22T08:05:24+00:00",
+   "son_deneme": "2026-12-22T08:05:24+00:00",
+   "bulunan_baglanti": 92,
+   "eslesen_baslik": 18,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
@@ -301,77 +301,77 @@
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:24+00:00",
    "sayi": 32
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 25
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 19
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 4": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 22
   },
   "memurlar.net KPSS-B ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 3
   },
   "memurlar.net KPSS-B ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 0
   },
   "memurlar.net KPSS-B ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 3
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 16
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T07:45:14+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 18
   },
   "ASELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "DNSError: Failed to perform, curl: (6) Could not resolve host: kariyer.aselsan.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:45:15+00:00",
+   "son_deneme": "2026-12-22T08:05:25+00:00",
    "sayi": 0
   },
   "TUSAŞ Kariyer": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:17+00:00",
-   "son_deneme": "2026-12-22T07:45:17+00:00",
+   "son_basari": "2026-12-22T08:05:27+00:00",
+   "son_deneme": "2026-12-22T08:05:27+00:00",
    "bulunan_baglanti": 110,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -381,54 +381,54 @@
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.roketsan.com.tr/tr/kariyer",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:45:21+00:00",
+   "son_deneme": "2026-12-22T08:05:29+00:00",
    "sayi": 0
   },
   "HAVELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:45:25+00:00",
+   "son_deneme": "2026-12-22T08:05:32+00:00",
    "sayi": 0
   },
   "Savunma Sanayii Başkanlığı (SSB)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:28+00:00",
-   "son_deneme": "2026-12-22T07:45:28+00:00",
+   "son_basari": "2026-12-22T08:05:35+00:00",
+   "son_deneme": "2026-12-22T08:05:35+00:00",
    "bulunan_baglanti": 186,
    "eslesen_baslik": 3,
    "sayi": 2
   },
-  "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
-   "durum": "tamam",
+  "Gençlik ve Spor Bakanlığı": {
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
+   "son_basari": "2026-12-19T19:12:12+00:00",
+   "son_deneme": "2026-12-22T08:06:16+00:00",
+   "sayi": 0
+  },
+  "Orman Genel Müdürlüğü": {
+   "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:29+00:00",
-   "son_deneme": "2026-12-22T07:45:29+00:00",
-   "bulunan_baglanti": 237,
-   "eslesen_baslik": 17,
-   "sayi": 5
+   "son_basari": "2026-12-22T08:06:17+00:00",
+   "son_deneme": "2026-12-22T08:06:17+00:00",
+   "bulunan_baglanti": 40,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
   },
-  "TEİAŞ": {
-   "durum": "hata",
+  "Karayolları Genel Müdürlüğü": {
+   "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T07:45:50+00:00",
-   "sayi": 4
-  },
-  "TÜRASAŞ": {
-   "durum": "tamam",
-   "yeni": 26,
-   "son_basari": "2026-12-22T07:45:52+00:00",
-   "son_deneme": "2026-12-22T07:45:52+00:00",
-   "bulunan_baglanti": 136,
-   "eslesen_baslik": 39,
-   "sayi": 34
+   "son_basari": "2026-12-19T19:12:12+00:00",
+   "son_deneme": "2026-12-22T08:06:57+00:00",
+   "sayi": 1
   },
   "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:45:52+00:00",
-   "son_deneme": "2026-12-22T07:45:52+00:00",
+   "son_basari": "2026-12-22T08:06:58+00:00",
+   "son_deneme": "2026-12-22T08:06:58+00:00",
    "bulunan_baglanti": 3,
    "eslesen_baslik": 1,
    "sayi": 1
@@ -501,8 +501,8 @@
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:46:57+00:00",
-   "son_deneme": "2026-12-22T07:46:57+00:00",
+   "son_basari": "2026-12-22T08:06:59+00:00",
+   "son_deneme": "2026-12-22T08:06:59+00:00",
    "bulunan_baglanti": 96,
    "eslesen_baslik": 3,
    "sayi": 3
@@ -510,8 +510,8 @@
   "Sosyal Güvenlik Kurumu": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:46:58+00:00",
-   "son_deneme": "2026-12-22T07:46:58+00:00",
+   "son_basari": "2026-12-22T08:07:00+00:00",
+   "son_deneme": "2026-12-22T08:07:00+00:00",
    "bulunan_baglanti": 93,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -521,14 +521,14 @@
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-19T00:09:16+00:00",
-   "son_deneme": "2026-12-22T07:47:39+00:00",
+   "son_deneme": "2026-12-22T08:07:41+00:00",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:47:40+00:00",
-   "son_deneme": "2026-12-22T07:47:40+00:00",
+   "son_basari": "2026-12-22T08:07:42+00:00",
+   "son_deneme": "2026-12-22T08:07:42+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -537,8 +537,8 @@
   "Ticaret Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:47:56+00:00",
-   "son_deneme": "2026-12-22T07:47:56+00:00",
+   "son_basari": "2026-12-22T08:07:50+00:00",
+   "son_deneme": "2026-12-22T08:07:50+00:00",
    "bulunan_baglanti": 198,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -547,8 +547,8 @@
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:47:57+00:00",
-   "son_deneme": "2026-12-22T07:47:57+00:00",
+   "son_basari": "2026-12-22T08:07:50+00:00",
+   "son_deneme": "2026-12-22T08:07:50+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -557,8 +557,8 @@
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:48:20+00:00",
-   "son_deneme": "2026-12-22T07:48:20+00:00",
+   "son_basari": "2026-12-22T08:08:13+00:00",
+   "son_deneme": "2026-12-22T08:08:13+00:00",
    "bulunan_baglanti": 113,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -568,14 +568,14 @@
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-18T17:29:05+00:00",
-   "son_deneme": "2026-12-22T07:49:01+00:00",
+   "son_deneme": "2026-12-22T08:08:54+00:00",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:49:05+00:00",
-   "son_deneme": "2026-12-22T07:49:05+00:00",
+   "son_basari": "2026-12-22T08:08:55+00:00",
+   "son_deneme": "2026-12-22T08:08:55+00:00",
    "bulunan_baglanti": 578,
    "eslesen_baslik": 3,
    "sayi": 7
@@ -583,8 +583,8 @@
   "Hazine ve Maliye Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:49:07+00:00",
-   "son_deneme": "2026-12-22T07:49:07+00:00",
+   "son_basari": "2026-12-22T08:08:56+00:00",
+   "son_deneme": "2026-12-22T08:08:56+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -594,14 +594,14 @@
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-21T16:54:01+00:00",
-   "son_deneme": "2026-12-22T07:49:11+00:00",
+   "son_deneme": "2026-12-22T08:08:59+00:00",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:49:13+00:00",
-   "son_deneme": "2026-12-22T07:49:13+00:00",
+   "son_basari": "2026-12-22T08:09:01+00:00",
+   "son_deneme": "2026-12-22T08:09:01+00:00",
    "bulunan_baglanti": 416,
    "eslesen_baslik": 6,
    "sayi": 3
@@ -609,8 +609,8 @@
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:49:15+00:00",
-   "son_deneme": "2026-12-22T07:49:15+00:00",
+   "son_basari": "2026-12-22T08:09:03+00:00",
+   "son_deneme": "2026-12-22T08:09:03+00:00",
    "bulunan_baglanti": 189,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -619,8 +619,8 @@
   "Sayıştay": {
    "durum": "tamam",
    "yeni": 7,
-   "son_basari": "2026-12-22T07:49:18+00:00",
-   "son_deneme": "2026-12-22T07:49:18+00:00",
+   "son_basari": "2026-12-22T08:09:05+00:00",
+   "son_deneme": "2026-12-22T08:09:05+00:00",
    "bulunan_baglanti": 80,
    "eslesen_baslik": 9,
    "sayi": 2
@@ -628,44 +628,89 @@
   "TBMM": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:49:19+00:00",
-   "son_deneme": "2026-12-22T07:49:19+00:00",
+   "son_basari": "2026-12-22T08:09:07+00:00",
+   "son_deneme": "2026-12-22T08:09:07+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
-  "Gençlik ve Spor Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-22T07:50:01+00:00",
-   "sayi": 0
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T08:09:14+00:00",
+   "son_deneme": "2026-12-22T08:09:14+00:00",
+   "bulunan_baglanti": 35,
+   "eslesen_baslik": 1,
+   "sayi": 2
   },
-  "Orman Genel Müdürlüğü": {
+  "TCDD": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:50:03+00:00",
-   "son_deneme": "2026-12-22T07:50:03+00:00",
-   "bulunan_baglanti": 40,
+   "son_basari": "2026-12-22T08:09:15+00:00",
+   "son_deneme": "2026-12-22T08:09:15+00:00",
+   "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
-  "Türkiye Kömür İşletmeleri (TKİ)": {
+  "DHMİ": {
    "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-22T07:50:24+00:00",
-   "son_deneme": "2026-12-22T07:50:24+00:00",
-   "bulunan_baglanti": 36,
+   "yeni": 1,
+   "son_basari": "2026-12-22T08:09:19+00:00",
+   "son_deneme": "2026-12-22T08:09:19+00:00",
+   "bulunan_baglanti": 142,
    "eslesen_baslik": 1,
-   "sayi": 1
+   "sayi": 0
+  },
+  "TÜİK": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T08:09:22+00:00",
+   "son_deneme": "2026-12-22T08:09:22+00:00",
+   "bulunan_baglanti": 204,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "Merkez Bankası": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T08:09:26+00:00",
+   "son_deneme": "2026-12-22T08:09:26+00:00",
+   "bulunan_baglanti": 92,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "TEİAŞ": {
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-21T05:53:02+00:00",
+   "son_deneme": "2026-12-22T08:09:47+00:00",
+   "sayi": 4
+  },
+  "TÜRASAŞ": {
+   "durum": "tamam",
+   "yeni": 26,
+   "son_basari": "2026-12-22T08:09:48+00:00",
+   "son_deneme": "2026-12-22T08:09:48+00:00",
+   "bulunan_baglanti": 136,
+   "eslesen_baslik": 39,
+   "sayi": 34
+  },
+  "Devlet Su İşleri": {
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-20T19:19:39+00:00",
+   "son_deneme": "2026-12-22T08:10:29+00:00",
+   "sayi": 0
   },
   "Türkiye Şeker Fabrikaları (TÜRKŞEKER)": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:50:25+00:00",
-   "son_deneme": "2026-12-22T07:50:25+00:00",
+   "son_basari": "2026-12-22T08:10:32+00:00",
+   "son_deneme": "2026-12-22T08:10:32+00:00",
    "bulunan_baglanti": 157,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -674,363 +719,363 @@
   "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-22T07:50:27+00:00",
-   "son_deneme": "2026-12-22T07:50:27+00:00",
+   "son_basari": "2026-12-22T08:10:33+00:00",
+   "son_deneme": "2026-12-22T08:10:33+00:00",
    "bulunan_baglanti": 105,
    "eslesen_baslik": 13,
    "sayi": 11
   },
   "İkincil ilan keşfi – Künbilge (resmî gazete ilanları)": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "HTTPError: HTTP Error 429: ",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-22T07:50:28+00:00",
+   "son_deneme": "2026-12-22T08:10:34+00:00",
    "sayi": 138
   },
   "İkincil ilan keşfi – Memurlar.net": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-22T07:50:28+00:00",
+   "son_deneme": "2026-12-22T08:10:34+00:00",
    "sayi": 11
   },
   "İŞKUR Resmî Duyurular": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T07:50:34+00:00",
-   "son_deneme": "2026-12-22T07:50:34+00:00",
+   "son_basari": "2026-12-22T08:10:52+00:00",
+   "son_deneme": "2026-12-22T08:10:52+00:00",
    "bulunan_baglanti": 307,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
-  "Devlet Su İşleri": {
+  "KariyerİBB – İBB ve iştirakleri": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T23:41:34+00:00",
-   "son_deneme": "2026-12-22T07:51:56+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-22T01:00:36+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Jandarma Personel Temin Sistemi": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-22T05:32:04+00:00",
-   "son_deneme": "2026-12-22T07:30:26+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 1
   },
   "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-22T04:47:16+00:00",
-   "son_deneme": "2026-12-22T07:30:26+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 5
   },
   "Polis Akademisi Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-15T22:59:56+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "TÜBİTAK Kariyer Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:29+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Kıyı Emniyeti Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:30+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 11
   },
   "Makine ve Kimya Endüstrisi (MKE) Hizmet Alımı İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:53+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "TİKA Personel Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T03:45:55+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 1
   },
   "Ziraat Bankası İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:33:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Halkbank Kariyer Fırsatları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "VakıfBank Kariyer İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:24:52+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "BDDK İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "RTÜK Personel ve Sınav Duyuruları": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:25:05+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 3
   },
   "İçişleri Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:44+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 1
   },
   "Cumhurbaşkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Anayasa Mahkemesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Danıştay": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:46+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Hâkimler ve Savcılar Kurulu (HSK)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:47+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "EPDK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:48+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "BTK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:49+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Meteoroloji Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T20:34:13+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Türk Standartları Enstitüsü (TSE)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Türk Patent ve Marka Kurumu": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "KOSGEB": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "TOKİ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Göç İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "KYK (Yurtlar Genel Müdürlüğü)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Maden Tetkik ve Arama (MTA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Yurtdışı Türkler ve Akraba Topluluklar (YTB)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Ulusal Ajans": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "TRT Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Türksat Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Halkbank İnsan Kaynakları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Ankara Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "İzmir Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Bursa Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Antalya Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "İstanbul Kalkınma Ajansı (İSTKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "İzmir Kalkınma Ajansı (İZKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Ankara Kalkınma Ajansı (ANKARAKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 0
   },
   "İkincil ilan keşfi – Kariyer Ağacı (belediye ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T14:16:24+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 62
   },
   "İkincil ilan keşfi – Kariyer Ağacı (kamu işçi ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:18+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 78
   },
   "İkincil ilan keşfi – Devlet.tc": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:19+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 1
   },
   "İkincil ilan keşfi – Kadro Atlası": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:20+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 56
   },
-  "Karayolları Genel Müdürlüğü": {
-   "durum": "eski",
+  "Türkiye Kömür İşletmeleri (TKİ)": {
+   "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-22T07:51:55+00:00",
+   "son_basari": "2026-12-22T07:30:27+00:00",
+   "son_deneme": "2026-12-22T08:10:51+00:00",
    "sayi": 1
   },
   "ÖSYM Duyurular": {
@@ -7322,13 +7367,13 @@
    "source_name": "Kariyer Kapısı",
    "employment_type": "Sözleşmeli personel",
    "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI (Merkezi Yerleştirme (ÖSYM)) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
-   "checked_at": "2026-12-22T07:37:38+00:00",
+   "checked_at": "2026-12-22T07:57:22+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/513288ed-ed9f-4a87-a746-c7c0b23679ea.png",
    "akademik": false,
    "puanlar": {},
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
-   "puan_kontrol_at": "2026-12-22T07:52:28+00:00",
+   "puan_kontrol_at": "2026-12-22T08:11:24+00:00",
    "sonuc_ilani": true,
    "durum": "tarih_belirsiz",
    "kaynak_baglantilari": [
@@ -14302,7 +14347,7 @@
      "Yabancı ülkelerden alınan diplomaların denkliği onaylanmış olmalıdır.",
      "Başvurular şahsen veya posta yoluyla yapılmalıdır.",
      "Eksik belgeli başvurular değerlendirmeye alınmayacaktır.",
-     "Atamalar, Yükseköğretim Yürütme Kurulu tarafından verilen atama izni kontenjanı dahilinde yapılacaktır."
+     "Atamalar Yükseköğretim Yürütme Kurulu atama izni kontenjanı dahilinde yapılacaktır."
     ],
     "belge_zorunlu": [
      "yabancı dil belgesi",
@@ -14320,8 +14365,8 @@
       "yer": "Eğitim Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını Eğitim Programları ve Öğretim alanında almış olmak",
-       "Eğitim programları ve öğretim süreçlerinde yapay zekâ kullanımı ile ölçme ve değerlendirme yöntemleri alanlarında bilimsel çalışmaları bulunmak"
+       "Eğitim Programları ve Öğretim alanında doçentlik unvanına sahip olmak.",
+       "Eğitim programları ve öğretim süreçlerinde yapay zekâ kullanımı ile ölçme ve değerlendirme yöntemleri alanlarında bilimsel çalışmaları bulunmak."
       ]
      },
      {
@@ -14334,8 +14379,8 @@
       "yer": "Eğitim Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını İngiliz Dili Eğitimi alanında almış olmak",
-       "Akademik yazım, yapay zekâ ile dil eğitimi ve sınıf içi dil politikaları üzerine çalışma yapmış olmak"
+       "İngiliz Dili Eğitimi alanında doçentlik unvanına sahip olmak.",
+       "Akademik yazım, yapay zekâ ile dil eğitimi ve sınıf içi dil politikaları üzerine çalışma yapmış olmak."
       ]
      },
      {
@@ -14348,8 +14393,8 @@
       "yer": "Eğitim Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik ünvanını Eğitim Yönetimi alanında almış olmak",
-       "Eğitimde kadın liderliği, sessiz istifa ve eğitim kurumlarında kriz ortamında liderlik konularında yayın ve çalışma yapmış olmak"
+       "Eğitim Yönetimi alanında doçentlik unvanına sahip olmak.",
+       "Eğitimde kadın liderliği, sessiz istifa ve kriz ortamında liderlik konularında yayın yapmış olmak."
       ]
      },
      {
@@ -14362,8 +14407,8 @@
       "yer": "Eğitim Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik ünvanını Okul Öncesi Eğitimi alanında almış olmak",
-       "Erken çocukluk döneminde psikolojik sağlamlık konusunda çalışmalar yapmış olmak"
+       "Okul Öncesi Eğitimi alanında doçentlik unvanına sahip olmak.",
+       "Erken çocukluk döneminde psikolojik sağlamlık konusunda çalışmalar yapmış olmak."
       ]
      },
      {
@@ -14376,8 +14421,8 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını çeviribilim alanında almış olmak",
-       "İngilizce, İtalyanca ve Fransızca dilleri üzerine çalışmalar yapmış olmak"
+       "Çeviribilim alanında doçentlik unvanına sahip olmak.",
+       "İngilizce, İtalyanca ve Fransızca dilleri üzerine çalışmalar yapmış olmak."
       ]
      },
      {
@@ -14390,8 +14435,8 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını Ortaçağ tarihi alanında almış olmak",
-       "İslam Astronomi Tarihi üzerine çalışmaları olmak"
+       "Ortaçağ tarihi alanında doçentlik unvanına sahip olmak.",
+       "İslam Astronomi Tarihi üzerine çalışmaları olmak."
       ]
      },
      {
@@ -14404,8 +14449,8 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını ilgili alanda yapmış olmak",
-       "Hamidiye Süvari Alayları, Siirt ve çevresi ile ilgili çalışmaları olmak"
+       "Yakınçağ tarihi alanında doçentlik unvanına sahip olmak.",
+       "Hamidiye Süvari Alayları, Siirt ve çevresi ile ilgili çalışmaları olmak."
       ]
      },
      {
@@ -14418,8 +14463,8 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Doçentlik unvanını Yeni Türk Edebiyatı alanında almış olmak",
-       "Postmodern Şiir hakkında çalışmaları olmak"
+       "Yeni Türk Edebiyatı alanında doçentlik unvanına sahip olmak.",
+       "Postmodern Şiir hakkında çalışmaları olmak."
       ]
      },
      {
@@ -14432,8 +14477,8 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Beşeri ve İktisadi Coğrafya alanında doktora yapmış olmak",
-       "Yaşlanma ve toplumsal cinsiyet alanlarında çalışmaları olmak"
+       "Beşeri ve İktisadi Coğrafya alanında doktora yapmış olmak.",
+       "Yaşlanma ve toplumsal cinsiyet alanlarında çalışmaları olmak."
       ]
      },
      {
@@ -14446,8 +14491,341 @@
       "yer": "Fen-Edebiyat Fakültesi",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "İngiliz dili ve edebiyatı alanında doktora yapmış olmak",
-       "İngilizce Öğretiminde Teknoloji Kullanımı alanında çalışmış olmak"
+       "İngiliz dili ve edebiyatı alanında doktora yapmış olmak.",
+       "İngilizce Öğretiminde Teknoloji Kullanımı alanında çalışmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Fen-Edebiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Tarih Anabilim Dalında doktora yapmış olmak.",
+       "16. Yüzyıl Osmanlı Irak’ının sancak teşkilatı üzerinde çalışmış olmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Güzel Sanatlar ve Tasarım Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Peyzaj Mimarlığı alanında doçentlik unvanına sahip olmak.",
+       "Yapay zekâ uygulamaları, göç–peyzaj ilişkisi ve kentsel peyzajda iklim adaleti konularında çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İktisadi ve İdari Bilimler Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Maliye alanında doktora yapmış olmak.",
+       "Asgari gelir vergisi politikası ve kriz dönemlerinde şirketlerin vergilendirilmesi konusunda çalışma yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İktisadi ve İdari Bilimler Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Sosyoloji alanında doktora yapmış olmak.",
+       "Sekülerleşme, dijitalleşme ve ailenin dönüşümü konularında çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doçentlik unvanına sahip olmak.",
+       "Töton şövalyeleri konusunda çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doçentlik unvanına sahip olmak.",
+       "İslam inancı açısından transhümanizm ve biyoteknoloji konusunda çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doçentlik unvanına sahip olmak.",
+       "İman ve Ahlak esasları ile ilgili Kur’ân kavramları konusunda çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doktora yapmış olmak.",
+       "Dijital bağımlılık ve dinî yönelim konusunda çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doktora yapmış olmak.",
+       "Kelam geleneğinde imkân düşüncesi konusunda çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "İlahiyat Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlahiyat alanında doktora yapmış olmak.",
+       "İlgili alanda bilimsel çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Mühendislik Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İlgili alanda doçentlik unvanına sahip olmak.",
+       "Elektrik makinelerinde arıza teşhisi, makine öğrenmesi tabanlı sınıflandırma, kararlılık ve pasiflik analizi konularında çalışmış olmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Mühendislik Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Elektrik-Elektronik Mühendisliği alanında doçentlik unvanına sahip olmak.",
+       "Medikal sinyal işleme ve eklemeli imalat alanlarında çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Mühendislik Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Makine Mühendisliği alanında doktora derecesini almış olmak.",
+       "Batarya soğutma sistemleri, nanoakışkanlar ve yakıt pilleri konularında bilimsel çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Mühendislik Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İnşaat Mühendisliği alanında doktora derecesini almış olmak.",
+       "Asfalt karışımlarında dinamik yükler altında çatlak ilerlemesi konusunda bilimsel çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Mühendislik Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Elektrik-Elektronik Mühendisliği alanında doktora yapmış olmak.",
+       "Biyomedikal sinyal işleme ve elektrik makinelerinin performans analizi konusunda bilimsel çalışma yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doçent",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Sağlık Bilimleri Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Hemşirelik Esasları Anabilim Dalında doçentlik unvanına sahip olmak.",
+       "Hemşirelik eğitiminde öğretim yöntemleri, bakım davranışları ve hemşirelikte etik alanlarında çalışmaları bulunmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Sağlık Bilimleri Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Fizik alanında doçentlik unvanına sahip olmak.",
+       "PEM yakıt pilleri, PEM elektroliz hücreleri ve hidrojen üretimi alanlarında çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Sosyal Bilimler Meslek Yüksekokulu",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İşletme alanında doktora yapmış olmak.",
+       "Perakendecilik ve sosyal medyada tüketici davranışları konularında bilimsel çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Doktor Öğretim Üyesi",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Sosyal Bilimler Meslek Yüksekokulu",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "İşletme alanında doktora yapmış olmak.",
+       "Adli muhasebe ve spor muhasebesi alanlarında bilimsel çalışmalar yapmış olmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Tıp Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Fizyoloji alanında doçentlik unvanına sahip olmak.",
+       "Kanın fiziksel ve mekanik özellikleri konularında çalışması olmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Tıp Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Kadın Hastalıkları ve Doğum alanında doçentlik unvanına sahip olmak."
+      ]
+     },
+     {
+      "unvan": "Profesör",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "1",
+      "yer": "Tıp Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Ortopedi ve Travmatoloji alanında doçentlik unvanına sahip olmak.",
+       "El bileği yaralanmaları alanında çalışmaları olmak."
+      ]
+     },
+     {
+      "unvan": "Doçent",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "3",
+      "yer": "Tıp Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Anesteziyoloji ve Reanimasyon alanında doçentlik unvanına sahip olmak."
+      ]
+     },
+     {
+      "unvan": "Doçent",
+      "egitim": "Doktora",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "3",
+      "yer": "Tıp Fakültesi",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Kadın Hastalıkları ve Doğum alanında doçentlik unvanına sahip olmak."
       ]
      }
     ],
@@ -19154,7 +19532,7 @@
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
    "description": "Siirt Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik'e göre öğretim elemanı alınacaktır. A-) GENEL ŞARTLAR (1) “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul Ve Esaslar Hakkında Yönetmelik” kapsamındaki öğretim elemanlarına yapılacak atamalarda; a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, b) ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. Uluslararası anlaşmalarla kurulan üniversitelerde Almanca ve Fransızca öğretimi için istihdam edilecek öğretim görevlisi adaylarında 23/3/2016 tarihli ve 29662 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 8 inci maddesinin yedinci fıkrasındaki şartlardan aşağı olmamak kaydıyla Senato tarafından belirlenecek ilgili yabancı dili öğretme bilgi ve yetkinliğine sahip olma şartı aranır ve anılan Yönetmelikteki yabancı dil puanı şartı haricindeki diğer şartlardan yararlanarak bu kapsamdaki öğretim görevlisi ilanlarına başvuran adayların ön değerlendirme ve nihai değerlendirme aşamalarında yabancı dil puanı 85 olarak kabul edilir. (2) Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. (3) Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. Diğer not sistemlerinin 100’lük not sistemine eşdeğerliğine yükseköğretim kurumlarının senatoları karar verir. (4) Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. (5) Yükseköğretim kurumları, bu Yönetmeliğe tabi öğretim elemanı kadro ilanlarında lisans veya lisansüstü mezuniyet alanları ile ilan edilen alana ait bilimsel, nesnel ve denetlenebilir koşullar dışında belirli bir adayı tanımlayan özel şartlar koyamazlar. (6) İlanlarda, alanında tecrübe sahibi olmak şartının, hangi öğrenim düzeyinden sonrasına ait olduğu, belirli bir adayı tanımlamayacak şekilde belirtilir. B-) ÖZEL ŞARTLAR 1- Öğretim Görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. 2- Araştırma görevlisi kadrosuna başvurabilmek için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir. Devlet yükseköğretim kurumlarının araştırma görevlisi kadrolarına başvurularda tezli yüksek lisans, doktora veya sanatta yeterlik eğitimi öğrencisi olmak şartı aranır.\" C-) SINAV TAKVİMİ İlk Başvuru Tarihi : 22.12.2026 Son Başvuru Tarihi : 05.01.2027 (Mesai Bitimi) Ön Değerlendirme Sonuç İlan Tarihi : 08.01.2027 Giriş Sınavı Tarihi : 13.01.2027 Giriş Sınav Saati : 14:00 Giriş Sınav Yeri : İlgili Birimlerde Nihai Değerlendirme Sonuç Tarihi : 18.01.2027 Başvuru Yeri : İlgili Birimler Sonuçların İlan Edileceği İnternet Adresi: www.siirt.edu.tr D-) İLAN EDİLEN KADROLARA AİT BİLGİLER İLAN NO BİRİM BÖLÜM ABD-PROGRAM UNVAN DER. ADET YAB. DİL ALES AÇIKLAMA 2026-52 İLAHİYAT FAKÜLTESİ TEMEL İSLAM BİLİMLERİ İSLAM HUKUKU ARAŞTIRMA GÖREVLİSİ 4 1 50 70 İlahiyat veya İslami İlimler Fakültesi mezunu olmak; ilgili alanda Yüksek Lisans yapıyor olmak 2026-53 İLAHİYAT FAKÜLTESİ TEMEL İSLAM BİLİMLERİ İSLAM MEZHEPLER TARİHİ ARAŞTIRMA GÖREVLİSİ 4 1 50 70 İlahiyat veya İslami İlimler Fakültesi mezunu olmak; ilgili alanda Yüksek Lisans yapıyor olmak. 2026-54 MÜHENDİSLİK FAKÜLTESİ BİLGİSAYAR MÜHENDİSLİĞİ BİLGİSAYAR YAZILIMI ARAŞTIRMA GÖREVLİSİ 4 1 50 70 Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ Mühendisliği lisans programlarının birinden mezun olmak ve ilgili alanda tezli yüksek lisans yapıyor olmak. 2026-55 MÜHENDİSLİK FAKÜLTESİ KİMYA MÜHENDİSLİĞİ KİMYASAL TEKNOLOJİLER ARAŞTIRMA GÖREVLİSİ 4 1 50 70 Kimya Mühendisliği lisans programından mezun olmak ve Kimya Mühendisliği Anabilim Dalında tezli yüksek lisans eğitimine devam ediyor olmak. 2026-56 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olup Veterinerlik Patolojisi alanında tezli yüksek lisans yapmış olmak; ana arı yetiştiriciliği ve arıcılık eğitimi sertifikalarına sahip olmak. 2026-57 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olmak; kamu kurumlarınca onaylı arıcılık eğitimi sertifikasına veya kurs bitirme belgesine sahip olmak. 2026-58 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olmak; sperma konusunda araştırmalar yapmış olmak; kamu kurumlarınca onaylı arıcılık eğitimi aldığını belgelendirmek. NOT: Teknik Bilimler MYO, Arıcılık programı ile ile ilgili sertifikaların ilan tarihinden önce alınması gerekmektedir. İlan tarihi süresince alınan sertifikalar değerlendirmeye alınmayacaktır. E-) BAŞVURULARDA İSTENİLEN BELGELER 1- Başvurdukları Bölüm/Anabilim Dalı/Program Adı, Kadro Unvanı, T.C. No’sunu, yazışma Adreslerini Telefon Numaralarını Belirten Form ( https://pdb.siirt.edu.tr/detay/formlar/857540.html ) 2- Özgeçmiş 3- Merkezi sınav (ALES) belgesi çıktısı 4- Yabancı dil sınavı (YDS, YÖK-DİL veya eşdeğerliği YÖK tarafından kabul edilen bir sınav) sonuç belgesi. (Meslek Yüksekokulları öğretim görevlisi kadroları için yabancı dil şartı aranmamaktadır) 5- Lisans ve tezli yüksek lisans diploma ve geçici mezuniyet belgeleri (E-devletten alınan karekodlu belgeler ön değerlendirme aşamasında kabul edilir. E-devlet harici diploma/geçici mezuniyet belgeleri mutlaka Aslı veya Resmi Kurumlarca onaylanmış ıslak imzalı/mühürlü olacaktır) 6- İstenilen alanla ilgili halen yüksek lisans ve/veya doktora öğrencisi olduğuna dair öğrenci belgesi. (e- devlet kapısında alınacak karekodlu öğrenci belgesi de olabilir.) 7- İlgili yönetmelik gereği kadrolara ait istenilen alanla ilgili deneyimli olduğunu belgelendirmek (hizmet resmi kurumda ise hizmet belgesi ve üst yazı, özel sektörde ise sosyal güvenlik kurumundan alınacak pirim dökümanı ve ilgili firma ya da firmalardan alınacak üst yazı) 8- İki adet vesikalık fotoğraf (son 6 ay içinde çekilmiş) 9- Askerlik durum belgesi (657 sayılı kanunun 48. maddesinin 6. bendinde belirtildiği gibi askerlik ile ilgisi bulunmamak, askerlik çağına gelmemiş olmak, askerlik çağına gelmiş ise askerlik hizmetini yapmış yahut erteletmiş veya yedek sınıfa geçirilmiş olmak) 10- Adli sicil kaydı. 11- Lisans transkripti (E-devletten alınan karekodlu belgeler ön değerlendirme aşamasında kabul edilir. E-devlet harici traskript belgeleri mutlaka Aslı veya Resmi Kurumlarca onaylanmış ıslak imzalı/mühürlü olacaktır). F-) DİĞER AÇIKLAMALAR 1- Başvurular ilanda belirtilen kadroların ait olduğu birimlere şahsen veya posta yoluyla yapılabilir. Posta’daki gecikmeler nedeniyle ilanda belirtilen süre içinde yapılamayan başvurular dikkatte alınmaz. 2- Başvuran adaylar ile atanmaya hak kazanan adayların durumları Üniversitemizin www.siirt.edu.tr adresinde duyurulacak olup ayrıca bir tebligat yapılmayacaktır. 3- İlanda belirtilen kadrolardan birden fazla kadroya başvuran adayların başvuruları geçersiz sayılacaktır. 4- Aslı veya Resmi kurumlarca onaylanmış sureti istenilen belgelerin onaysız bir belge olması durumunda adaylar değerlendirmeye alınmayacaktır. 5- Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığını gösterir belgenin aslının veya onaylı suretinin başvurulara eklenmesi gerekmektedir. 6- Atanmaya hak kazandığı halde yukarıda belirtilen şartlardan birisini taşımadığının yada istenilen belgelerden birisinin eksik olduğunun tespit edilmesi halinde atanması yapılmayacaktır. Atanmış olsa dahi söz konusu yapılan atama işlemi iptal edilecektir. G -) MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. (2) Meslek yüksekokullarının, bu Yönetmeliğin 6 ncı maddesinin dördüncü fıkrası kapsamındaki öğretim görevlisi kadroları haricindeki öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. 13226/2/1-1 | Siirt Üniversitesi Rektörlüğünden: ÖĞRETİM ELEMANI ALIM İLANI Üniversitemizin aşağıda belirtilen birimlerine, 2547 Sayılı Yükseköğretim Kanunu ve Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik'e göre öğretim elemanı alınacaktır. A-) GENEL ŞARTLAR (1) “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul Ve Esaslar Hakkında Yönetmelik” kapsamındaki öğretim elemanlarına yapılacak atamalarda; a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, b) ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. Uluslararası anlaşmalarla kurulan üniversitelerde Almanca ve Fransızca öğretimi için istihdam edilecek öğretim görevlisi adaylarında 23/3/2016 tarihli ve 29662 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 8 inci maddesinin yedinci fıkrasındaki şartlardan aşağı olmamak kaydıyla Senato tarafından belirlenecek ilgili yabancı dili öğretme bilgi ve yetkinliğine sahip olma şartı aranır ve anılan Yönetmelikteki yabancı dil puanı şartı haricindeki diğer şartlardan yararlanarak bu kapsamdaki öğretim görevlisi ilanlarına başvuran adayların ön değerlendirme ve nihai değerlendirme aşamalarında yabancı dil puanı 85 olarak kabul edilir. (2) Meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarındaki öğretim görevlisi kadroları hariç olmak üzere üniversite ve yüksek teknoloji enstitüleri, senato kararıyla, bu Yönetmelikte belirlenen ALES ve yabancı dil puan barajlarının üzerinde bir puanı asgari puan olarak belirleyebilirler. (3) Ön değerlendirme ve nihai değerlendirme aşamalarında lisans mezuniyeti notunun hesaplanmasında kullanılacak 4’lük ve 5’lik not sistemlerinin 100’lük not sistemine eşdeğerliği Yükseköğretim Kurulu kararıyla belirlenir. Diğer not sistemlerinin 100’lük not sistemine eşdeğerliğine yükseköğretim kurumlarının senatoları karar verir. (4) Adaylarda, yabancı dille eğitim ve öğretim yapılan programlardaki öğretim görevlisi kadrolarına yapılacak atamalarda atama yapılacak programın eğitim dilinde; bilim alanı yabancı dille ilgili kadrolara yapılacak öğretim görevlisi atamaları ile 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi uyarınca zorunlu yabancı dil dersini vermek üzere öğretim görevlisi kadrolarına yapılacak atamalarda ilgili dilde; yükseköğretim kurumlarının uluslararası ilişkiler ile yabancı dille ilgili uygulamalı birimlerinde istihdam edilecek öğretim görevlisi atamalarında, en az bir dilde Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 85 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puana sahip olma şartı aranır. (5) Yükseköğretim kurumları, bu Yönetmeliğe tabi öğretim elemanı kadro ilanlarında lisans veya lisansüstü mezuniyet alanları ile ilan edilen alana ait bilimsel, nesnel ve denetlenebilir koşullar dışında belirli bir adayı tanımlayan özel şartlar koyamazlar. (6) İlanlarda, alanında tecrübe sahibi olmak şartının, hangi öğrenim düzeyinden sonrasına ait olduğu, belirli bir adayı tanımlamayacak şekilde belirtilir. B-) ÖZEL ŞARTLAR 1- Öğretim Görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. 2- Araştırma görevlisi kadrosuna başvurabilmek için giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak gerekir. Devlet yükseköğretim kurumlarının araştırma görevlisi kadrolarına başvurularda tezli yüksek lisans, doktora veya sanatta yeterlik eğitimi öğrencisi olmak şartı aranır.\" C-) SINAV TAKVİMİ İlk Başvuru Tarihi : 22.12.2026 Son Başvuru Tarihi : 05.01.2027 (Mesai Bitimi) Ön Değerlendirme Sonuç İlan Tarihi : 08.01.2027 Giriş Sınavı Tarihi : 13.01.2027 Giriş Sınav Saati : 14:00 Giriş Sınav Yeri : İlgili Birimlerde Nihai Değerlendirme Sonuç Tarihi : 18.01.2027 Başvuru Yeri : İlgili Birimler Sonuçların İlan Edileceği İnternet Adresi: www.siirt.edu.tr D-) İLAN EDİLEN KADROLARA AİT BİLGİLER İLAN NO BİRİM BÖLÜM ABD-PROGRAM UNVAN DER. ADET YAB. DİL ALES AÇIKLAMA 2026-52 İLAHİYAT FAKÜLTESİ TEMEL İSLAM BİLİMLERİ İSLAM HUKUKU ARAŞTIRMA GÖREVLİSİ 4 1 50 70 İlahiyat veya İslami İlimler Fakültesi mezunu olmak; ilgili alanda Yüksek Lisans yapıyor olmak 2026-53 İLAHİYAT FAKÜLTESİ TEMEL İSLAM BİLİMLERİ İSLAM MEZHEPLER TARİHİ ARAŞTIRMA GÖREVLİSİ 4 1 50 70 İlahiyat veya İslami İlimler Fakültesi mezunu olmak; ilgili alanda Yüksek Lisans yapıyor olmak. 2026-54 MÜHENDİSLİK FAKÜLTESİ BİLGİSAYAR MÜHENDİSLİĞİ BİLGİSAYAR YAZILIMI ARAŞTIRMA GÖREVLİSİ 4 1 50 70 Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zekâ Mühendisliği lisans programlarının birinden mezun olmak ve ilgili alanda tezli yüksek lisans yapıyor olmak. 2026-55 MÜHENDİSLİK FAKÜLTESİ KİMYA MÜHENDİSLİĞİ KİMYASAL TEKNOLOJİLER ARAŞTIRMA GÖREVLİSİ 4 1 50 70 Kimya Mühendisliği lisans programından mezun olmak ve Kimya Mühendisliği Anabilim Dalında tezli yüksek lisans eğitimine devam ediyor olmak. 2026-56 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olup Veterinerlik Patolojisi alanında tezli yüksek lisans yapmış olmak; ana arı yetiştiriciliği ve arıcılık eğitimi sertifikalarına sahip olmak. 2026-57 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olmak; kamu kurumlarınca onaylı arıcılık eğitimi sertifikasına veya kurs bitirme belgesine sahip olmak. 2026-58 TEKNİK BİLİMLER MYO BİTKİSEL VE HAYVANSAL ÜRETİM ARICILIK ÖĞR. GÖR. 5 1 - 70 Veteriner Fakültesi mezunu olmak; sperma konusunda araştırmalar yapmış olmak; kamu kurumlarınca onaylı arıcılık eğitimi aldığını belgelendirmek. NOT: Teknik Bilimler MYO, Arıcılık programı ile ile ilgili sertifikaların ilan tarihinden önce alınması gerekmektedir. İlan tarihi süresince alınan sertifikalar değerlendirmeye alınmayacaktır. E-) BAŞVURULARDA İSTENİLEN BELGELER 1- Başvurdukları Bölüm/Anabilim Dalı/Program Adı, Kadro Unvanı, T.C. No’sunu, yazışma Adreslerini Telefon Numaralarını Belirten Form ( https://pdb.siirt.edu.tr/detay/formlar/857540.html ) 2- Özgeçmiş 3- Merkezi sınav (ALES) belgesi çıktısı 4- Yabancı dil sınavı (YDS, YÖK-DİL veya eşdeğerliği YÖK tarafından kabul edilen bir sınav) sonuç belgesi. (Meslek Yüksekokulları öğretim görevlisi kadroları için yabancı dil şartı aranmamaktadır) 5- Lisans ve tezli yüksek lisans diploma ve geçici mezuniyet belgeleri (E-devletten alınan karekodlu belgeler ön değerlendirme aşamasında kabul edilir. E-devlet harici diploma/geçici mezuniyet belgeleri mutlaka Aslı veya Resmi Kurumlarca onaylanmış ıslak imzalı/mühürlü olacaktır) 6- İstenilen alanla ilgili halen yüksek lisans ve/veya doktora öğrencisi olduğuna dair öğrenci belgesi. (e- devlet kapısında alınacak karekodlu öğrenci belgesi de olabilir.) 7- İlgili yönetmelik gereği kadrolara ait istenilen alanla ilgili deneyimli olduğunu belgelendirmek (hizmet resmi kurumda ise hizmet belgesi ve üst yazı, özel sektörde ise sosyal güvenlik kurumundan alınacak pirim dökümanı ve ilgili firma ya da firmalardan alınacak üst yazı) 8- İki adet vesikalık fotoğraf (son 6 ay içinde çekilmiş) 9- Askerlik durum belgesi (657 sayılı kanunun 48. maddesinin 6. bendinde belirtildiği gibi askerlik ile ilgisi bulunmamak, askerlik çağına gelmemiş olmak, askerlik çağına gelmiş ise askerlik hizmetini yapmış yahut erteletmiş veya yedek sınıfa geçirilmiş olmak) 10- Adli sicil kaydı. 11- Lisans transkripti (E-devletten alınan karekodlu belgeler ön değerlendirme aşamasında kabul edilir. E-devlet harici traskript belgeleri mutlaka Aslı veya Resmi Kurumlarca onaylanmış ıslak imzalı/mühürlü olacaktır). F-) DİĞER AÇIKLAMALAR 1- Başvurular ilanda belirtilen kadroların ait olduğu birimlere şahsen veya posta yoluyla yapılabilir. Posta’daki gecikmeler nedeniyle ilanda belirtilen süre içinde yapılamayan başvurular dikkatte alınmaz. 2- Başvuran adaylar ile atanmaya hak kazanan adayların durumları Üniversitemizin www.siirt.edu.tr adresinde duyurulacak olup ayrıca bir tebligat yapılmayacaktır. 3- İlanda belirtilen kadrolardan birden fazla kadroya başvuran adayların başvuruları geçersiz sayılacaktır. 4- Aslı veya Resmi kurumlarca onaylanmış sureti istenilen belgelerin onaysız bir belge olması durumunda adaylar değerlendirmeye alınmayacaktır. 5- Yurtdışından alınmış diplomaların Yükseköğretim Kurulu Başkanlığınca denkliğinin onaylandığını gösterir belgenin aslının veya onaylı suretinin başvurulara eklenmesi gerekmektedir. 6- Atanmaya hak kazandığı halde yukarıda belirtilen şartlardan birisini taşımadığının yada istenilen belgelerden birisinin eksik olduğunun tespit edilmesi halinde atanması yapılmayacaktır. Atanmış olsa dahi söz konusu yapılan atama işlemi iptal edilecektir. G -) MUAFİYET 1- Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olanlarda, meslek yüksekokullarının Yükseköğretim Kurulu tarafından belirlenen uzmanlık alanlarına atanacak olanlarda, yükseköğretim kurumlarında öğretim elemanı kadrolarında çalışmış veya çalışmakta olanlarda merkezi sınav şartı aranmaz. (2) Meslek yüksekokullarının, bu Yönetmeliğin 6 ncı maddesinin dördüncü fıkrası kapsamındaki öğretim görevlisi kadroları haricindeki öğretim elemanı kadrolarına yapılacak başvurularda yabancı dil şartı aranmaz. 13226/2/1-1\n",
-   "checked_at": "2026-12-22T07:37:01+00:00",
+   "checked_at": "2026-12-22T07:56:47+00:00",
    "puanlar": {},
    "akademik": true,
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/689de98246bcc240e818c57b.jpg",
@@ -19174,7 +19552,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2333837/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
-   "puan_kontrol_at": "2026-12-22T07:52:25+00:00",
+   "puan_kontrol_at": "2026-12-22T08:11:21+00:00",
    "personel_alimi": true,
    "durum": "aktif",
    "kaynak_baglantilari": [
@@ -19191,16 +19569,16 @@
     "egitim": "Lisans, Yüksek Lisans",
     "kpss_turu": "ALES",
     "taban_puan": "70",
-    "yas_siniri": "Araştırma görevlileri için 35 yaş",
+    "yas_siniri": "Araştırma görevlisi kadroları için 35 yaş",
     "ehliyet": "belirtilmemis",
-    "deneyim": "belirtilmemis",
+    "deneyim": "İlgili alanda deneyim sahibi olmak",
     "kontenjan": "7",
     "ozel_sartlar": [
-     "Araştırma görevlileri için 35 yaşını doldurmamış olmak.",
-     "Öğretim görevlisi için en az tezli yüksek lisans mezunu olmak.",
-     "Araştırma görevlileri için lisansüstü öğrenci olmak.",
-     "İlan edilen alanla ilgili deneyim belgelendirilmelidir.",
-     "Birden fazla kadroya başvuru yapılamaz."
+     "Araştırma görevlisi adayları için 35 yaşını doldurmamış olmak.",
+     "Öğretim görevlisi adayları için en az tezli yüksek lisans mezunu olmak.",
+     "Araştırma görevlisi adayları için lisansüstü öğrencisi olmak.",
+     "İlan edilen kadrolardan sadece birine başvuru yapılabilir.",
+     "İstenilen sertifikaların ilan tarihinden önce alınmış olması gerekir."
     ],
     "belge_zorunlu": [
      "ana arı yetiştiriciliği sertifikası",
@@ -19222,7 +19600,7 @@
        "İslami İlimler"
       ],
       "zorunlu_sartlar": [
-       "İlgili alanda yüksek lisans yapıyor olmak."
+       "İlgili alanda yüksek lisans yapıyor olmak"
       ]
      },
      {
@@ -19238,7 +19616,7 @@
        "İslami İlimler"
       ],
       "zorunlu_sartlar": [
-       "İlgili alanda yüksek lisans yapıyor olmak."
+       "İlgili alanda yüksek lisans yapıyor olmak"
       ]
      },
      {
@@ -19255,7 +19633,7 @@
        "Yapay Zekâ Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "İlgili alanda tezli yüksek lisans yapıyor olmak."
+       "İlgili alanda tezli yüksek lisans yapıyor olmak"
       ]
      },
      {
@@ -19270,7 +19648,7 @@
        "Kimya Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Kimya Mühendisliği Anabilim Dalında tezli yüksek lisans eğitimine devam ediyor olmak."
+       "Kimya Mühendisliği Anabilim Dalında tezli yüksek lisans eğitimine devam ediyor olmak"
       ]
      },
      {
@@ -19285,7 +19663,7 @@
        "Veteriner Fakültesi"
       ],
       "zorunlu_sartlar": [
-       "Veterinerlik Patolojisi alanında tezli yüksek lisans yapmış olmak."
+       "Veterinerlik Patolojisi alanında tezli yüksek lisans yapmış olmak"
       ]
      },
      {
@@ -19300,7 +19678,7 @@
        "Veteriner Fakültesi"
       ],
       "zorunlu_sartlar": [
-       "Kamu kurumlarınca onaylı arıcılık eğitimi sertifikasına veya kurs bitirme belgesine sahip olmak."
+       "Kamu kurumlarınca onaylı arıcılık eğitimi sertifikasına sahip olmak"
       ]
      },
      {
@@ -19315,8 +19693,8 @@
        "Veteriner Fakültesi"
       ],
       "zorunlu_sartlar": [
-       "Sperma konusunda araştırmalar yapmış olmak.",
-       "Kamu kurumlarınca onaylı arıcılık eğitimi aldığını belgelendirmek."
+       "Sperma konusunda araştırmalar yapmış olmak",
+       "Kamu kurumlarınca onaylı arıcılık eğitimi aldığını belgelendirmek"
       ]
      }
     ],
@@ -20161,7 +20539,64 @@
    "diger_kaynaklar": [
     "Kariyer Kapısı"
    ],
-   "ai": null,
+   "ai": {
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "bolum": "belirtilmemis",
+    "egitim": "Ortaöğretim",
+    "kpss_turu": "KPSSP94",
+    "taban_puan": "70",
+    "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "76",
+    "ozel_sartlar": [
+     "Aktif örgün eğitim öğrencisi olmamak",
+     "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
+     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
+     "Belirlenen boy ve kilo kriterlerini karşılamak",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
+    ],
+    "belge_zorunlu": [
+     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
+     "Sağlık kurulu raporu"
+    ],
+    "belge_avantaj": [],
+    "pozisyonlar": [
+     {
+      "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
+      "egitim": "Ortaöğretim",
+      "bolum_kosulu": "herhangi_bir_bolum",
+      "kpss_turu": "KPSSP94",
+      "taban_puan": "70",
+      "kontenjan": "70",
+      "yer": "Ankara",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "En az 170 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak"
+      ]
+     },
+     {
+      "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
+      "egitim": "Ortaöğretim",
+      "bolum_kosulu": "herhangi_bir_bolum",
+      "kpss_turu": "KPSSP94",
+      "taban_puan": "70",
+      "kontenjan": "6",
+      "yer": "Ankara",
+      "bolumler": [],
+      "zorunlu_sartlar": [
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "En az 160 cm boyunda olmak",
+       "Boy ve kilo uyumuna sahip olmak",
+       "29/12/1991 ve sonrası doğumlu olmak"
+      ]
+     }
+    ],
+    "pozisyon_analiz_surumu": 1
+   },
    "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
    "basvuru_tur": "ozel",
    "description_full_checked": true,
@@ -24203,7 +24638,29 @@
    "diger_kaynaklar": [
     "Kariyer Kapısı"
    ],
-   "ai": null,
+   "ai": {
+    "ozet": "Gazi Üniversitesi, 657 sayılı Kanun'un 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
+    "bolum": "belirtilmemis",
+    "egitim": "belirtilmemis",
+    "kpss_turu": "belirtilmemis",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "20",
+    "ozel_sartlar": [
+     "Adaylar ilan edilen pozisyonlardan sadece birine başvurabilir.",
+     "Başvurular Kariyer Kapısı üzerinden elektronik ortamda yapılacaktır.",
+     "KPSS puan sıralaması esas alınacaktır.",
+     "Gerçeğe aykırı belge verenler hakkında yasal işlem yapılacaktır.",
+     "Sözleşme şartlarını yerine getirmeyenlerin sözleşmesi feshedilecektir."
+    ],
+    "belge_zorunlu": [],
+    "belge_avantaj": [],
+    "pozisyonlar": [],
+    "pozisyon_analiz_surumu": 0,
+    "pozisyon_analiz_deneme": 1
+   },
    "description_full_checked": true,
    "personel_alimi": true
   },
@@ -31169,7 +31626,13 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "egitimler": [
+    "Ön Lisans",
+    "Lisans",
+    "Ortaöğretim"
+   ],
+   "egitim_tahmin": false
   },
   {
    "id": 1054894225,
@@ -48187,7 +48650,7 @@
    "source_name": "ilan.gov.tr",
    "employment_type": "Memur",
    "description": "T.C. ESKİŞEHİR TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN İLAN Üniversitemize bağlı birimlerin aşağıda belirtilen ve açık olan Profesör, Doçent, Doktor Öğretim Üyesi ve Araştırma Görevlisi kadrolarına alım yapılacaktır. Öğretim üyesi alımları için; 2547 sayılı Yükseköğretim Kanunu’nun 23. 24. ve 26. maddeleri, 657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin ilgili maddeleri ile \"Eskişehir Teknik Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi\" uyarınca Profesör, Doçent (Devamlı Statüde) ve Doktor Öğretim Üyesi alınacaktır. Profesör, doçent ve doktor öğretim üyesi adaylarının dilekçelerine (Profesör kadrosuna başvuranlar başlıca araştırma eserini dilekçelerinde belirteceklerdir.) 2 adet fotoğraf, özgeçmiş, öğrenim belgesi, erkek adaylar için askerlik durumlarını gösteren belge ile birlikte “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin; profesör adayları için 14. maddede yazılı bilgi ve belgeleri kapsayan 6 adet dosyayı, doçent adayları için 9. maddede yazılı bilgi ve belgeleri kapsayan 4 adet dosyayı ve doktor öğretim üyesi adayları için 6. maddede yazılı bilgi ve belgeleri kapsayan 4 adet dosyayı elektronik ortamda (flash bellek içerisinde) ekleyerek, ilanın yayımlandığı tarihten itibaren 15 gün içinde “Eskişehir Teknik Üniversitesi Rektörlüğü Personel Daire Başkanlığı İki Eylül Kampüsü-Tepebaşı/ESKİŞEHİR” adresine ‘şahsen’ teslim etmeleri veya postayla göndermeleri gerekmektedir. Yabancı dille öğretim yapılan bölümlerde “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik”in 8/7. maddesi hükümleri uygulanacaktır. Adaylar, şartları uyan kadrolardan sadece birine başvurabilecektir. Doçent ünvanı alanlar, doktor öğretim üyesi kadrosuna başvuramazlar. Araştırma Görevlisi alımları için; 2547 sayılı Kanunun ilgili maddeleri ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca ilanda belirtilen şartları taşıyan öğretim elemanları alınacaktır. GENEL ŞARTLAR a) 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları taşımak, b) * Araştırma Görevlisi kadroları için (programa öğrenci alınan alandan) Üniversitemiz Senatosu Kararı uyarınca ALES-SAY (Sayısal)’dan en az 85 puan, YDS, KPDS, ÜDS veya YÖKDİL’den en az 85 puan veya eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir sınavdan bu puan muadili bir puan almış olmak. ÖZEL ŞARTLAR a) Araştırma Görevlisi kadrolarına başvurularda sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle otuz beş (35) yaşını doldurmamış olmak, b) Araştırma Görevlisi kadrolarına başvurularda Lisansüstü Eğitim ve Öğretim Yönetmeliği ve 07.03.2017 tarihli YÖK Yürütme Kurulu Kararı gereği “Azami Öğrenim Süresini” doldurmamış olmak. BAŞVURUDA İSTENEN BELGELER 1. Başvuru Formu (https://esakit.eskisehir.edu.tr adresinde bulunan Başvuru Formu doldurulup yollanacaktır.), 2. Özgeçmiş, 3. Erkek adaylar için askerlik durumlarını gösteren belge (e-devletten alınabilir.), 4. Lisans diploma veya geçici mezuniyet veya denklik belgesi (e-devletten alınabilir.), 5. Yüksek lisans öğrenci belgesi (e-devletten alınabilir.), 6. ALES Belgesi, 7. Yabancı Dil Belgesi, 8. Lisans transkripti (e-devletten alınabilir.), 9. İki adet fotoğraf, 10. Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar için), ARAŞTIRMA GÖREVLİSİ BAŞVURU YERİ VE ŞEKLİ Başvuru, Eskişehir Teknik Üniversitesi Personel Daire Başkanlığı (Rektörlük Binası), İki Eylül Kampüsü-ESKİŞEHİR adresine başvuru formu ve ekleriyle birlikte “şahsen veya postayla” yapılacaktır. Belgesi eksik olan veya süresinde Üniversiteye ulaşmayan başvurular kabul edilmeyecektir. Adaylar, şartları uyan kadrolardan sadece birine başvurabileceklerdir. TAKVİM Duyuru İlanı : 22.12.2026 Son Başvuru Tarihi : 06.01.2027 Ön Değerlendirme İlan Tarihi : 08.01.2027 Giriş Sınavı Tarihi : 11.01.2027 Sonuç Açıklama İlan Tarihi : 15.01.2027 Giriş Sınav yerleri www.eskisehir.edu.tr adresinde ilan edilecektir. Üniversite, uygun gördüğü takdirde ilanın her aşamasını iptal edebilecektir. İlan hakkındaki gerekli bilgilere, Rektörlük Personel Daire Başkanlığından veya http://www.eskisehir.edu.tr internet adresimizin “Duyurular” bölümünden ulaşılabilmektedir. Duyurulur. Birimi Bölümü Anabilim/Anasanat Dalı-Program Unvanı Kadro Der. Adet Açıklama Bilgisayar ve Bilişim Bilimleri Fakültesi Bilgi Güvenliği Teknolojisi Bilgi Güvenliği Teknolojisi A.B.D. Dr. Öğretim Üyesi 5 1 Adayların doktorasını; bilgisayar mühendisliği, elektronik ve haberleşme mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde yapmış olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Fen Fakültesi Biyoloji Zooloji A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını biyoloji alanında almış ve Türkiye örümcekleri konusunda SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Atom ve Molekül Fiziği A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve ilaç etkileşimleri ve taşınım mekanizmalarının hesaplamalı yöntemlerle incelenmesi konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Katıhal Fiziği A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve mikrorezonatörler ve süperörgü yapıların büyütülmesi ve karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Yüksek Enerji ve Plazma Fiziği A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve plazmaların teorik analizi ve uygulamaları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi İstatistik Uygulamalı İstatistik A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını uygulamalı istatistik alanında yapmış ve kompozisyonel veri analizi ve tarama istatistikleri konularında akademik çalışmaları olması gerekmektedir. Fen Fakültesi Matematik Analiz ve Fonksiyonlar Teorisi A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını matematik alanında almış ve hiperbolik harmonik fonksiyonlar ve Bergman uzayları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Havacılık ve Uzay Bilimleri Fakültesi Pilotaj Pilotaj A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını uçak–havacılık-uzay mühendisliği alanında almış ve pilot eğitimi, uçuş simülasyonu, insansız hava araçları ve hava trafik yönetimi konularında akademik çalışmaları olması gerekmektedir. Lisansüstü Eğitim Enstitüsü - İleri Teknolojiler A.B.D. (Disiplinlerarası) Profesör 1 1 Adayların; doçentlik ünvanını kimya bilim alanında almış ve konjuge polimerler, karbon esaslı nanomalzemeler ve polimerik nanokompozitler üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Bilimleri A.B.D. Doçent 2 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği alanında almış ve arıza teşhisi ile nanoteknoloji ve fotonikte yapay zekâ uygulamaları SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Bilimleri A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği veya elektrik-elektronik mühendisliği alanlarından birinde almış ve demiryolu güvenliği ile tıbbi görüntü iyileştirmede yapay zekâ konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Mühendislik Fakültesi Malzeme Bilimi ve Mühendisliği Malzeme Bilimi ve Mühendisliği A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını malzeme ve metalurji mühendisliği alanında almış ve ileri teknoloji seramik ve kompozit malzemelerin üretimi, geliştirilmesi ve mikroyapısal karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Spor Bilimleri Fakültesi Antrenörlük Eğitimi Antrenörlük Eğitimi A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını, spor bilimleri alanında almış ve takım sporlarında performans geliştirme yöntemleri ile ergojenik destek konularında akademik çalışmaları olması gerekmektedir. Spor Bilimleri Fakültesi Antrenörlük Eğitimi Antrenörlük Eğitimi A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını beden eğitimi ve spor anabilim dalında yapmış ve sporcularda görsel strateji veya karar verme süreçleri konularında bilimsel çalışmaları olması gerekmektedir. Spor Bilimleri Fakültesi Rekreasyon Rekreasyon A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını spor yönetimi ve rekreasyon bilim dalında yapmış ve rekreasyon alanında tüketici ve satın alma davranışı ile oyunlara ilişkin bilimsel çalışmaları olması gerekmektedir. Bilişim Teknolojileri Meslek Yüksekokulu Bilgisayar Teknolojileri Bilgisayar Programcılığı Pr. Doçent 1 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği alanında almış ve veri madenciliği veya veri güvenliği alanlarında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Yer ve Uzay Bilimleri Enstitüsü - Jeodezi ve Coğrafi Bilgi Teknolojileri A.B.D. Profesör 1 1 Adayların, doçentlik ünvanını harita mühendisliği alanından almış ve doğal ekosistemlerin mekânsal analizi ve değerlendirilmesi üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Havacılık ve Uzay Bilimleri Fakültesi Havacılık ve Uzay Mühendisliği Havacılık ve Uzay Mühendisliği A.B.D. Araş. Gör. 5 1 Adayların; 2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere, havacılık ve uzay mühendisliği, uçak mühendisliği, uçak ve uzay mühendisliği veya uzay mühendisliği bölümü lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir. Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Bilimleri A.B.D. Araş. Gör. 5 1 Adayların; 2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere, bilgisayar mühendisliği veya yazılım mühendisliği ya da elektrik-elektronik mühendisliği bölümü lisans mezunu olması ve bu alanların birinde tezli yüksek lisans yapıyor olması gerekmektedir. 2547 sayılı Kanunun Ek 38. maddesi uyarınca belirlenen %30’lik kota kapsamında başvuru yapılabilecek Dr. Öğretim Üyesi kadrosu bulunmamaktadır. | T.C. ESKİŞEHİR TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN İLAN Üniversitemize bağlı birimlerin aşağıda belirtilen ve açık olan Profesör, Doçent, Doktor Öğretim Üyesi ve Araştırma Görevlisi kadrolarına alım yapılacaktır. Öğretim üyesi alımları için; 2547 sayılı Yükseköğretim Kanunu’nun 23. 24. ve 26. maddeleri, 657 sayılı Devlet Memurları Kanunu'nun 48. maddesindeki genel şartları ve “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin ilgili maddeleri ile \"Eskişehir Teknik Üniversitesi Öğretim Üyeliği Kadrolarına Yükseltilme ve Atanma Yönergesi\" uyarınca Profesör, Doçent (Devamlı Statüde) ve Doktor Öğretim Üyesi alınacaktır. Profesör, doçent ve doktor öğretim üyesi adaylarının dilekçelerine (Profesör kadrosuna başvuranlar başlıca araştırma eserini dilekçelerinde belirteceklerdir.) 2 adet fotoğraf, özgeçmiş, öğrenim belgesi, erkek adaylar için askerlik durumlarını gösteren belge ile birlikte “Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği”nin; profesör adayları için 14. maddede yazılı bilgi ve belgeleri kapsayan 6 adet dosyayı, doçent adayları için 9. maddede yazılı bilgi ve belgeleri kapsayan 4 adet dosyayı ve doktor öğretim üyesi adayları için 6. maddede yazılı bilgi ve belgeleri kapsayan 4 adet dosyayı elektronik ortamda (flash bellek içerisinde) ekleyerek, ilanın yayımlandığı tarihten itibaren 15 gün içinde “Eskişehir Teknik Üniversitesi Rektörlüğü Personel Daire Başkanlığı İki Eylül Kampüsü-Tepebaşı/ESKİŞEHİR” adresine ‘şahsen’ teslim etmeleri veya postayla göndermeleri gerekmektedir. Yabancı dille öğretim yapılan bölümlerde “Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik”in 8/7. maddesi hükümleri uygulanacaktır. Adaylar, şartları uyan kadrolardan sadece birine başvurabilecektir. Doçent ünvanı alanlar, doktor öğretim üyesi kadrosuna başvuramazlar. Araştırma Görevlisi alımları için; 2547 sayılı Kanunun ilgili maddeleri ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca ilanda belirtilen şartları taşıyan öğretim elemanları alınacaktır. GENEL ŞARTLAR a) 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları taşımak, b) * Araştırma Görevlisi kadroları için (programa öğrenci alınan alandan) Üniversitemiz Senatosu Kararı uyarınca ALES-SAY (Sayısal)’dan en az 85 puan, YDS, KPDS, ÜDS veya YÖKDİL’den en az 85 puan veya eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen bir sınavdan bu puan muadili bir puan almış olmak. ÖZEL ŞARTLAR a) Araştırma Görevlisi kadrolarına başvurularda sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle otuz beş (35) yaşını doldurmamış olmak, b) Araştırma Görevlisi kadrolarına başvurularda Lisansüstü Eğitim ve Öğretim Yönetmeliği ve 07.03.2017 tarihli YÖK Yürütme Kurulu Kararı gereği “Azami Öğrenim Süresini” doldurmamış olmak. BAŞVURUDA İSTENEN BELGELER 1. Başvuru Formu (https://esakit.eskisehir.edu.tr adresinde bulunan Başvuru Formu doldurulup yollanacaktır.), 2. Özgeçmiş, 3. Erkek adaylar için askerlik durumlarını gösteren belge (e-devletten alınabilir.), 4. Lisans diploma veya geçici mezuniyet veya denklik belgesi (e-devletten alınabilir.), 5. Yüksek lisans öğrenci belgesi (e-devletten alınabilir.), 6. ALES Belgesi, 7. Yabancı Dil Belgesi, 8. Lisans transkripti (e-devletten alınabilir.), 9. İki adet fotoğraf, 10. Hizmet Belgesi (Halen bir kamu kurumunda çalışmakta olanlar ile ayrılmış olanlar için), ARAŞTIRMA GÖREVLİSİ BAŞVURU YERİ VE ŞEKLİ Başvuru, Eskişehir Teknik Üniversitesi Personel Daire Başkanlığı (Rektörlük Binası), İki Eylül Kampüsü-ESKİŞEHİR adresine başvuru formu ve ekleriyle birlikte “şahsen veya postayla” yapılacaktır. Belgesi eksik olan veya süresinde Üniversiteye ulaşmayan başvurular kabul edilmeyecektir. Adaylar, şartları uyan kadrolardan sadece birine başvurabileceklerdir. TAKVİM Duyuru İlanı : 22.12.2026 Son Başvuru Tarihi : 06.01.2027 Ön Değerlendirme İlan Tarihi : 08.01.2027 Giriş Sınavı Tarihi : 11.01.2027 Sonuç Açıklama İlan Tarihi : 15.01.2027 Giriş Sınav yerleri www.eskisehir.edu.tr adresinde ilan edilecektir. Üniversite, uygun gördüğü takdirde ilanın her aşamasını iptal edebilecektir. İlan hakkındaki gerekli bilgilere, Rektörlük Personel Daire Başkanlığından veya http://www.eskisehir.edu.tr internet adresimizin “Duyurular” bölümünden ulaşılabilmektedir. Duyurulur. Birimi Bölümü Anabilim/Anasanat Dalı-Program Unvanı Kadro Der. Adet Açıklama Bilgisayar ve Bilişim Bilimleri Fakültesi Bilgi Güvenliği Teknolojisi Bilgi Güvenliği Teknolojisi A.B.D. Dr. Öğretim Üyesi 5 1 Adayların doktorasını; bilgisayar mühendisliği, elektronik ve haberleşme mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde yapmış olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Fen Fakültesi Biyoloji Zooloji A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını biyoloji alanında almış ve Türkiye örümcekleri konusunda SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Atom ve Molekül Fiziği A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve ilaç etkileşimleri ve taşınım mekanizmalarının hesaplamalı yöntemlerle incelenmesi konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Katıhal Fiziği A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve mikrorezonatörler ve süperörgü yapıların büyütülmesi ve karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi Fizik Yüksek Enerji ve Plazma Fiziği A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını fizik alanında almış ve plazmaların teorik analizi ve uygulamaları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Fen Fakültesi İstatistik Uygulamalı İstatistik A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını uygulamalı istatistik alanında yapmış ve kompozisyonel veri analizi ve tarama istatistikleri konularında akademik çalışmaları olması gerekmektedir. Fen Fakültesi Matematik Analiz ve Fonksiyonlar Teorisi A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını matematik alanında almış ve hiperbolik harmonik fonksiyonlar ve Bergman uzayları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Havacılık ve Uzay Bilimleri Fakültesi Pilotaj Pilotaj A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını uçak–havacılık-uzay mühendisliği alanında almış ve pilot eğitimi, uçuş simülasyonu, insansız hava araçları ve hava trafik yönetimi konularında akademik çalışmaları olması gerekmektedir. Lisansüstü Eğitim Enstitüsü - İleri Teknolojiler A.B.D. (Disiplinlerarası) Profesör 1 1 Adayların; doçentlik ünvanını kimya bilim alanında almış ve konjuge polimerler, karbon esaslı nanomalzemeler ve polimerik nanokompozitler üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Bilimleri A.B.D. Doçent 2 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği alanında almış ve arıza teşhisi ile nanoteknoloji ve fotonikte yapay zekâ uygulamaları SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Mühendislik Fakültesi Bilgisayar Mühendisliği Bilgisayar Bilimleri A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği veya elektrik-elektronik mühendisliği alanlarından birinde almış ve demiryolu güvenliği ile tıbbi görüntü iyileştirmede yapay zekâ konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Mühendislik Fakültesi Malzeme Bilimi ve Mühendisliği Malzeme Bilimi ve Mühendisliği A.B.D. Doçent 1 1 Adayların; doçentlik ünvanını malzeme ve metalurji mühendisliği alanında almış ve ileri teknoloji seramik ve kompozit malzemelerin üretimi, geliştirilmesi ve mikroyapısal karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir. Eğitim dili %100 İngilizce’dir. Spor Bilimleri Fakültesi Antrenörlük Eğitimi Antrenörlük Eğitimi A.B.D. Profesör 1 1 Adayların; doçentlik ünvanını, spor bilimleri alanında almış ve takım sporlarında performans geliştirme yöntemleri ile ergojenik destek konularında akademik çalışmaları olması gerekmektedir. Spor Bilimleri Fakültesi Antrenörlük Eğitimi Antrenörlük Eğitimi A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını beden eğitimi ve spor anabilim dalında yapmış ve sporcularda görsel strateji veya karar verme süreçleri konularında bilimsel çalışmaları olması gerekmektedir. Spor Bilimleri Fakültesi Rekreasyon Rekreasyon A.B.D. Dr. Öğretim Üyesi 1 1 Adayların; doktorasını spor yönetimi ve rekreasyon bilim dalında yapmış ve rekreasyon alanında tüketici ve satın alma davranışı ile oyunlara ilişkin bilimsel çalışmaları olması gerekmektedir. Bilişim Teknolojileri Meslek Yüksekokulu Bilgisayar Teknolojileri Bilgisayar Programcılığı Pr. Doçent 1 1 Adayların; doçentlik ünvanını bilgisayar bilimleri ve mühendisliği alanında almış ve veri madenciliği veya veri güvenli",
-   "checked_at": "2026-12-22T07:36:59+00:00",
+   "checked_at": "2026-12-22T07:56:46+00:00",
    "puanlar": {},
    "akademik": true,
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2707fbe682aa4aac862.png",
@@ -48207,7 +48670,7 @@
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2333858/kamu-akademik-personel-akademik-personel-alimlari-eskisehir-teknik-universitesi-ogretim-uyesi-alim-ilani",
-   "puan_kontrol_at": "2026-12-22T07:52:24+00:00",
+   "puan_kontrol_at": "2026-12-22T08:11:20+00:00",
    "personel_alimi": true,
    "durum": "aktif",
    "kaynak_baglantilari": [
@@ -48219,21 +48682,21 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Eskişehir Teknik Üniversitesi çeşitli fakülte ve enstitülere Profesör, Doçent, Doktor Öğretim Üyesi ve Araştırma Görevlisi alacaktır.",
+    "ozet": "Eskişehir Teknik Üniversitesi, çeşitli fakülte ve birimlerine profesör, doçent, doktor öğretim üyesi ve araştırma görevlisi kadrolarında akademik personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
     "taban_puan": "belirtilmemis",
-    "yas_siniri": "35 yaş",
+    "yas_siniri": "Araştırma görevlisi kadroları için 35 yaş",
     "ehliyet": "belirtilmemis",
     "deneyim": "belirtilmemis",
-    "kontenjan": "18",
+    "kontenjan": "17",
     "ozel_sartlar": [
-     "Araştırma görevlisi kadroları için sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak.",
-     "Araştırma görevlisi kadrolarında azami öğrenim süresini doldurmamış olmak.",
-     "Araştırma görevlisi için ALES-SAY ve yabancı dil puanından en az 85 almış olmak.",
-     "Adaylar şartları uyan kadrolardan sadece birine başvurabilecektir.",
-     "Doçent unvanı alanlar doktor öğretim üyesi kadrosuna başvuramazlar."
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+     "Araştırma görevlileri için ALES ve yabancı dil puanı en az 85 olmalı",
+     "Araştırma görevlileri için azami öğrenim süresini doldurmamış olmak",
+     "Adaylar sadece bir kadroya başvurabilir",
+     "Doçent unvanı olanlar doktor öğretim üyesi kadrosuna başvuramaz"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [],
@@ -48247,72 +48710,77 @@
       "kontenjan": "1",
       "yer": "Bilgisayar ve Bilişim Bilimleri Fakültesi",
       "bolumler": [
-       "bilgisayar mühendisliği",
-       "elektronik ve haberleşme mühendisliği",
-       "elektrik-elektronik mühendisliği"
+       "Bilgisayar Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği",
+       "Elektrik-Elektronik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doktorasını bilgisayar mühendisliği, elektronik ve haberleşme mühendisliği veya elektrik-elektronik mühendisliği alanlarının birinde yapmış olması gerekmektedir."
+       "İlgili alanlardan birinde doktora yapmış olmak",
+       "Eğitim dili %100 İngilizce"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "biyoloji"
+       "Biyoloji"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını biyoloji alanında almış ve Türkiye örümcekleri konusunda SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Biyoloji alanında doçentlik unvanı",
+       "Türkiye örümcekleri konusunda SCI-E yayınları"
       ]
      },
      {
       "unvan": "Doçent",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "fizik"
+       "Fizik"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını fizik alanında almış ve ilaç etkileşimleri ve taşınım mekanizmalarının hesaplamalı yöntemlerle incelenmesi konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Fizik alanında doçentlik unvanı",
+       "İlaç etkileşimleri ve hesaplamalı yöntemler üzerine SCI-E yayınları"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "fizik"
+       "Fizik"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını fizik alanında almış ve mikrorezonatörler ve süperörgü yapıların büyütülmesi ve karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Fizik alanında doçentlik unvanı",
+       "Mikrorezonatörler ve süperörgü yapılar üzerine SCI-E yayınları"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "fizik"
+       "Fizik"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını fizik alanında almış ve plazmaların teorik analizi ve uygulamaları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Fizik alanında doçentlik unvanı",
+       "Plazmaların teorik analizi üzerine SCI-E yayınları"
       ]
      },
      {
@@ -48324,116 +48792,127 @@
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "uygulamalı istatistik"
+       "Uygulamalı İstatistik"
       ],
       "zorunlu_sartlar": [
-       "Adayların doktorasını uygulamalı istatistik alanında yapmış ve kompozisyonel veri analizi ve tarama istatistikleri konularında akademik çalışmaları olması gerekmektedir."
+       "Uygulamalı istatistik alanında doktora",
+       "Kompozisyonel veri analizi ve tarama istatistikleri çalışmaları"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Fen Fakültesi",
       "bolumler": [
-       "matematik"
+       "Matematik"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını matematik alanında almış ve hiperbolik harmonik fonksiyonlar ve Bergman uzayları konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Matematik alanında doçentlik unvanı",
+       "Hiperbolik harmonik fonksiyonlar ve Bergman uzayları üzerine SCI-E yayınları"
       ]
      },
      {
       "unvan": "Doçent",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Havacılık ve Uzay Bilimleri Fakültesi",
       "bolumler": [
-       "uçak-havacılık-uzay mühendisliği"
+       "Uçak-Havacılık-Uzay Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını uçak-havacılık-uzay mühendisliği alanında almış ve pilot eğitimi, uçuş simülasyonu, insansız hava araçları ve hava trafik yönetimi konularında akademik çalışmaları olması gerekmektedir."
+       "İlgili alanda doçentlik unvanı",
+       "Pilot eğitimi, uçuş simülasyonu ve İHA konularında çalışmalar"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Lisansüstü Eğitim Enstitüsü",
       "bolumler": [
-       "kimya"
+       "Kimya"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını kimya bilim alanında almış ve konjuge polimerler, karbon esaslı nanomalzemeler ve polimerik nanokompozitler üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Kimya alanında doçentlik unvanı",
+       "Nanomalzemeler ve polimerler üzerine SCI-E yayınları"
       ]
      },
      {
       "unvan": "Doçent",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Mühendislik Fakültesi",
       "bolumler": [
-       "bilgisayar bilimleri ve mühendisliği"
+       "Bilgisayar Bilimleri ve Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını bilgisayar bilimleri ve mühendisliği alanında almış ve arıza teşhisi ile nanoteknoloji ve fotonikte yapay zekâ uygulamaları SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "İlgili alanda doçentlik unvanı",
+       "Yapay zeka uygulamaları üzerine SCI-E yayınları",
+       "Eğitim dili %100 İngilizce"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Mühendislik Fakültesi",
       "bolumler": [
-       "bilgisayar bilimleri ve mühendisliği",
-       "elektrik-elektronik mühendisliği"
+       "Bilgisayar Bilimleri ve Mühendisliği",
+       "Elektrik-Elektronik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını bilgisayar bilimleri ve mühendisliği veya elektrik-elektronik mühendisliği alanlarından birinde almış ve demiryolu güvenliği ile tıbbi görüntü iyileştirmede yapay zekâ konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "İlgili alanlardan birinde doçentlik unvanı",
+       "Yapay zeka uygulamaları üzerine SCI-E yayınları",
+       "Eğitim dili %100 İngilizce"
       ]
      },
      {
       "unvan": "Doçent",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Mühendislik Fakültesi",
       "bolumler": [
-       "malzeme ve metalurji mühendisliği"
+       "Malzeme ve Metalurji Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını malzeme ve metalurji mühendisliği alanında almış ve ileri teknoloji seramik ve kompozit malzemelerin üretimi, geliştirilmesi ve mikroyapısal karakterizasyonu konularında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "İlgili alanda doçentlik unvanı",
+       "Seramik ve kompozit malzemeler üzerine SCI-E yayınları",
+       "Eğitim dili %100 İngilizce"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Spor Bilimleri Fakültesi",
       "bolumler": [
-       "spor bilimleri"
+       "Spor Bilimleri"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını spor bilimleri alanında almış ve takım sporlarında performans geliştirme yöntemleri ile ergojenik destek konularında akademik çalışmaları olması gerekmektedir."
+       "Spor bilimleri alanında doçentlik unvanı",
+       "Performans geliştirme ve ergojenik destek üzerine çalışmalar"
       ]
      },
      {
@@ -48445,10 +48924,11 @@
       "kontenjan": "1",
       "yer": "Spor Bilimleri Fakültesi",
       "bolumler": [
-       "beden eğitimi ve spor"
+       "Beden Eğitimi ve Spor"
       ],
       "zorunlu_sartlar": [
-       "Adayların doktorasını beden eğitimi ve spor anabilim dalında yapmış ve sporcularda görsel strateji veya karar verme süreçleri konularında bilimsel çalışmaları olması gerekmektedir."
+       "Beden eğitimi ve spor alanında doktora",
+       "Görsel strateji ve karar verme süreçleri üzerine çalışmalar"
       ]
      },
      {
@@ -48460,44 +48940,47 @@
       "kontenjan": "1",
       "yer": "Spor Bilimleri Fakültesi",
       "bolumler": [
-       "spor yönetimi ve rekreasyon"
+       "Spor Yönetimi ve Rekreasyon"
       ],
       "zorunlu_sartlar": [
-       "Adayların doktorasını spor yönetimi ve rekreasyon bilim dalında yapmış ve rekreasyon alanında tüketici ve satın alma davranışı ile oyunlara ilişkin bilimsel çalışmaları olması gerekmektedir."
+       "Spor yönetimi ve rekreasyon alanında doktora",
+       "Tüketici davranışı ve oyunlar üzerine çalışmalar"
       ]
      },
      {
       "unvan": "Doçent",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Bilişim Teknolojileri Meslek Yüksekokulu",
       "bolumler": [
-       "bilgisayar bilimleri ve mühendisliği"
+       "Bilgisayar Bilimleri ve Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını bilgisayar bilimleri ve mühendisliği alanında almış ve veri madenciliği veya veri güvenliği alanlarında SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "İlgili alanda doçentlik unvanı",
+       "Veri madenciliği veya güvenliği üzerine SCI-E yayınları"
       ]
      },
      {
       "unvan": "Profesör",
-      "egitim": "Doktora / Tıpta Uzmanlık",
+      "egitim": "Doktora",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "belirtilmemis",
       "taban_puan": "belirtilmemis",
       "kontenjan": "1",
       "yer": "Yer ve Uzay Bilimleri Enstitüsü",
       "bolumler": [
-       "harita mühendisliği"
+       "Harita Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Adayların doçentlik unvanını harita mühendisliği alanından almış ve doğal ekosistemlerin mekânsal analizi ve değerlendirilmesi üzerine SCI-E tarafından taranan dergilerde yayınlanmış akademik çalışmaları olması gerekmektedir."
+       "Harita mühendisliği alanında doçentlik unvanı",
+       "Doğal ekosistemlerin mekânsal analizi üzerine SCI-E yayınları"
       ]
      },
      {
-      "unvan": "Araştırma Görevlisi",
+      "unvan": "Araş. Gör.",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "ALES-SAY",
@@ -48505,18 +48988,19 @@
       "kontenjan": "1",
       "yer": "Havacılık ve Uzay Bilimleri Fakültesi",
       "bolumler": [
-       "havacılık ve uzay mühendisliği",
-       "uçak mühendisliği",
-       "uçak ve uzay mühendisliği",
-       "uzay mühendisliği"
+       "Havacılık ve Uzay Mühendisliği",
+       "Uçak Mühendisliği",
+       "Uçak ve Uzay Mühendisliği",
+       "Uzay Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere belirtilen bölümlerden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapıyor olmak.",
-       "ALES-SAY ve yabancı dil sınavından en az 85 puan almış olmak."
+       "İlgili bölümlerden lisans mezunu olmak",
+       "Tezli yüksek lisans yapıyor olmak",
+       "2547 sayılı Kanun 50/d maddesi uyarınca atama"
       ]
      },
      {
-      "unvan": "Araştırma Görevlisi",
+      "unvan": "Araş. Gör.",
       "egitim": "Lisans",
       "bolum_kosulu": "belirli_bolumler",
       "kpss_turu": "ALES-SAY",
@@ -48524,13 +49008,14 @@
       "kontenjan": "1",
       "yer": "Mühendislik Fakültesi",
       "bolumler": [
-       "bilgisayar mühendisliği",
-       "yazılım mühendisliği",
-       "elektrik-elektronik mühendisliği"
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği",
+       "Elektrik-Elektronik Mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "2547 sayılı Kanunun 50/d maddesi uyarınca atanmak üzere belirtilen bölümlerden lisans mezunu olmak ve bu alanların birinde tezli yüksek lisans yapıyor olmak.",
-       "ALES-SAY ve yabancı dil sınavından en az 85 puan almış olmak."
+       "İlgili bölümlerden lisans mezunu olmak",
+       "Tezli yüksek lisans yapıyor olmak",
+       "2547 sayılı Kanun 50/d maddesi uyarınca atama"
       ]
      }
     ],
@@ -72318,6 +72803,71 @@
    "archived_at": "2026-12-16T00:09:57+00:00"
   },
   {
+   "id": 2497088254,
+   "institution": "Sağlık Bakanlığı",
+   "title": "Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı",
+   "city": "Türkiye geneli",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": "2027-02-19",
+   "application_start": "2027-02-11",
+   "link": "https://kamupersonel.com.tr/ilan/946-saglik-bakanligi-surekli-isci/",
+   "source_url": "https://kamupersonel.com.tr/ilanlar/?sayfa=7",
+   "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)",
+   "employment_type": "İşçi",
+   "description": "Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı | Kamu personel alım ilanları (sayfa 7) | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Güncel kamu personel alım ilanları 283 ilan listeleniyor, 16 tanesi bugün bitiyor. Son güncelleme: 22.12.2026 11:11. Ara Başvuru durumu Başvuru durumu Tüm ilanlar 283 Başvurusu başlayacaklar 0 Bugün bitenler 16 Son başvurusu 3 gün içinde 63 Bugün eklenenler Son 7 günde yayımlanan 140 Öğrenim düzeyi Öğrenim düzeyi Yüksek Lisans / Doktora 120 Lisans 28 Önlisans 14 Ortaöğretim (Lise) 5 Kadro türü Kadro türü Sözleşmeli (4/B) 85 Akademik 75 Memur (657 4/A) 57 Sürekli İşçi 18 Askeri 2 Geçici İşçi 2 İl İl Ankara 48 Istanbul 36 Bursa 7 Antalya 7 Konya 6 Izmir 6 Erzurum 4 Bolu 4 Gaziantep 4 Niğde 3 Mardin 3 Kocaeli 3 Kırklareli 3 Şırnak 3 Kayıtlı aramalarım ( 0 ) Uyguladığınız filtreleri bu tarayıcıda saklayın. Bir aramayı açtığınızda güncel sonuçları görürsünüz. Bildirim gönderilmez. Bu aramayı kaydet 283 ilan Sırala: Son başvuru · En yeni Konya Büyükşehir Belediyesi 246 kişilik memur alımı Konya Büyükşehir Belediyesi Konya 246 kadro Son başvuru 11.02.2027 Memur (657 4/A) Önlisans KPSS 65 Son başvuruya 51 gün Ayrıntı Mersin Büyükşehir Belediyesi 40 kişilik sözleşmeli personel alımı Mersin Büyükşehir Belediyesi Mersin 40 kadro Son başvuru 19.02.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 59 gün Ayrıntı Hazine ve Maliye Bakanlığı 100 kişilik sözleşmeli personel alımı Hazine ve Maliye Bakanlığı Ankara 100 kadro Son başvuru 12.03.2027 Sözleşmeli (4/B) KPSS 80 Son başvuruya 80 gün Ayrıntı Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı İstanbul Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı İstanbul Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı Hazine ve Maliye Bakanlığı - stajyer muhasebat kontrolörlüğü giriş sınavı Hazine ve Maliye Bakanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı - kapadokya alan başkanlığı 15 sürekli işçi personel alım ilanı Kültür ve Turizm Bakanlığı Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Eskişehir Teknik Üniversitesi Öğretim Üyesi Alım İlanı Eskişehir Teknik Üniversitesi Rektörlüğü Eskişehir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Siirt Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı Siirt Üniversitesi Rektörlüğü Siirt Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak Sağlık Bakanlığı Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara KPSS 80 Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara KPSS 80 Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı Sağlık Bakanlığı Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Ankara Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı 8.Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınav İlanı Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Ankara KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Nevşehir KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik personel alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı TCDD İşletmesi Genel Müdürlüğü Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü Ankara Sözleşmeli (4/B) KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı Kıyı Emniyeti Genel Müdürlüğü Istanbul Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı İzmir Demokrasi Üniversitesi Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı İstanbul Medipol Üniversitesi Rektörlüğü 4 kişilik akademik alımı İstanbul Medipol Üniversitesi Rektörlüğü Istanbul 4 kadro Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı Trabzon Üniversitesi Rektörlüğü Trabzon Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Nükleer Düzenleme Kurumu Başkanlığı - nükleer düzenleme kurumu personel alımı giriş sınavı ilanı Nükleer Düzenleme Kurumu Başkanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 77 sürekli işçi alımı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Devlet Tiyatroları Genel Müdürlüğü - devlet tiyatroları genel müdürlüğü 4/b sözleşmeli personel alımı ilanı Devlet Tiyatroları Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Adıyaman Belediye Başkanlığı 2 kişilik memur alımı Adıyaman Belediye Başkanlığı Adıyaman 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Mersin Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Mersin Büyükşehir Belediye Başkanlığı Mersin 2 kadro Memur (657 4/A) KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı 1 2 3 4 5 6 7 8 9 10 Sık sorulan sorular Bu sayfadaki ilanlar nereden geliyor? İlanlar kurumların resmî duyurularından derlenir ve yaklaşık 15 dakikada bir güncellenir. Her ilanın sayfasında kurum, il, kontenjan, KPSS şartı, öğrenim düzeyi ve son başvuru tarihi ile varsa başvuru veya kaynak bağlantısı bulunur. Son başvuru tarihi geçen ilanlar gösteriliyor mu? Listede başlangıcı yaklaşan, süresi geçmemiş veya tarihi bilinmeyen ilanlar görünür. Süresi dolan ilanların sayfaları arşiv olarak kalır ve üstünde \"süresi doldu\" uyarısı yer alır. İlanları il ve öğrenim düzeyine göre nasıl süzerim? Soldaki süzgeçlerden il, eğitim düzeyi, kadro türü ve son başvuru süresini seçebilirsiniz; her seçimin yanındaki sayı o süzgece uyan ilan sayısıdır. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 11:11\n | Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sür | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı Sağlık Bakanlığı Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı Son başvuru tarihi bilinmiyor Kısa özet: Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı ilanı için son başvuru tarihi belirtilmemiş. Kadro türü: Sürekli işçi. İlan bilgileri Başvuru takvimi Şartlar Nasıl başvurulur Hazırlık Kurum Sık sorulanlar İlan bilgileri Kurum Sağlık Bakanlığı Kadro türü Sürekli İşçi KPSS şartı Belirtilmemiş Başvuru başlangıcı Bilinmiyor Son başvuru Belirtilmemiş Resmî kurum / başvuru kaynağı İlan metni ve ayrıntılar Başvuru takvimi Bugün Son başvuru tarihi bilinmiyor Başvuru şartları ne anlama geliyor? Sürekli işçi Kamu kurumlarındaki sürekli işçi alımları çoğunlukla İŞKUR aracılığıyla yürütülür ve sıklıkla noter huzurunda kura ile belirlenir. Başvuru koşulları ve süreç, ilan metninde ve ilgili İŞKUR duyurusunda yer alır. KPSS durumu İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Puanınızı ÖSYM sonuç sisteminden öğrenebilir, tercih listesi sayfasında geçmiş taban puanlarla karşılaştırabilirsiniz. Nasıl başvurulur? Resmî ilan metnini okuyun. Şartlar, istenen belgeler ve seçim yöntemi (puan sıralaması, sözlü ya da uygulamalı sınav, kura) ilan metninde yazar. Başvuru yolunu belirleyin. Resmî kurum / başvuru kaynağında bu ilanın başvuru yöntemini kontrol edin. Belgelerinizi hazırlayın. Aşağıdaki hazırlık listesine bakın. Formu eksiksiz doldurup gönderin. Bilgilerinizi kimlik ve mezuniyet kayıtlarınızla birebir uyumlu girin; son güne bırakmayın. Onay çıktınızı saklayın ve duyuruları izleyin. Sonuçlar kurumun resmî kanallarından açıklanır. E-posta uyarısı kurarak yeni ilanlardan da haberdar olabilirsiniz. Başvurmadan önce hazırlayın e-Devlet şifreniz ve T.C. kimlik bilgileriniz (birçok başvuru e-Devlet ile doğrulanır) Güncel KPSS sonuç bilgisi (ÖSYM sonuç sisteminden) Mezuniyet bilginiz (e-Devlet / YÖK mezun doğrulaması) İlanda isteniyorsa: adli sicil kaydı, askerlik durumu, sağlık raporu, sertifika, ehliyet ya da deneyim belgesi Başvuru sırasında doldurulacak iletişim ve adres bilgileri Bu liste genel hazırlık içindir; istenen belgeler ilana göre değişir. Kesin liste için resmî ilan metni esastır. Sağlık Bakanlığı hakkında Kurum sayfası Sağlık Bakanlığı için bu ilanın dışında listelenen 6 ilan daha yayımlamış durumda. ÖSYM merkezî yerleştirme verisinde bu kuruma ait 6 kadro için son dönem taban puanı 95,98 ile 97,71 arasındadır. Unvan İl Puan türü Kont. Taban Dönem SAĞLIK TEKNİKERİ (ODYOMETRİ) İZMİR Önlisans 2 97,71 2025/5 FİZYOTERAPİST BATMAN Lisans 1 97,08 2025/5 FİZYOTERAPİST DENİZLİ Lisans 1 96,61 2025/5 TEKNİKER BATMAN Önlisans 1 96,44 2025/5 SAĞLIK TEKNİKERİ (LABORATUVAR) TEKİRDAĞ Önlisans 5 96,1 2025/5 DİYETİSYEN İZMİR Lisans 4 95,98 2025/5 Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak Sağlık Bakanlığı Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı personel alımı Sağlık Bakanlığı Son başvuru 31.12.2026 Lisans KPSS 80 Son başvuruya 9 gün Ayrıntı Sağlık Bakanlığı 35 kişilik memur alımı Sağlık Bakanlığı 35 kadro Son başvuru 31.12.2026 Memur (657 4/A) Lisans KPSS 80 Son başvuruya 9 gün Ayrıntı Sağlık Bakanlığı 8 Bin 939 İşçi Alımı İçin Başvuru Tarihleri Hakkında Açıklama Sağlık Bakanlığı Son başvuru 28.12.2026 Sürekli İşçi Son başvuruya 6 gün Ayrıntı Sağlık Bakanlığı - sağlık bakanlığı - türkiye hudut ve sahiller sağlık genel müdürlüğü 2026/2 ösym merkezi yerleştirme duyurusu Sağlık Bakanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı 9 kişilik sözleşmeli personel alımı Sağlık Bakanlığı Ankara 9 kadro Son başvuru 04.01.2027 Sözleşmeli (4/B) Lisans KPSS 70 Son başvuruya 13 gün Ayrıntı Bilgiler kurum duyurularından derlenir; son güncelleme 22.12.2026 11:11. Başvurmadan önce kurumun resmî ilan metnini mutlaka okuyun; yanlış ya da eksik bir alan görürseniz bildirin . Puanın yeter mi? KPSS puanını gir, geçmiş taban puanlarına göre kadroları gör. KPSS puanı Kadroları listele Sağlık Bakanlığı ilanlarını kaçırma Bu kurum yeni ilan açtığında ve son başvuru günü yaklaştığında e-posta gelsin. Günde en çok bir e-posta; hesap gerekmez. E-posta Haber ver Sık sorulan sorular Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı için son başvuru ne zaman? İlanda son başvuru tarihi belirtilmemiş; kurumun resmî duyurusunu kontrol edin. Bu ilanla kaç kişi alınacak? Alınacak kişi sayısı ilan verisinde belirtilmemiş; kadro dağılımı için kurumun resmî ilan metnine bakın. Başvuru şartları nelerdir? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Kadro türü: Sürekli işçi. Yaş, sağlık, askerlik ve belge gibi ek şartlar ilan metninde yer alır. KPSS puanı ne kadar olmalı? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Sürekli işçi ne demek? Kamu kurumlarındaki sürekli işçi alımları çoğunlukla İŞKUR aracılığıyla yürütülür ve sıklıkla noter huzurunda kura ile belirlenir. Başvuru koşulları ve süreç, ilan metninde ve ilgili İŞKUR duyurusunda yer alır. Nasıl başvurulur? Resmî kurum bağlantısında başvuru yöntemini ve ilan şartlarını kontrol edin. Başvurudan önce resmî ilan metnini okuyun, gerekli belgeleri hazırlayın ve son güne bırakmadan başvurun. Başvurumun alındığını nasıl öğrenirim? Başvuru sisteminin verdiği onay ekranını ya da çıktısını saklayın. Sonuçlar ve sonraki aşamalar kurumun resmî duyurularıyla ve başvuru sistemi üzerinden bildirilir. kamupersonel.com.tr e-posta uyarısı yalnızca yeni ve son günü yaklaşan ilanları haber verir. Sağlık Bakanlığı için daha önceki taban puanlar kaç? ÖSYM yerleştirme verisine göre bu kurumdaki kadroların son dönem taban puanları 95,98 ile 97,71 arasında değişiyor (kadro bazında ayrıntı sayfada). Bu sayfadaki bilgiler resmî mi? Hayır. kamupersonel.com.tr bağımsız bir bilgi sitesidir; ilan bilgileri kurum duyurularından derlenir ve resmî kurumlarla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun yayımladığı ilan metnidir. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 11:11\n",
+   "checked_at": "2026-12-22T08:05:23+00:00",
+   "kontrol_gerekli": true,
+   "akademik": false,
+   "puanlar": {},
+   "kpss_var": true,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://kamupersonel.com.tr/ilan/946-saglik-bakanligi-surekli-isci/",
+   "puan_kontrol_at": "2026-12-22T08:11:31+00:00",
+   "logo": "https://kariyerkapisi.gov.tr/UPS/711e0ea5-9aa2-4857-a072-5a859060d3df.png",
+   "personel_alimi": true,
+   "durum": "aktif",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)",
+     "link": "https://kamupersonel.com.tr/ilan/946-saglik-bakanligi-surekli-isci/",
+     "source_url": "https://kamupersonel.com.tr/ilanlar/?sayfa=7"
+    }
+   ],
+   "diger_kaynaklar": [],
+   "ai": {
+    "ozet": "Sağlık Bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere toplam 8.939 sürekli işçi alımı yapılacaktır.",
+    "bolum": "belirtilmemis",
+    "egitim": "belirtilmemis",
+    "kpss_turu": "belirtilmemis",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "8939",
+    "ozel_sartlar": [],
+    "belge_zorunlu": [],
+    "belge_avantaj": [],
+    "pozisyonlar": [
+     {
+      "unvan": "Sürekli İşçi",
+      "egitim": "belirtilmemis",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "8939",
+      "yer": "Türkiye geneli",
+      "bolumler": [],
+      "zorunlu_sartlar": []
+     }
+    ],
+    "pozisyon_analiz_surumu": 1
+   }
+  },
+  {
    "id": 2497113032,
    "institution": "İkincil ilan keşfi – Kadro Atlası",
    "title": "10 pozisyonda personel alımı (Budama Personeli, WC Temizlik Personeli (Umumi WC) ve diğerleri)",
@@ -76646,21 +77196,21 @@
    "kpss_type": "",
    "min_kpss": null,
    "quota": null,
-   "deadline": "2027-03-19",
-   "application_start": "2027-03-19",
+   "deadline": "2027-02-19",
+   "application_start": "2027-02-11",
    "link": "https://kamupersonel.com.tr/ilan/940-turkiye-cumhuriyeti-devlet-demiryollari-tasimacilik-anonim-sirketi-gen/",
    "source_url": "https://kamupersonel.com.tr/ilanlar/?sayfa=7",
    "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)",
    "employment_type": "Sözleşmeli personel",
-   "description": "Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı | Kamu personel alım ilanları (sayfa 7) | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Güncel kamu personel alım ilanları 279 ilan listeleniyor, 16 tanesi bugün bitiyor. Son güncelleme: 22.12.2026 10:52. Ara Başvuru durumu Başvuru durumu Tüm ilanlar 279 Başvurusu başlayacaklar 0 Bugün bitenler 16 Son başvurusu 3 gün içinde 62 Bugün eklenenler Son 7 günde yayımlanan 139 Öğrenim düzeyi Öğrenim düzeyi Yüksek Lisans / Doktora 118 Lisans 27 Önlisans 14 Ortaöğretim (Lise) 5 Kadro türü Kadro türü Sözleşmeli (4/B) 85 Akademik 73 Memur (657 4/A) 56 Sürekli İşçi 17 Askeri 2 Geçici İşçi 2 İl İl Ankara 47 Istanbul 36 Bursa 7 Antalya 7 Konya 6 Izmir 6 Erzurum 4 Bolu 4 Gaziantep 4 Niğde 3 Mardin 3 Kocaeli 3 Kırklareli 3 Şırnak 3 Kayıtlı aramalarım ( 0 ) Uyguladığınız filtreleri bu tarayıcıda saklayın. Bir aramayı açtığınızda güncel sonuçları görürsünüz. Bildirim gönderilmez. Bu aramayı kaydet 279 ilan Sırala: Son başvuru · En yeni Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı İstanbul Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı İstanbul Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı Hazine ve Maliye Bakanlığı - stajyer muhasebat kontrolörlüğü giriş sınavı Hazine ve Maliye Bakanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı - kapadokya alan başkanlığı 15 sürekli işçi personel alım ilanı Kültür ve Turizm Bakanlığı Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Siirt Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı Siirt Üniversitesi Rektörlüğü Siirt Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak Sağlık Bakanlığı Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara Son başvuru tarihi bilinmiyor Ayrıntı Anadolu Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı Anadolu Üniversitesi Rektörlüğü Eskişehir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Ankara Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı 8.Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınav İlanı Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Ankara KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Nevşehir KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik personel alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı TCDD İşletmesi Genel Müdürlüğü Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü Ankara Sözleşmeli (4/B) KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı Kıyı Emniyeti Genel Müdürlüğü Istanbul Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı İzmir Demokrasi Üniversitesi Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı İstanbul Medipol Üniversitesi Rektörlüğü 4 kişilik akademik alımı İstanbul Medipol Üniversitesi Rektörlüğü Istanbul 4 kadro Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı Trabzon Üniversitesi Rektörlüğü Trabzon Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Nükleer Düzenleme Kurumu Başkanlığı - nükleer düzenleme kurumu personel alımı giriş sınavı ilanı Nükleer Düzenleme Kurumu Başkanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 77 sürekli işçi alımı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Devlet Tiyatroları Genel Müdürlüğü - devlet tiyatroları genel müdürlüğü 4/b sözleşmeli personel alımı ilanı Devlet Tiyatroları Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Adıyaman Belediye Başkanlığı 2 kişilik memur alımı Adıyaman Belediye Başkanlığı Adıyaman 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Mersin Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Mersin Büyükşehir Belediye Başkanlığı Mersin 2 kadro Memur (657 4/A) KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı Nevşehir Hacı Bektaş Veli Üniversitesi - ösym merkezi yerleştirme duyurusu (sözleşmeli personel alımı ) Nevşehir Hacı Bektaş Veli Üniversitesi Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Ege Üniversitesi - ösym merkezi yerleştirme duyurusu (sözleşmeli personel alımı ) Ege Üniversitesi Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Elektrik İletim A.Ş. Genel Müdürlüğü (teiaş) - ösym merkezi yerleştirme Türkiye Elektrik İletim A.Ş. Genel Müdürlüğü (teiaş) Son başvuru tarihi bilinmiyor Ayrıntı T.C. Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı 1 kişilik personel alımı T.C. Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı Ankara 1 kadro KPSS 80 Son başvuru tarihi bilinmiyor Ayrıntı 1 2 3 4 5 6 7 8 9 10 Sık sorulan sorular Bu sayfadaki ilanlar nereden geliyor? İlanlar kurumların resmî duyurularından derlenir ve yaklaşık 15 dakikada bir güncellenir. Her ilanın sayfasında kurum, il, kontenjan, KPSS şartı, öğrenim düzeyi ve son başvuru tarihi ile varsa başvuru veya kaynak bağlantısı bulunur. Son başvuru tarihi geçen ilanlar gösteriliyor mu? Listede başlangıcı yaklaşan, süresi geçmemiş veya tarihi bilinmeyen ilanlar görünür. Süresi dolan ilanların sayfaları arşiv olarak kalır ve üstünde \"süresi doldu\" uyarısı yer alır. İlanları il ve öğrenim düzeyine göre nasıl süzerim? Soldaki süzgeçlerden il, eğitim düzeyi, kadro türü ve son başvuru süresini seçebilirsiniz; her seçimin yanındaki sayı o süzgece uyan ilan sayısıdır. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 10:52\n | Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerle | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Son başvuru tarihi bilinmiyor Kısa özet: Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı ilanı için son başvuru tarihi belirtilmemiş. Kadro türü: Sözleşmeli personel (657 sayılı Kanun 4/B). İlan bilgileri Başvuru takvimi Şartlar Nasıl başvurulur Hazırlık Kurum Sık sorulanlar İlan bilgileri Kurum Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Kadro türü Sözleşmeli (4/B) KPSS şartı Belirtilmemiş Başvuru başlangıcı Bilinmiyor Son başvuru Belirtilmemiş Resmî kurum / başvuru kaynağı İlan metni ve ayrıntılar Başvuru takvimi Bugün Son başvuru tarihi bilinmiyor Başvuru şartları ne anlama geliyor? Sözleşmeli personel (657 sayılı Kanun 4/B) 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli personel alımıdır. Sözleşme süresi, ücret ve çalışma koşulları ilan metninde yer alır; KPSS şartı ve puan türü ilana göre değişir. KPSS durumu İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Puanınızı ÖSYM sonuç sisteminden öğrenebilir, tercih listesi sayfasında geçmiş taban puanlarla karşılaştırabilirsiniz. Nasıl başvurulur? Resmî ilan metnini okuyun. Şartlar, istenen belgeler ve seçim yöntemi (puan sıralaması, sözlü ya da uygulamalı sınav, kura) ilan metninde yazar. Başvuru yolunu belirleyin. Resmî kurum / başvuru kaynağında bu ilanın başvuru yöntemini kontrol edin. Belgelerinizi hazırlayın. Aşağıdaki hazırlık listesine bakın. Formu eksiksiz doldurup gönderin. Bilgilerinizi kimlik ve mezuniyet kayıtlarınızla birebir uyumlu girin; son güne bırakmayın. Onay çıktınızı saklayın ve duyuruları izleyin. Sonuçlar kurumun resmî kanallarından açıklanır. E-posta uyarısı kurarak yeni ilanlardan da haberdar olabilirsiniz. Başvurmadan önce hazırlayın e-Devlet şifreniz ve T.C. kimlik bilgileriniz (birçok başvuru e-Devlet ile doğrulanır) Güncel KPSS sonuç bilgisi (ÖSYM sonuç sisteminden) Mezuniyet bilginiz (e-Devlet / YÖK mezun doğrulaması) İlanda isteniyorsa: adli sicil kaydı, askerlik durumu, sağlık raporu, sertifika, ehliyet ya da deneyim belgesi Başvuru sırasında doldurulacak iletişim ve adres bilgileri Bu liste genel hazırlık içindir; istenen belgeler ilana göre değişir. Kesin liste için resmî ilan metni esastır. Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü hakkında Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü için bu ilanın dışında listelenen başka ilan görünmüyor. Bilgiler kurum duyurularından derlenir; son güncelleme 22.12.2026 10:52. Başvurmadan önce kurumun resmî ilan metnini mutlaka okuyun; yanlış ya da eksik bir alan görürseniz bildirin . Puanın yeter mi? KPSS puanını gir, geçmiş taban puanlarına göre kadroları gör. KPSS puanı Kadroları listele Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü ilanlarını kaçırma Bu kurum yeni ilan açtığında ve son başvuru günü yaklaştığında e-posta gelsin. Günde en çok bir e-posta; hesap gerekmez. E-posta Haber ver Sık sorulan sorular Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı için son başvuru ne zaman? İlanda son başvuru tarihi belirtilmemiş; kurumun resmî duyurusunu kontrol edin. Bu ilanla kaç kişi alınacak? Alınacak kişi sayısı ilan verisinde belirtilmemiş; kadro dağılımı için kurumun resmî ilan metnine bakın. Başvuru şartları nelerdir? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Kadro türü: Sözleşmeli personel (657 sayılı Kanun 4/B). Yaş, sağlık, askerlik ve belge gibi ek şartlar ilan metninde yer alır. KPSS puanı ne kadar olmalı? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Sözleşmeli personel (657 sayılı Kanun 4/B) ne demek? 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli personel alımıdır. Sözleşme süresi, ücret ve çalışma koşulları ilan metninde yer alır; KPSS şartı ve puan türü ilana göre değişir. Nasıl başvurulur? Resmî kurum bağlantısında başvuru yöntemini ve ilan şartlarını kontrol edin. Başvurudan önce resmî ilan metnini okuyun, gerekli belgeleri hazırlayın ve son güne bırakmadan başvurun. Başvurumun alındığını nasıl öğrenirim? Başvuru sisteminin verdiği onay ekranını ya da çıktısını saklayın. Sonuçlar ve sonraki aşamalar kurumun resmî duyurularıyla ve başvuru sistemi üzerinden bildirilir. kamupersonel.com.tr e-posta uyarısı yalnızca yeni ve son günü yaklaşan ilanları haber verir. Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü için daha önceki taban puanlar kaç? Bu kurum için ÖSYM merkezî yerleştirme verisinde eşleşen kadro bulunamadı; açıktan alım ilanlarında yerleştirme taban puanı yayımlanmayabilir. Bu sayfadaki bilgiler resmî mi? Hayır. kamupersonel.com.tr bağımsız bir bilgi sitesidir; ilan bilgileri kurum duyurularından derlenir ve resmî kurumlarla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun yayımladığı ilan metnidir. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 10:52\n",
-   "checked_at": "2026-12-22T07:45:12+00:00",
+   "description": "Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı | Kamu personel alım ilanları (sayfa 7) | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Güncel kamu personel alım ilanları 283 ilan listeleniyor, 16 tanesi bugün bitiyor. Son güncelleme: 22.12.2026 11:11. Ara Başvuru durumu Başvuru durumu Tüm ilanlar 283 Başvurusu başlayacaklar 0 Bugün bitenler 16 Son başvurusu 3 gün içinde 63 Bugün eklenenler Son 7 günde yayımlanan 140 Öğrenim düzeyi Öğrenim düzeyi Yüksek Lisans / Doktora 120 Lisans 28 Önlisans 14 Ortaöğretim (Lise) 5 Kadro türü Kadro türü Sözleşmeli (4/B) 85 Akademik 75 Memur (657 4/A) 57 Sürekli İşçi 18 Askeri 2 Geçici İşçi 2 İl İl Ankara 48 Istanbul 36 Bursa 7 Antalya 7 Konya 6 Izmir 6 Erzurum 4 Bolu 4 Gaziantep 4 Niğde 3 Mardin 3 Kocaeli 3 Kırklareli 3 Şırnak 3 Kayıtlı aramalarım ( 0 ) Uyguladığınız filtreleri bu tarayıcıda saklayın. Bir aramayı açtığınızda güncel sonuçları görürsünüz. Bildirim gönderilmez. Bu aramayı kaydet 283 ilan Sırala: Son başvuru · En yeni Konya Büyükşehir Belediyesi 246 kişilik memur alımı Konya Büyükşehir Belediyesi Konya 246 kadro Son başvuru 11.02.2027 Memur (657 4/A) Önlisans KPSS 65 Son başvuruya 51 gün Ayrıntı Mersin Büyükşehir Belediyesi 40 kişilik sözleşmeli personel alımı Mersin Büyükşehir Belediyesi Mersin 40 kadro Son başvuru 19.02.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 59 gün Ayrıntı Hazine ve Maliye Bakanlığı 100 kişilik sözleşmeli personel alımı Hazine ve Maliye Bakanlığı Ankara 100 kadro Son başvuru 12.03.2027 Sözleşmeli (4/B) KPSS 80 Son başvuruya 80 gün Ayrıntı Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı İstanbul Kadıköy Belediyesi 31 kişilik sözleşmeli personel alımı İstanbul Kadıköy Belediyesi Istanbul 31 kadro Son başvuru 19.03.2027 Sözleşmeli (4/B) Yüksek Lisans / Doktora KPSS 65 Son başvuruya 87 gün Ayrıntı Hazine ve Maliye Bakanlığı - stajyer muhasebat kontrolörlüğü giriş sınavı Hazine ve Maliye Bakanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı - kapadokya alan başkanlığı 15 sürekli işçi personel alım ilanı Kültür ve Turizm Bakanlığı Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Eskişehir Teknik Üniversitesi Öğretim Üyesi Alım İlanı Eskişehir Teknik Üniversitesi Rektörlüğü Eskişehir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Siirt Üniversitesi Rektörlüğü Öğretim Elemanı Alım İlanı Siirt Üniversitesi Rektörlüğü Siirt Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı 8.939 Sürekli İşçi Alacak Sağlık Bakanlığı Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara KPSS 80 Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğünden Müfettiş Yardımcılığı Giriş Sınavı İlanı Vakıflar Genel Müdürlüğü Ankara KPSS 80 Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Sağlık Bakanlığı - t.c. sağlık bakanlığı taşra teşkilatı hizmet birimlerinde istihdam edilmek üzere 8.939 sürekli işçi alım ilanı Sağlık Bakanlığı Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Ankara Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı 8.Dönem PAEM Sivil Kaynaklı Adayların Giriş Sınav İlanı Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Ankara KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Personel Alım İlanı Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı Nevşehir KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Konya Büyükşehir Belediye Başkanlığı 2 kişilik personel alımı Konya Büyükşehir Belediye Başkanlığı Konya 2 kadro KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı TCDD İşletmesi Genel Müdürlüğü İşçi Alım İlanı TCDD İşletmesi Genel Müdürlüğü Ankara Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğünden Sözleşmeli Personel Alım İlanı Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü Ankara Sözleşmeli (4/B) KPSS 60 Son başvuru tarihi bilinmiyor Ayrıntı Kıyı Emniyeti Genel Müdürlüğünden Daimi İşçi Alım İlanı Kıyı Emniyeti Genel Müdürlüğü Istanbul Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı İzmir Demokrasi Üniversitesi Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı İstanbul Medipol Üniversitesi Rektörlüğü 4 kişilik akademik alımı İstanbul Medipol Üniversitesi Rektörlüğü Istanbul 4 kadro Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı Trabzon Üniversitesi Rektörlüğü Trabzon Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı Nükleer Düzenleme Kurumu Başkanlığı - nükleer düzenleme kurumu personel alımı giriş sınavı ilanı Nükleer Düzenleme Kurumu Başkanlığı Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü - 77 sürekli işçi alımı Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü Sürekli İşçi Son başvuru tarihi bilinmiyor Ayrıntı Devlet Tiyatroları Genel Müdürlüğü - devlet tiyatroları genel müdürlüğü 4/b sözleşmeli personel alımı ilanı Devlet Tiyatroları Genel Müdürlüğü Sözleşmeli (4/B) Son başvuru tarihi bilinmiyor Ayrıntı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Öğretim Üyesi Alım İlanı İzmir Yüksek Teknoloji Enstitüsü Rektörlüğü Izmir Akademik Yüksek Lisans / Doktora Son başvuru tarihi bilinmiyor Ayrıntı Adıyaman Belediye Başkanlığı 2 kişilik memur alımı Adıyaman Belediye Başkanlığı Adıyaman 2 kadro Memur (657 4/A) Son başvuru tarihi bilinmiyor Ayrıntı Mersin Büyükşehir Belediye Başkanlığı 2 kişilik memur alımı Mersin Büyükşehir Belediye Başkanlığı Mersin 2 kadro Memur (657 4/A) KPSS 65 Son başvuru tarihi bilinmiyor Ayrıntı 1 2 3 4 5 6 7 8 9 10 Sık sorulan sorular Bu sayfadaki ilanlar nereden geliyor? İlanlar kurumların resmî duyurularından derlenir ve yaklaşık 15 dakikada bir güncellenir. Her ilanın sayfasında kurum, il, kontenjan, KPSS şartı, öğrenim düzeyi ve son başvuru tarihi ile varsa başvuru veya kaynak bağlantısı bulunur. Son başvuru tarihi geçen ilanlar gösteriliyor mu? Listede başlangıcı yaklaşan, süresi geçmemiş veya tarihi bilinmeyen ilanlar görünür. Süresi dolan ilanların sayfaları arşiv olarak kalır ve üstünde \"süresi doldu\" uyarısı yer alır. İlanları il ve öğrenim düzeyine göre nasıl süzerim? Soldaki süzgeçlerden il, eğitim düzeyi, kadro türü ve son başvuru süresini seçebilirsiniz; her seçimin yanındaki sayı o süzgece uyan ilan sayısıdır. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 11:11\n | Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerle | kamupersonel.com.tr İçeriğe geç kamu personel .com.tr İlanlar Asistan KPSS 2026/2 Tercih listesi Kurumlar Maaş Takvim E-posta uyarısı kur Uyarı kur Ana sayfa İlanlar Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı Son başvuru tarihi bilinmiyor Kısa özet: Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı ilanı için son başvuru tarihi belirtilmemiş. Kadro türü: Sözleşmeli personel (657 sayılı Kanun 4/B). İlan bilgileri Başvuru takvimi Şartlar Nasıl başvurulur Hazırlık Kurum Sık sorulanlar İlan bilgileri Kurum Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü Kadro türü Sözleşmeli (4/B) KPSS şartı Belirtilmemiş Başvuru başlangıcı Bilinmiyor Son başvuru Belirtilmemiş Resmî kurum / başvuru kaynağı İlan metni ve ayrıntılar Başvuru takvimi Bugün Son başvuru tarihi bilinmiyor Başvuru şartları ne anlama geliyor? Sözleşmeli personel (657 sayılı Kanun 4/B) 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli personel alımıdır. Sözleşme süresi, ücret ve çalışma koşulları ilan metninde yer alır; KPSS şartı ve puan türü ilana göre değişir. KPSS durumu İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Puanınızı ÖSYM sonuç sisteminden öğrenebilir, tercih listesi sayfasında geçmiş taban puanlarla karşılaştırabilirsiniz. Nasıl başvurulur? Resmî ilan metnini okuyun. Şartlar, istenen belgeler ve seçim yöntemi (puan sıralaması, sözlü ya da uygulamalı sınav, kura) ilan metninde yazar. Başvuru yolunu belirleyin. Resmî kurum / başvuru kaynağında bu ilanın başvuru yöntemini kontrol edin. Belgelerinizi hazırlayın. Aşağıdaki hazırlık listesine bakın. Formu eksiksiz doldurup gönderin. Bilgilerinizi kimlik ve mezuniyet kayıtlarınızla birebir uyumlu girin; son güne bırakmayın. Onay çıktınızı saklayın ve duyuruları izleyin. Sonuçlar kurumun resmî kanallarından açıklanır. E-posta uyarısı kurarak yeni ilanlardan da haberdar olabilirsiniz. Başvurmadan önce hazırlayın e-Devlet şifreniz ve T.C. kimlik bilgileriniz (birçok başvuru e-Devlet ile doğrulanır) Güncel KPSS sonuç bilgisi (ÖSYM sonuç sisteminden) Mezuniyet bilginiz (e-Devlet / YÖK mezun doğrulaması) İlanda isteniyorsa: adli sicil kaydı, askerlik durumu, sağlık raporu, sertifika, ehliyet ya da deneyim belgesi Başvuru sırasında doldurulacak iletişim ve adres bilgileri Bu liste genel hazırlık içindir; istenen belgeler ilana göre değişir. Kesin liste için resmî ilan metni esastır. Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü hakkında Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü için bu ilanın dışında listelenen başka ilan görünmüyor. Bilgiler kurum duyurularından derlenir; son güncelleme 22.12.2026 11:11. Başvurmadan önce kurumun resmî ilan metnini mutlaka okuyun; yanlış ya da eksik bir alan görürseniz bildirin . Puanın yeter mi? KPSS puanını gir, geçmiş taban puanlarına göre kadroları gör. KPSS puanı Kadroları listele Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü ilanlarını kaçırma Bu kurum yeni ilan açtığında ve son başvuru günü yaklaştığında e-posta gelsin. Günde en çok bir e-posta; hesap gerekmez. E-posta Haber ver Sık sorulan sorular Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü - kpss 2026/2 merkezi yerleştirme ile sözleşmeli personel alımı için son başvuru ne zaman? İlanda son başvuru tarihi belirtilmemiş; kurumun resmî duyurusunu kontrol edin. Bu ilanla kaç kişi alınacak? Alınacak kişi sayısı ilan verisinde belirtilmemiş; kadro dağılımı için kurumun resmî ilan metnine bakın. Başvuru şartları nelerdir? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Kadro türü: Sözleşmeli personel (657 sayılı Kanun 4/B). Yaş, sağlık, askerlik ve belge gibi ek şartlar ilan metninde yer alır. KPSS puanı ne kadar olmalı? İlan verisinde KPSS puanı şartı görünmüyor; bu, KPSS şartı olmadığı anlamına gelmeyebilir, ilan metnini kontrol edin. Sözleşmeli personel (657 sayılı Kanun 4/B) ne demek? 657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli personel alımıdır. Sözleşme süresi, ücret ve çalışma koşulları ilan metninde yer alır; KPSS şartı ve puan türü ilana göre değişir. Nasıl başvurulur? Resmî kurum bağlantısında başvuru yöntemini ve ilan şartlarını kontrol edin. Başvurudan önce resmî ilan metnini okuyun, gerekli belgeleri hazırlayın ve son güne bırakmadan başvurun. Başvurumun alındığını nasıl öğrenirim? Başvuru sisteminin verdiği onay ekranını ya da çıktısını saklayın. Sonuçlar ve sonraki aşamalar kurumun resmî duyurularıyla ve başvuru sistemi üzerinden bildirilir. kamupersonel.com.tr e-posta uyarısı yalnızca yeni ve son günü yaklaşan ilanları haber verir. Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi Genel Müdürlüğü için daha önceki taban puanlar kaç? Bu kurum için ÖSYM merkezî yerleştirme verisinde eşleşen kadro bulunamadı; açıktan alım ilanlarında yerleştirme taban puanı yayımlanmayabilir. Bu sayfadaki bilgiler resmî mi? Hayır. kamupersonel.com.tr bağımsız bir bilgi sitesidir; ilan bilgileri kurum duyurularından derlenir ve resmî kurumlarla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun yayımladığı ilan metnidir. kamu personel .com.tr Kamu personel ilanları ve KPSS yerleştirme verisi. Bağımsız bir bilgi sitesidir; ÖSYM veya başka bir kamu kurumuyla bağlantısı yoktur. Bağlayıcı olan yalnızca kurumun ve Resmî Gazete'nin yayımladığı metinlerdir. İlanlar ve araçlar Açık ilanlar KPSS tercih listesi Memur maaşı hesaplama Sınav takvimi Kariyer asistanı Kayıtlı ilanlarım E-posta uyarısı Taban puanlar Kurumlar, iller, unvanlar Rehber (KPSS, 4/A-4/B) Ankara İstanbul İzmir Büro personeli Bilgi Kaynaklar ve yöntem Gizlilik llms.txt İletişim ve hata bildir © 2026 kamupersonel.com.tr Veriler günceldir: 22.12.2026 11:11\n",
+   "checked_at": "2026-12-22T08:05:23+00:00",
    "kontrol_gerekli": true,
    "akademik": false,
    "puanlar": {},
    "kpss_var": true,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://kamupersonel.com.tr/ilan/940-turkiye-cumhuriyeti-devlet-demiryollari-tasimacilik-anonim-sirketi-gen/",
-   "puan_kontrol_at": "2026-12-22T07:52:35+00:00",
+   "puan_kontrol_at": "2026-12-22T08:11:29+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/513288ed-ed9f-4a87-a746-c7c0b23679ea.png",
    "sonuc_ilani": true,
    "durum": "aktif",
@@ -86643,7 +87193,13 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "egitimler": [
+    "Ön Lisans",
+    "Lisans",
+    "Ortaöğretim"
+   ],
+   "egitim_tahmin": false
   },
   {
    "id": 2964038234,
@@ -97257,8 +97813,8 @@
    },
    "description_full_checked": true,
    "personel_alimi": true,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_link": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
+   "basvuru_tur": "ozel"
   },
   {
    "id": 3332160830,
@@ -107349,6 +107905,21 @@
     ],
     "pozisyon_analiz_surumu": 1
    },
+   "kaynak_baglantilari": [
+    {
+     "source_name": "ilan.gov.tr",
+     "link": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-vakiflar-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
+     "source_url": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-vakiflar-genel-mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani"
+    },
+    {
+     "source_name": "ilan.gov.tr",
+     "link": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-vakiflar-genel-mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
+     "source_url": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-vakiflar-genel-mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani"
+    }
+   ],
+   "diger_kaynaklar": [
+    "ilan.gov.tr"
+   ],
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
    "basvuru_tur": "genel"
   },
@@ -117571,7 +118142,13 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "egitimler": [
+    "Ön Lisans",
+    "Lisans",
+    "Ortaöğretim"
+   ],
+   "egitim_tahmin": false
   },
   {
    "id": 4032410999,
@@ -123055,6 +123632,41 @@
    "puan_kontrol_at": "2026-12-16T01:55:44+00:00",
    "arsiv_nedeni": "Basvuru son tarihi gecti",
    "archived_at": "2026-12-16T01:55:47+00:00"
+  },
+  {
+   "id": 4213277701,
+   "institution": "SAĞLIK BAKANLIĞI",
+   "title": "T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI",
+   "city": "Türkiye geneli",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": "2026-12-22",
+   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+   "source_name": "Kariyer Kapısı",
+   "employment_type": "İşçi",
+   "description": "SAĞLIK BAKANLIĞI - T.C.  SAĞLIK BAKANLIĞI TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE 8.939 SÜREKLİ İŞÇİ ALIM İLANI (Sürekli İşçi) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "checked_at": "2026-12-22T07:57:22+00:00",
+   "logo": "https://kariyerkapisi.gov.tr/UPS/711e0ea5-9aa2-4857-a072-5a859060d3df.png",
+   "akademik": false,
+   "puanlar": {},
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+   "puan_kontrol_at": "2026-12-22T08:11:25+00:00",
+   "personel_alimi": true,
+   "durum": "tarih_belirsiz",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "Kariyer Kapısı",
+     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
+     "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9"
+    }
+   ],
+   "diger_kaynaklar": []
   },
   {
    "id": 4214076365,
