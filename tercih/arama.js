@@ -1,7 +1,7 @@
 (function(){
 "use strict";
-var input=document.getElementById("khGlobalSearch"),box=document.getElementById("khGlobalSearchResults");
-if(!input||!box)return;
+var input=document.getElementById("khGlobalSearch"),box=document.getElementById("khGlobalSearchResults"),modal=document.getElementById("khPickerModal");
+if(!input||!box||!modal)return;
 var data=null,items=[],timer=null,selected=null;
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -34,7 +34,7 @@ function choose(x){
  if(x.type==="condition"||x.type==="certificate")detail+='<p><b>Önemli:</b> Bu açıklama şartın içeriğini gösterir; adayın bu şartı taşıdığı anlamına gelmez. Kılavuzdaki tam metni ve belge geçerliliğini kontrol et.</p>';
  if(x.type==="program")detail+='<p>Program kodunu ve mezuniyet adını diploma/kılavuz üzerinden doğrula.</p>';
  if(x.type==="profession"&&x.extra&&typeof x.extra==="object")detail+='<p>Tercih kodu: '+esc(x.extra.program_code)+' · Kontenjan: '+esc(x.extra.quota)+'</p>';
- if(x.type==="profession"&&document.getElementById("title")){var t=document.getElementById("title");if(!Array.prototype.some.call(t.options,function(o){return o.value===x.title})){var opt=document.createElement("option");opt.value=x.title;opt.textContent=x.title+" · güncel kılavuz";t.appendChild(opt)}t.value=x.title;t.dispatchEvent(new Event("change",{bubbles:true}));}
+ if(x.type==="profession"&&document.getElementById("title")){var t=document.getElementById("title");if(!Array.prototype.some.call(t.options,function(o){return o.value===x.title})){var opt=document.createElement("option");opt.value=x.title;opt.textContent=x.title+" · güncel kılavuz";t.appendChild(opt)}t.value=x.title;t.dispatchEvent(new Event("change",{bubbles:true}));var label=document.getElementById("khTitleSelected");if(label)label.textContent="Seçilen unvan: "+x.title;}
  if(x.type==="profession"&&document.getElementById("autoResults")){detail+='<p>Bu unvanla eşleşen güncel kadrolar ana tercih ekranındaki gerçek kadro listesinde kontrol edilir.</p>';}
  if(x.type==="program"&&document.getElementById("bolum")){var edu=document.getElementById("ogr");if(edu&&x.edu){edu.value=x.edu;edu.dispatchEvent(new Event("change",{bubbles:true}));setTimeout(function(){var s=document.getElementById("bolumSearch"),b=document.getElementById("bolum");if(s){s.value=x.title;s.dispatchEvent(new Event("input",{bubbles:true}))}if(b){b.value=x.code;b.dispatchEvent(new Event("change",{bubbles:true}))}var target=document.getElementById("bolum");if(target)target.scrollIntoView({behavior:"smooth",block:"center"});},180)}}
  if((x.type==="condition"||x.type==="certificate")&&document.getElementById("ekKosulKodlari")){var el=document.getElementById("ekKosulKodlari");detail+='<p>İlgili kod: <b>'+esc(x.code)+'</b>. Kodu yalnızca şartı gerçekten karşılıyorsan aday profiline kendin ekle.</p>';var field=document.getElementById("ekKosulKodlari");field.scrollIntoView({behavior:"smooth",block:"center"});}
@@ -42,6 +42,11 @@ function choose(x){
  if(x.type==="profession"&&!document.getElementById("title"))detail+='<p><a href="./?ara='+encodeURIComponent(x.title)+'">Ana tercih ekranında bu unvanı ara →</a></p>';
  detail+='</div>';var old=box.querySelector(".kh-search-detail");if(old)old.remove();box.insertAdjacentHTML("beforeend",detail);
 }
+function openModal(){modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.classList.add("kh-modal-lock");input.value="";box.innerHTML="<p>Aramak istediğin bölüm, meslek, sertifika veya kodu yaz.</p>";input.focus();render()}
+function closeModal(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true");document.body.classList.remove("kh-modal-lock")}
+document.querySelectorAll("[data-kh-open]").forEach(function(b){b.addEventListener("click",openModal)});
+modal.querySelectorAll("[data-kh-close]").forEach(function(b){b.addEventListener("click",closeModal)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("open"))closeModal()});
 input.addEventListener("input",function(){clearTimeout(timer);timer=setTimeout(render,90)});
 box.addEventListener("click",function(e){var b=e.target.closest("[data-kh-item]");if(!b)return;var x=items[Number(b.dataset.khItem)];if(x)choose(x)});
 fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("catalog");return r.json()}).then(build).then(render).catch(function(){box.innerHTML='<p class="soluk">ÖSYM bölüm ve koşul kataloğu yüklenemedi. Ana tercih ekranındaki bölüm listesi ve kılavuz bağlantılarını kullan.</p>'});
