@@ -1,44 +1,48 @@
 {
- "guncelleme": "2026-12-22T02:06:49+00:00",
- "son_kontrol": "2026-12-22T02:06:49+00:00",
+ "guncelleme": "2026-12-22T02:28:13+00:00",
+ "son_kontrol": "2026-12-22T02:28:13+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 10,
-   "son_basari": "2026-12-22T01:50:42+00:00",
-   "son_deneme": "2026-12-22T01:50:42+00:00",
+   "son_basari": "2026-12-22T02:09:10+00:00",
+   "son_deneme": "2026-12-22T02:09:10+00:00",
    "sayi": 377
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 12,
-   "son_basari": "2026-12-22T01:50:44+00:00",
-   "son_deneme": "2026-12-22T01:50:44+00:00",
+   "son_basari": "2026-12-22T02:09:12+00:00",
+   "son_deneme": "2026-12-22T02:09:12+00:00",
    "sayi": 94
   },
   "MSB Personel Temin": {
    "durum": "hata",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://personeltemin.msb.gov.tr/AnaSayfa/Duyurular",
-   "son_deneme": "2026-12-22T01:50:46+00:00",
+   "son_deneme": "2026-12-22T02:09:14+00:00",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: HTTP Error 403: ",
-   "son_deneme": "2026-12-22T01:50:48+00:00",
+   "son_deneme": "2026-12-22T02:09:16+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
-   "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 18001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_deneme": "2026-12-22T01:51:25+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:09:18+00:00",
+   "son_deneme": "2026-12-22T02:09:18+00:00",
+   "bulunan_baglanti": 17,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "İŞKUR e-Şube Kamu Açık İş İlanları": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:52:20+00:00",
-   "son_deneme": "2026-12-22T01:52:20+00:00",
+   "son_basari": "2026-12-22T02:10:04+00:00",
+   "son_deneme": "2026-12-22T02:10:04+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "sonraki_sayfa": 9,
@@ -51,8 +55,8 @@
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:52:22+00:00",
-   "son_deneme": "2026-12-22T01:52:22+00:00",
+   "son_basari": "2026-12-22T02:10:07+00:00",
+   "son_deneme": "2026-12-22T02:10:07+00:00",
    "bulunan_baglanti": 168,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -60,24 +64,26 @@
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:54:26+00:00",
-   "son_deneme": "2026-12-22T01:54:26+00:00",
+   "son_basari": "2026-12-22T02:12:03+00:00",
+   "son_deneme": "2026-12-22T02:12:03+00:00",
    "bulunan_baglanti": 444,
    "eslesen_baslik": 41,
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_basari": "2026-12-22T01:11:05+00:00",
-   "son_deneme": "2026-12-22T01:55:03+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:12:05+00:00",
+   "son_deneme": "2026-12-22T02:12:05+00:00",
+   "bulunan_baglanti": 228,
+   "eslesen_baslik": 19,
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-22T01:55:06+00:00",
-   "son_deneme": "2026-12-22T01:55:06+00:00",
+   "son_basari": "2026-12-22T02:12:08+00:00",
+   "son_deneme": "2026-12-22T02:12:08+00:00",
    "bulunan_baglanti": 128,
    "eslesen_baslik": 7,
    "sayi": 10
@@ -85,8 +91,8 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:55:07+00:00",
-   "son_deneme": "2026-12-22T01:55:07+00:00",
+   "son_basari": "2026-12-22T02:12:10+00:00",
+   "son_deneme": "2026-12-22T02:12:10+00:00",
    "bulunan_baglanti": 360,
    "eslesen_baslik": 6,
    "sayi": 8
@@ -94,8 +100,8 @@
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:55:09+00:00",
-   "son_deneme": "2026-12-22T01:55:09+00:00",
+   "son_basari": "2026-12-22T02:12:11+00:00",
+   "son_deneme": "2026-12-22T02:12:11+00:00",
    "bulunan_baglanti": 220,
    "eslesen_baslik": 2,
    "sayi": 2
@@ -103,8 +109,8 @@
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:55:11+00:00",
-   "son_deneme": "2026-12-22T01:55:11+00:00",
+   "son_basari": "2026-12-22T02:12:14+00:00",
+   "son_deneme": "2026-12-22T02:12:14+00:00",
    "bulunan_baglanti": 193,
    "eslesen_baslik": 12,
    "sayi": 8
@@ -112,8 +118,8 @@
   "Millî Eğitim Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:55:12+00:00",
-   "son_deneme": "2026-12-22T01:55:12+00:00",
+   "son_basari": "2026-12-22T02:12:15+00:00",
+   "son_deneme": "2026-12-22T02:12:15+00:00",
    "bulunan_baglanti": 51,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -121,65 +127,64 @@
   "Gelir İdaresi Başkanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T01:55:13+00:00",
-   "son_deneme": "2026-12-22T01:55:13+00:00",
-   "bulunan_baglanti": 1,
+   "son_basari": "2026-12-22T02:12:17+00:00",
+   "son_deneme": "2026-12-22T02:12:17+00:00",
+   "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-22T01:55:14+00:00",
-   "son_deneme": "2026-12-22T01:55:14+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-22T02:12:20+00:00",
+   "son_deneme": "2026-12-22T02:12:20+00:00",
+   "bulunan_baglanti": 108,
+   "eslesen_baslik": 4,
    "sayi": 7
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T01:56:35+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-22T02:13:23+00:00",
    "sayi": 1
   },
   "TPAO Resmî Duyurular": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T01:57:24+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-22T02:14:17+00:00",
    "sayi": 0
   },
   "PTT": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T01:58:45+00:00",
+   "son_deneme": "2026-12-22T02:15:38+00:00",
    "sayi": 0
   },
   "Eti Maden": {
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-19T15:21:06+00:00",
-   "son_deneme": "2026-12-22T01:58:49+00:00",
+   "son_deneme": "2026-12-22T02:15:42+00:00",
    "sayi": 12
   },
   "BOTAŞ": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T02:00:10+00:00",
+   "son_deneme": "2026-12-22T02:17:03+00:00",
    "sayi": 0
   },
   "EÜAŞ": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-22T02:00:16+00:00",
+   "son_deneme": "2026-12-22T02:17:10+00:00",
    "sayi": 0
   },
   "Et ve Süt Kurumu (ESK)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:00:18+00:00",
-   "son_deneme": "2026-12-22T02:00:18+00:00",
+   "son_basari": "2026-12-22T02:17:12+00:00",
+   "son_deneme": "2026-12-22T02:17:12+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 4,
    "sayi": 4
@@ -188,204 +193,281 @@
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-20T01:46:15+00:00",
-   "son_deneme": "2026-12-22T02:00:21+00:00",
+   "son_deneme": "2026-12-22T02:17:15+00:00",
    "sayi": 0
   },
   "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar",
-   "son_basari": "2026-12-22T01:16:06+00:00",
-   "son_deneme": "2026-12-22T02:00:21+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:16+00:00",
+   "son_deneme": "2026-12-22T02:17:16+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 60,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 50
   },
   "Rekabet Kurumu Sınav Duyuruları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:00:22+00:00",
-   "son_deneme": "2026-12-22T02:00:22+00:00",
+   "son_basari": "2026-12-22T02:17:18+00:00",
+   "son_deneme": "2026-12-22T02:17:18+00:00",
    "bulunan_baglanti": 95,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 2 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=2",
-   "son_basari": "2026-12-22T01:16:08+00:00",
-   "son_deneme": "2026-12-22T02:00:23+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:18+00:00",
+   "son_deneme": "2026-12-22T02:17:18+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 53
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=3",
-   "son_basari": "2026-12-22T01:16:08+00:00",
-   "son_deneme": "2026-12-22T02:00:23+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:18+00:00",
+   "son_deneme": "2026-12-22T02:17:18+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 34
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=4",
-   "son_basari": "2026-12-22T01:16:08+00:00",
-   "son_deneme": "2026-12-22T02:00:23+00:00",
+   "durum": "tamam",
+   "yeni": 1,
+   "son_basari": "2026-12-22T02:17:18+00:00",
+   "son_deneme": "2026-12-22T02:17:18+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 60,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 32
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 5 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=5",
-   "son_basari": "2026-12-22T01:16:09+00:00",
-   "son_deneme": "2026-12-22T02:00:23+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:19+00:00",
+   "son_deneme": "2026-12-22T02:17:19+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 32
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 6 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=6",
-   "son_basari": "2026-12-22T01:16:09+00:00",
-   "son_deneme": "2026-12-22T02:00:23+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:19+00:00",
+   "son_deneme": "2026-12-22T02:17:19+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 66,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 24
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=7",
-   "son_basari": "2026-12-22T01:16:09+00:00",
-   "son_deneme": "2026-12-22T02:00:24+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:19+00:00",
+   "son_deneme": "2026-12-22T02:17:19+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 44,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 63
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 8 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=8",
-   "son_basari": "2026-12-22T01:16:09+00:00",
-   "son_deneme": "2026-12-22T02:00:24+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:20+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 54,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 56
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=9",
-   "son_basari": "2026-12-22T01:16:10+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:20+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 66,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 10 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=10",
-   "son_basari": "2026-12-22T01:16:10+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:20+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
+   "bulunan_baglanti": 78,
+   "eslesen_baslik": 6,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
    "sayi": 32
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
    "sayi": 25
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
    "sayi": 19
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 4": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
    "sayi": 22
   },
   "memurlar.net KPSS-B ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T02:00:25+00:00",
+   "son_deneme": "2026-12-22T02:17:20+00:00",
    "sayi": 3
   },
   "memurlar.net KPSS-B ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-22T02:00:26+00:00",
+   "son_deneme": "2026-12-22T02:17:21+00:00",
    "sayi": 0
   },
   "memurlar.net KPSS-B ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T02:00:26+00:00",
+   "son_deneme": "2026-12-22T02:17:21+00:00",
    "sayi": 3
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T02:00:26+00:00",
+   "son_deneme": "2026-12-22T02:17:21+00:00",
    "sayi": 16
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-22T02:00:26+00:00",
+   "son_deneme": "2026-12-22T02:17:21+00:00",
    "sayi": 18
   },
   "ASELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "DNSError: Failed to perform, curl: (6) Could not resolve host: kariyer.aselsan.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:00:26+00:00",
+   "son_deneme": "2026-12-22T02:17:21+00:00",
    "sayi": 0
   },
   "TUSAŞ Kariyer": {
-   "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 15001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T02:00:56+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:23+00:00",
+   "son_deneme": "2026-12-22T02:17:23+00:00",
+   "bulunan_baglanti": 110,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "ROKETSAN Kariyer": {
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 15001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:01:27+00:00",
+   "son_deneme": "2026-12-22T02:17:26+00:00",
    "sayi": 0
   },
   "HAVELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 15001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:01:57+00:00",
+   "son_deneme": "2026-12-22T02:17:30+00:00",
    "sayi": 0
   },
   "Savunma Sanayii Başkanlığı (SSB)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:01:59+00:00",
-   "son_deneme": "2026-12-22T02:01:59+00:00",
+   "son_basari": "2026-12-22T02:17:33+00:00",
+   "son_deneme": "2026-12-22T02:17:33+00:00",
    "bulunan_baglanti": 186,
    "eslesen_baslik": 3,
    "sayi": 2
   },
-  "Polis Akademisi Duyuruları": {
-   "durum": "hata",
-   "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-22T02:02:02+00:00",
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:41+00:00",
+   "son_deneme": "2026-12-22T02:17:41+00:00",
+   "bulunan_baglanti": 35,
+   "eslesen_baslik": 1,
+   "sayi": 2
+  },
+  "TCDD": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:42+00:00",
+   "son_deneme": "2026-12-22T02:17:42+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
-  "Orman Genel Müdürlüğü": {
-   "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-22T02:02:43+00:00",
+  "DHMİ": {
+   "durum": "tamam",
+   "yeni": 1,
+   "son_basari": "2026-12-22T02:17:48+00:00",
+   "son_deneme": "2026-12-22T02:17:48+00:00",
+   "bulunan_baglanti": 142,
+   "eslesen_baslik": 1,
+   "sayi": 0
+  },
+  "TÜİK": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:51+00:00",
+   "son_deneme": "2026-12-22T02:17:51+00:00",
+   "bulunan_baglanti": 204,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "Merkez Bankası": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:17:56+00:00",
+   "son_deneme": "2026-12-22T02:17:56+00:00",
+   "bulunan_baglanti": 92,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "Devlet Su İşleri": {
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-20T19:19:39+00:00",
+   "son_deneme": "2026-12-22T02:18:37+00:00",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:02:44+00:00",
-   "son_deneme": "2026-12-22T02:02:44+00:00",
+   "son_basari": "2026-12-22T02:18:39+00:00",
+   "son_deneme": "2026-12-22T02:18:39+00:00",
    "bulunan_baglanti": 96,
    "eslesen_baslik": 3,
    "sayi": 3
@@ -393,8 +475,8 @@
   "Sosyal Güvenlik Kurumu": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:02:46+00:00",
-   "son_deneme": "2026-12-22T02:02:46+00:00",
+   "son_basari": "2026-12-22T02:18:41+00:00",
+   "son_deneme": "2026-12-22T02:18:41+00:00",
    "bulunan_baglanti": 93,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -404,14 +486,14 @@
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-19T00:09:16+00:00",
-   "son_deneme": "2026-12-22T02:03:27+00:00",
+   "son_deneme": "2026-12-22T02:19:22+00:00",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:03:28+00:00",
-   "son_deneme": "2026-12-22T02:03:28+00:00",
+   "son_basari": "2026-12-22T02:19:23+00:00",
+   "son_deneme": "2026-12-22T02:19:23+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -420,8 +502,8 @@
   "Ticaret Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:03:32+00:00",
-   "son_deneme": "2026-12-22T02:03:32+00:00",
+   "son_basari": "2026-12-22T02:19:34+00:00",
+   "son_deneme": "2026-12-22T02:19:34+00:00",
    "bulunan_baglanti": 198,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -430,8 +512,8 @@
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:03:33+00:00",
-   "son_deneme": "2026-12-22T02:03:33+00:00",
+   "son_basari": "2026-12-22T02:19:36+00:00",
+   "son_deneme": "2026-12-22T02:19:36+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -440,8 +522,8 @@
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-22T02:03:56+00:00",
-   "son_deneme": "2026-12-22T02:03:56+00:00",
+   "son_basari": "2026-12-22T02:19:59+00:00",
+   "son_deneme": "2026-12-22T02:19:59+00:00",
    "bulunan_baglanti": 113,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -449,177 +531,192 @@
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-18T17:29:05+00:00",
-   "son_deneme": "2026-12-22T02:04:36+00:00",
+   "son_deneme": "2026-12-22T02:20:42+00:00",
    "sayi": 0
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
    "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:21:24+00:00",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:20:50+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:21:30+00:00",
+   "son_deneme": "2026-12-22T02:21:30+00:00",
+   "bulunan_baglanti": 578,
+   "eslesen_baslik": 2,
    "sayi": 7
   },
   "Hazine ve Maliye Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:20:52+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:21:32+00:00",
+   "son_deneme": "2026-12-22T02:21:32+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T16:54:01+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:21:35+00:00",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:20:58+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:21:38+00:00",
+   "son_deneme": "2026-12-22T02:21:38+00:00",
+   "bulunan_baglanti": 416,
+   "eslesen_baslik": 6,
    "sayi": 3
   },
   "YÖK / Üniversiteler İdari Personel": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:21:02+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:21:41+00:00",
+   "son_deneme": "2026-12-22T02:21:41+00:00",
+   "bulunan_baglanti": 189,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:21:04+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "yeni": 7,
+   "son_basari": "2026-12-22T02:21:43+00:00",
+   "son_deneme": "2026-12-22T02:21:43+00:00",
+   "bulunan_baglanti": 80,
+   "eslesen_baslik": 9,
    "sayi": 2
   },
   "TBMM": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-22T01:21:06+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:21:45+00:00",
+   "son_deneme": "2026-12-22T02:21:45+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T17:01:43+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-19T19:12:12+00:00",
+   "son_deneme": "2026-12-22T02:22:26+00:00",
    "sayi": 1
   },
-  "Tapu ve Kadastro Genel Müdürlüğü": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 2
-  },
-  "TCDD": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T23:57:12+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+  "Orman Genel Müdürlüğü": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:22:28+00:00",
+   "son_deneme": "2026-12-22T02:22:28+00:00",
+   "bulunan_baglanti": 40,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
-  },
-  "DHMİ": {
-   "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T23:57:17+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 0
-  },
-  "TÜİK": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T23:57:20+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 0
-  },
-  "Merkez Bankası": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T23:57:24+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 0
-  },
-  "TEİAŞ": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T05:53:02+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 4
   },
   "TÜRASAŞ": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:31:37+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 8
+   "yeni": 26,
+   "son_basari": "2026-12-22T02:22:30+00:00",
+   "son_deneme": "2026-12-22T02:22:30+00:00",
+   "bulunan_baglanti": 136,
+   "eslesen_baslik": 39,
+   "sayi": 34
   },
   "Türkiye Kömür İşletmeleri (TKİ)": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:31:59+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-22T02:22:49+00:00",
+   "son_deneme": "2026-12-22T02:22:49+00:00",
+   "bulunan_baglanti": 36,
+   "eslesen_baslik": 1,
    "sayi": 1
   },
   "Türkiye Şeker Fabrikaları (TÜRKŞEKER)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:32:01+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_basari": "2026-12-22T01:00:30+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:32:02+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_basari": "2026-12-22T01:00:32+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 11
   },
   "İkincil ilan keşfi – Künbilge (resmî gazete ilanları)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 138
   },
   "İkincil ilan keşfi – Memurlar.net": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 11
   },
   "İŞKUR Resmî Duyurular": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:13:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_basari": "2026-12-22T01:00:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "KariyerİBB – İBB ve iştirakleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-15T22:59:56+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_basari": "2026-12-21T23:41:34+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:13:44+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_basari": "2026-12-22T01:00:36+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
+   "sayi": 0
+  },
+  "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-22T01:00:37+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
+   "sayi": 1
+  },
+  "Jandarma Personel Temin Sistemi": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-22T01:00:38+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
+   "sayi": 0
+  },
+  "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
+   "durum": "tamam",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-22T01:00:40+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
+   "sayi": 5
+  },
+  "Polis Akademisi Duyuruları": {
+   "durum": "eski",
+   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "son_basari": "2026-12-15T22:59:56+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
@@ -647,295 +744,295 @@
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:29+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Kıyı Emniyeti Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:30+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 11
   },
   "Makine ve Kimya Endüstrisi (MKE) Hizmet Alımı İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:53+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "TİKA Personel Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T03:45:55+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 1
   },
   "Ziraat Bankası İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:33:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Halkbank Kariyer Fırsatları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "VakıfBank Kariyer İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:24:52+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "BDDK İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "RTÜK Personel ve Sınav Duyuruları": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:25:05+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 3
   },
   "İçişleri Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:44+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 1
   },
   "Cumhurbaşkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Anayasa Mahkemesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Danıştay": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:46+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Hâkimler ve Savcılar Kurulu (HSK)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:47+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "EPDK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:48+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "BTK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:49+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Meteoroloji Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T20:34:13+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Türk Standartları Enstitüsü (TSE)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Türk Patent ve Marka Kurumu": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "KOSGEB": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "TOKİ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Göç İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "KYK (Yurtlar Genel Müdürlüğü)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Maden Tetkik ve Arama (MTA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Yurtdışı Türkler ve Akraba Topluluklar (YTB)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Ulusal Ajans": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "TRT Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Türksat Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Halkbank İnsan Kaynakları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Ankara Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "İzmir Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Bursa Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Antalya Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "İstanbul Kalkınma Ajansı (İSTKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "İzmir Kalkınma Ajansı (İZKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Ankara Kalkınma Ajansı (ANKARAKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 0
   },
   "İkincil ilan keşfi – Kariyer Ağacı (belediye ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T14:16:24+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 62
   },
   "İkincil ilan keşfi – Kariyer Ağacı (kamu işçi ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:18+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 78
   },
   "İkincil ilan keşfi – Devlet.tc": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:19+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 1
   },
   "İkincil ilan keşfi – Kadro Atlası": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:20+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
    "sayi": 56
   },
-  "Devlet Su İşleri": {
+  "TEİAŞ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-20T19:19:39+00:00",
-   "son_deneme": "2026-12-22T02:04:35+00:00",
-   "sayi": 0
+   "son_basari": "2026-12-21T05:53:02+00:00",
+   "son_deneme": "2026-12-22T02:22:48+00:00",
+   "sayi": 4
   },
   "ÖSYM Duyurular": {
    "durum": "pasif",
@@ -19729,7 +19826,8 @@
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
      "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Belirlenen boy ve kilo kriterlerini karşılamak"
+     "Belirtilen boy ve kilo kriterlerini karşılamak",
+     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
     ],
     "belge_zorunlu": [
      "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
@@ -19747,11 +19845,11 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilo kriterlerini sağlamak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
+       "Sağlık kurulu raporu almak"
       ]
      },
      {
@@ -19764,11 +19862,11 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak",
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilo kriterlerini sağlamak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
+       "Sağlık kurulu raporu almak"
       ]
      }
     ],
@@ -21746,9 +21844,126 @@
      "source_name": "TÜRASAŞ",
      "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-duyurusu/218",
      "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-duyurusu",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=1",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=2",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=3",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=4",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=6",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=7",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=8",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=9",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=10",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=11",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=12",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=13",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=14",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=15",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=16",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=17",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=18",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=19",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=20",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=21",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=22",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/basin/duyurular?page=23",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "TÜRASAŞ"
+   ],
    "kpss_var": true,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-duyurusu/218",
@@ -31011,7 +31226,7 @@
     "kpss_turu": "P3",
     "taban_puan": "75",
     "yas_siniri": "belirtilmemis",
-    "ehliyet": "En az (B) sınıfı",
+    "ehliyet": "En az B sınıfı",
     "deneyim": "belirtilmemis",
     "kontenjan": "1",
     "ozel_sartlar": [
@@ -31037,8 +31252,7 @@
        "Geomatik mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "Lisans düzeyinde ilgili bölümlerden mezun olmak",
-       "En az (B) sınıfı sürücü belgesine sahip olmak",
+       "En az B sınıfı sürücü belgesine sahip olmak",
        "KPSS P3 puan türünden en az 75 puan almış olmak"
       ]
      }
@@ -33712,9 +33926,16 @@
      "source_name": "TÜRASAŞ",
      "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu/224",
      "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "TÜRASAŞ"
+   ],
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu/224",
@@ -49715,7 +49936,28 @@
    "egitimler": [
     "Lisans"
    ],
-   "egitim_tahmin": false
+   "egitim_tahmin": false,
+   "ai": {
+    "ozet": "Et ve Süt Kurumu, 4857 sayılı kanun kapsamında engelli, eski hükümlü ve terörle mücadelede yaralanan sürekli işçi statüsünde personel alımı yapacaktır.",
+    "bolum": "belirtilmemis",
+    "egitim": "belirtilmemis",
+    "kpss_turu": "belirtilmemis",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "belirtilmemis",
+    "ozel_sartlar": [
+     "4857 sayılı İş Kanunu hükümlerine tabi olmak",
+     "Engelli statüsünde olmak",
+     "Eski hükümlü statüsünde olmak",
+     "Terörle mücadelede malul sayılmayacak şekilde yaralanmış olmak"
+    ],
+    "belge_zorunlu": [],
+    "belge_avantaj": [],
+    "pozisyonlar": [],
+    "pozisyon_analiz_surumu": 1
+   }
   },
   {
    "id": 1745633114,
@@ -81510,9 +81752,16 @@
      "source_name": "TÜRASAŞ",
      "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi--noter-kurasi-duyurusu/220",
      "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi--noter-kurasi-duyurusu",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "TÜRASAŞ"
+   ],
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-eski-hukumlu-surekli-isci-alimi--noter-kurasi-duyurusu/220",
@@ -90895,11 +91144,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "5",
     "ozel_sartlar": [
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak.",
-     "Arşiv araştırması sonucu olumlu olmak.",
-     "Erkek adaylar için askerlik ile ilişiği bulunmamak.",
-     "Nöbet usulü çalışmaya engel durumu bulunmamak.",
-     "Görevini yapmaya engel sağlık sorunu bulunmamak."
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+     "Arşiv araştırması sonucu olumlu olmak",
+     "Erkek adaylar için askerlik ile ilişiği bulunmamak",
+     "Nöbet usulü çalışmaya engel durumu bulunmamak",
+     "Görevini yapmaya engel sağlık sorunu bulunmamak"
     ],
     "belge_zorunlu": [
      "Klinik Psikoloji Alanında Yüksek Lisans belgesi"
@@ -90916,7 +91165,7 @@
       "yer": "Erzurum",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Klinik Psikoloji alanında yüksek lisans yapmış olmak."
+       "Klinik Psikoloji alanında yüksek lisans yapmış olmak"
       ]
      }
     ],
@@ -99529,9 +99778,16 @@
      "source_name": "TÜRASAŞ",
      "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu/223",
      "source_url": "https://www.turasas.gov.tr/basin/duyurular"
+    },
+    {
+     "source_name": "TÜRASAŞ",
+     "link": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu",
+     "source_url": "https://www.turasas.gov.tr/basin/duyurular"
     }
    ],
-   "diger_kaynaklar": [],
+   "diger_kaynaklar": [
+    "TÜRASAŞ"
+   ],
    "kpss_var": false,
    "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_url": "https://www.turasas.gov.tr/duyurudetay/turasas-eskisehir-bolge-mudurlugu-engelli-surekli-isci-alimi-sozlu-sinav-sonucu-duyurusu/223",
