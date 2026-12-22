@@ -62,12 +62,12 @@ function yer(){
  ar.style.left=ax+"px";ar.style[alta?"top":"bottom"]="-7px";ar.style[alta?"bottom":"top"]="auto";
 }
 function kaydir(st){
- if(st.top){window.scrollTo({top:0,behavior:"instant"});return}
- if(!mobil()){cur.scrollIntoView({block:"center",behavior:"instant"});return}
+ if(st.top){window.scrollTo({top:0,behavior:"auto"});return}
+ if(!mobil()){cur.scrollIntoView({block:"center",behavior:"auto"});return}
  // mobilde açıklama kartı altta durur; öğeyi başlığın hemen altına getir
  var h=document.querySelector("header.ust"),hh=h?h.offsetHeight:56;
  var y=cur.getBoundingClientRect().top+window.pageYOffset-hh-14;
- window.scrollTo({top:Math.max(0,y),behavior:"instant"});
+ window.scrollTo({top:Math.max(0,y),behavior:"auto"});
 }
 function goster(yon){
  if(idx<0)idx=0;
@@ -102,7 +102,7 @@ function basla(m){
  if(ov)return;
  css();mod=m||"tam";idx=0;list=secim(mod);
  if(!list.length)return;
- window.scrollTo({top:0,behavior:"instant"});
+ window.scrollTo({top:0,behavior:"auto"});
  ov=document.createElement("div");ov.className="kt-ov";hole=document.createElement("div");hole.className="kt-hole";ov.appendChild(hole);
  tip=document.createElement("div");tip.className="kt-tip";tip.setAttribute("role","dialog");tip.setAttribute("aria-label","Site turu");tip.setAttribute("aria-live","polite");
  document.body.appendChild(ov);document.body.appendChild(tip);
@@ -129,7 +129,8 @@ function otomatik(){
 function menu(){
  var nav=document.getElementById("mnTakvim");if(!nav||document.getElementById("mnTur"))return;
  var b=document.createElement("button");b.type="button";b.id="mnTur";b.textContent="Site turunu göster";
- b.onclick=function(){var d=nav.closest("details");if(d)d.open=false;basla("tam")};
+ b.setAttribute("aria-label","KamuHavuzu site turunu başlat");
+ b.onclick=function(e){if(e)e.preventDefault();var d=nav.closest("details");if(d)d.open=false;setTimeout(function(){try{basla("tam")}catch(err){console.error("Site turu açılamadı",err)}},120)};
  nav.parentNode.insertBefore(b,nav.nextSibling);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){menu();otomatik()});else{menu();otomatik()}
