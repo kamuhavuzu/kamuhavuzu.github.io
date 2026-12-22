@@ -5,8 +5,20 @@ var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(functi
 function refreshPrograms(){
  var list=$("bolum"),edu=$("ogr").value;if(!list)return;
  var table=(catalogs.programs&&catalogs.programs[edu])||{},keys=Object.keys(table).sort(function(a,b){return norm(table[a]).localeCompare(norm(table[b]))});
- list.innerHTML='<option value="">Önce öğrenim düzeyini seç</option>'+keys.map(function(code){return '<option value="'+esc(code)+'">'+esc(table[code])+'</option>'}).join("")+'<option value="__manual__">Listede yok – bölümümü kendim yazacağım</option>';
+ list.dataset.programOptions=JSON.stringify(keys.map(function(code){return{code:code,name:table[code]}}));
+ filterPrograms();
  $("bolumManualWrap").hidden=true;$("bolumManual").value="";
+}
+function filterPrograms(){
+ var list=$("bolum"),search=$("bolumSearch"),info=$("bolumSearchInfo");if(!list)return;
+ var all=[];try{all=JSON.parse(list.dataset.programOptions||"[]")}catch(e){}
+ var q=norm(search?search.value:"");var current=list.value;
+ var matches=all.filter(function(x){return !q||norm(x.name).indexOf(q)>=0||String(x.code).indexOf(q)>=0});
+ list.innerHTML=(q?'<option value="">'+(matches.length?"Eşleşen bölümü seç":"Eşleşen bölüm bulunamadı")+"</option>":'<option value="">Önce öğrenim düzeyini seç / bölüm seç</option>')+
+  matches.map(function(x){return '<option value="'+esc(x.code)+'"'+(x.code===current?" selected":"")+">'+esc(x.name)+" · "+esc(x.code)+"</option>"}).join("")+
+  '<option value="__manual__">Listede yok – bölümümü kendim yazacağım</option>';
+ if(current&&matches.some(function(x){return x.code===current}))list.value=current;
+ if(info)info.textContent=q?(matches.length?matches.length+" bölüm eşleşti. Listeden doğru programı seç.":"Eşleşme yok. Bölümün listede yoksa alttaki kendim yazacağım seçeneğini kullan."):"Bölüm adını arama kutusuna yaz; yalnızca eşleşen ÖSYM programları gösterilsin.";
 }
 
 function norm(s){return String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
@@ -261,6 +273,7 @@ function sortRows(a,b){
 }
 
 $("bolum").addEventListener("change",function(){var manual=this.value==="__manual__";$("bolumManualWrap").hidden=!manual;if(manual)$("bolumManual").focus()});
+$("bolumSearch").addEventListener("input",function(){filterPrograms()});
 $("autoBuild").addEventListener("click",build);
 ["ogr","puan","bolum","bolumManual","bolum1","bolum2","bolum3"].forEach(function(id){var el=$(id);if(el)el.addEventListener("input",clearInputErrors),el.addEventListener("change",clearInputErrors)});
 $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=[];$("autoResults").innerHTML="";$("autoSummary").textContent="Liste temizlendi."});
