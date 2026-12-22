@@ -1120,6 +1120,18 @@ $('yeniler').addEventListener('click',e=>{
   listeTik(e);
 });
 $('mnIller').addEventListener('click',()=>{iller=!iller;$('iller').classList.toggle('acik',iller);listele();if(iller)ilanlaraKaydir()});
+/* Şehir kartına dokunulduğunda ilgili ilin ilanlarını doğrudan filtrele. */
+document.addEventListener('click',e=>{
+  const sec=e.target.closest('#iller [data-il]');if(!sec)return;
+  const sehir=sec.getAttribute('data-il');if(!sehir)return;
+  $('fSehir').value=sehir;iller=false;$('iller').classList.remove('acik');
+  kaydet();gorunen=SAYFA;durumFiltre='hepsi';listele();ilanlaraKaydir();
+});
+/* Mobil menüde bir hedefe/işleme basılınca menüyü kapat; bağlantının kendi işi devam etsin. */
+document.addEventListener('click',e=>{
+  const menuItem=e.target.closest('.menu-katalog .menu a, .menu-katalog .menu button');if(!menuItem)return;
+  const details=menuItem.closest('details.menu-katalog');if(details)details.open=false;
+});
 $('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
 
