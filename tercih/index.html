@@ -260,6 +260,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
   <h2>1) Aday bilgilerini doldur</h2>
   <div class="form-guide"><strong>Nasıl dolduracağım?</strong><span><i class="guide-dot required-dot"></i> Kırmızı etiketli alanlar zorunlu — mutlaka doldur.</span><span><i class="guide-dot optional-dot"></i> Gri etiketli alanlar isteğe bağlı — bilmiyorsan boş bırakabilirsin.</span></div>
 
+  <div id="relevantQuestions" class="relevant-questions">Önce öğrenim düzeyini ve mezuniyet programını seç. Sorular, eşleşen gerçek kadroların koşullarına göre gösterilecek.</div>
   <div class="wizard-shell" id="kpssWizard">
     <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL TERCİH ASİSTANI</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
     <div class="wizard-progress" id="wizardProgress"><i></i></div>
@@ -296,10 +297,11 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
     <div><label for="il">Gitmek istediğin iller <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="il" placeholder="örn. Ankara, İzmir, Eskişehir"></div>
     <div><label for="limit">En fazla tercih sayısı <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="limit" type="number" min="1" max="30" step="1" value="30"></div>
   </div>
-  <label>Sertifika / belgelerin</label>
-  <div class="chips" id="sert"></div>
-  <label for="not">Dikkat etmem gereken özel şart (askerlik, boy-kilo, engel durumu vb.)</label>
-  <input id="not" placeholder="İstersen yaz; kılavuzdaki şartları senin kontrol etmen gerekir.">
+  <div id="certWrap"><label>Sertifika / belgelerin</label>
+  <div class="chips" id="sert"></div></div>
+  <div id="dynamicCodeChecks" class="dynamic-code-checks"></div>
+  <div id="noteWrap"><label for="not">Kılavuzda ayrıca kontrol etmem gereken özel durum</label>
+  <input id="not" placeholder="Yalnızca ilgili kadroların özel şartları için not ekle."></div>
   <p class="soluk" id="rekabet"></p>
 </section>
 
@@ -365,6 +367,9 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 
 <style>
 #autoKpss [hidden]{display:none!important}
+#s1 [hidden]{display:none!important}
+.relevant-questions{background:#eef8f5;border:1px solid #cfe7df;border-radius:12px;padding:12px 14px;margin:12px 0;color:#315b56;font-size:13px;line-height:1.55}
+.dynamic-code-checks{margin:12px 0}.dynamic-code-option{display:flex!important;gap:8px;align-items:flex-start;background:#f8fbfa;border:1px solid #dceae6;border-radius:10px;padding:10px 12px;margin:7px 0!important;font-size:13px!important}.dynamic-code-option input{width:auto!important;min-height:auto!important;margin-top:4px}
 #autoKpss .auto-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .auto-plan{background:#f4fbf9;border:1px solid #dcebe7;border-radius:14px;padding:15px;margin:14px 0}
 .auto-plan h3{margin:0 0 5px;color:#245451}
