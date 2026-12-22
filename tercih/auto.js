@@ -24,7 +24,7 @@ function updateRelevantQuestions(){
  var keys=Object.keys(codes),texts=keys.map(function(c){return norm(descs[c]||qual[c]||"")}),all=texts.join(" ");
  var needs={
   cinsiyet:keys.some(function(c){return c==="1101"||c==="1103"})||all.indexOf("cinsiyet")>=0,
-  yas:all.indexOf("yas")>=0&&/\\d/.test(texts.join(" ")),
+  yas:all.indexOf("yas")>=0&&/\d/.test(texts.join(" ")),
   vatandas:all.indexOf("vatandasi")>=0||all.indexOf("vatandas olmak")>=0,
   askerlik:all.indexOf("askerlik")>=0,
   guvenlik:keys.some(function(c){return ["6551","7303","7304","7774"].indexOf(c)>=0})||all.indexOf("guvenlik gorevlisi kimlik")>=0,
@@ -38,7 +38,7 @@ function updateRelevantQuestions(){
  document.querySelectorAll("#sert label").forEach(function(label){
   var input=label.querySelector("input[data-s]"),key=input&&input.dataset.s,related=certMap[key]||[];
   var visible=related.some(function(c){return !!codes[c]});
-  if(["op","ilk","src","yd"].indexOf(key)>=0)visible=keys.some(function(c){var t=norm(descs[c]||qual[c]||"");return key==="op"?t.indexOf("operator belgesi")>=0:key==="ilk"?t.indexOf("ilk yardim")>=0:key==="src"?t.indexOf("src")>=0:t.indexOf("yabanci dil")>=0||/^69\\d\\d$/.test(c)||/^70\\d\\d$/.test(c)||/^71\\d\\d$/.test(c)});
+  if(["op","ilk","src","yd"].indexOf(key)>=0)visible=keys.some(function(c){var t=norm(descs[c]||qual[c]||"");return key==="op"?t.indexOf("operator belgesi")>=0:key==="ilk"?t.indexOf("ilk yardim")>=0:key==="src"?t.indexOf("src")>=0:t.indexOf("yabanci dil")>=0||/^69\d\d$/.test(c)||/^70\d\d$/.test(c)||/^71\d\d$/.test(c)});
   label.hidden=!visible;
  });
  var certWrap=$("certWrap");if(certWrap)certWrap.hidden=!Array.prototype.some.call(document.querySelectorAll("#sert label"),function(x){return !x.hidden});
@@ -50,7 +50,7 @@ function updateRelevantQuestions(){
  if(dynamic){
   dynamic.innerHTML=manualCodes.length?'<p class="soluk"><b>Bu bölüm/programla eşleşen diğer özel şartlar</b><br>Yalnızca aşağıdaki şartları gerçekten taşıyorsan işaretle. Belirsiz 73xx ve kurum özel şartları ayrıca kılavuz kontrolü gerektirir.</p>'+manualCodes.map(function(x){return '<label class="dynamic-code-option"><input type="checkbox" data-dynamic-code="'+esc(x.code)+'"> <b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</label>'}).join(""):"";
  }
- var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return /^73\\d\\d$/.test(c)});
+ var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return /^73\d\d$/.test(c)});
  var info=$("relevantQuestions");
  if(info)info.innerHTML=rows.length?'<b>'+rows.length+' eşleşen kadro satırında</b> gerekli olabilecek sorular belirlendi. Yalnızca bu kadroların nitelik/özel koşullarında geçen alanlar gösterilir. Başka bir bölüm seçersen sorular yeniden düzenlenir.':"Bu bölüm için kılavuzda eşleşen kadro bulunamadı. Bölüm/program kodunu kontrol et; eşleşme olmadan ilgisiz sorular gösterilmeyecek.";
  questionState={records:rows,codes:keys,labels:manualCodes};
