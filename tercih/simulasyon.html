@@ -22,10 +22,26 @@ button{border:0;border-radius:11px;background:var(--green);color:white;font-weig
 footer{padding:0 16px 35px;color:var(--muted);font-size:13px}a{color:var(--green)}
 @media(max-width:560px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.card{padding:14px}}
 </style>
+<style>
+.kh-global-search{border:2px solid #087f78!important;background:#f2faf8!important}
+.kh-global-search input{width:100%;min-height:50px;padding:12px 14px;border:2px solid #b8dcd5;border-radius:12px;font:inherit;background:#fff;color:#173f43}
+.kh-search-group{margin:12px 0}.kh-search-group h3{font-size:14px;margin:0 0 7px;color:#087f78}
+.kh-search-item{display:block;width:100%;text-align:left;border:1px solid #dce9e6;border-radius:10px;background:#fff;color:#203638;padding:10px 12px;margin:6px 0;cursor:pointer}
+.kh-search-item b{display:block;font-size:14px}.kh-search-item small{display:block;color:#667d7d;font-size:12px;margin-top:3px}
+.kh-search-tag{display:inline-block;background:#e5f4f0;color:#087f78;border-radius:6px;padding:2px 6px;font-size:10px;font-weight:800;margin-right:5px}
+.kh-search-detail{background:#fff;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}
+@media(prefers-color-scheme:dark){.kh-global-search{background:#142b2a!important}.kh-global-search input,.kh-search-item,.kh-search-detail{background:#14213a;color:#e8eef9;border-color:#35504e}.kh-search-item small{color:#9fb0c9}}
+</style>
 </head>
 <body>
 <header><div><a href="./">← KPSS Tercih Analizi</a></div></header>
 <main>
+<section class="kart kh-global-search" id="khGlobalSearchBox">
+  <h2>🔎 Bölüm, meslek, sertifika ve şart ara</h2>
+  <p class="soluk">Bölüm adını, mesleği, sertifika adını veya ÖSYM nitelik/özel koşul kodunu yaz. Sonuçlar güncel kılavuz kataloglarından getirilir.</p>
+  <input id="khGlobalSearch" type="search" autocomplete="off" placeholder="Örn. hemşire, bilgisayar programcılığı, ilk yardım, B sınıfı ehliyet, 6225…">
+  <div id="khGlobalSearchResults" aria-live="polite"><p class="soluk">Aramaya başlayınca eşleşmeler burada listelenir.</p></div>
+</section>
 <p class="muted">KAMUHAVUZU · GEÇMİŞ VERİ KARŞILAŞTIRMASI</p>
 <h1>KPSS Tercih Simülasyonu</h1>
 <p class="muted">Mesleğini, öğrenim düzeyini, tercih etmek istediğin şehri ve KPSS puanını seç. Geçmiş yerleştirme sonuçlarıyla karşılaştırmanı gösterelim.</p>
@@ -44,5 +60,5 @@ footer{padding:0 16px 35px;color:var(--muted);font-size:13px}a{color:var(--green
 <p class="muted"><a href="https://www.osym.gov.tr/SinavGrubu/Menu/338" target="_blank" rel="noopener">ÖSYM KPSS duyuruları</a> · <a href="https://ais.osym.gov.tr" target="_blank" rel="noopener">ÖSYM AİS</a></p>
 </main>
 <footer>Bu araç ÖSYM'nin resmî hizmeti değildir. Profil bilgileri bu sayfada sunucuya gönderilmeden tarayıcıda işlenir.</footer>
-<script src="data.js"></script><script src="simulasyon.js"></script>
+<script src="data.js"></script><script src="simulasyon.js"></script><script src="arama.js"></script>
 </body></html>
