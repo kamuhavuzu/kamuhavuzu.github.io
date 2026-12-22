@@ -1,7 +1,7 @@
 (function(){
 "use strict";
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
-var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_DATA_CACHE=d;window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
+var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_DATA_CACHE=d;window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();updateRelevantQuestions();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
 var questionState={records:[],codes:[],labels:[]};
 function fieldWrap(id){var el=$(id);return el&&el.closest("#s1 .grid>div")}
 function setFieldVisible(id,visible){var w=fieldWrap(id);if(w)w.hidden=!visible}
@@ -290,14 +290,16 @@ function initWizard(){
  groups.forEach(function(ids,index){
   ids.forEach(function(id){var el=$(id);if(!el)return;var wrap=el.closest("#s1 .grid>div")||el.closest("#autoKpss .auto-plan")||el.closest("#autoKpss label")||el.parentElement;if(wrap)$("wizardStep"+index).appendChild(wrap)});
  });
- var cert=$("sert");if(cert){var label=Array.prototype.find.call(document.querySelectorAll("#s1>label"),function(x){return x.textContent.toLowerCase().indexOf("sertifika")>=0});if(label)$("wizardStep5").appendChild(label);$("wizardStep5").appendChild(cert)}
- var note=$("not");if(note){var noteLabel=document.querySelector('#s1 label[for="not"]');if(noteLabel)$("wizardStep5").appendChild(noteLabel);$("wizardStep5").appendChild(note)}
+ var certWrap=$("certWrap");if(certWrap)$("wizardStep5").appendChild(certWrap);
+ var dynamic=$("dynamicCodeChecks");if(dynamic)$("wizardStep5").appendChild(dynamic);
+ var noteWrap=$("noteWrap");if(noteWrap)$("wizardStep5").appendChild(noteWrap);
  var rek=$("rekabet");if(rek)$("wizardStep5").appendChild(rek);
  var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
  var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";build.hidden=true;$("wizardStep7").appendChild(build)}
  var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belgelerini ve çalışma koşullarını belirt","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
  function show(index){
   current=Math.max(0,Math.min(steps-1,index));
+  while((current===4||current===5)&&!Array.prototype.some.call($("wizardStep"+current).children,function(x){return !x.hidden&&x.textContent.trim()} )&&current<steps-1)current++;
   for(var i=0;i<steps;i++)$("wizardStep"+i).hidden=i!==current;
   $("wizardStepName").textContent=names[current];$("wizardStepCount").textContent=(current+1)+" / "+steps;
   $("wizardProgress").firstElementChild.style.width=((current+1)/steps*100)+"%";
