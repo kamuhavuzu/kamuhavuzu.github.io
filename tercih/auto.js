@@ -8,8 +8,7 @@ function setFieldVisible(id,visible){var w=fieldWrap(id);if(w)w.hidden=!visible}
 function selectedTargetRows(){
  var edu=$("ogr").value,selected=$("bolum").value,name=selected==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value);
  if(!edu)return [];
- var resolved=resolveProgramCodes(edu,name,manual,selected),codes=resolved.codes.slice(),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
- if(!codes.length&&generic)codes.push(generic);
+ var resolved=resolveProgramCodes(edu,name,manual,selected),codes=resolved.codes.slice();
  if(!codes.length)return [];
  return (window.KPSS_DATA_CACHE&&window.KPSS_DATA_CACHE.records||[]).filter(function(r){
   if(r.education!==edu||!Array.isArray(r.qualification_codes))return false;
