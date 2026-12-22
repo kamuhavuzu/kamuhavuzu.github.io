@@ -15,7 +15,7 @@ function filterPrograms(){
  var q=norm(search?search.value:"");var current=list.value;
  var matches=all.filter(function(x){return !q||norm(x.name).indexOf(q)>=0||String(x.code).indexOf(q)>=0});
  list.innerHTML=(q?'<option value="">'+(matches.length?"Eşleşen bölümü seç":"Eşleşen bölüm bulunamadı")+"</option>":'<option value="">Önce öğrenim düzeyini seç / bölüm seç</option>')+
-  matches.map(function(x){return '<option value="'+esc(x.code)+'"'+(x.code===current?" selected":"")+' >'.replace(" >",">")+esc(x.name)+" · "+esc(x.code)+"</option>"}).join("")+
+  matches.map(function(x){return '<option value="'+esc(x.code)+'"'+(x.code===current?" selected":"")+'>'+esc(x.name)+" · "+esc(x.code)+"</option>"}).join("")+
   '<option value="__manual__">Listede yok – bölümümü kendim yazacağım</option>';
  if(current&&matches.some(function(x){return x.code===current}))list.value=current;
  if(info)info.textContent=q?(matches.length?matches.length+" bölüm eşleşti. Listeden doğru programı seç.":"Eşleşme yok. Bölümün listede yoksa alttaki kendim yazacağım seçeneğini kullan."):"Bölüm adını arama kutusuna yaz; yalnızca eşleşen ÖSYM programları gösterilsin.";
