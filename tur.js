@@ -127,11 +127,21 @@ function otomatik(){
  },500);
 }
 function menu(){
- var nav=document.getElementById("mnTakvim");if(!nav||document.getElementById("mnTur"))return;
- var b=document.createElement("button");b.type="button";b.id="mnTur";b.textContent="Site turunu göster";
- b.setAttribute("aria-label","KamuHavuzu site turunu başlat");
- b.onclick=function(e){if(e)e.preventDefault();var d=nav.closest("details");if(d)d.open=false;setTimeout(function(){try{basla("tam")}catch(err){console.error("Site turu açılamadı",err)}},120)};
- nav.parentNode.insertBefore(b,nav.nextSibling);
+ var b=document.getElementById("mnTur");
+ if(!b||b.dataset.turBound==="1")return;
+ b.dataset.turBound="1";
+ b.addEventListener("click",function(e){
+  e.preventDefault();e.stopPropagation();
+  var d=b.closest("details.menu-katalog");if(d)d.open=false;
+  setTimeout(function(){
+   try{
+    if(ov)bitir();
+    basla("tam");
+    if(!ov)console.warn("Site turu için görünür adım bulunamadı.");
+   }catch(err){console.error("Site turu açılamadı",err)}
+  },250);
+ });
 }
+
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){menu();otomatik()});else{menu();otomatik()}
 })();
