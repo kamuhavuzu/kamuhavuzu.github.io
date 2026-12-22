@@ -1,38 +1,38 @@
 {
- "guncelleme": "2026-12-21T23:41:34+00:00",
- "son_kontrol": "2026-12-21T23:41:34+00:00",
+ "guncelleme": "2026-12-22T00:03:04+00:00",
+ "son_kontrol": "2026-12-22T00:03:04+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 10,
-   "son_basari": "2026-12-21T23:23:55+00:00",
-   "son_deneme": "2026-12-21T23:23:55+00:00",
+   "son_basari": "2026-12-21T23:44:03+00:00",
+   "son_deneme": "2026-12-21T23:44:03+00:00",
    "sayi": 377
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
    "yeni": 12,
-   "son_basari": "2026-12-21T23:23:57+00:00",
-   "son_deneme": "2026-12-21T23:23:57+00:00",
+   "son_basari": "2026-12-21T23:44:05+00:00",
+   "son_deneme": "2026-12-21T23:44:05+00:00",
    "sayi": 94
   },
   "MSB Personel Temin": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 15001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:25:28+00:00",
+   "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://personeltemin.msb.gov.tr/AnaSayfa/Duyurular",
+   "son_deneme": "2026-12-21T23:44:08+00:00",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timeout after 18000 ms. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:26:04+00:00",
+   "mesaj": "HTTPError: HTTP Error 403: ",
+   "son_deneme": "2026-12-21T23:44:10+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:26:06+00:00",
-   "son_deneme": "2026-12-21T23:26:06+00:00",
+   "son_basari": "2026-12-21T23:44:12+00:00",
+   "son_deneme": "2026-12-21T23:44:12+00:00",
    "bulunan_baglanti": 17,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -41,14 +41,14 @@
   "İŞKUR e-Şube Kamu Açık İş İlanları": {
    "durum": "hata",
    "mesaj": "SSLError: Failed to perform, curl: (35) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:26:07+00:00",
+   "son_deneme": "2026-12-21T23:44:13+00:00",
    "sayi": 142
   },
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:26:09+00:00",
-   "son_deneme": "2026-12-21T23:26:09+00:00",
+   "son_basari": "2026-12-21T23:44:16+00:00",
+   "son_deneme": "2026-12-21T23:44:16+00:00",
    "bulunan_baglanti": 168,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -56,24 +56,26 @@
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:26:22+00:00",
-   "son_deneme": "2026-12-21T23:26:22+00:00",
+   "son_basari": "2026-12-21T23:47:11+00:00",
+   "son_deneme": "2026-12-21T23:47:11+00:00",
    "bulunan_baglanti": 444,
    "eslesen_baslik": 41,
    "sayi": 37
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_basari": "2026-12-21T22:43:04+00:00",
-   "son_deneme": "2026-12-21T23:26:59+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:47:13+00:00",
+   "son_deneme": "2026-12-21T23:47:13+00:00",
+   "bulunan_baglanti": 228,
+   "eslesen_baslik": 19,
    "sayi": 16
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-21T23:27:02+00:00",
-   "son_deneme": "2026-12-21T23:27:02+00:00",
+   "son_basari": "2026-12-21T23:47:17+00:00",
+   "son_deneme": "2026-12-21T23:47:17+00:00",
    "bulunan_baglanti": 128,
    "eslesen_baslik": 7,
    "sayi": 10
@@ -81,8 +83,8 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:27:04+00:00",
-   "son_deneme": "2026-12-21T23:27:04+00:00",
+   "son_basari": "2026-12-21T23:47:19+00:00",
+   "son_deneme": "2026-12-21T23:47:19+00:00",
    "bulunan_baglanti": 360,
    "eslesen_baslik": 6,
    "sayi": 8
@@ -90,83 +92,91 @@
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:27:05+00:00",
-   "son_deneme": "2026-12-21T23:27:05+00:00",
+   "son_basari": "2026-12-21T23:47:20+00:00",
+   "son_deneme": "2026-12-21T23:47:20+00:00",
    "bulunan_baglanti": 220,
    "eslesen_baslik": 2,
    "sayi": 2
   },
   "Diyanet İşleri Başkanlığı": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_basari": "2026-12-21T22:43:16+00:00",
-   "son_deneme": "2026-12-21T23:27:42+00:00",
-   "sayi": 6
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-21T23:47:22+00:00",
+   "son_deneme": "2026-12-21T23:47:22+00:00",
+   "bulunan_baglanti": 193,
+   "eslesen_baslik": 12,
+   "sayi": 8
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:27:43+00:00",
-   "son_deneme": "2026-12-21T23:27:43+00:00",
+   "son_basari": "2026-12-21T23:47:23+00:00",
+   "son_deneme": "2026-12-21T23:47:23+00:00",
    "bulunan_baglanti": 51,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "Gelir İdaresi Başkanlığı": {
-   "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:29:32+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:47:25+00:00",
+   "son_deneme": "2026-12-21T23:47:25+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Kalkınma Ajansları Duyuruları (DİKA)": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 18000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_basari": "2026-12-21T22:43:21+00:00",
-   "son_deneme": "2026-12-21T23:30:08+00:00",
+   "durum": "tamam",
+   "yeni": 2,
+   "son_basari": "2026-12-21T23:47:27+00:00",
+   "son_deneme": "2026-12-21T23:47:27+00:00",
+   "bulunan_baglanti": 108,
+   "eslesen_baslik": 4,
    "sayi": 7
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:31:29+00:00",
+   "son_deneme": "2026-12-21T23:48:10+00:00",
    "sayi": 1
   },
   "TPAO Resmî Duyurular": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:32:19+00:00",
+   "son_deneme": "2026-12-21T23:48:51+00:00",
    "sayi": 0
   },
   "PTT": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:33:39+00:00",
+   "son_deneme": "2026-12-21T23:50:12+00:00",
    "sayi": 0
   },
   "Eti Maden": {
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 15000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-19T15:21:06+00:00",
-   "son_deneme": "2026-12-21T23:34:41+00:00",
+   "son_deneme": "2026-12-21T23:51:14+00:00",
    "sayi": 12
   },
   "BOTAŞ": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:36:02+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-21T23:52:35+00:00",
    "sayi": 0
   },
   "EÜAŞ": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-21T23:36:09+00:00",
+   "son_deneme": "2026-12-21T23:52:41+00:00",
    "sayi": 0
   },
   "Et ve Süt Kurumu (ESK)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:36:11+00:00",
-   "son_deneme": "2026-12-21T23:36:11+00:00",
+   "son_basari": "2026-12-21T23:52:42+00:00",
+   "son_deneme": "2026-12-21T23:52:42+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 4,
    "sayi": 4
@@ -175,163 +185,193 @@
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-20T01:46:15+00:00",
-   "son_deneme": "2026-12-21T23:36:13+00:00",
+   "son_deneme": "2026-12-21T23:52:46+00:00",
    "sayi": 0
   },
   "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar",
-   "son_basari": "2026-12-21T22:47:17+00:00",
-   "son_deneme": "2026-12-21T23:36:14+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:48+00:00",
+   "son_deneme": "2026-12-21T23:52:48+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 60,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 50
   },
   "Rekabet Kurumu Sınav Duyuruları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:36:15+00:00",
-   "son_deneme": "2026-12-21T23:36:15+00:00",
+   "son_basari": "2026-12-21T23:52:49+00:00",
+   "son_deneme": "2026-12-21T23:52:49+00:00",
    "bulunan_baglanti": 95,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 2 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=2",
-   "son_basari": "2026-12-21T22:06:27+00:00",
-   "son_deneme": "2026-12-21T23:36:15+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:49+00:00",
+   "son_deneme": "2026-12-21T23:52:49+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 53
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=3",
-   "son_basari": "2026-12-21T22:06:27+00:00",
-   "son_deneme": "2026-12-21T23:36:15+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:49+00:00",
+   "son_deneme": "2026-12-21T23:52:49+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 34
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=4",
-   "son_basari": "2026-12-21T22:06:28+00:00",
-   "son_deneme": "2026-12-21T23:36:16+00:00",
+   "durum": "tamam",
+   "yeni": 1,
+   "son_basari": "2026-12-21T23:52:50+00:00",
+   "son_deneme": "2026-12-21T23:52:50+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 60,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 32
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 5 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=5",
-   "son_basari": "2026-12-21T22:06:28+00:00",
-   "son_deneme": "2026-12-21T23:36:17+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:50+00:00",
+   "son_deneme": "2026-12-21T23:52:50+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 70,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 32
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 6 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=6",
-   "son_basari": "2026-12-21T22:06:28+00:00",
-   "son_deneme": "2026-12-21T23:36:17+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:52+00:00",
+   "son_deneme": "2026-12-21T23:52:52+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 68,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 24
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=7",
-   "son_basari": "2026-12-21T22:06:29+00:00",
-   "son_deneme": "2026-12-21T23:36:17+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:53+00:00",
+   "son_deneme": "2026-12-21T23:52:53+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 54,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 63
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 8 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=8",
-   "son_basari": "2026-12-21T22:06:29+00:00",
-   "son_deneme": "2026-12-21T23:36:17+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:53+00:00",
+   "son_deneme": "2026-12-21T23:52:53+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 64,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 56
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=9",
-   "son_basari": "2026-12-21T22:06:29+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:53+00:00",
+   "son_deneme": "2026-12-21T23:52:53+00:00",
+   "bulunan_baglanti": 132,
+   "eslesen_baslik": 56,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 31
   },
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 10 (CC BY 4.0)": {
-   "durum": "eski",
-   "mesaj": "HTTPError: 401 Client Error: Unauthorized for url: https://kamupersonel.com.tr/ilanlar/?sayfa=10",
-   "son_basari": "2026-12-21T22:06:30+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:52:54+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
+   "bulunan_baglanti": 76,
+   "eslesen_baslik": 4,
+   "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
    "sayi": 6
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 32
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 25
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 19
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 4": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 22
   },
   "memurlar.net KPSS-B ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-21T23:36:18+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 3
   },
   "memurlar.net KPSS-B ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-21T23:36:19+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 0
   },
   "memurlar.net KPSS-B ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-21T23:36:19+00:00",
+   "son_deneme": "2026-12-21T23:52:54+00:00",
    "sayi": 3
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-21T23:36:19+00:00",
+   "son_deneme": "2026-12-21T23:52:55+00:00",
    "sayi": 16
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-21T23:36:19+00:00",
+   "son_deneme": "2026-12-21T23:52:55+00:00",
    "sayi": 18
   },
   "ASELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "DNSError: Failed to perform, curl: (6) Could not resolve host: kariyer.aselsan.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:36:19+00:00",
+   "son_deneme": "2026-12-21T23:52:55+00:00",
    "sayi": 0
   },
   "TUSAŞ Kariyer": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:36:21+00:00",
-   "son_deneme": "2026-12-21T23:36:21+00:00",
+   "son_basari": "2026-12-21T23:52:58+00:00",
+   "son_deneme": "2026-12-21T23:52:58+00:00",
    "bulunan_baglanti": 110,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -341,576 +381,625 @@
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.roketsan.com.tr/tr/kariyer",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:36:51+00:00",
+   "son_deneme": "2026-12-21T23:53:01+00:00",
    "sayi": 0
   },
   "HAVELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "SSLError: Failed to perform, curl: (35) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:37:07+00:00",
+   "son_deneme": "2026-12-21T23:53:05+00:00",
    "sayi": 0
   },
   "Savunma Sanayii Başkanlığı (SSB)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-21T23:37:09+00:00",
-   "son_deneme": "2026-12-21T23:37:09+00:00",
+   "son_basari": "2026-12-21T23:53:09+00:00",
+   "son_deneme": "2026-12-21T23:53:09+00:00",
    "bulunan_baglanti": 186,
    "eslesen_baslik": 3,
    "sayi": 2
   },
-  "KariyerİBB – İBB ve iştirakleri": {
-   "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-21T23:38:29+00:00",
+  "Orman Genel Müdürlüğü": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:53:11+00:00",
+   "son_deneme": "2026-12-21T23:53:11+00:00",
+   "bulunan_baglanti": 40,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:47:45+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:53:13+00:00",
+   "son_deneme": "2026-12-21T23:53:13+00:00",
+   "bulunan_baglanti": 96,
+   "eslesen_baslik": 3,
    "sayi": 3
   },
   "Sosyal Güvenlik Kurumu": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:47:47+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:53:14+00:00",
+   "son_deneme": "2026-12-21T23:53:14+00:00",
+   "bulunan_baglanti": 93,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 1
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-19T00:09:16+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:53:56+00:00",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:48:30+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:53:57+00:00",
+   "son_deneme": "2026-12-21T23:53:57+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Ticaret Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:48:46+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:54:17+00:00",
+   "son_deneme": "2026-12-21T23:54:17+00:00",
+   "bulunan_baglanti": 198,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Sanayi ve Teknoloji Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:48:47+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:54:18+00:00",
+   "son_deneme": "2026-12-21T23:54:18+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:49:10+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:54:43+00:00",
+   "son_deneme": "2026-12-21T23:54:43+00:00",
+   "bulunan_baglanti": 113,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-18T17:29:05+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:55:25+00:00",
    "sayi": 0
   },
   "Gençlik ve Spor Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
    "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:56:06+00:00",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:35+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:56:08+00:00",
+   "son_deneme": "2026-12-21T23:56:08+00:00",
+   "bulunan_baglanti": 578,
+   "eslesen_baslik": 2,
    "sayi": 7
   },
   "Hazine ve Maliye Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:37+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:56:09+00:00",
+   "son_deneme": "2026-12-21T23:56:09+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T16:54:01+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:56:13+00:00",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:42+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:56:15+00:00",
+   "son_deneme": "2026-12-21T23:56:15+00:00",
+   "bulunan_baglanti": 416,
+   "eslesen_baslik": 6,
    "sayi": 3
   },
   "YÖK / Üniversiteler İdari Personel": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:45+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:56:18+00:00",
+   "son_deneme": "2026-12-21T23:56:18+00:00",
+   "bulunan_baglanti": 189,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Sayıştay": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:48+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "yeni": 7,
+   "son_basari": "2026-12-21T23:56:21+00:00",
+   "son_deneme": "2026-12-21T23:56:21+00:00",
+   "bulunan_baglanti": 80,
+   "eslesen_baslik": 9,
    "sayi": 2
   },
   "TBMM": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:50:49+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:56:23+00:00",
+   "son_deneme": "2026-12-21T23:56:23+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
-  "Devlet Su İşleri": {
+  "Karayolları Genel Müdürlüğü": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-20T19:19:39+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
-   "sayi": 0
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-19T17:01:43+00:00",
+   "son_deneme": "2026-12-21T23:57:03+00:00",
+   "sayi": 1
+  },
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:57:11+00:00",
+   "son_deneme": "2026-12-21T23:57:11+00:00",
+   "bulunan_baglanti": 35,
+   "eslesen_baslik": 1,
+   "sayi": 2
   },
   "TCDD": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:15+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:57:12+00:00",
+   "son_deneme": "2026-12-21T23:57:12+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "DHMİ": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:19+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
-   "sayi": 0
-  },
-  "Orman Genel Müdürlüğü": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:20+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "yeni": 1,
+   "son_basari": "2026-12-21T23:57:17+00:00",
+   "son_deneme": "2026-12-21T23:57:17+00:00",
+   "bulunan_baglanti": 142,
+   "eslesen_baslik": 1,
    "sayi": 0
   },
   "TÜİK": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:24+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:57:20+00:00",
+   "son_deneme": "2026-12-21T23:57:20+00:00",
+   "bulunan_baglanti": 204,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "Merkez Bankası": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:28+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-21T23:57:24+00:00",
+   "son_deneme": "2026-12-21T23:57:24+00:00",
+   "bulunan_baglanti": 92,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "TEİAŞ": {
    "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-21T05:53:02+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:45+00:00",
    "sayi": 4
   },
   "TÜRASAŞ": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:52:51+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T22:31:37+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 8
   },
   "Türkiye Kömür İşletmeleri (TKİ)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:53:10+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T22:31:59+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 1
   },
   "Türkiye Şeker Fabrikaları (TÜRKŞEKER)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:53:11+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T22:32:01+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:53:13+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T22:32:02+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 11
   },
   "İkincil ilan keşfi – Künbilge (resmî gazete ilanları)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 138
   },
   "İkincil ilan keşfi – Memurlar.net": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 11
   },
   "İŞKUR Resmî Duyurular": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:44:11+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T20:13:22+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Tapu ve Kadastro Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T22:11:16+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
-   "sayi": 2
+   "son_basari": "2026-12-19T19:12:12+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
+   "sayi": 0
   },
   "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:44:32+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T20:13:44+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:44:33+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T20:13:45+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 1
   },
   "Jandarma Personel Temin Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:44:34+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T20:13:47+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-21T20:44:35+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_basari": "2026-12-21T20:13:48+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 5
   },
   "Polis Akademisi Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-15T22:59:56+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "TÜBİTAK Kariyer Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:29+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Kıyı Emniyeti Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:30+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 11
   },
   "Makine ve Kimya Endüstrisi (MKE) Hizmet Alımı İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:53+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "TİKA Personel Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T03:45:55+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 1
   },
   "Ziraat Bankası İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:33:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Halkbank Kariyer Fırsatları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "VakıfBank Kariyer İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:24:52+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "BDDK İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "RTÜK Personel ve Sınav Duyuruları": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:25:05+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 3
   },
   "İçişleri Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:44+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 1
   },
   "Cumhurbaşkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Anayasa Mahkemesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Danıştay": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:46+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Hâkimler ve Savcılar Kurulu (HSK)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:47+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "EPDK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:48+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "BTK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:49+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Meteoroloji Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T20:34:13+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Türk Standartları Enstitüsü (TSE)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Türk Patent ve Marka Kurumu": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "KOSGEB": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "TOKİ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Göç İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "KYK (Yurtlar Genel Müdürlüğü)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Maden Tetkik ve Arama (MTA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Yurtdışı Türkler ve Akraba Topluluklar (YTB)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Ulusal Ajans": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "TRT Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Türksat Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Halkbank İnsan Kaynakları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Ankara Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "İzmir Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Bursa Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Antalya Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "İstanbul Kalkınma Ajansı (İSTKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "İzmir Kalkınma Ajansı (İZKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Ankara Kalkınma Ajansı (ANKARAKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 0
   },
   "İkincil ilan keşfi – Kariyer Ağacı (belediye ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T14:16:24+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 62
   },
   "İkincil ilan keşfi – Kariyer Ağacı (kamu işçi ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:18+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 78
   },
   "İkincil ilan keşfi – Devlet.tc": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:19+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 1
   },
   "İkincil ilan keşfi – Kadro Atlası": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:20+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
    "sayi": 56
   },
-  "Karayolları Genel Müdürlüğü": {
+  "Devlet Su İşleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-21T23:38:28+00:00",
-   "sayi": 1
+   "son_basari": "2026-12-20T19:19:39+00:00",
+   "son_deneme": "2026-12-21T23:57:44+00:00",
+   "sayi": 0
   },
   "ÖSYM Duyurular": {
    "durum": "pasif",
@@ -1989,7 +2078,7 @@
    "puan_kontrol_kaynagi": "Resmî ilan sayfası/PDF eki",
    "puan_kontrol_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933164&isyeriTuru=Kamu",
    "puan_kontrol_at": "2026-12-15T22:48:04+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -2050,7 +2139,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
    "basvuru_tur": "ozel",
-   "kpss_tahmin": true
+   "kpss_tahmin": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 27540520,
@@ -2771,7 +2862,7 @@
    "iskur_ilce": "ADIYAMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -2781,7 +2872,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 55215036,
@@ -2970,7 +3063,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa25d7fbe682aa4aac1d6.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -3023,7 +3116,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 68831512,
@@ -3375,7 +3470,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -3413,7 +3508,9 @@
    "egitim_tahmin": false,
    "logo": "https://kariyerkapisi.gov.tr/UPS/05de1d5f-4b20-459e-be84-0537c6bea45a.png",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 80653654,
@@ -5167,7 +5264,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -5177,7 +5274,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 145251429,
@@ -6872,7 +6971,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -6882,7 +6981,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 192029243,
@@ -7769,7 +7870,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
    "puan_kontrol_at": "2026-12-16T09:24:14+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -8116,7 +8217,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 221172325,
@@ -8347,7 +8450,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/688b02b746bcc21ae8434109.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -8386,7 +8489,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 235553423,
@@ -8710,7 +8815,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "Savunma Sanayii Başkanlığı (SSB)",
@@ -8794,7 +8899,9 @@
    "egitim_tahmin": false,
    "logo": "https://kariyerkapisi.gov.tr/UPS/7465ab9a-aa29-4cc0-8a19-ff45950ccac8.png",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 247611207,
@@ -8822,7 +8929,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -8884,7 +8991,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 250763503,
@@ -9169,6 +9278,58 @@
    "basvuru_tur": "genel"
   },
   {
+   "id": 263747364,
+   "institution": "Diyanet İşleri Başkanlığı",
+   "title": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) (Taşra) Alımı Sınavı Yer ve Tarih Duyurusu",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1190/2026-yılı-isteğe-bağlı-nakil-talebinde-bulunacak-kadrolu-kur’an-kursu-öğreticilerinin-başvuru-tercih-ve-yerleştirme-işlemleri",
+   "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular",
+   "source_name": "Diyanet İşleri Başkanlığı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) (Taşra) Alımı Sınavı Yer ve Tarih Duyurusu | İnsan Kaynakları Genel Müdürlüğü TumHaberler --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Başlangıç Tarihi : Bitiş Tarihi : Göster 2026 Yılı Muhasebeci Alım Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Din İşleri Yüksek Kurulu Uzman Yardımcılığı Yarışma Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Diyanet İşleri Uzman Yardımcılığı Yarışma Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Görevde Yükselme (VHKİ) Sınavı'nın (Taşra) Yazılı Aşaması Sonuç İle Sözlü Aşaması Yer ve Tarih Duyurusu 04.12.2026 Detay 2026 Yılı Mushafları İnceleme ve Kıraat Kurulu Üyeliği Sınavı Sonuç Duyurusu 27.11.2026 Detay İlçe Müftülüğü (Yedek-6) Yerleştirme Sonuçları Duyurusu 04.11.2026 Detay 2026 Yılı Murakıplık Sınavı (Sözlü) Sonuç Duyurusu 03.11.2026 Detay İlçe Müftülüğü (Yedek-6) Atamalarıyla İlgili Duyuru 28.10.2026 Detay 2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımına İlişkin Sonuç Duyurusu 14.10.2026 Detay 2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı Tercih Duyurusu 30.09.2026 Detay 2026 Yılı Görevde Yükselme (VHKİ) Sınavı (Taşra) (Yazılı) Yer ve Tarih Duyurusu 29.09.2026 Detay 2026 Yılı Murakıplık Sınavı (Sözlü) Yer ve Tarih Duyurusu 29.09.2026 Detay 2025 Yılı İlçe Müftülüğü (Yedek-5) Yerleştirme Sonuçları Duyurusu 03.09.2026 Detay 2025 Yılı İlçe Müftülüğü Sınavı (Yedek-5) Atamalarıyla İlgili Duyuru 26.08.2026 Detay 2026 Yılı Mushafları İnceleme ve Kıraat Kurulu Üyeliği Sınavı (Sözlü) Yer ve Tarih Duyurusu 26.08.2026 Detay 2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu 21.08.2026 Detay 2026 Yılı Öğretmen Alımı (Kurum İçi) Sınavı Sonuç Duyurusu 13.08.2026 Detay 2026 Yılı Murakıplık Sınavı (Yazılı) Sonuç Duyurusu 11.08.2026 Detay 2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) (Taşra) Alımı Sınavı Yer ve Tarih Duyurusu 02.08.2026 Detay 2026 Yılı İsteğe Bağlı Nakil Talebinde Bulunacak Kadrolu Kur’an Kursu Öğreticilerinin Başvuru, Tercih ve Yerleştirme İşlemleri 30.07.2026 Detay 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı İsteğe Bağlı Nakil Talebinde Bulunacak Kadrolu Kur’an Kursu Öğreticilerinin Başvuru, Tercih ve Yerleştirme İşlemleri --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 30.07.2026 2026 Yılı İsteğe Bağlı Nakil Talebinde Bulunacak Kadrolu Kur’an Kursu Öğreticilerinin Başvuru, Tercih ve Yerleştirme İşlemleri Duyuruya ulaşmak için aşağıdaki PDF dosyasına TIKLAYINIZ​ ​ 2026 Yılı Kur'an Kursu Öğreticilerinin İsteğe Bağlı Nakil İşlemleri;​ Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n",
+   "checked_at": "2026-12-21T23:47:22+00:00",
+   "kontrol_gerekli": false,
+   "akademik": false,
+   "puanlar": {},
+   "kpss_var": false,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1190/2026-yılı-isteğe-bağlı-nakil-talebinde-bulunacak-kadrolu-kur’an-kursu-öğreticilerinin-başvuru-tercih-ve-yerleştirme-işlemleri",
+   "puan_kontrol_at": "2026-12-21T23:58:24+00:00",
+   "personel_alimi": true,
+   "durum": "tarih_belirsiz",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1190/2026-yılı-isteğe-bağlı-nakil-talebinde-bulunacak-kadrolu-kur’an-kursu-öğreticilerinin-başvuru-tercih-ve-yerleştirme-işlemleri",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    }
+   ],
+   "diger_kaynaklar": [],
+   "ai": {
+    "ozet": "Diyanet İşleri Başkanlığı tarafından yayımlanan bu metin, geçmiş tarihli personel alım sınavlarına ilişkin yer ve tarih duyurularını içeren bir bilgilendirme sayfasıdır.",
+    "bolum": "belirtilmemis",
+    "egitim": "belirtilmemis",
+    "kpss_turu": "belirtilmemis",
+    "taban_puan": "belirtilmemis",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "belirtilmemis",
+    "ozel_sartlar": [],
+    "belge_zorunlu": [],
+    "belge_avantaj": [],
+    "pozisyonlar": [],
+    "pozisyon_analiz_surumu": 1
+   }
+  },
+  {
    "id": 268630661,
    "institution": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Uşak Üniversitesi Rektörlüğünden Öğretim Elemanı Alım İlanı",
@@ -9206,7 +9367,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2305888/kamu-akademik-personel-akademik-personel-alimlari-usak-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "puan_kontrol_at": "2026-12-20T03:04:51+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -9287,7 +9448,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "kpss_var": false,
-   "personel_alimi": true
+   "personel_alimi": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 269079832,
@@ -9900,7 +10063,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -9969,7 +10132,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 306530419,
@@ -10043,7 +10208,7 @@
     "Ortaöğretim"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -10102,7 +10267,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 315225550,
@@ -11661,7 +11828,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -11708,7 +11875,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 381084665,
@@ -13401,7 +13570,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -13411,7 +13580,9 @@
    ],
    "diger_kaynaklar": [],
    "is_kamu": true,
-   "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22f7fbe682aa4aabad9.jpg"
+   "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22f7fbe682aa4aabad9.jpg",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 438836649,
@@ -13493,7 +13664,7 @@
    "puan_kontrol_url": "https://kamupersonel.com.tr/ilan/667-tpao-sirnak-bolge-mudurlugu-surekli-isci/",
    "puan_kontrol_at": "2026-12-20T21:57:52+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -13542,7 +13713,9 @@
     "Lisans",
     "Ortaöğretim"
    ],
-   "egitim_tahmin": false
+   "egitim_tahmin": false,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 443639897,
@@ -15729,7 +15902,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -15797,7 +15970,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
    "basvuru_tur": "ozel",
-   "kpss_tahmin": true
+   "kpss_tahmin": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 487663375,
@@ -16180,7 +16355,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -16190,7 +16365,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 502565089,
@@ -16339,7 +16516,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -16387,7 +16564,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 507337115,
@@ -16573,7 +16752,7 @@
    "puanlar": {},
    "logo": "https://kariyerkapisi.gov.tr/UPS/7225ed6b-2fe3-4a50-8aa3-3750621cb797.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -16615,7 +16794,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 513583627,
@@ -17884,7 +18065,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -17950,7 +18131,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 604103542,
@@ -18590,7 +18773,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -18600,7 +18783,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 638595738,
@@ -19466,7 +19651,7 @@
    "iskur_ilce": "ÇANKAYA",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -19539,7 +19724,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 667322632,
@@ -19630,9 +19817,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
+    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 yılı KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
     "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim (lise ve dengi)",
+    "egitim": "Ortaöğretim",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -19642,19 +19829,19 @@
     "ozel_sartlar": [
      "Aktif örgün eğitim öğrencisi olmamak",
      "İlan edilen öğrenim düzeyinin üstünde mezun olmamak",
-     "7/24 vardiyalı çalışmaya engel durumu bulunmamak",
-     "Boy ve kilo kriterlerini karşılamak",
-     "Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak"
+     "5188 sayılı Kanun'un 10. maddesindeki şartları taşımak",
+     "Vardiyalı çalışmaya engel durumu bulunmamak",
+     "Belirtilen boy ve kilo kriterlerini karşılamak"
     ],
     "belge_zorunlu": [
-     "Silahlı özel güvenlik görevlisi kimlik kartı",
+     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
      "Sağlık kurulu raporu"
     ],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim (lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -19662,14 +19849,16 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 170 cm olması",
+       "Kilo kriterine uygun olmak",
+       "Sağlık kurulu raporu almak",
+       "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim (lise ve dengi)",
+      "egitim": "Ortaöğretim",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -19677,9 +19866,11 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
-       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı sahibi olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy-kilo endeksi kriterlerine uygun olmak"
+       "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
+       "Boy uzunluğunun en az 160 cm olması",
+       "Kilo kriterine uygun olmak",
+       "Sağlık kurulu raporu almak",
+       "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması"
       ]
      }
     ],
@@ -20180,7 +20371,7 @@
    "iskur_ilce": "ADIYAMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -20246,7 +20437,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 690625154,
@@ -23408,7 +23601,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2314224/kamu-akademik-personel-akademik-personel-alimlari-halic-universitesi-ogretim-uyesi-alim-ilani",
    "puan_kontrol_at": "2026-12-20T19:18:05+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -23515,7 +23708,9 @@
    },
    "kpss_var": false,
    "description_full_checked": true,
-   "personel_alimi": true
+   "personel_alimi": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 785159221,
@@ -23606,7 +23801,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Gazi Üniversitesi, 657 sayılı Kanun'un 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere 20 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Gazi Üniversitesi, 657 sayılı Kanun'un 4/B maddesi kapsamında çeşitli birimlerinde istihdam edilmek üzere toplam 20 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -23887,7 +24082,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)",
@@ -23939,7 +24134,9 @@
     "Lisans",
     "Ortaöğretim"
    ],
-   "egitim_tahmin": false
+   "egitim_tahmin": false,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 802968413,
@@ -24456,7 +24653,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -24509,7 +24706,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 822966443,
@@ -25596,7 +25795,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -25671,7 +25870,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 881680935,
@@ -25788,7 +25989,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327558/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-trakya-bolge-mudurlugunden-9-personel-alim-ilani",
    "puan_kontrol_at": "2026-12-16T08:14:51+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -26082,7 +26283,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 897721667,
@@ -26188,7 +26391,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -26198,7 +26401,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 901492004,
@@ -26234,7 +26439,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310992/kamu-akademik-personel-akademik-personel-alimlari-cukurova-universitesi-rektorlugunden-ogretim-gorevlisi-alim-ilani",
    "puan_kontrol_at": "2026-12-19T23:21:44+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -26449,7 +26654,9 @@
    "description_full_checked": true,
    "personel_alimi": true,
    "basvuru_link": "https://www.cu.edu.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 903985267,
@@ -27400,7 +27607,7 @@
    "iskur_ilce": "LÜLEBURGAZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -27487,7 +27694,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 933252446,
@@ -28309,7 +28518,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2310970/kamu-akademik-personel-akademik-personel-alimlari-necmettin-erbakan-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
    "puan_kontrol_at": "2026-12-20T16:32:48+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -28475,7 +28684,9 @@
    "kpss_var": false,
    "personel_alimi": true,
    "basvuru_link": "https://www.erbakan.edu.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 976405512,
@@ -28769,7 +28980,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -28779,7 +28990,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 976932264,
@@ -28807,7 +29020,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -28871,7 +29084,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 988164881,
@@ -29514,7 +29729,7 @@
    "iskur_ilce": "LÜLEBURGAZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -29588,7 +29803,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1018467361,
@@ -30827,7 +31044,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -30838,7 +31055,9 @@
    "diger_kaynaklar": [],
    "kpss_tahmin": true,
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1063508801,
@@ -30886,13 +31105,13 @@
     "kpss_turu": "P3",
     "taban_puan": "75",
     "yas_siniri": "belirtilmemis",
-    "ehliyet": "En az B sınıfı",
+    "ehliyet": "En az (B) sınıfı sürücü belgesi",
     "deneyim": "belirtilmemis",
     "kontenjan": "1",
     "ozel_sartlar": [
      "Lisans düzeyinde ilgili mühendislik bölümlerinden mezun olmak",
-     "En az B sınıfı sürücü belgesine sahip olmak",
-     "KPSS P3 puan türünden en az 75 puan almış olmak",
+     "En az (B) sınıfı sürücü belgesine sahip olmak",
+     "2026 yılı KPSS P3 puan türünden en az 75 puan almış olmak",
      "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
     ],
     "belge_zorunlu": [],
@@ -30907,12 +31126,13 @@
       "kontenjan": "1",
       "yer": "Mudurnu Belediye Başkanlığı",
       "bolumler": [
-       "Harita Mühendisliği",
-       "Jeodezi ve Fotogrametri Mühendisliği",
-       "Geomatik Mühendisliği"
+       "Harita mühendisliği",
+       "Jeodezi ve fotogrametri mühendisliği",
+       "Geomatik mühendisliği"
       ],
       "zorunlu_sartlar": [
-       "En az B sınıfı sürücü belgesine sahip olmak",
+       "En az (B) sınıfı sürücü belgesine sahip olmak",
+       "İlgili mühendislik bölümlerinden mezun olmak",
        "KPSS P3 puan türünden en az 75 puan almış olmak"
       ]
      }
@@ -32106,7 +32326,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -32116,7 +32336,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1119975636,
@@ -33159,7 +33381,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/615ac58646bcc2282c6b5b55.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -33217,7 +33439,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1170020802,
@@ -34466,7 +34690,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22f7fbe682aa4aaba7a.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -34521,7 +34745,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1224633692,
@@ -34548,7 +34774,7 @@
    "iskur_ilce": "ÇANKAYA",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -34558,7 +34784,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1227328017,
@@ -36055,7 +36283,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -36066,7 +36294,9 @@
    "diger_kaynaklar": [],
    "kpss_tahmin": true,
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1279015349,
@@ -36241,7 +36471,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -36295,7 +36525,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1297778830,
@@ -38938,7 +39170,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -38948,7 +39180,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1392453542,
@@ -39684,7 +39918,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -39747,7 +39981,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1428951903,
@@ -39779,7 +40015,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -39789,7 +40025,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1433676023,
@@ -40649,7 +40887,7 @@
    },
    "logo": "https://kariyerkapisi.gov.tr/UPS/7225ed6b-2fe3-4a50-8aa3-3750621cb797.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -40683,7 +40921,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1464074941,
@@ -41526,7 +41766,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -41536,7 +41776,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1485112128,
@@ -42210,7 +42452,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316216/kamu-akademik-personel-akademik-personel-alimlari-yeditepe-universitesi-rektorlugunden-ogretim-uyesi-alim-ilani",
    "puan_kontrol_at": "2026-12-20T06:10:42+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -42376,7 +42618,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "kpss_var": false,
-   "personel_alimi": true
+   "personel_alimi": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1501490897,
@@ -43302,7 +43546,7 @@
     "https://kariyerkapisi.gov.tr/isealim"
    ],
    "logo": "https://kariyerkapisi.gov.tr/UPS/fe00d290-7fb1-48fb-97bc-7d8658a2fbd0.png",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "Rekabet Kurumu Sınav Duyuruları",
@@ -43420,7 +43664,9 @@
    "personel_alimi": true,
    "kontrol_gerekli": false,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1535559296,
@@ -44461,7 +44707,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -44531,7 +44777,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1591994633,
@@ -44766,7 +45014,7 @@
     "https://kariyerkapisi.gov.tr/isealim"
    ],
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22b7fbe682aa4aab843.png",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -44829,7 +45077,9 @@
    "kpss_var": false,
    "personel_alimi": true,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1600286812,
@@ -45385,7 +45635,7 @@
    "iskur_ilce": "ÇANKAYA",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -45456,7 +45706,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1620328165,
@@ -46259,7 +46511,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22f7fbe682aa4aabae7.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -46315,7 +46567,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1646085432,
@@ -46479,7 +46733,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/691ac2fa46bcc22294f4d4e2.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -46534,7 +46788,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1650898762,
@@ -46726,7 +46982,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -46782,7 +47038,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1657898140,
@@ -49099,7 +49357,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -49109,7 +49367,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1740000800,
@@ -49186,7 +49446,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -49196,7 +49456,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1740905591,
@@ -50917,7 +51179,7 @@
    "iskur_ilce": "KIRKLARELİ MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -50927,7 +51189,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1790603429,
@@ -52234,7 +52498,7 @@
    "iskur_ilce": "ŞIRNAK MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -52244,7 +52508,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1854028820,
@@ -52462,7 +52728,7 @@
    "puanlar": {},
    "logo": "https://kariyerkapisi.gov.tr/UPS/7225ed6b-2fe3-4a50-8aa3-3750621cb797.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -52524,7 +52790,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1868607545,
@@ -54772,7 +55040,7 @@
    "iskur_ilce": "ADIYAMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -54782,7 +55050,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 1967926338,
@@ -55580,7 +55850,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -55590,7 +55860,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2033955588,
@@ -56730,7 +57002,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -56740,7 +57012,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2062595707,
@@ -58991,7 +59265,7 @@
     "P93": 60.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "Kültür ve Turizm Bakanlığı",
@@ -59026,7 +59300,9 @@
     "belge_avantaj": [],
     "pozisyonlar": [],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2138948473,
@@ -59561,7 +59837,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -59614,7 +59890,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2155858659,
@@ -60145,7 +60423,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -60232,7 +60510,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2165632309,
@@ -61388,7 +61668,7 @@
    "iskur_ilce": "ŞIRNAK MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -61481,7 +61761,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2227474638,
@@ -61757,7 +62039,7 @@
    "puanlar": {},
    "logo": "https://kariyerkapisi.gov.tr/UPS/88992718-de61-4b14-8831-ad8e1d9c0a15.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -61807,7 +62089,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2236755160,
@@ -62936,7 +63220,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -62982,7 +63266,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2268105157,
@@ -63104,7 +63390,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -63114,7 +63400,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2272084013,
@@ -63146,7 +63434,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -63156,7 +63444,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2274533229,
@@ -63573,7 +63863,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -63583,7 +63873,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2295777009,
@@ -64400,7 +64692,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2312463/kamu-akademik-personel-akademik-personel-alimlari-istanbul-gedik-universitesi-rektorlugunden-ogretim-elemani-alim-ilani",
    "puan_kontrol_at": "2026-12-19T22:44:19+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -64473,7 +64765,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.gedik.edu.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2314597588,
@@ -65463,7 +65757,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -65473,7 +65767,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2328020875,
@@ -65583,7 +65879,7 @@
     "Ortaöğretim"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -65641,7 +65937,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2333363281,
@@ -67356,7 +67654,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -67404,7 +67702,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2396073905,
@@ -68240,7 +68540,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -68277,7 +68577,9 @@
     "belge_avantaj": [],
     "pozisyonlar": [],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2414596968,
@@ -69706,7 +70008,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -69716,7 +70018,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2448076826,
@@ -72269,7 +72573,7 @@
    "iskur_ilce": "LÜLEBURGAZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -72279,7 +72583,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2537671126,
@@ -73314,7 +73620,7 @@
    "akademik": false,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -73369,7 +73675,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2557442167,
@@ -74316,7 +74624,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2309323/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-muhendis-ve-mimar-odalari-birligi-orman-muhendisleri-odasindan-serbest-meslek-mensuplugu-sinav-ilani",
    "puan_kontrol_at": "2026-12-19T22:44:00+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -74348,7 +74656,9 @@
     "belge_avantaj": []
    },
    "kpss_var": false,
-   "personel_alimi": true
+   "personel_alimi": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2602838152,
@@ -74863,7 +75173,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -74873,7 +75183,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2610696559,
@@ -74975,6 +75287,42 @@
    "diger_kaynaklar": [],
    "puan_kontrol_durumu": "resmi_kaynak_okunamadi",
    "puan_kontrol_at": "2026-12-19T22:05:32+00:00"
+  },
+  {
+   "id": 2618658703,
+   "institution": "Diyanet İşleri Başkanlığı",
+   "title": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1193/2026-yılı-öğretmen-alımı-(kurum-içi)-sınavı-sonuç-duyurusu",
+   "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular",
+   "source_name": "Diyanet İşleri Başkanlığı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu | İnsan Kaynakları Genel Müdürlüğü TumHaberler --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Başlangıç Tarihi : Bitiş Tarihi : Göster 2026 Yılı Muhasebeci Alım Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Din İşleri Yüksek Kurulu Uzman Yardımcılığı Yarışma Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Diyanet İşleri Uzman Yardımcılığı Yarışma Sınavı Duyurusu 16.12.2026 Detay 2026 Yılı Görevde Yükselme (VHKİ) Sınavı'nın (Taşra) Yazılı Aşaması Sonuç İle Sözlü Aşaması Yer ve Tarih Duyurusu 04.12.2026 Detay 2026 Yılı Mushafları İnceleme ve Kıraat Kurulu Üyeliği Sınavı Sonuç Duyurusu 27.11.2026 Detay İlçe Müftülüğü (Yedek-6) Yerleştirme Sonuçları Duyurusu 04.11.2026 Detay 2026 Yılı Murakıplık Sınavı (Sözlü) Sonuç Duyurusu 03.11.2026 Detay İlçe Müftülüğü (Yedek-6) Atamalarıyla İlgili Duyuru 28.10.2026 Detay 2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımına İlişkin Sonuç Duyurusu 14.10.2026 Detay 2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı Tercih Duyurusu 30.09.2026 Detay 2026 Yılı Görevde Yükselme (VHKİ) Sınavı (Taşra) (Yazılı) Yer ve Tarih Duyurusu 29.09.2026 Detay 2026 Yılı Murakıplık Sınavı (Sözlü) Yer ve Tarih Duyurusu 29.09.2026 Detay 2025 Yılı İlçe Müftülüğü (Yedek-5) Yerleştirme Sonuçları Duyurusu 03.09.2026 Detay 2025 Yılı İlçe Müftülüğü Sınavı (Yedek-5) Atamalarıyla İlgili Duyuru 26.08.2026 Detay 2026 Yılı Mushafları İnceleme ve Kıraat Kurulu Üyeliği Sınavı (Sözlü) Yer ve Tarih Duyurusu 26.08.2026 Detay 2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu 21.08.2026 Detay 2026 Yılı Öğretmen Alımı (Kurum İçi) Sınavı Sonuç Duyurusu 13.08.2026 Detay 2026 Yılı Murakıplık Sınavı (Yazılı) Sonuç Duyurusu 11.08.2026 Detay 2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) (Taşra) Alımı Sınavı Yer ve Tarih Duyurusu 02.08.2026 Detay 2026 Yılı İsteğe Bağlı Nakil Talebinde Bulunacak Kadrolu Kur’an Kursu Öğreticilerinin Başvuru, Tercih ve Yerleştirme İşlemleri 30.07.2026 Detay 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n | 2026 Yılı Öğretmen Alımı (Kurum İçi) Sınavı Sonuç Duyurusu --> Turn on more accessible mode Turn off more accessible mode T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası İnsan Kaynakları Genel Müdürlüğü Ana Sayfa Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Teşkilat Şeması Alt Birimler Atama I Daire Başkanlığı Daire Başkanı Görevleri Atama ll Daire Başkanlığı Daire Başkanı Görevleri Kadro Terfi Ve Tahsis Daire Başkanlığı Daire Başkanı Görevleri Sicil Daire Başkanlığı Daire Başkanı Görevleri Disiplin Ve Değerlendirme Daire Başkanlığı Daire Başkanı Görevleri Personel Sistemleri Eğitim Ve Sınavlar Daire Başkanlığı Daire Başkanı Görevleri İletişim Site Haritası Paylaş 13.08.2026 2026 Yılı Öğretmen Alımı (Kurum İçi) Sınavı Sonuç Duyurusu 2026 Yılı Öğretmen Alımı (Kurum İçi) Sınavı'na katılan adaylar, sınav sonuçlarını kullanıcı hesapları vasıtasıyla DİBBYS programı üzerinden öğrenebileceklerdir.​ İlgililere duyurulur. DİYANET İŞLERİ BAŞKANLIĞI İnsan Kaynakları Genel Müdürlüğü​ Kurumsal Genel Müdür Tanıtım İlkeler ve Hedefler Tüm Haberler Tüm Duyurular 45. İl Müftüleri İstişare Toplantısı Başladı 06.02.2026 III. Dönem Aday Din Görevlileri Mezuniyet Programı Düzenlendi 14.01.2026 Diyanet İşleri Başkanı Arpaguş, Amasya’da Ziyaretlerde Bulundu 14.01.2026 Şehidimiz Hamdi Armağan KAPLAN Dualarla Ebediyete Uğurlandı 13.01.2026 Diyanet İşleri Başkanlığına Atanan Genel Müdürler Göreve Başladı 13.01.2026 HİZMETLER Hizmet Envanterimiz Kurumsal E-posta E-yayın Satış E-Kütüphane DİBBYS Mobil Hizmetler İntranet BAĞLANTILAR Ramazan Camiler Haftası Kurban Hadislerle İslam İslam Ansiklopedisi Safahat Avrasya İslam Şurası CANLI YAYIN Diyanet Radyo Diyanet Kur'an Radyo Diyanet Risalet Radyo LİNKLER Türkiye Diyanet Vakfı İSAM KAGEM Diyanet Evi 2017 © T.C. Başbakanlık Diyanet İşleri Başkanlığı Üniversiteler Mah. Dumlupınar Blv. No: 147/A 06800 Çankaya/ANKARA +90(312) 295 70 00 X Kapat\n",
+   "checked_at": "2026-12-21T23:47:22+00:00",
+   "kontrol_gerekli": false,
+   "akademik": false,
+   "puanlar": {},
+   "kpss_var": false,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://insankaynaklari.diyanet.gov.tr/Detay/1193/2026-yılı-öğretmen-alımı-(kurum-içi)-sınavı-sonuç-duyurusu",
+   "puan_kontrol_at": "2026-12-21T23:58:20+00:00",
+   "sonuc_ilani": true,
+   "durum": "tarih_belirsiz",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1193/2026-yılı-öğretmen-alımı-(kurum-içi)-sınavı-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    }
+   ],
+   "diger_kaynaklar": []
   },
   {
    "id": 2618975496,
@@ -75420,7 +75768,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
    "puan_kontrol_at": "2026-12-16T08:40:05+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -75491,7 +75839,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2650649529,
@@ -76736,7 +77086,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -76746,7 +77096,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2692716982,
@@ -78317,7 +78669,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2307fbe682aa4aabb2a.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -78375,7 +78727,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2733611131,
@@ -78803,7 +79157,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5fd22e6246bcc21d3839203c.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -78840,7 +79194,9 @@
     "Lisans",
     "Ortaöğretim"
    ],
-   "egitim_tahmin": false
+   "egitim_tahmin": false,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2754461694,
@@ -80133,7 +80489,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/6ac738ea46bcc24304995fa5.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)",
@@ -80179,7 +80535,9 @@
     "Lisans",
     "Ortaöğretim"
    ],
-   "egitim_tahmin": false
+   "egitim_tahmin": false,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2784299989,
@@ -80204,7 +80562,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2447fbe682aa4aabe8c.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)",
@@ -80255,7 +80613,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2785258093,
@@ -80681,7 +81041,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -80691,7 +81051,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2787676511,
@@ -81551,7 +81913,7 @@
     "Ortaöğretim"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -81607,7 +81969,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2832880022,
@@ -83572,7 +83936,7 @@
    "iskur_ilce": "ŞIRNAK MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -83582,7 +83946,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2943628210,
@@ -85395,7 +85761,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316208/kamu-akademik-personel-akademik-personel-alimlari-kapadokya-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
    "puan_kontrol_at": "2026-12-20T06:10:50+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -85446,7 +85812,9 @@
    "kpss_var": false,
    "personel_alimi": true,
    "basvuru_link": "mailto:ik@kapadokya.edu.tr",
-   "basvuru_tur": "eposta"
+   "basvuru_tur": "eposta",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2983406921,
@@ -85591,7 +85959,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -85601,7 +85969,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2988223828,
@@ -85633,7 +86003,7 @@
    "puan_kontrol_kaynagi": "Resmî ilan sayfası/PDF eki",
    "puan_kontrol_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanDetay.aspx?uiID=00009933174&isyeriTuru=Kamu",
    "puan_kontrol_at": "2026-12-15T22:48:19+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -85694,7 +86064,9 @@
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
    "basvuru_tur": "ozel",
-   "kpss_tahmin": true
+   "kpss_tahmin": true,
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2989644164,
@@ -85910,7 +86282,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -85958,7 +86330,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 2995039177,
@@ -86625,7 +86999,7 @@
    "puan_kontrol_url": "https://www.rekabet.gov.tr/tr/Sayfa/Duyurular/sinav-duyurulari",
    "puan_kontrol_at": "2026-12-16T12:31:52+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "Rekabet Kurumu Sınav Duyuruları",
@@ -86745,7 +87119,9 @@
    "egitim_tahmin": true,
    "logo": "https://kariyerkapisi.gov.tr/UPS/fe00d290-7fb1-48fb-97bc-7d8658a2fbd0.png",
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3021311849,
@@ -88731,7 +89107,7 @@
    "puan_kontrol_at": "2026-12-18T01:23:30+00:00",
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa25d7fbe682aa4aac1d6.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)",
@@ -88782,7 +89158,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3080142723,
@@ -89219,7 +89597,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -89229,7 +89607,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3103349736,
@@ -89947,7 +90327,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -89957,7 +90337,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3141449920,
@@ -90404,7 +90786,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -90447,7 +90829,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3174123603,
@@ -90473,7 +90857,7 @@
     "P93": 60.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -90542,7 +90926,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3175472426,
@@ -90629,7 +91015,7 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun kapsamında 2026 KPSS puan sıralaması esas alınarak 5 sözleşmeli personel alımı yapacaktır.",
+    "ozet": "Atatürk Üniversitesi Rektörlüğü, 657 sayılı Kanun'un 4/B maddesi kapsamında 2026 KPSS puan sıralaması esas alınarak toplam 5 sözleşmeli personel alımı yapacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -90639,11 +91025,11 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "5",
     "ozel_sartlar": [
-     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak.",
-     "Arşiv araştırması sonucu olumlu olmak.",
-     "Erkek adaylar için askerlik ile ilişiği bulunmamak.",
-     "Nöbet usulü çalışmaya engel durumu bulunmamak.",
-     "Görevini yapmaya engel sağlık sorunu bulunmamak."
+     "657 sayılı Kanun'un 48. maddesindeki şartları taşımak",
+     "Arşiv araştırması sonucu olumlu olmak",
+     "Erkek adaylar için askerlik durumu uygun olmak",
+     "Nöbet usulü çalışmaya engel durumu bulunmamak",
+     "Görevini yapmaya engel sağlık sorunu bulunmamak"
     ],
     "belge_zorunlu": [
      "Klinik Psikoloji Alanında Yüksek Lisans belgesi"
@@ -90996,7 +91382,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -91045,7 +91431,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3191028930,
@@ -91228,7 +91616,7 @@
     "P93": 50.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -91285,7 +91673,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3195991619,
@@ -91309,7 +91699,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -91352,7 +91742,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3196297608,
@@ -91542,7 +91934,7 @@
    "puanlar": {},
    "logo": "https://kariyerkapisi.gov.tr/UPS/7225ed6b-2fe3-4a50-8aa3-3750621cb797.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -91606,7 +91998,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3214374537,
@@ -91771,7 +92165,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -91820,7 +92214,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3217520014,
@@ -91893,7 +92289,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -91955,7 +92351,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3220678421,
@@ -92304,7 +92702,7 @@
    "iskur_ilce": "ÇANKAYA",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -92380,7 +92778,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3245117873,
@@ -92405,7 +92805,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa2477fbe682aa4aabf35.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -92458,7 +92858,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3254293054,
@@ -92648,7 +93050,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26e7fbe682aa4aac7bc.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -92701,7 +93103,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3265236143,
@@ -93591,7 +93995,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa26f7fbe682aa4aac82d.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -93644,7 +94048,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3287288060,
@@ -95345,7 +95751,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -95355,7 +95761,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3332668206,
@@ -97813,7 +98221,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -97823,7 +98231,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3414629487,
@@ -97849,7 +98259,7 @@
     "P3": 65.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -97885,7 +98295,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3416488307,
@@ -98939,7 +99351,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -98949,7 +99361,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3457162975,
@@ -100361,7 +100775,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -100426,7 +100840,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3504794674,
@@ -101754,7 +102170,7 @@
     "P3": 60.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -101914,7 +102330,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3558618487,
@@ -102434,7 +102852,7 @@
    "puanlar": {},
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5fe902d246bcc214bc538410.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)",
@@ -102491,7 +102909,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3599602728,
@@ -103179,7 +103599,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
    "puan_kontrol_at": "2026-12-16T08:26:28+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -103422,7 +103842,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3628667868,
@@ -103785,7 +104207,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -103848,7 +104270,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3642882648,
@@ -104149,7 +104573,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
    "puan_kontrol_at": "2026-12-16T08:40:05+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -104238,7 +104662,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3650383229,
@@ -104414,7 +104840,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -104424,7 +104850,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3658187225,
@@ -104562,7 +104990,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -104628,7 +105056,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3660720359,
@@ -104770,7 +105200,7 @@
    "puan_kontrol_durumu": "resmi_metinde_puan_yok",
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2316203/kamu-akademik-personel-akademik-personel-alimlari-akdeniz-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
    "puan_kontrol_at": "2026-12-20T06:10:51+00:00",
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -105117,7 +105547,9 @@
    "kpss_var": false,
    "personel_alimi": true,
    "basvuru_link": "https://personel.akdeniz.edu.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3664040162,
@@ -105503,7 +105935,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -105513,7 +105945,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3682875948,
@@ -105928,7 +106362,7 @@
     "P3": 70.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -105976,7 +106410,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3694009181,
@@ -107613,7 +108049,7 @@
    "iskur_ilce": "ŞIRNAK MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -107700,7 +108136,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3758705260,
@@ -108176,7 +108614,7 @@
    },
    "logo": "https://medya.ilan.gov.tr/AdvertiserLogo/5f5aa22b7fbe682aa4aab82d.png",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -108225,7 +108663,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3768096656,
@@ -108292,7 +108732,7 @@
     "P93": 60.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -108345,7 +108785,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3779272103,
@@ -108598,7 +109040,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -108730,7 +109172,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3795158875,
@@ -108762,7 +109206,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -108772,7 +109216,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3795896134,
@@ -109052,7 +109498,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -109062,7 +109508,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3798445970,
@@ -109088,7 +109536,7 @@
     "P3": 50.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -109215,7 +109663,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3800572764,
@@ -109473,7 +109923,7 @@
    "iskur_ilce": "LÜLEBURGAZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -109556,7 +110006,9 @@
      }
     ],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3810384037,
@@ -111065,7 +111517,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -111075,7 +111527,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3867961285,
@@ -111423,7 +111877,7 @@
    "iskur_ilce": "ADIYAMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -111433,7 +111887,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3882429580,
@@ -112306,7 +112762,7 @@
    "iskur_ilce": "ŞIRNAK MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -112316,7 +112772,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3926947826,
@@ -112916,7 +113374,7 @@
    "iskur_ilce": "ANKARA MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -112926,7 +113384,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3942935687,
@@ -113440,7 +113900,7 @@
    "iskur_ilce": "BATMAN MERKEZ",
    "iskur_calisma_turu": "Tam Zamanlı",
    "puanlar": {},
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -113527,7 +113987,9 @@
    ],
    "egitim_tahmin": false,
    "basvuru_link": "https://www.iskur.gov.tr/is-arayan/kayit/",
-   "basvuru_tur": "ozel"
+   "basvuru_tur": "ozel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 3977848595,
@@ -115368,7 +115830,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -115445,7 +115907,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4054288854,
@@ -116006,7 +116470,7 @@
     "P93": 70.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -116043,7 +116507,9 @@
     "belge_avantaj": [],
     "pozisyonlar": [],
     "pozisyon_analiz_surumu": 1
-   }
+   },
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4074950168,
@@ -116292,7 +116758,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -116382,7 +116848,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4087128661,
@@ -117313,7 +117781,7 @@
    "puan_kontrol_url": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
    "puan_kontrol_at": "2026-12-16T09:24:14+00:00",
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "ilan.gov.tr",
@@ -117482,7 +117950,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://www.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4126535639,
@@ -117591,7 +118061,7 @@
     "P3": 70.0
    },
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -117627,7 +118097,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4128893786,
@@ -118599,7 +119071,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -118653,7 +119125,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4167110060,
@@ -119076,7 +119550,7 @@
     "Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -119086,7 +119560,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4179428744,
@@ -119118,7 +119594,7 @@
     "Ön Lisans"
    ],
    "egitim_tahmin": false,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İŞKUR e-Şube Kamu Açık İş İlanları",
@@ -119128,7 +119604,9 @@
    ],
    "diger_kaynaklar": [],
    "basvuru_link": "https://esube.iskur.gov.tr",
-   "basvuru_tur": "ana"
+   "basvuru_tur": "ana",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4179593491,
@@ -120676,7 +121154,7 @@
    "akademik": true,
    "puanlar": {},
    "personel_alimi": true,
-   "durum": "aktif",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "İkincil ilan keşfi – Kadro Atlası",
@@ -120787,7 +121265,9 @@
     "pozisyon_analiz_surumu": 1
    },
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel"
+   "basvuru_tur": "genel",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-22T00:01:31+00:00"
   },
   {
    "id": 4223237753,
