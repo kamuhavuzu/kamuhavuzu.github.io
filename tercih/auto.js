@@ -3,13 +3,13 @@
 var $=function(id){return document.getElementById(id)},chosen=[],review=[],excluded=[],catalogs={};
 var dataPromise=fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("ÖSYM kadro verisi okunamadı (HTTP "+r.status+").");return r.json()}).then(function(d){catalogs=d.catalogs||{};window.KPSS_DATA_CACHE=d;window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};refreshPrograms();updateRelevantQuestions();return d}).catch(function(e){window.KPSS_DATA_ERROR=e.message;return null});
 var questionState={records:[],codes:[],labels:[]};
-function fieldWrap(id){var el=$(id);return el&&el.closest("#s1 .grid>div")}
+function fieldWrap(id){var el=$(id);return el&&(el.closest("#s1 .grid>div")||el.closest(".wizard-step-fields>div"))}
 function setFieldVisible(id,visible){var w=fieldWrap(id);if(w)w.hidden=!visible}
 function selectedTargetRows(){
  var edu=$("ogr").value,selected=$("bolum").value,name=selected==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value);
  if(!edu)return [];
  var resolved=resolveProgramCodes(edu,name,manual,selected),codes=resolved.codes.slice(),generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
- if(generic&&codes.indexOf(generic)<0)codes.push(generic);
+ if(!codes.length&&generic)codes.push(generic);
  if(!codes.length)return [];
  return (window.KPSS_DATA_CACHE&&window.KPSS_DATA_CACHE.records||[]).filter(function(r){
   if(r.education!==edu||!Array.isArray(r.qualification_codes))return false;
