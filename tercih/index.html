@@ -246,6 +246,16 @@ main>#s1 .wizard-shell{margin-top:8px}
 main>#autoKpss #autoResults{scroll-margin-top:24px}
 
 </style>
+<style>
+.kh-global-search{border:2px solid #087f78!important;background:#f2faf8!important}
+.kh-global-search input{width:100%;min-height:50px;padding:12px 14px;border:2px solid #b8dcd5;border-radius:12px;font:inherit;background:#fff;color:#173f43}
+.kh-search-group{margin:12px 0}.kh-search-group h3{font-size:14px;margin:0 0 7px;color:#087f78}
+.kh-search-item{display:block;width:100%;text-align:left;border:1px solid #dce9e6;border-radius:10px;background:#fff;color:#203638;padding:10px 12px;margin:6px 0;cursor:pointer}
+.kh-search-item b{display:block;font-size:14px}.kh-search-item small{display:block;color:#667d7d;font-size:12px;margin-top:3px}
+.kh-search-tag{display:inline-block;background:#e5f4f0;color:#087f78;border-radius:6px;padding:2px 6px;font-size:10px;font-weight:800;margin-right:5px}
+.kh-search-detail{background:#fff;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}
+@media(prefers-color-scheme:dark){.kh-global-search{background:#142b2a!important}.kh-global-search input,.kh-search-item,.kh-search-detail{background:#14213a;color:#e8eef9;border-color:#35504e}.kh-search-item small{color:#9fb0c9}}
+</style>
 </head>
 <body>
 <div class="ust"><div>
@@ -254,6 +264,12 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 </div></div>
 
 <main>
+<section class="kart kh-global-search" id="khGlobalSearchBox">
+  <h2>🔎 Bölüm, meslek, sertifika ve şart ara</h2>
+  <p class="soluk">Bölüm adını, mesleği, sertifika adını veya ÖSYM nitelik/özel koşul kodunu yaz. Sonuçlar güncel kılavuz kataloglarından getirilir.</p>
+  <input id="khGlobalSearch" type="search" autocomplete="off" placeholder="Örn. hemşire, bilgisayar programcılığı, ilk yardım, B sınıfı ehliyet, 6225…">
+  <div id="khGlobalSearchResults" aria-live="polite"><p class="soluk">Aramaya başlayınca eşleşmeler burada listelenir.</p></div>
+</section>
 <h1>Bilgilerini gir, sana özel KPSS tercih listeni oluştur</h1>
 
 <section class="kart" id="s1">
@@ -481,6 +497,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 <script src="app.js"></script>
 <script src="guide.js"></script>
 <script src="auto.js"></script>
+<script src="arama.js"></script>
 
 </body>
 </html>
