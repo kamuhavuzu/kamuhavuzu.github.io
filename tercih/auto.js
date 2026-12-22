@@ -45,12 +45,12 @@ function updateRelevantQuestions(){
  var dynamic=$("dynamicCodeChecks"),manualCodes=[];
  keys.forEach(function(c){var t=norm(descs[c]||qual[c]||"");if(!t)return;
   var recognized=(c==="1101"||c==="1103"||c==="7300"||c==="7257"||c==="6519"||c==="6551"||/^65(0[1-9]|1[0-7])$/.test(c)||["6205","6225","6251","6297"].indexOf(c)>=0||t.indexOf("askerlik")>=0||t.indexOf("vatandas")>=0||t.indexOf("cinsiyet")>=0||t.indexOf("yas")>=0||t.indexOf("guvenlik gorevlisi kimlik")>=0||t.indexOf("vardiya")>=0||t.indexOf("seyahate")>=0||t.indexOf("arazide")>=0);
-  if(!recognized)manualCodes.push({code:c,desc:descs[c]||qual[c]});
+  if(!recognized&&!(Number(c)>=7300&&Number(c)<=7399&&c!=="7300"))manualCodes.push({code:c,desc:descs[c]||qual[c]});
  });
  if(dynamic){
   dynamic.innerHTML=manualCodes.length?'<p class="soluk"><b>Bu bölüm/programla eşleşen diğer özel şartlar</b><br>Yalnızca aşağıdaki şartları gerçekten taşıyorsan işaretle. Belirsiz 73xx ve kurum özel şartları ayrıca kılavuz kontrolü gerektirir.</p>'+manualCodes.map(function(x){return '<label class="dynamic-code-option"><input type="checkbox" data-dynamic-code="'+esc(x.code)+'"> <b>'+esc(x.code)+'</b> — '+esc(x.desc)+'</label>'}).join(""):"";
  }
- var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return /^73\d\d$/.test(c)});
+ var noteWrap=$("noteWrap");if(noteWrap)noteWrap.hidden=!manualCodes.length&&!keys.some(function(c){return Number(c)>=7300&&Number(c)<=7399&&c!=="7300"});
  var info=$("relevantQuestions");
  if(info)info.innerHTML=rows.length?'<b>'+rows.length+' eşleşen kadro satırında</b> gerekli olabilecek sorular belirlendi. Yalnızca bu kadroların nitelik/özel koşullarında geçen alanlar gösterilir. Başka bir bölüm seçersen sorular yeniden düzenlenir.':"Bu bölüm için kılavuzda eşleşen kadro bulunamadı. Bölüm/program kodunu kontrol et; eşleşme olmadan ilgisiz sorular gösterilmeyecek.";
  questionState={records:rows,codes:keys,labels:manualCodes};
@@ -293,13 +293,13 @@ function initWizard(){
  var certWrap=$("certWrap");if(certWrap)$("wizardStep5").appendChild(certWrap);
  var dynamic=$("dynamicCodeChecks");if(dynamic)$("wizardStep5").appendChild(dynamic);
  var noteWrap=$("noteWrap");if(noteWrap)$("wizardStep5").appendChild(noteWrap);
- var rek=$("rekabet");if(rek)$("wizardStep5").appendChild(rek);
+
  var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
  var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";build.hidden=true;$("wizardStep7").appendChild(build)}
  var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belgelerini ve çalışma koşullarını belirt","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
- function show(index){
-  current=Math.max(0,Math.min(steps-1,index));
-  while((current===4||current===5)&&!Array.prototype.some.call($("wizardStep"+current).children,function(x){return !x.hidden&&x.textContent.trim()} )&&current<steps-1)current++;
+ function show(index,direction){
+  current=Math.max(0,Math.min(steps-1,index));var dir=direction||1;
+  while((current===4||current===5)&&!Array.prototype.some.call($("wizardStep"+current).children,function(x){return !x.hidden&&x.textContent.trim()})&&current>0&&current<steps-1)current+=dir;
   for(var i=0;i<steps;i++)$("wizardStep"+i).hidden=i!==current;
   $("wizardStepName").textContent=names[current];$("wizardStepCount").textContent=(current+1)+" / "+steps;
   $("wizardProgress").firstElementChild.style.width=((current+1)/steps*100)+"%";
@@ -315,8 +315,8 @@ function initWizard(){
   if(index===2){var p=$("bolum").value,m=$("bolumManual").value.trim(),codes=codesOf($("nitelik").value);if((!p||p==="__manual__"&&!m)&&!codes.length){showInputError(p==="__manual__"?"bolumManual":"bolum","Bölümünü seç veya listede yoksa kendin yaz. Nitelik kodu girdiysen bu alanı atlayabilirsin.");return false}}
   return true;
  }
- $("wizardNext").addEventListener("click",function(){if(validate(current))show(current+1)});
- $("wizardBack").addEventListener("click",function(){show(current-1)});
+ $("wizardNext").addEventListener("click",function(){if(validate(current))show(current+1,1)});
+ $("wizardBack").addEventListener("click",function(){show(current-1,-1)});
  $("ogr").addEventListener("change",function(){refreshPrograms()});
  show(0);
 }
