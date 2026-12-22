@@ -212,21 +212,28 @@ function evaluateCode(code,p,ctx){
 }
 function codeInfo(code,p,ctx){return{code:code,result:evaluateCode(code,p,ctx)}}
 function card(x,i,mode){
- var r=x.r,desc=x.extra.map(function(c){var z=x.checks[c];return '<li><b>'+esc(c)+'</b>: '+esc(z.result.desc||z.result.why)+' <span class="soluk">('+esc(z.result.why)+')</span></li>'}).join("");
- var status=mode==="eligible"?"Profil bilgileriyle doğrulanabildi.":mode==="excluded"?"Profil bilgileriyle uyuşmuyor.":"Aday bilgisi eksik veya otomatik doğrulanamıyor.";
- var number=String(i+1).padStart(2,"0");
- return '<article class="auto-card osym-pref"><div class="osym-pref-top"><span class="osym-pref-label">TERCİH SIRASI</span><strong class="osym-pref-number">'+number+'</strong><span class="osym-pref-code-label">ÖSYM TERCİH KODU</span><code class="osym-pref-code">'+esc(r.program_code)+'</code></div><div class="osym-pref-body"><div class="osym-pref-title"><span>'+esc(r.institution)+'</span><h3>'+esc(r.title)+'</h3></div><div class="osym-pref-facts"><div><small>ŞEHİR</small><b>'+esc(r.city)+(r.district?" / "+esc(r.district):"")+'</b></div><div><small>KONTENJAN</small><b>'+Number(r.quota)+' kişi</b></div><div><small>İSTİHDAM</small><b>'+esc(r.employment_type||"-")+'</b></div></div><details class="osym-pref-details"><summary>Kadro ve nitelik ayrıntılarını görüntüle</summary><div class="osym-pref-detail-content"><p><b>Kurum:</b> '+esc(r.institution)+'</p><p><b>Teşkilat:</b> '+esc(r.organization||"-")+'</p><p><b>Eşleşen öğrenim kodu:</b> '+esc(x.hit.join(", "))+'</p><p><b>Diğer özel koşul kodları:</b> '+esc(x.extra.join(", ")||"Yok")+'</p><div class="auto-warn"><b>'+status+'</b>'+(desc?'<ul>'+desc+'</ul>':"")+'</div></div></details>'+(mode==="eligible"?'<div class="auto-order"><button data-move="up" data-i="'+i+'" '+(i===0?"disabled":"")+'>↑ Yukarı</button><button data-move="down" data-i="'+i+'" '+(i===chosen.length-1?"disabled":"")+'>↓ Aşağı</button><button data-remove="'+i+'">Listeden çıkar</button></div>':"")+'</div></article>';
+ var r=x.r,desc=x.extra.map(function(c){var z=x.checks[c];return '<li><b>'+esc(c)+'</b> — '+esc(z.result.desc||z.result.why)+' <span class="soluk">('+esc(z.result.why)+')</span></li>'}).join("");
+ var status=mode==="eligible"?"Profil bilgileriyle eşleşti":mode==="excluded"?"En az bir koşul profil bilgisiyle uyuşmuyor":"Bazı koşullar aday tarafından doğrulanmalı";
+ var history=((window.VERI&&window.VERI.kayit&&window.VERI.kayit[r.education])||{}),periods=Object.keys(history).sort(),historyRows=[];
+ periods.forEach(function(p){var row=(history[p]||[]).find(function(z){return norm(z[0])===norm(r.title)});if(row)historyRows.push({period:p,quota:row[1],min:row[2],max:row[3]})});
+ var scoreText=historyRows.length?historyRows.map(function(z){return z.period+": "+Number(z.min).toFixed(2)+"–"+Number(z.max).toFixed(2)+" puan ("+z.quota+" yerleştirme)" }).join(" · "):"Bu unvan için karşılaştırılabilir geçmiş puan verisi bulunamadı.";
+ var point=Number(String($("puan").value||"").replace(",",".")),latest=historyRows.length?historyRows[historyRows.length-1]:null,pointText="Geçmiş puan karşılaştırması yok.";
+ if(latest&&Number.isFinite(point)){pointText=point<latest.min?"Aday puanı son geçmiş en düşük puanın altında.":point<=latest.max?"Aday puanı son geçmiş puan aralığında.":"Aday puanı son geçmiş en yüksek puanın üzerinde.";}
+ return '<article class="auto-card kh-analysis-card"><div class="kh-analysis-card-head"><div><small>'+esc(r.institution)+'</small><h4>'+esc(r.title)+'</h4></div><span class="kh-analysis-code">'+esc(r.program_code)+'</span></div><div class="kh-analysis-facts"><span><small>ŞEHİR</small><b>'+esc(r.city)+(r.district?" / "+esc(r.district):"")+'</b></span><span><small>KONTENJAN</small><b>'+Number(r.quota)+' kişi</b></span><span><small>İSTİHDAM</small><b>'+esc(r.employment_type||"-")+'</b></span></div><p class="kh-analysis-status">'+status+'</p><details><summary>Kadro, nitelik ve geçmiş puan ayrıntıları</summary><div class="kh-analysis-detail"><p><b>Teşkilat:</b> '+esc(r.organization||"-")+'</p><p><b>Eşleşen öğrenim kodu:</b> '+esc(x.hit.join(", "))+'</p><p><b>Diğer özel koşul kodları:</b> '+esc(x.extra.join(", ")||"Yok")+'</p>'+(desc?'<ul>'+desc+'</ul>':"")+'<p><b>Geçmiş puan aralıkları:</b> '+esc(scoreText)+'</p><p><b>Senin puanın:</b> '+esc(pointText)+'</p><p class="soluk">Geçmiş puanlar unvan bazlı toplu veridir; bu kurumun veya şehrin taban puanı değildir ve yerleşme olasılığı göstermez.</p></div></details></article>';
 }
 function render(){
- var out="",lastSection=-1;
- chosen.forEach(function(x,i){
-  if(x.section!==lastSection){var plan=preferencePlan(),labels={zor:"Zor · geçmiş puan aralığının altında",orta:"Orta · geçmiş puan aralığında",kolay:"Kolay · geçmiş puan aralığının üstünde"};out+='<section class="auto-group"><h3>'+ (x.section+1)+'. Bölüm — '+labels[x.level]+'</h3><p class="soluk">'+plan.values[x.section]+' tercih hedefi</p></section>';lastSection=x.section;}
-  out+=card(x,i,"eligible");
- });
- if(review.length)out+='<h3>Ek koşul bilgisi eksik / inceleme gerekli</h3><p class="soluk">Bunlar doğrulanmış tercih önerisi değildir. Her kodun ÖSYM açıklamasını kontrol et.</p>'+review.map(function(x,i){return card(x,i,"review")}).join("");
- if(excluded.length)out+='<h3>Profil koşuluyla uyuşmayan kadrolar</h3>'+excluded.slice(0,15).map(function(x,i){return card(x,i,"excluded")}).join("");
- if(chosen.length)out='<div class="osym-list-heading"><div><span>KPSS-2026/2</span><h3>ÖSYM tercih listesi</h3><p>Tercih sıralamanı yukarı ve aşağı butonlarıyla düzenleyebilirsin.</p></div><strong>'+chosen.length+' <small>tercih</small></strong></div>'+out;
- $("autoResults").innerHTML=out||'<p class="soluk">Bu profile göre doğrulanabilir kadro bulunamadı. Mezuniyet programı ve aday koşullarını kontrol et.</p>';
+ var quota=function(arr){return arr.reduce(function(s,x){return s+Number(x.r.quota||0)},0)};
+ var historical={zor:0,orta:0,kolay:0,veriYok:0};
+ chosen.forEach(function(x){historical[historicalLevel(x)]++});
+ var cityMap={};chosen.forEach(function(x){cityMap[x.r.city]=(cityMap[x.r.city]||0)+Number(x.r.quota||0)});
+ var cities=Object.keys(cityMap).sort(function(a,b){return cityMap[b]-cityMap[a]}).slice(0,8);
+ var out='<div class="kh-analysis-metrics"><div><b>'+chosen.length+'</b><span>Profil bilgileriyle eşleşen kadro</span></div><div><b>'+quota(chosen).toLocaleString("tr-TR")+'</b><span>Eşleşen kontenjan</span></div><div><b>'+review.length+'</b><span>Elle kontrol gereken</span></div><div><b>'+excluded.length+'</b><span>Uyuşmayan koşullu</span></div></div>';
+ out+='<section class="kh-analysis-panel"><h3>Geçmiş puan karşılaştırması</h3><p class="soluk">Aynı unvanın son mevcut geçmiş verisine göre sınıflandırma; yerleşme tahmini değildir.</p><div class="kh-analysis-bands"><span>Geçmiş aralığın altında: <b>'+historical.zor+'</b></span><span>Geçmiş aralıkta: <b>'+historical.orta+'</b></span><span>Geçmiş aralığın üstünde: <b>'+historical.kolay+'</b></span><span>Geçmiş veri yok: <b>'+historical.veriYok+'</b></span></div></section>';
+ if(cities.length)out+='<section class="kh-analysis-panel"><h3>İl dağılımı · eşleşen kontenjan</h3><div class="kh-analysis-city">'+cities.map(function(c){return '<span>'+esc(c)+' <b>'+cityMap[c].toLocaleString("tr-TR")+'</b></span>'}).join("")+'</div><p class="soluk">İl dağılımı yalnızca bu kılavuzdaki profil eşleşmelerini gösterir; geçmiş il bazlı taban puan anlamına gelmez.</p></section>';
+ out+='<details class="kh-analysis-group" open><summary>Profil bilgileriyle eşleşen kadrolar ('+chosen.length+' kadro · '+quota(chosen).toLocaleString("tr-TR")+' kontenjan)</summary>'+(chosen.length?chosen.map(function(x,i){return card(x,i,"eligible")}).join(""):'<p class="soluk">Bu profilde tüm koşulları otomatik doğrulanabilen kadro bulunamadı.</p>')+'</details>';
+ out+='<details class="kh-analysis-group"><summary>Ek koşul / belge kontrolü gereken kadrolar ('+review.length+')</summary><p class="soluk">Bu kadrolar uygun kabul edilmez. Açıklamaları ve belgeleri güncel ÖSYM kılavuzundan tek tek doğrula.</p>'+(review.length?review.map(function(x,i){return card(x,i,"review")}).join(""):'<p class="soluk">Ek inceleme gerektiren eşleşme yok.</p>')+'</details>';
+ out+='<details class="kh-analysis-group"><summary>Profil bilgileriyle uyuşmayan kadrolar ('+excluded.length+')</summary>'+(excluded.length?excluded.map(function(x,i){return card(x,i,"excluded")}).join(""):'<p class="soluk">Uyuşmayan koşul tespit edilmedi.</p>')+'</details>';
+ $("autoResults").innerHTML=out;
 }
 function showInputError(ids,message){
  $("autoKpss").style.display="block";
@@ -239,17 +246,17 @@ function showInputError(ids,message){
 function clearInputErrors(){document.querySelectorAll("#autoKpss .input-error").forEach(function(el){el.classList.remove("input-error");el.removeAttribute("aria-invalid")});document.querySelectorAll("#autoKpss .input-error-label").forEach(function(el){el.classList.remove("input-error-label")});var a=$("autoSummary");if(a&&a.querySelector(".validation-alert"))a.textContent="";}
 function build(){
  chosen=[];review=[];excluded=[];clearInputErrors();
- var edu=$("ogr").value,selectedProgram=$("bolum").value,name=selectedProgram==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value),wanted=String($("il").value||"").split(",").map(norm).filter(Boolean),plan=preferencePlan(),limit=30;
+ var edu=$("ogr").value,selectedProgram=$("bolum").value,name=selectedProgram==="__manual__"?$("bolumManual").value.trim():"",manual=codesOf($("nitelik").value);
  if(!edu){showInputError("ogr","Öğrenim düzeyini seçmedin. Ortaöğretim, ön lisans veya lisans seçeneklerinden birini seç.");return}
- if(plan.total!==30){showInputError(["bolum1","bolum2","bolum3"],"Üç bölümün tercih sayıları toplamı 30 olmalı. Şu an toplam: "+plan.total+". Sayıları düzelterek toplamı 30 yap.");return}
  var scoreRaw=String($("puan").value||"").trim(),scoreValue=Number(scoreRaw.replace(",", "."));if(!scoreRaw||!Number.isFinite(scoreValue)||scoreValue<0||scoreValue>100){showInputError("puan","Geçerli bir KPSS puanı girmedin. 0 ile 100 arasında puan yaz.");return}
- if((!selectedProgram||selectedProgram==="__manual__"&&!name)&&!manual.length){showInputError(selectedProgram==="__manual__"?"bolumManual":"bolum","Mezuniyet programını seçmedin. Listeden bölümünü seç; listede yoksa “Bölümümü kendim yazacağım” seçeneğini seçip bölüm adını yaz.");return}
- $("autoKpss").style.display="block";$("autoSummary").textContent="ÖSYM kadroları ve aday koşulları taranıyor…";
+ if((!selectedProgram||selectedProgram==="__manual__"&&!name)&&!manual.length){showInputError(selectedProgram==="__manual__"?"bolumManual":"bolum","Mezuniyet programını seçmedin. Listeden bölümünü seç; listede yoksa bölüm adını yaz veya nitelik kodlarını belirt.");return}
+ $("autoKpss").style.display="block";$("autoSummary").textContent="ÖSYM kadroları ve aday koşulları analiz ediliyor…";
  dataPromise.then(function(d){
   if(!d)throw Error(window.KPSS_DATA_ERROR||"ÖSYM kadro verisi okunamadı.");
-  if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; güvenli tercih listesi oluşturulmadı.");
+  if(d.period!=="2026/2"||!Array.isArray(d.records)||d.structured_positions_ready!==true||Number(d.record_count)!==d.records.length)throw Error("ÖSYM kılavuz verisi doğrulanamadı; analiz güvenli biçimde durduruldu.");
   catalogs=d.catalogs||{};window.KPSS_PROGRAM_MAP=d.program_qualification_map||{};
-  var dynamicCodes=Array.prototype.slice.call(document.querySelectorAll("[data-dynamic-code]:checked")).map(function(x){return x.dataset.dynamicCode});var p={ogr:edu,ekKosulKodlari:[$("ekKosulKodlari").value].concat(dynamicCodes).join(","),cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
+  var dynamicCodes=Array.prototype.slice.call(document.querySelectorAll("[data-dynamic-code]:checked")).map(function(x){return x.dataset.dynamicCode});
+  var p={ogr:edu,ekKosulKodlari:[$("ekKosulKodlari").value].concat(dynamicCodes).join(","),cinsiyet:$("cinsiyet").value,yas:$("yas").value,vatandas:$("vatandas").value,askerlik:$("askerlik").value,guvenlik:$("guvenlik").value,vardiya:$("vardiya").value,seyahat:$("seyahat").value,ehliyetSiniflari:$("ehliyetSiniflari").value,ehliyetYil:$("ehliyetYil").value};
   var resolved=resolveProgramCodes(edu,name,manual,selectedProgram),codes=resolved.codes,generic={ortaogretim:"2001",onlisans:"3001",lisans:"4001"}[edu];
   if(generic&&codes.indexOf(generic)<0)codes.push(generic);
   var ctx=profileCodes(p),base=d.records.filter(function(r){return r.education===edu&&r.program_code&&r.institution&&r.title&&r.city&&Array.isArray(r.qualification_codes)&&r.qualification_codes.length&&Number(r.quota)>0});
@@ -260,24 +267,20 @@ function build(){
    extra.forEach(function(c){var result=evaluateCode(c,p,ctx);checks[c]={result:result};if(result.state==="yes")yes.push(c);else if(result.state==="no")no.push(c);else unknown.push(c)});
    return{r:r,hit:hit,ed:ed,extra:extra,checks:checks,yes:yes,unknown:unknown,no:no};
   }).filter(Boolean);
-  var eligible=matches.filter(function(x){return !x.no.length&&!x.unknown.length}).map(function(x){x.level=historicalLevel(x);return x}).sort(sortRows),used={};
-  chosen=[];
-  for(var section=0;section<3;section++){
-   var wantedLevel=plan.sequence[section],pool=eligible.filter(function(x){return x.level===wantedLevel&&!used[x.r.program_code]});
-   pool.slice(0,plan.values[section]).forEach(function(x){used[x.r.program_code]=1;x.section=section;chosen.push(x)});
-  }
-  review=matches.filter(function(x){return !x.no.length&&x.unknown.length}).sort(sortRows).slice(0,40);
+  var eligible=matches.filter(function(x){return !x.no.length&&!x.unknown.length}).map(function(x){x.level=historicalLevel(x);return x}).sort(sortRows);
+  chosen=eligible;
+  review=matches.filter(function(x){return !x.no.length&&x.unknown.length}).sort(sortRows);
   excluded=matches.filter(function(x){return x.no.length}).sort(sortRows);
   render();
-  var q=chosen.reduce(function(s,x){return s+Number(x.r.quota)},0),programCount=resolved.programCodes.length,qualificationCount=codes.filter(function(c){return c!==generic}).length,sectionCounts=[0,0,0];chosen.forEach(function(x){sectionCounts[x.section]++});
-  var warning=programCount?(qualificationCount?"Resmî program kataloğunda "+programCount+" program kodu eşleşti ve "+qualificationCount+" nitelik koduna bağlandı.":"Program kataloğunda eşleşti ancak karşılık gelen nitelik kodu bulunamadı; yalnızca genel öğrenim kodlu kadrolar değerlendirildi."):qualificationCount?"Girilen nitelik kodları kullanıldı; program adı katalogda eşleşmedi.":"Mezuniyet programın resmî program kataloğunda eşleşmedi; yalnızca genel öğrenim koduyla açılan kadrolar değerlendirildi.";
-  $("autoSummary").innerHTML="<b>"+base.length+" "+eduName(edu)+" kadro satırı kontrol edildi.</b><br>Mezuniyet programı için eşleşen kodlar: "+esc(codes.join(", "))+".<br><b>"+chosen.length+" doğrulanabilir kadro</b> bulundu (kontenjan toplamı "+q+"). Bölüm dağılımı: "+sectionCounts.join(" + ")+" / hedef "+plan.values.join(" + ")+". "+(chosen.length<30?"Bazı bölümlerde geçmiş puan karşılaştırması yapılabilen yeterli uygun kadro bulunamadı; sayı uydurulmadı.":"")+"<br>"+review.length+" kadroda eksik / otomatik doğrulanamayan koşul var; "+excluded.length+" kadro profil bilgisiyle uyuşmuyor.<br><span class='soluk'>"+esc(warning)+" Bölüm sınıflandırması yalnızca unvan bazlı geçmiş puan aralığına dayanır; yerleşme olasılığı veya garanti değildir. Geçmiş verisi bulunmayan kadrolar zorluk gruplarına eklenmez.</span>";
+  var q=chosen.reduce(function(s,x){return s+Number(x.r.quota)},0),programCount=resolved.programCodes.length,qualificationCount=codes.filter(function(c){return c!==generic}).length;
+  var warning=programCount?"Resmî program kataloğunda "+programCount+" program kodu eşleşti.":qualificationCount?"Girilen nitelik kodları kullanıldı; program adı katalogda eşleşmedi.":"Program katalog eşleşmesi bulunamadı; genel öğrenim koduyla açılan kadrolar ayrıca değerlendirildi.";
+  $("autoSummary").innerHTML="<b>KPSS-2026/2 verisiyle analiz tamamlandı.</b><br>"+base.length.toLocaleString("tr-TR")+" gerçek kadro satırı kontrol edildi. <b>"+chosen.length+" kadro / "+q.toLocaleString("tr-TR")+" kontenjan</b> profil bilgileriyle eşleşti. "+review.length+" kadroda manuel koşul incelemesi, "+excluded.length+" kadroda profil bilgisiyle uyuşmayan şart bulundu.<br><span class='soluk'>"+esc(warning)+" Geçmiş puan karşılaştırması unvan bazındadır; yerleşme olasılığı veya garanti değildir.</span>";
   var resultArea=$("autoResults");if(resultArea)resultArea.scrollIntoView({behavior:"smooth",block:"start"});
  }).catch(function(e){$("autoSummary").textContent=e.message;$("autoResults").innerHTML=""});
 }
 
 function initWizard(){
- var shell=$("kpssWizard"),grid=document.querySelector("#s1 .grid"),steps=8,current=0;
+ var shell=$("kpssWizard"),grid=document.querySelector("#s1 .grid"),steps=7,current=0;
  if(!shell||!grid)return;
  var groups=[
   ["ogr"],
@@ -286,34 +289,27 @@ function initWizard(){
   ["nitelik","ekKosulKodlari"],
   ["cinsiyet","yas","vatandas","askerlik","guvenlik"],
   ["ehliyetSiniflari","ehliyetYil","vardiya","seyahat"],
-  ["il","limit"],
-  []
+  ["il"]
  ];
- groups.forEach(function(ids,index){
-  ids.forEach(function(id){var el=$(id);if(!el)return;var wrap=el.closest("#s1 .grid>div")||el.closest("#autoKpss .auto-plan")||el.closest("#autoKpss label")||el.parentElement;if(wrap)$("wizardStep"+index).appendChild(wrap)});
- });
+ groups.forEach(function(ids,index){ids.forEach(function(id){var el=$(id);if(!el)return;var wrap=el.closest("#s1 .grid>div")||el.closest(".wizard-step-fields>div");if(wrap)$("wizardStep"+index).appendChild(wrap)})});
  var certWrap=$("certWrap");if(certWrap)$("wizardStep5").appendChild(certWrap);
  var dynamic=$("dynamicCodeChecks");if(dynamic)$("wizardStep5").appendChild(dynamic);
  var noteWrap=$("noteWrap");if(noteWrap)$("wizardStep5").appendChild(noteWrap);
-
- var plan=document.querySelector("#autoKpss .auto-plan");if(plan)$("wizardStep7").appendChild(plan);
- var build=$("autoBuild");if(build){build.textContent="Profilime göre gerçek kadroları getir";build.hidden=true;$("wizardStep7").appendChild(build)}
- var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Mesleğine özel belgeler ve şartlar","Tercih edeceğin illeri seç","30 tercih dağılımını belirle"];
+ var build=$("autoBuild");if(build){build.textContent="Profilime göre kapsamlı analizi oluştur";build.hidden=true;$("wizardStep6").appendChild(build)}
+ var names=["Öğrenim düzeyini seç","KPSS puanını gir","Mezuniyet bölümünü seç","Nitelik kodlarını belirt","Kişisel koşullarını belirt","Belge ve özel şartlarını belirt","Analizi başlat"];
  function show(index,direction){
   current=Math.max(0,Math.min(steps-1,index));var dir=direction||1;
   while((current===4||current===5)&&!Array.prototype.some.call($("wizardStep"+current).children,function(x){return !x.hidden&&x.textContent.trim()})&&current>0&&current<steps-1)current+=dir;
   for(var i=0;i<steps;i++)$("wizardStep"+i).hidden=i!==current;
   $("wizardStepName").textContent=names[current];$("wizardStepCount").textContent=(current+1)+" / "+steps;
   $("wizardProgress").firstElementChild.style.width=((current+1)/steps*100)+"%";
-  $("wizardBack").hidden=current===0;
-  $("wizardNext").hidden=current===steps-1;
-  $("autoBuild").hidden=current!==steps-1;
-  if(current===steps-1){$("autoBuild").style.display="block";$("autoBuild").classList.add("btn","auto-build-btn")}
+  $("wizardBack").hidden=current===0;$("wizardNext").hidden=current===steps-1;$("autoBuild").hidden=current!==steps-1;
+  if(current===steps-1)$("autoBuild").style.display="block";
   var first=$("wizardStep"+current).querySelector("input,select");if(first&&current!==0)first.focus({preventScroll:true});
  }
  function validate(index){
   if(index===0&&!$("ogr").value){showInputError("ogr","Önce öğrenim düzeyini seçmelisin.");return false}
-  if(index===1){var v=String($("puan").value||"").trim(),n=Number(v.replace(",","."));if(!v||!Number.isFinite(n)||n<0||n>100){showInputError("puan","0 ile 100 arasında geçerli bir KPSS puanı gir.");return false}}
+  if(index===1){var v=String($("puan").value||"").trim(),n=Number(v.replace(",", "."));if(!v||!Number.isFinite(n)||n<0||n>100){showInputError("puan","0 ile 100 arasında geçerli KPSS puanı gir.");return false}}
   if(index===2){var p=$("bolum").value,m=$("bolumManual").value.trim(),codes=codesOf($("nitelik").value);if((!p||p==="__manual__"&&!m)&&!codes.length){showInputError(p==="__manual__"?"bolumManual":"bolum","Bölümünü seç veya listede yoksa kendin yaz. Nitelik kodu girdiysen bu alanı atlayabilirsin.");return false}}
   return true;
  }
@@ -340,5 +336,5 @@ $("autoClear").addEventListener("click",function(){chosen=[];review=[];excluded=
 $("autoResults").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var i=Number(b.dataset.i);if(b.dataset.remove!==undefined){chosen.splice(Number(b.dataset.remove),1);render()}else if(b.dataset.move==="up"&&i>0){var a=chosen[i];chosen[i]=chosen[i-1];chosen[i-1]=a;render()}else if(b.dataset.move==="down"&&i<chosen.length-1){var z=chosen[i];chosen[i]=chosen[i+1];chosen[i+1]=z;render()}});
 initWizard();
 updateRelevantQuestions();
-window.KHAutoReport=function(){var main=chosen.map(function(x,i){var r=x.r,labels={zor:"Zor",orta:"Orta",kolay:"Kolay"};return (i+1)+". ["+(x.section+1)+". Bölüm / "+labels[x.level]+"] "+r.institution+" — "+r.title+" | "+r.city+" | Kontenjan: "+r.quota+" | Tercih kodu: "+r.program_code+" | Nitelik kodları: "+r.qualification_codes.join(", ")}).join("\n");var pending=review.map(function(x){return x.r.program_code+" "+x.r.institution+" — "+x.r.title+" | Kontrol edilecek: "+x.unknown.join(", ")}).join("\n");return "UYGUNLUK KONTROLÜ TAMAMLANAN KADROLAR\n"+(main||"Henüz doğrulanmış kadro yok.")+"\n\nEK KOŞUL İNCELEMESİ GEREKENLER\n"+(pending||"Yok.")};
+window.KHAutoReport=function(){return "KPSS-2026/2 profil analizi: "+chosen.length+" otomatik eşleşen kadro, "+review.length+" manuel inceleme gereken, "+excluded.length+" profil şartıyla uyuşmayan kadro. Bu çıktı tercih sıralaması veya yerleşme olasılığı değildir."};
 })();
