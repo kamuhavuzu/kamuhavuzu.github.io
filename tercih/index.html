@@ -255,6 +255,31 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 .kh-search-tag{display:inline-block;background:#e5f4f0;color:#087f78;border-radius:6px;padding:2px 6px;font-size:10px;font-weight:800;margin-right:5px}
 .kh-search-detail{background:#fff;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}
 @media(prefers-color-scheme:dark){.kh-global-search{background:#142b2a!important}.kh-global-search input,.kh-search-item,.kh-search-detail{background:#14213a;color:#e8eef9;border-color:#35504e}.kh-search-item small{color:#9fb0c9}}
+
+#s2,#s2b,#s3,#s4{display:none!important}
+#s1 .wizard-kicker{letter-spacing:.8px}
+#autoKpss .kh-analysis-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}
+#autoKpss .kh-analysis-metrics>div{background:#f0f8f6;border:1px solid #d7e9e4;border-radius:12px;padding:12px}
+#autoKpss .kh-analysis-metrics b{display:block;font-size:24px;color:#087f78}
+#autoKpss .kh-analysis-metrics span{display:block;font-size:12px;color:#526d6e;line-height:1.35}
+#autoKpss .kh-analysis-panel,#autoKpss .kh-analysis-group{background:#fff;border:1px solid #dceae6;border-radius:13px;padding:13px;margin:12px 0}
+#autoKpss .kh-analysis-panel h3{font-size:16px;margin:0 0 8px;color:#245451}
+#autoKpss .kh-analysis-bands,#autoKpss .kh-analysis-city{display:flex;flex-wrap:wrap;gap:8px}
+#autoKpss .kh-analysis-bands span,#autoKpss .kh-analysis-city span{background:#f1f7f5;border-radius:8px;padding:8px 10px;font-size:12px}
+#autoKpss .kh-analysis-group>summary{font-weight:800;color:#087f78;cursor:pointer}
+#autoKpss .kh-analysis-card{border:1px solid #dce9e6;border-radius:12px;padding:13px;margin:10px 0}
+#autoKpss .kh-analysis-card-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+#autoKpss .kh-analysis-card-head small{font-size:12px;color:#667d7d}
+#autoKpss .kh-analysis-card-head h4{margin:3px 0 8px;font-size:15px;color:#203f42}
+#autoKpss .kh-analysis-code{font-size:11px;font-weight:800;padding:5px 7px;background:#e8f5f1;border-radius:7px;white-space:nowrap}
+#autoKpss .kh-analysis-facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;background:#f6faf9;border-radius:9px;padding:9px}
+#autoKpss .kh-analysis-facts small{display:block;font-size:9px;color:#71898a;font-weight:800}
+#autoKpss .kh-analysis-facts b{font-size:12px;overflow-wrap:anywhere}
+#autoKpss .kh-analysis-status{font-size:12px;font-weight:800;color:#087f78;margin:8px 0}
+#autoKpss .kh-analysis-card summary{font-size:12px;color:#087f78;font-weight:750;cursor:pointer}
+#autoKpss .kh-analysis-detail{font-size:12px;color:#526d6e;line-height:1.55;padding-top:8px}
+#autoKpss .kh-analysis-detail p{margin:5px 0}
+@media(max-width:560px){#autoKpss .kh-analysis-metrics{grid-template-columns:1fr 1fr}#autoKpss .kh-analysis-facts{grid-template-columns:1fr 1fr}#autoKpss .kh-analysis-facts span:last-child{grid-column:1/-1}}
 </style>
 <style>.kh-open-picker{width:100%;min-height:48px;text-align:left;padding:11px 14px;border:1.5px solid #9ccfc3;border-radius:11px;background:#eff9f6;color:#08766f;font:inherit;font-weight:750;cursor:pointer}.kh-modal{display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:14px}.kh-modal.open{display:flex}.kh-modal-backdrop{position:absolute;inset:0;background:rgba(10,30,35,.58)}.kh-modal-panel{position:relative;width:min(680px,100%);max-height:84vh;overflow:auto;background:#fff;border-radius:18px;padding:18px;box-shadow:0 20px 70px rgba(0,0,0,.28);color:#203638}.kh-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.kh-modal-head b{display:block;font-size:18px;color:#174b48}.kh-modal-head small{color:#667d7d}.kh-modal-head button{border:0;border-radius:9px;background:#eaf5f1;color:#245b56;font-size:18px;width:38px;height:38px}#khGlobalSearch{width:100%;min-height:50px;border:2px solid #a8d5cb;border-radius:12px;padding:12px;font:inherit;background:#fbfefd;color:#203638;margin-bottom:10px}#khGlobalSearchResults{max-height:55vh;overflow:auto}.kh-search-group{margin:12px 0}.kh-search-group h3{font-size:14px;margin:0 0 7px;color:#087f78}.kh-search-item{display:block;width:100%;text-align:left;border:1px solid #dce9e6;border-radius:10px;background:#fff;color:#203638;padding:10px 12px;margin:6px 0;cursor:pointer}.kh-search-item b{display:block;font-size:14px}.kh-search-item small{display:block;color:#667d7d;font-size:12px;margin-top:3px}.kh-search-tag{display:inline-block;background:#e5f4f0;color:#087f78;border-radius:6px;padding:2px 6px;font-size:10px;font-weight:800;margin-right:5px}.kh-search-detail{background:#f3faf7;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}body.kh-modal-lock{overflow:hidden}</style></head>
 <body>
@@ -264,9 +289,9 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 </div></div>
 
 <main>
-<h1>Bilgilerini gir, sana özel KPSS tercih listeni oluştur</h1>
+<h1>KPSS profilini oluştur, uygunluk ve geçmiş puan analizini gör</h1>
 <section class="kart" id="tercihSimulasyonBaglanti" style="border:2px solid #b9ded4;background:#f1faf7;margin-top:12px">
-<h2>📊 KPSS Tercih Simülasyonu</h2>
+<h2>📊 Geçmiş Puan Karşılaştırması</h2>
 <p class="soluk">KPSS puanını ve meslek/unvanını geçmiş ÖSYM yerleştirme verileriyle karşılaştır.</p>
 <p><a class="btn" href="simulasyon.html" style="display:inline-block;text-decoration:none">Tercih simülasyonunu aç →</a></p>
 </section>
@@ -277,7 +302,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 
   <div id="relevantQuestions" class="relevant-questions">Önce öğrenim düzeyini ve mezuniyet programını seç. Sorular, eşleşen gerçek kadroların koşullarına göre gösterilecek.</div>
   <div class="wizard-shell" id="kpssWizard">
-    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL TERCİH ASİSTANI</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
+    <div class="wizard-top"><div><span class="wizard-kicker">KİŞİYE ÖZEL KPSS ADAY ANALİZİ</span><strong id="wizardStepName">1. Adım</strong></div><b id="wizardStepCount">1 / 8</b></div>
     <div class="wizard-progress" id="wizardProgress"><i></i></div>
     <div class="wizard-content" id="wizardContent">
       <div class="wizard-step-fields" id="wizardStep0"></div>
@@ -323,34 +348,25 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 
 
 <section class="kart" id="autoKpss">
-<h2>🎯 KPSS-2026/2 gerçek kadrolardan kişisel tercih listesi</h2>
-<p class="soluk">Sistem ÖSYM’nin resmî program ve nitelik kodu listelerini kullanır. Bilgilerinle doğrulanabilen şartları otomatik kontrol eder; eksik veya yoruma açık koşulları ayrı inceleme listesine taşır.</p>
-<div class="auto-actions">
-<button class="btn auto-build-btn" id="autoBuild">Profilime göre gerçek kadroları getir</button>
-<button class="btn ikinci" id="autoClear">Listeyi temizle</button>
-</div>
-<div class="auto-plan">
- <h3>30 tercihi kendin bölümlendir</h3>
- <p class="soluk">Her bölümün sayısını sen belirle. Üç sayının toplamı 30 olmalı.</p>
- <div class="auto-plan-grid">
-  <label>1. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum1" type="number" min="0" max="30" value="10"></label>
-  <label>2. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum2" type="number" min="0" max="30" value="10"></label>
-  <label>3. Bölüm <span class="field-tag required-tag">ZORUNLU</span><input id="bolum3" type="number" min="0" max="30" value="10"></label>
- </div>
- <label for="riskSirasi">Bölümlerin zorluk düzeni</label>
- <select id="riskSirasi">
-  <option value="zor_kolay">Zordan kolaya (zor · orta · kolay)</option>
-  <option value="kolay_zor">Kolaydan zora (kolay · orta · zor)</option>
-  <option value="hepsi_zor">Hepsi zor</option>
-  <option value="hepsi_orta">Hepsi orta</option>
-  <option value="hepsi_kolay">Hepsi kolay</option>
- </select>
- <p id="dagilimToplam" class="soluk">Toplam: 30 / 30</p>
- <p class="soluk">Zor/orta/kolay sınıflandırması, girilen KPSS puanının aynı unvanın geçmiş en düşük–en yüksek puan aralığıyla karşılaştırılmasıdır. Bu, gerçek yerleşme olasılığı değildir. Geçmiş verisi bulunmayan kadrolar yanlış sınıflandırılmamak için bölümlere eklenmez.</p>
-</div>
-<div id="autoSummary" class="uyari">Önce profilini doldur. Karşıladığın özel nitelik kodlarını da gir; ardından gerçek kadroları getir.</div>
+<h2>📊 KPSS-2026/2 kişisel tercih analizi</h2>
+<div id="autoSummary" class="uyari">Önce aday profilini tamamla. Son adımda sistem, güncel ÖSYM kadrolarını ve koşullarını profilinle karşılaştıracak.</div>
 <div id="autoResults"></div>
+<div class="auto-plan" hidden>
+ <h3>Eski tercih dağılımı alanı</h3>
+ <div class="auto-plan-grid"><label>1. Bölüm<input id="bolum1" type="number" value="10"></label><label>2. Bölüm<input id="bolum2" type="number" value="10"></label><label>3. Bölüm<input id="bolum3" type="number" value="10"></label></div>
+ <select id="riskSirasi"><option value="zor_kolay">Zordan kolaya</option></select><p id="dagilimToplam"></p><div id="plan"></div>
+</div>
+<button class="btn ikinci" id="autoClear" hidden>Temizle</button>
+<button class="btn auto-build-btn" id="autoBuild" hidden>Profilime göre kapsamlı analizi oluştur</button>
 </section>
+
+<h2 style="margin-top:14px">Analiz hangi başlıklara bakar?</h2>
+<div class="kartlar">
+ <div class="mk"><span>🧩</span><b>Mezuniyet ve nitelik uyumu</b><p>ÖSYM program kodları, öğrenim düzeyi ve kadroların istediği mezuniyet/nitelik kodları karşılaştırılır. Eşleşmeyen veya belirsiz kodlar açıkça gösterilir.</p></div>
+ <div class="mk"><span>📋</span><b>Kişisel koşullar ve belgeler</b><p>Yaş, cinsiyet, askerlik, ehliyet, sertifika, güvenlik kartı ve diğer özel şartlar; yalnızca ilgili kadrolarda kontrol edilir.</p></div>
+ <div class="mk"><span>📈</span><b>Geçmiş puan karşılaştırması</b><p>Aynı unvanın mevcut geçmiş en düşük/en yüksek puan aralıkları gösterilir. Bu değerler kurum veya il bazlı taban puan ya da yerleşme olasılığı değildir.</p></div>
+</div>
+<div class="uyari"><b>Analiz sonucu tercih listesi değildir.</b> Sistem sana otomatik olarak 30 tercih sıralamaz. Profilinle eşleşen gerçek kadroları, ayrıca inceleme gerektirenleri ve uyuşmayan koşulları ayrı ayrı gösterir. Nihai tercih kararını güncel ÖSYM kılavuzunu inceleyerek kendin verirsin.</div>
 
 <h2 style="margin-top:14px">Bu araç ne işe yarar?</h2>
 <div class="kartlar">
@@ -378,7 +394,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
   <div id="kpssGuideStatus" class="uyari">Yalnızca ÖSYM KPSS-2026/2 kılavuzunun Ortaöğretim, Ön Lisans ve Lisans kadro tabloları gösterilir.</div>
   <div id="kpssGuideFiles"></div>
   <div id="kpssGuidePositions"></div>
-  <div class="otomatik-tercih" id="otomatikTercih"><h3>🎯 Her adaya özel tercih listesi</h3><p>Bu araç tüm ziyaretçiler için aynı listeyi göstermez. Her adayın öğrenim düzeyi, mezuniyet programı, KPSS puanı, puan türü, sertifika ve diğer koşulları ayrı değerlendirilir.</p><p><b>Geliştirme durumu:</b> Öğrenim kodlarından en az biri eşleşmeli; öğrenim dışındaki kodların tamamı adayın karşıladığı kodlarda bulunmalı. Belirsiz özel koşullar ayrıca uyarı verir; eksik sayılar sahte kadroyla tamamlanmaz.</p></div>
+  <div class="otomatik-tercih" id="otomatikTercih"><h3>📊 Kişisel uygunluk analizi</h3><p>Bu bölüm, KPSS-2026/2 kılavuzundaki gerçek kadroları aday profiliyle karşılaştırır. Eşleşen kadro ve kontenjan sayıları ile manuel inceleme gerektiren koşullar ayrı raporlanır.</p><p>Profil eşleşmesi, tercih önerisi veya yerleşme garantisi değildir. Her kadronun tam koşullarını ÖSYM kılavuzundan doğrula.</p></div>
 </section>
 
 
