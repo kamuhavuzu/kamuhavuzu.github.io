@@ -256,7 +256,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 .kh-search-detail{background:#fff;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}
 @media(prefers-color-scheme:dark){.kh-global-search{background:#142b2a!important}.kh-global-search input,.kh-search-item,.kh-search-detail{background:#14213a;color:#e8eef9;border-color:#35504e}.kh-search-item small{color:#9fb0c9}}
 </style>
-</head>
+<style>.kh-open-picker{width:100%;min-height:48px;text-align:left;padding:11px 14px;border:1.5px solid #9ccfc3;border-radius:11px;background:#eff9f6;color:#08766f;font:inherit;font-weight:750;cursor:pointer}.kh-modal{display:none;position:fixed;inset:0;z-index:9999;align-items:center;justify-content:center;padding:14px}.kh-modal.open{display:flex}.kh-modal-backdrop{position:absolute;inset:0;background:rgba(10,30,35,.58)}.kh-modal-panel{position:relative;width:min(680px,100%);max-height:84vh;overflow:auto;background:#fff;border-radius:18px;padding:18px;box-shadow:0 20px 70px rgba(0,0,0,.28);color:#203638}.kh-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.kh-modal-head b{display:block;font-size:18px;color:#174b48}.kh-modal-head small{color:#667d7d}.kh-modal-head button{border:0;border-radius:9px;background:#eaf5f1;color:#245b56;font-size:18px;width:38px;height:38px}#khGlobalSearch{width:100%;min-height:50px;border:2px solid #a8d5cb;border-radius:12px;padding:12px;font:inherit;background:#fbfefd;color:#203638;margin-bottom:10px}#khGlobalSearchResults{max-height:55vh;overflow:auto}.kh-search-group{margin:12px 0}.kh-search-group h3{font-size:14px;margin:0 0 7px;color:#087f78}.kh-search-item{display:block;width:100%;text-align:left;border:1px solid #dce9e6;border-radius:10px;background:#fff;color:#203638;padding:10px 12px;margin:6px 0;cursor:pointer}.kh-search-item b{display:block;font-size:14px}.kh-search-item small{display:block;color:#667d7d;font-size:12px;margin-top:3px}.kh-search-tag{display:inline-block;background:#e5f4f0;color:#087f78;border-radius:6px;padding:2px 6px;font-size:10px;font-weight:800;margin-right:5px}.kh-search-detail{background:#f3faf7;border:1px solid #cfe5df;border-radius:10px;padding:12px;margin:8px 0;font-size:13px}body.kh-modal-lock{overflow:hidden}</style></head>
 <body>
 <div class="ust"><div>
   <b>📊 KPSS Tercih Analizi</b>
@@ -264,12 +264,6 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
 </div></div>
 
 <main>
-<section class="kart kh-global-search" id="khGlobalSearchBox">
-  <h2>🔎 Bölüm, meslek, sertifika ve şart ara</h2>
-  <p class="soluk">Bölüm adını, mesleği, sertifika adını veya ÖSYM nitelik/özel koşul kodunu yaz. Sonuçlar güncel kılavuz kataloglarından getirilir.</p>
-  <input id="khGlobalSearch" type="search" autocomplete="off" placeholder="Örn. hemşire, bilgisayar programcılığı, ilk yardım, B sınıfı ehliyet, 6225…">
-  <div id="khGlobalSearchResults" aria-live="polite"><p class="soluk">Aramaya başlayınca eşleşmeler burada listelenir.</p></div>
-</section>
 <h1>Bilgilerini gir, sana özel KPSS tercih listeni oluştur</h1>
 
 <section class="kart" id="s1">
@@ -299,7 +293,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
     <div><label for="puan">KPSS puanın <span class="soluk" id="puanTuru">(P3)</span> <span class="field-tag required-tag">ZORUNLU</span></label>
       <input id="puan" inputmode="decimal" autocomplete="off" placeholder="örn. 82,45" maxlength="6"></div>
     <div><label for="sira">Genel sıralaman <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="sira" inputmode="numeric" placeholder="örn. 41250"></div>
-    <div><label for="bolumSearch">Bölümünü hızlı bul</label><input id="bolumSearch" type="search" autocomplete="off" placeholder="Bölüm adını yaz… Örn. Bilgisayar Programcılığı"><label for="bolum">Mezuniyet programın <span class="field-tag required-tag">ZORUNLU</span></label><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk" id="bolumSearchInfo">Önce öğrenim düzeyini seç. Arama kutusuna bölüm adını yazınca eşleşen ÖSYM programları listelenir.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
+    <div><label for="bolum">Mezuniyet programın <span class="field-tag required-tag">ZORUNLU</span></label><button type="button" class="kh-open-picker" data-kh-open>🔎 Bölüm, meslek, sertifika veya şart ara</button><input id="bolumSearch" type="search" autocomplete="off" hidden aria-hidden="true"><select id="bolum"><option value="">Önce öğrenim düzeyini seç</option></select><small class="soluk" id="bolumSearchInfo">Bölümünü yukarıdaki arama penceresinden bulup seçebilirsin.</small><div id="bolumManualWrap" hidden><label for="bolumManual">Bölümünün tam adı</label><input id="bolumManual" placeholder="Diplomanda yazdığı şekilde bölüm adını gir"></div></div>
     <div><label for="nitelik">Mezuniyet / nitelik kodların <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="nitelik" placeholder="Örn. 3249 (bölüm kodu); birden fazla kodu virgülle ayır"></div>
     <div><label for="ekKosulKodlari">Bildiğin özel koşul kodları <span class="field-tag optional-tag">İSTEĞE BAĞLI</span></label><input id="ekKosulKodlari" placeholder="Kod bilmiyorsan boş bırak; aşağıdaki bilgileri doldur"><small class="soluk">Kod açıklamalarını <a href="https://dokuman.osym.gov.tr/web/2026/12/ozel-kosullar-5mwc6p-16151653.pdf" target="_blank" rel="noopener">ÖSYM özel koşullar belgesinden</a> ve öğrenim düzeyine ait nitelik kodları PDF’inden doğrula. Bilmediğin kodu ekleme.</small></div><div><label for="cinsiyet">Cinsiyet (kılavuzda şart varsa kullanılır)</label><select id="cinsiyet"><option value="">Belirtmek istemiyorum / bilinmiyor</option><option value="erkek">Erkek</option><option value="kadin">Kadın</option></select></div>
     <div><label for="yas">Yaş (isteğe bağlı)</label><input id="yas" type="number" min="15" max="100" placeholder="Yaşın"></div>
@@ -486,7 +480,7 @@ main>#autoKpss #autoResults{scroll-margin-top:24px}
   <pre id="cikti" hidden></pre>
   <p class="soluk" id="aiNot" hidden>Bu istemi ChatGPT, Claude, Gemini gibi bir yapay zekâya yapıştır. Yapay zekâ da hata yapabilir; yorumunu resmî kılavuzla doğrula.</p>
 </section>
-</main>
+<div id="khPickerModal" class="kh-modal" aria-hidden="true"><div class="kh-modal-backdrop" data-kh-close></div><section class="kh-modal-panel" role="dialog" aria-modal="true" aria-labelledby="khModalHeading"><div class="kh-modal-head"><div><b id="khModalHeading">Bölüm, meslek ve şart ara</b><small>Aradığın ifadeyi yaz, sonucu seç.</small></div><button type="button" data-kh-close aria-label="Kapat">✕</button></div><input id="khGlobalSearch" type="search" autocomplete="off" placeholder="Bölüm, meslek, sertifika, ehliyet veya kod yaz…"><div id="khGlobalSearchResults" aria-live="polite"><p>Aramaya başlayınca sonuçlar burada listelenir.</p></div></section></div></main>
 
 <footer>
 <p>Veri kaynağı: <span id="kaynak"></span>. Mevcut uygulama verisi unvan bazlı özetlenmiştir; kurum/il/program kodu bazında geçmiş puan veri tabanı henüz tamamlanmamıştır. <a href="https://www.osym.gov.tr/SinavGrubu/Menu/338" target="_blank" rel="noopener">ÖSYM KPSS arşivi</a> ve <a href="https://www.osym.gov.tr/kpss-20261-bazi-kamu-kurum-ve-kuruluslarin-kadro-ve-pozisyonlarina-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler" target="_blank" rel="noopener">2026/1 resmî sonuç tabloları</a> üzerinden güncel kaynakları kontrol et. Profil ve liste bu cihazdaki tarayıcıda saklanır; sunucuya gönderilmez.</p>
