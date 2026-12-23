@@ -149,7 +149,7 @@ function sec(a){cur=a;
  $("k1b").value=a.kat==="yakinda"?(a.baslangic||"Yakında"):a.sonuc?"Sonuç":(a.bitis||"Açıklanmadı");$("k1l").value=a.kat==="yakinda"?"Başvuru başlangıcı":a.sonuc?"Durum":"Son başvuru";
  $("k2b").value=a.kadro?binli(a.kadro):"Resmî ilan";$("k2l").value=a.kadro?(a.sonuc?"Alım sayısı":"Alınacak kişi"):"Kaynak";
  $("lbas").value=a.sonuc?"SONUÇTAN SONRA":"BAŞVURMADAN ÖNCE";
- $("liste3").value=a.kat==="yakinda"?"Başlangıç — "+(a.baslangic||"Yakında")+"\nSon başvuru — "+(a.bitis||"İlanda yazıyor")+"\nHazırlık — Belgelerini şimdiden topla":a.sonuc?"Sonuç — Resmî sayfadan sorgula\nYedek liste — Varsa takip et\nSıradaki adım — Evrak ve sözlü tarihi":"Son başvuru — "+(a.bitis||"İlanı kontrol et")+"\nŞartlar — Öğrenim ve KPSS puanı\nBaşvuru — Kurumun resmî sayfasından";
+ $("liste3").value=a.kat==="yakinda"?"Başlangıç — "+(a.baslangic||"Yakında")+"\nSon başvuru — "+(a.bitis||"İlanda yazıyor")+"\nHazırlık — Belgelerini şimdiden topla":a.sonuc?"Sonuç — Resmî sayfadan sorgula\nYedek liste — Varsa takip et\nSıradaki adım — Evrak ve sözlü tarihi":"Son başvuru — "+(a.bitis||"İlanı kontrol et")+"\nŞartlar — İlandaki şartları kontrol et\nBaşvuru — Kurumun resmî sayfasından";
  $("uyari").value="Şartları resmî ilandan mutlaka kontrol et";
  yenile();git("studyo");
 }
@@ -268,7 +268,7 @@ window.__sec=sec;window.__ciz=ciz;fontlar().then(function(){ciz()});
 yukle();setInterval(yukle,120000);
 // aday seçilmeden de çalışsın
 $("kat").value="genel";$("rozet").value=KAT.genel[2];$("lbas").value="BAŞVURMADAN ÖNCE";$("big").value="YENİ İLAN";$("alt1").value="BAŞVURU BAŞLADI";
-$("liste3").value="Son başvuru — İlanı kontrol et\nŞartlar — Öğrenim ve KPSS puanı\nBaşvuru — Kurumun resmî sayfasından";$("uyari").value="Şartları resmî ilandan mutlaka kontrol et";
+$("liste3").value="Son başvuru — İlanı kontrol et\nŞartlar — İlandaki şartları kontrol et\nBaşvuru — Kurumun resmî sayfasından";$("uyari").value="Şartları resmî ilandan mutlaka kontrol et";
 $("band").value="KURUM ADI";$("k1b").value="00.00.0000";$("k1l").value="Son başvuru";$("k2b").value="Resmî ilan";$("k2l").value="Kaynak";
 $("caption").value="";
 })();
