@@ -50,6 +50,7 @@ jobs:
       - name: Gorseli yayinla (push)
         id: push
         run: |
+          if [ "${{ github.event.inputs.dry || 'false' }}" = "true" ]; then echo "Kuru deneme: depoya yazma ve Instagram yayini atlandi"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ ! -f yayin/son.json ]; then echo "ilan yok"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "var=1" >> "$GITHUB_OUTPUT"
           git config user.name "kamuhavuzu-bot"
