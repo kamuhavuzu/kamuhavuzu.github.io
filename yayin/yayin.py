@@ -78,27 +78,51 @@ def adaylar(bugun):
 def sec(slot, havuz, bugun, yayinlanan):
     taze = [a for a in havuz if a["id"] not in yayinlanan]
     aktif = [a for a in taze if not a["sonuc"] and (a["bitisD"] is None or a["bitisD"] >= bugun)]
+
+    def yayin_penceresi(a):
+        # Normal akista en az 5 tam gun kalmis ilanlar.
+        # 3-4 gun kaldiysa yalnizca buyuk kontenjanli veya onemli kurum ilanlari.
+        # 0-2 gun kalan ilanlar normal akista feed’e alinmaz.
+        if a["bitisD"] is None:
+            return False
+        kalan = (a["bitisD"] - bugun).days
+        return kalan >= 5 or (3 <= kalan <= 4 and (a["kadro"] >= 100 or a["bakanlik"]))
+
     def buyuk():
-        c = [a for a in aktif if a["kadro"] >= 100 and a["bitisD"] is not None]
+        c = [a for a in aktif if a["kadro"] >= 100 and yayin_penceresi(a)]
         c.sort(key=lambda a: (-a["kadro"], a["bitisD"]))
         return dict(c[0], kat="buyuk") if c else None
+
     def songun():
-        c = [a for a in aktif if a["bitisD"] is not None and 0 <= (a["bitisD"] - bugun).days <= 2 and (a["kadro"] >= 20 or a["bakanlik"])]
+        # 3-4 gun kalan onemli ilanlar; 0-2 gun kalanlar feed’de paylasilmaz.
+        c = [a for a in aktif if a["bitisD"] is not None
+             and 3 <= (a["bitisD"] - bugun).days <= 4
+             and (a["kadro"] >= 100 or a["bakanlik"])]
         c.sort(key=lambda a: (a["bitisD"], -a["kadro"]))
         return dict(c[0], kat="songun") if c else None
+
     def yakinda():
-        c = [a for a in aktif if a["basD"] and a["bitisD"] and a["basD"] < a["bitisD"] and 1 <= (a["basD"] - bugun).days <= 14 and (a["kadro"] >= 20 or a["bakanlik"])]
+        c = [a for a in aktif if a["basD"] and a["bitisD"]
+             and a["basD"] < a["bitisD"]
+             and 1 <= (a["basD"] - bugun).days <= 14
+             and yayin_penceresi(a)
+             and (a["kadro"] >= 20 or a["bakanlik"])]
         c.sort(key=lambda a: (a["basD"], -a["kadro"]))
         return dict(c[0], kat="yakinda") if c else None
+
     def sonuc():
-        c = [a for a in taze if a["sonuc"] and "sonuç" in tr_lower(a["baslik"]) and not re.search(r"belge|evrak|tercih", tr_lower(a["baslik"]))]
+        c = [a for a in taze if a["sonuc"] and "sonuç" in tr_lower(a["baslik"])
+             and not re.search(r"belge|evrak|tercih", tr_lower(a["baslik"]))]
         c.sort(key=lambda a: -a["kadro"])
         return dict(c[0], kat="sonuc") if c else None
+
     def genel():
-        c = [a for a in aktif if a["kadro"] >= 20 and a["bitisD"] is not None]
+        c = [a for a in aktif if a["kadro"] >= 20 and yayin_penceresi(a)]
         c.sort(key=lambda a: -a["kadro"])
         return dict(c[0], kat="buyuk" if c and c[0]["kadro"] >= 100 else "genel") if c else None
-    sira = {"buyuk": [buyuk, genel], "yakinda": [songun, yakinda, buyuk], "aksam": [sonuc, buyuk, songun, genel]}[slot]
+
+    sira = {"buyuk": [buyuk, genel], "yakinda": [yakinda, songun, buyuk],
+            "aksam": [sonuc, buyuk, songun, genel]}[slot]
     for f in sira:
         r = f()
         if r:
