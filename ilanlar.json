@@ -1,38 +1,38 @@
 {
- "guncelleme": "2026-12-23T12:07:50+00:00",
- "son_kontrol": "2026-12-23T12:07:50+00:00",
+ "guncelleme": "2026-12-23T12:30:17+00:00",
+ "son_kontrol": "2026-12-23T12:30:17+00:00",
  "kaynaklar": {
   "ilan.gov.tr": {
    "durum": "tamam",
    "yeni": 15,
-   "son_basari": "2026-12-23T11:47:56+00:00",
-   "son_deneme": "2026-12-23T11:47:56+00:00",
+   "son_basari": "2026-12-23T12:10:45+00:00",
+   "son_deneme": "2026-12-23T12:10:45+00:00",
    "sayi": 390
   },
   "Kariyer Kapısı": {
    "durum": "tamam",
-   "yeni": 15,
-   "son_basari": "2026-12-23T11:47:58+00:00",
-   "son_deneme": "2026-12-23T11:47:58+00:00",
-   "sayi": 93
+   "yeni": 10,
+   "son_basari": "2026-12-23T12:10:47+00:00",
+   "son_deneme": "2026-12-23T12:10:47+00:00",
+   "sayi": 91
   },
   "MSB Personel Temin": {
    "durum": "hata",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://personeltemin.msb.gov.tr/AnaSayfa/Duyurular",
-   "son_deneme": "2026-12-23T11:48:00+00:00",
+   "son_deneme": "2026-12-23T12:10:49+00:00",
    "sayi": 6
   },
   "Kamu İlan (SBB)": {
    "durum": "hata",
    "mesaj": "HTTPError: HTTP Error 403: ",
-   "son_deneme": "2026-12-23T11:48:02+00:00",
+   "son_deneme": "2026-12-23T12:10:50+00:00",
    "sayi": 0
   },
   "Resmî Gazete İlanlar": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:48:03+00:00",
-   "son_deneme": "2026-12-23T11:48:03+00:00",
+   "son_basari": "2026-12-23T12:10:52+00:00",
+   "son_deneme": "2026-12-23T12:10:52+00:00",
    "bulunan_baglanti": 27,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -41,12 +41,12 @@
   "İŞKUR e-Şube Kamu Açık İş İlanları": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:48:51+00:00",
-   "son_deneme": "2026-12-23T11:48:51+00:00",
+   "son_basari": "2026-12-23T12:11:50+00:00",
+   "son_deneme": "2026-12-23T12:11:50+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
-   "sonraki_sayfa": 10,
-   "son_taranan_sayfa": 9,
+   "sonraki_sayfa": 6,
+   "son_taranan_sayfa": 5,
    "sayfa_sayisi": 11,
    "toplam_kayit": 160,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -55,35 +55,33 @@
   "TÜBİTAK İlanları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:48:53+00:00",
-   "son_deneme": "2026-12-23T11:48:53+00:00",
+   "son_basari": "2026-12-23T12:11:52+00:00",
+   "son_deneme": "2026-12-23T12:11:52+00:00",
    "bulunan_baglanti": 168,
    "eslesen_baslik": 1,
    "sayi": 2
   },
   "Aile ve Sosyal Hizmetler Bakanlığı": {
    "durum": "tamam",
-   "yeni": 5,
-   "son_basari": "2026-12-23T11:50:30+00:00",
-   "son_deneme": "2026-12-23T11:50:30+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:13:45+00:00",
+   "son_deneme": "2026-12-23T12:13:45+00:00",
    "bulunan_baglanti": 444,
    "eslesen_baslik": 41,
-   "sayi": 36
+   "sayi": 33
   },
   "Çalışma ve Sosyal Güvenlik Bakanlığı": {
-   "durum": "tamam",
-   "yeni": 0,
-   "son_basari": "2026-12-23T11:50:32+00:00",
-   "son_deneme": "2026-12-23T11:50:32+00:00",
-   "bulunan_baglanti": 228,
-   "eslesen_baslik": 19,
-   "sayi": 14
+   "durum": "eski",
+   "mesaj": "HTTPError: 503 Server Error: No Available Server for url: https://www.csgb.gov.tr/duyurular",
+   "son_basari": "2026-12-23T11:26:05+00:00",
+   "son_deneme": "2026-12-23T12:13:48+00:00",
+   "sayi": 15
   },
   "Ulaştırma ve Altyapı Bakanlığı": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:50:36+00:00",
-   "son_deneme": "2026-12-23T11:50:36+00:00",
+   "son_basari": "2026-12-23T12:13:50+00:00",
+   "son_deneme": "2026-12-23T12:13:50+00:00",
    "bulunan_baglanti": 128,
    "eslesen_baslik": 7,
    "sayi": 10
@@ -91,35 +89,35 @@
   "Emniyet Genel Müdürlüğü": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:50:37+00:00",
-   "son_deneme": "2026-12-23T11:50:37+00:00",
+   "son_basari": "2026-12-23T12:13:52+00:00",
+   "son_deneme": "2026-12-23T12:13:52+00:00",
    "bulunan_baglanti": 360,
    "eslesen_baslik": 6,
    "sayi": 6
   },
   "Sahil Güvenlik Komutanlığı": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-23T11:50:38+00:00",
-   "son_deneme": "2026-12-23T11:50:38+00:00",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:13:53+00:00",
+   "son_deneme": "2026-12-23T12:13:53+00:00",
    "bulunan_baglanti": 220,
    "eslesen_baslik": 2,
-   "sayi": 2
+   "sayi": 1
   },
   "Diyanet İşleri Başkanlığı": {
    "durum": "tamam",
-   "yeni": 1,
-   "son_basari": "2026-12-23T11:50:40+00:00",
-   "son_deneme": "2026-12-23T11:50:40+00:00",
+   "yeni": 3,
+   "son_basari": "2026-12-23T12:13:57+00:00",
+   "son_deneme": "2026-12-23T12:13:57+00:00",
    "bulunan_baglanti": 193,
    "eslesen_baslik": 12,
-   "sayi": 6
+   "sayi": 8
   },
   "Millî Eğitim Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:50:41+00:00",
-   "son_deneme": "2026-12-23T11:50:41+00:00",
+   "son_basari": "2026-12-23T12:13:58+00:00",
+   "son_deneme": "2026-12-23T12:13:58+00:00",
    "bulunan_baglanti": 52,
    "eslesen_baslik": 1,
    "sayi": 1
@@ -127,8 +125,8 @@
   "Gelir İdaresi Başkanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:50:43+00:00",
-   "son_deneme": "2026-12-23T11:50:43+00:00",
+   "son_basari": "2026-12-23T12:13:59+00:00",
+   "son_deneme": "2026-12-23T12:13:59+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -137,54 +135,54 @@
   "Kalkınma Ajansları Duyuruları (DİKA)": {
    "durum": "tamam",
    "yeni": 2,
-   "son_basari": "2026-12-23T11:50:46+00:00",
-   "son_deneme": "2026-12-23T11:50:46+00:00",
+   "son_basari": "2026-12-23T12:14:01+00:00",
+   "son_deneme": "2026-12-23T12:14:01+00:00",
    "bulunan_baglanti": 108,
    "eslesen_baslik": 4,
    "sayi": 7
   },
   "Nükleer Düzenleme Kurumu": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-23T11:51:47+00:00",
+   "mesaj": "HTTPError: HTTP Error 403: Forbidden Request",
+   "son_deneme": "2026-12-23T12:14:25+00:00",
    "sayi": 1
   },
   "TPAO Resmî Duyurular": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 12001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-23T11:52:40+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timeout after 12000 ms. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-23T12:15:18+00:00",
    "sayi": 0
   },
   "PTT": {
    "durum": "hata",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 19999 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-23T11:54:00+00:00",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_deneme": "2026-12-23T12:16:38+00:00",
    "sayi": 0
   },
   "Eti Maden": {
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-19T15:21:06+00:00",
-   "son_deneme": "2026-12-23T11:54:04+00:00",
+   "son_deneme": "2026-12-23T12:16:41+00:00",
    "sayi": 12
   },
   "BOTAŞ": {
    "durum": "hata",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_deneme": "2026-12-23T11:55:25+00:00",
+   "son_deneme": "2026-12-23T12:18:02+00:00",
    "sayi": 0
   },
   "EÜAŞ": {
    "durum": "hata",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
-   "son_deneme": "2026-12-23T11:55:36+00:00",
+   "son_deneme": "2026-12-23T12:18:16+00:00",
    "sayi": 0
   },
   "Et ve Süt Kurumu (ESK)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:38+00:00",
-   "son_deneme": "2026-12-23T11:55:38+00:00",
+   "son_basari": "2026-12-23T12:18:18+00:00",
+   "son_deneme": "2026-12-23T12:18:18+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 3,
    "sayi": 4
@@ -193,14 +191,14 @@
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-20T01:46:15+00:00",
-   "son_deneme": "2026-12-23T11:55:42+00:00",
+   "son_deneme": "2026-12-23T12:18:21+00:00",
    "sayi": 0
   },
   "KamuPersonel.com.tr Açık İlanlar (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:43+00:00",
-   "son_deneme": "2026-12-23T11:55:43+00:00",
+   "son_basari": "2026-12-23T12:18:21+00:00",
+   "son_deneme": "2026-12-23T12:18:21+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -209,8 +207,8 @@
   "Rekabet Kurumu Sınav Duyuruları": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:44+00:00",
-   "son_deneme": "2026-12-23T11:55:44+00:00",
+   "son_basari": "2026-12-23T12:18:22+00:00",
+   "son_deneme": "2026-12-23T12:18:22+00:00",
    "bulunan_baglanti": 95,
    "eslesen_baslik": 1,
    "sayi": 2
@@ -218,8 +216,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 2 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:55:44+00:00",
-   "son_deneme": "2026-12-23T11:55:44+00:00",
+   "son_basari": "2026-12-23T12:18:22+00:00",
+   "son_deneme": "2026-12-23T12:18:22+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -228,8 +226,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 3 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:55:45+00:00",
-   "son_deneme": "2026-12-23T11:55:45+00:00",
+   "son_basari": "2026-12-23T12:18:23+00:00",
+   "son_deneme": "2026-12-23T12:18:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 60,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -238,8 +236,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 4 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:45+00:00",
-   "son_deneme": "2026-12-23T11:55:45+00:00",
+   "son_basari": "2026-12-23T12:18:23+00:00",
+   "son_deneme": "2026-12-23T12:18:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -248,8 +246,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 5 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:45+00:00",
-   "son_deneme": "2026-12-23T11:55:45+00:00",
+   "son_basari": "2026-12-23T12:18:23+00:00",
+   "son_deneme": "2026-12-23T12:18:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 70,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -258,8 +256,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 6 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:55:46+00:00",
-   "son_deneme": "2026-12-23T11:55:46+00:00",
+   "son_basari": "2026-12-23T12:18:23+00:00",
+   "son_deneme": "2026-12-23T12:18:23+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 54,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -268,8 +266,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 7 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 1,
-   "son_basari": "2026-12-23T11:55:46+00:00",
-   "son_deneme": "2026-12-23T11:55:46+00:00",
+   "son_basari": "2026-12-23T12:18:24+00:00",
+   "son_deneme": "2026-12-23T12:18:24+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 46,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -278,8 +276,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 8 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:46+00:00",
-   "son_deneme": "2026-12-23T11:55:46+00:00",
+   "son_basari": "2026-12-23T12:18:24+00:00",
+   "son_deneme": "2026-12-23T12:18:24+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 60,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -288,8 +286,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 9 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:46+00:00",
-   "son_deneme": "2026-12-23T11:55:46+00:00",
+   "son_basari": "2026-12-23T12:18:24+00:00",
+   "son_deneme": "2026-12-23T12:18:24+00:00",
    "bulunan_baglanti": 132,
    "eslesen_baslik": 56,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -298,8 +296,8 @@
   "KamuPersonel.com.tr Açık İlanlar - Sayfa 10 (CC BY 4.0)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:47+00:00",
-   "son_deneme": "2026-12-23T11:55:47+00:00",
+   "son_basari": "2026-12-23T12:18:24+00:00",
+   "son_deneme": "2026-12-23T12:18:24+00:00",
    "bulunan_baglanti": 84,
    "eslesen_baslik": 12,
    "not": "deneme kaynağı: ilanlar resmî sayfadan kontrol edilmeli",
@@ -309,77 +307,77 @@
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-23T11:55:47+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 32
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-23T11:55:47+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 25
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:05+00:00",
-   "son_deneme": "2026-12-23T11:55:47+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 19
   },
   "memurlar.net Belediye ve yerel yönetim ilanları - Sayfa 4": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-23T11:55:48+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 22
   },
   "memurlar.net KPSS-B ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-23T11:55:48+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 3
   },
   "memurlar.net KPSS-B ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:06+00:00",
-   "son_deneme": "2026-12-23T11:55:48+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 0
   },
   "memurlar.net KPSS-B ilanları - Sayfa 3": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-23T11:55:48+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 3
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 1": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-23T11:55:48+00:00",
+   "son_deneme": "2026-12-23T12:18:25+00:00",
    "sayi": 16
   },
   "memurlar.net 4/B sözleşmeli ilanları - Sayfa 2": {
    "durum": "eski",
    "mesaj": "HTTPError: HTTP Error 403: ",
    "son_basari": "2026-12-19T20:18:07+00:00",
-   "son_deneme": "2026-12-23T11:55:49+00:00",
+   "son_deneme": "2026-12-23T12:18:26+00:00",
    "sayi": 18
   },
   "ASELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "DNSError: Failed to perform, curl: (6) Could not resolve host: kariyer.aselsan.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T11:55:49+00:00",
+   "son_deneme": "2026-12-23T12:18:26+00:00",
    "sayi": 0
   },
   "TUSAŞ Kariyer": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:55:55+00:00",
-   "son_deneme": "2026-12-23T11:55:55+00:00",
+   "son_basari": "2026-12-23T12:18:31+00:00",
+   "son_deneme": "2026-12-23T12:18:31+00:00",
    "bulunan_baglanti": 110,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -389,37 +387,73 @@
    "durum": "eski",
    "mesaj": "HTTPError: 404 Client Error: Not Found for url: https://www.roketsan.com.tr/tr/kariyer",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T11:55:59+00:00",
+   "son_deneme": "2026-12-23T12:18:34+00:00",
    "sayi": 0
   },
   "HAVELSAN Kariyer": {
    "durum": "eski",
    "mesaj": "ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T11:56:02+00:00",
+   "son_deneme": "2026-12-23T12:18:37+00:00",
    "sayi": 0
   },
   "Savunma Sanayii Başkanlığı (SSB)": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:56:06+00:00",
-   "son_deneme": "2026-12-23T11:56:06+00:00",
+   "son_basari": "2026-12-23T12:18:40+00:00",
+   "son_deneme": "2026-12-23T12:18:40+00:00",
    "bulunan_baglanti": 185,
    "eslesen_baslik": 2,
    "sayi": 2
   },
-  "Karayolları Genel Müdürlüğü": {
+  "Hazine ve Maliye Bakanlığı": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:18:41+00:00",
+   "son_deneme": "2026-12-23T12:18:41+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "Polis Akademisi Duyuruları": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-   "son_basari": "2026-12-22T11:18:48+00:00",
-   "son_deneme": "2026-12-23T11:56:46+00:00",
-   "sayi": 1
+   "mesaj": "Timeout: Failed to perform, curl: (28) Resolving timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-15T22:59:56+00:00",
+   "son_deneme": "2026-12-23T12:19:21+00:00",
+   "sayi": 0
+  },
+  "TCDD": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:19:24+00:00",
+   "son_deneme": "2026-12-23T12:19:24+00:00",
+   "bulunan_baglanti": 0,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "İŞKUR Resmî Duyurular": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:19:26+00:00",
+   "son_deneme": "2026-12-23T12:19:26+00:00",
+   "bulunan_baglanti": 307,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
+   "sayi": 0
+  },
+  "Gençlik ve Spor Bakanlığı": {
+   "durum": "hata",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
+   "son_deneme": "2026-12-23T12:20:07+00:00",
+   "sayi": 0
   },
   "Adalet Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:56:48+00:00",
-   "son_deneme": "2026-12-23T11:56:48+00:00",
+   "son_basari": "2026-12-23T12:20:09+00:00",
+   "son_deneme": "2026-12-23T12:20:09+00:00",
    "bulunan_baglanti": 96,
    "eslesen_baslik": 3,
    "sayi": 3
@@ -427,24 +461,24 @@
   "Sosyal Güvenlik Kurumu": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:56:49+00:00",
-   "son_deneme": "2026-12-23T11:56:49+00:00",
+   "son_basari": "2026-12-23T12:20:11+00:00",
+   "son_deneme": "2026-12-23T12:20:11+00:00",
    "bulunan_baglanti": 93,
    "eslesen_baslik": 2,
    "sayi": 3
   },
   "Tarım ve Orman Bakanlığı": {
    "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-21T23:41:34+00:00",
-   "son_deneme": "2026-12-23T11:57:30+00:00",
+   "son_deneme": "2026-12-23T12:20:52+00:00",
    "sayi": 0
   },
   "Sağlık Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:57:31+00:00",
-   "son_deneme": "2026-12-23T11:57:31+00:00",
+   "son_basari": "2026-12-23T12:20:53+00:00",
+   "son_deneme": "2026-12-23T12:20:53+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -453,9 +487,9 @@
   "Ticaret Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:58:00+00:00",
-   "son_deneme": "2026-12-23T11:58:00+00:00",
-   "bulunan_baglanti": 246,
+   "son_basari": "2026-12-23T12:20:57+00:00",
+   "son_deneme": "2026-12-23T12:20:57+00:00",
+   "bulunan_baglanti": 198,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
@@ -463,8 +497,8 @@
   "Sanayi ve Teknoloji Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:58:02+00:00",
-   "son_deneme": "2026-12-23T11:58:02+00:00",
+   "son_basari": "2026-12-23T12:20:58+00:00",
+   "son_deneme": "2026-12-23T12:20:58+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -473,8 +507,8 @@
   "Enerji ve Tabii Kaynaklar Bakanlığı": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:58:28+00:00",
-   "son_deneme": "2026-12-23T11:58:28+00:00",
+   "son_basari": "2026-12-23T12:21:23+00:00",
+   "son_deneme": "2026-12-23T12:21:23+00:00",
    "bulunan_baglanti": 113,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -484,47 +518,30 @@
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-18T17:29:05+00:00",
-   "son_deneme": "2026-12-23T11:59:09+00:00",
-   "sayi": 0
-  },
-  "Gençlik ve Spor Bakanlığı": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-19T19:12:12+00:00",
-   "son_deneme": "2026-12-23T11:59:51+00:00",
+   "son_deneme": "2026-12-23T12:22:04+00:00",
    "sayi": 0
   },
   "Kültür ve Turizm Bakanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T11:59:53+00:00",
-   "son_deneme": "2026-12-23T11:59:53+00:00",
+   "son_basari": "2026-12-23T12:22:05+00:00",
+   "son_deneme": "2026-12-23T12:22:05+00:00",
    "bulunan_baglanti": 578,
    "eslesen_baslik": 3,
    "sayi": 5
-  },
-  "Hazine ve Maliye Bakanlığı": {
-   "durum": "kontrol-edilmeli",
-   "yeni": 0,
-   "son_basari": "2026-12-23T11:59:56+00:00",
-   "son_deneme": "2026-12-23T11:59:56+00:00",
-   "bulunan_baglanti": 0,
-   "eslesen_baslik": 0,
-   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
-   "sayi": 0
   },
   "AFAD": {
    "durum": "eski",
    "mesaj": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: unable to get local issuer certificate (20). See https://curl.se/li",
    "son_basari": "2026-12-21T16:54:01+00:00",
-   "son_deneme": "2026-12-23T11:59:59+00:00",
+   "son_deneme": "2026-12-23T12:22:08+00:00",
    "sayi": 0
   },
   "Jandarma Genel Komutanlığı": {
    "durum": "tamam",
    "yeni": 0,
-   "son_basari": "2026-12-23T12:00:01+00:00",
-   "son_deneme": "2026-12-23T12:00:01+00:00",
+   "son_basari": "2026-12-23T12:22:10+00:00",
+   "son_deneme": "2026-12-23T12:22:10+00:00",
    "bulunan_baglanti": 416,
    "eslesen_baslik": 6,
    "sayi": 3
@@ -532,8 +549,8 @@
   "Sayıştay": {
    "durum": "tamam",
    "yeni": 7,
-   "son_basari": "2026-12-23T12:00:04+00:00",
-   "son_deneme": "2026-12-23T12:00:04+00:00",
+   "son_basari": "2026-12-23T12:22:12+00:00",
+   "son_deneme": "2026-12-23T12:22:12+00:00",
    "bulunan_baglanti": 80,
    "eslesen_baslik": 9,
    "sayi": 2
@@ -541,8 +558,8 @@
   "TBMM": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T12:00:05+00:00",
-   "son_deneme": "2026-12-23T12:00:05+00:00",
+   "son_basari": "2026-12-23T12:22:13+00:00",
+   "son_deneme": "2026-12-23T12:22:13+00:00",
    "bulunan_baglanti": 0,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -551,8 +568,8 @@
   "YÖK / Üniversiteler İdari Personel": {
    "durum": "kontrol-edilmeli",
    "yeni": 0,
-   "son_basari": "2026-12-23T12:00:08+00:00",
-   "son_deneme": "2026-12-23T12:00:08+00:00",
+   "son_basari": "2026-12-23T12:22:16+00:00",
+   "son_deneme": "2026-12-23T12:22:16+00:00",
    "bulunan_baglanti": 189,
    "eslesen_baslik": 0,
    "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
@@ -690,414 +707,437 @@
    "durum": "eski",
    "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "son_basari": "2026-12-22T11:18:48+00:00",
-   "son_deneme": "2026-12-23T12:01:47+00:00",
+   "son_deneme": "2026-12-23T12:22:57+00:00",
    "sayi": 0
   },
-  "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T11:15:24+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+  "Tapu ve Kadastro Genel Müdürlüğü": {
+   "durum": "tamam",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:23:05+00:00",
+   "son_deneme": "2026-12-23T12:23:05+00:00",
+   "bulunan_baglanti": 35,
+   "eslesen_baslik": 1,
+   "sayi": 1
+  },
+  "DHMİ": {
+   "durum": "tamam",
+   "yeni": 1,
+   "son_basari": "2026-12-23T12:23:11+00:00",
+   "son_deneme": "2026-12-23T12:23:11+00:00",
+   "bulunan_baglanti": 142,
+   "eslesen_baslik": 1,
    "sayi": 0
   },
-  "TÜİK": {
-   "durum": "eski",
-   "mesaj": "Timeout: Failed to perform, curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir",
-   "son_basari": "2026-12-23T10:07:58+00:00",
-   "son_deneme": "2026-12-23T11:36:47+00:00",
+  "Orman Genel Müdürlüğü": {
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:23:13+00:00",
+   "son_deneme": "2026-12-23T12:23:13+00:00",
+   "bulunan_baglanti": 40,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
+  },
+  "Karayolları Genel Müdürlüğü": {
+   "durum": "eski",
+   "mesaj": "Timeout: Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+   "son_basari": "2026-12-22T11:18:48+00:00",
+   "son_deneme": "2026-12-23T12:23:53+00:00",
+   "sayi": 1
   },
   "Merkez Bankası": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T10:08:02+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "durum": "kontrol-edilmeli",
+   "yeni": 0,
+   "son_basari": "2026-12-23T12:23:58+00:00",
+   "son_deneme": "2026-12-23T12:23:58+00:00",
+   "bulunan_baglanti": 92,
+   "eslesen_baslik": 0,
+   "mesaj": "Sayfa açıldı ancak personel alımı anahtar kelimelerine uyan ilan başlığı bulunamadı.",
    "sayi": 0
   },
   "TEİAŞ": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T10:08:03+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
-   "sayi": 3
+   "yeni": 2,
+   "son_basari": "2026-12-23T12:23:59+00:00",
+   "son_deneme": "2026-12-23T12:23:59+00:00",
+   "bulunan_baglanti": 34,
+   "eslesen_baslik": 4,
+   "sayi": 5
   },
   "TÜRASAŞ": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T10:08:04+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
-   "sayi": 8
+   "yeni": 26,
+   "son_basari": "2026-12-23T12:24:00+00:00",
+   "son_deneme": "2026-12-23T12:24:00+00:00",
+   "bulunan_baglanti": 136,
+   "eslesen_baslik": 39,
+   "sayi": 34
   },
   "Türkiye Kömür İşletmeleri (TKİ)": {
    "durum": "tamam",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T10:08:16+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
-   "sayi": 0
+   "yeni": 1,
+   "son_basari": "2026-12-23T12:24:18+00:00",
+   "son_deneme": "2026-12-23T12:24:18+00:00",
+   "bulunan_baglanti": 36,
+   "eslesen_baslik": 1,
+   "sayi": 1
   },
   "Türkiye Şeker Fabrikaları (TÜRKŞEKER)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-23T10:08:18+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Tarım İşletmeleri Genel Müdürlüğü (TİGEM)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-23T10:08:20+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 11
   },
   "İkincil ilan keşfi – Künbilge (resmî gazete ilanları)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 138
   },
   "İkincil ilan keşfi – Memurlar.net": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-19T08:24:01+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 11
   },
   "KariyerİBB – İBB ve iştirakleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-23T01:13:38+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi İş Başvuru Portalı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-22T21:36:11+00:00",
-   "son_deneme": "2026-12-23T11:36:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Konya Büyükşehir Belediyesi Memur Alım Portalı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T11:15:24+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_basari": "2026-12-22T21:36:12+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 1
   },
   "KariyerİBB – İBB ve iştirakleri": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T01:13:38+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
-   "sayi": 0
+   "son_basari": "2026-12-22T21:36:13+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
+   "sayi": 1
   },
   "Jandarma ve Sahil Güvenlik Akademisi (JSGA)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-22T16:17:58+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 5
-  },
-  "Polis Akademisi Duyuruları": {
-   "durum": "eski",
-   "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-15T22:59:56+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
-   "sayi": 0
   },
   "TÜBİTAK Kariyer Sistemi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:29+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Kıyı Emniyeti Genel Müdürlüğü": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:32:30+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 8
   },
   "Makine ve Kimya Endüstrisi (MKE) Hizmet Alımı İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:23:53+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "TİKA Personel Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T03:45:55+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 1
   },
   "Ziraat Bankası İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-21T19:33:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Halkbank Kariyer Fırsatları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "VakıfBank Kariyer İlanları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:24:52+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "BDDK İnsan Kaynakları Duyuruları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T04:46:03+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "RTÜK Personel ve Sınav Duyuruları": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T09:25:05+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 3
   },
   "İçişleri Bakanlığı": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:44+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 1
   },
   "Cumhurbaşkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Anayasa Mahkemesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Danıştay": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:46+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Hâkimler ve Savcılar Kurulu (HSK)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:47+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "EPDK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:48+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "BTK": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T23:00:49+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Meteoroloji Genel Müdürlüğü": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T20:34:13+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Türk Standartları Enstitüsü (TSE)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Türk Patent ve Marka Kurumu": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "KOSGEB": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "TOKİ": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Göç İdaresi Başkanlığı": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "KYK (Yurtlar Genel Müdürlüğü)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Maden Tetkik ve Arama (MTA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Yurtdışı Türkler ve Akraba Topluluklar (YTB)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Ulusal Ajans": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "TRT Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Türksat Kariyer": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Halkbank İnsan Kaynakları": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Ankara Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "İzmir Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Bursa Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Antalya Büyükşehir Belediyesi": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "İstanbul Kalkınma Ajansı (İSTKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "İzmir Kalkınma Ajansı (İZKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Ankara Kalkınma Ajansı (ANKARAKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "Bursa Eskişehir Bilecik Kalkınma Ajansı (BEBKA)": {
    "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T08:41:22+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 0
   },
   "İkincil ilan keşfi – Kariyer Ağacı (belediye ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-17T14:16:24+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 62
   },
   "İkincil ilan keşfi – Kariyer Ağacı (kamu işçi ilanları)": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:18+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 78
   },
   "İkincil ilan keşfi – Devlet.tc": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:19+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 1
   },
   "İkincil ilan keşfi – Kadro Atlası": {
    "durum": "tamam",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
    "son_basari": "2026-12-16T19:53:20+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
    "sayi": 56
   },
-  "Jandarma Personel Temin Sistemi": {
-   "durum": "tamam",
+  "TÜİK": {
+   "durum": "eski",
    "mesaj": "Sure butcesi nedeniyle bu turda atlandi; sonraki turda öncelikli taranacak",
-   "son_basari": "2026-12-23T11:15:47+00:00",
-   "son_deneme": "2026-12-23T12:01:46+00:00",
-   "sayi": 1
+   "son_basari": "2026-12-23T10:07:58+00:00",
+   "son_deneme": "2026-12-23T12:24:17+00:00",
+   "sayi": 0
   },
   "ÖSYM Duyurular": {
    "durum": "pasif",
@@ -1864,38 +1904,6 @@
     "pozisyonlar": [],
     "pozisyon_analiz_surumu": 1
    }
-  },
-  {
-   "id": 16045457,
-   "institution": "21 Ekim 2022 Aile ve Sosyal Hizmetler Bakanlığı",
-   "title": "21 Ekim 2022 Aile ve Sosyal Hizmetler Bakanlığı (4175) Sözleşmeli Personel Alımı Sözlü Sınavını Yedek Olarak Kazanlar İçin Yerleştirme Duyurusu",
-   "city": "Türkiye geneli",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": null,
-   "application_start": null,
-   "link": "https://www.aile.gov.tr/duyurular/yedek_yerlestirme_duyurusu/",
-   "source_url": "https://www.aile.gov.tr/duyurular/",
-   "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-   "employment_type": "Sözleşmeli personel",
-   "description": "21 Ekim 2022 Aile ve Sosyal Hizmetler Bakanlığı (4175) Sözleşmeli Personel Alımı Sözlü Sınavını Yedek Olarak Kazanlar İçin Yerleştirme Duyurusu",
-   "checked_at": "2026-12-23T11:50:30+00:00",
-   "kontrol_gerekli": false,
-   "akademik": false,
-   "puanlar": {},
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-     "link": "https://www.aile.gov.tr/duyurular/yedek_yerlestirme_duyurusu/",
-     "source_url": "https://www.aile.gov.tr/duyurular/"
-    }
-   ],
-   "diger_kaynaklar": []
   },
   {
    "id": 16080985,
@@ -4053,38 +4061,6 @@
     "Lisans"
    ],
    "egitim_tahmin": false
-  },
-  {
-   "id": 97939189,
-   "institution": "06 Mayıs",
-   "title": "06 Mayıs 2022 Sözleşmeli Personel Alımı Sözlü Sınavı Sonuç Duyurusu Sözleşmeli Personel Alımı Sözlü Sınavı Sonuç Duyurusu",
-   "city": "",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 2022,
-   "deadline": null,
-   "application_start": null,
-   "link": "https://www.aile.gov.tr/duyurular/sozlesmeli-personel-alimi-sozlu-sinavi-sonuc-duyurusu/",
-   "source_url": "https://www.aile.gov.tr/duyurular/",
-   "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-   "employment_type": "Sözleşmeli personel",
-   "description": "06 Mayıs 2022 Sözleşmeli Personel Alımı Sözlü Sınavı Sonuç Duyurusu Sözleşmeli Personel Alımı Sözlü Sınavı Sonuç Duyurusu",
-   "checked_at": "2026-12-23T11:50:30+00:00",
-   "kontrol_gerekli": false,
-   "akademik": false,
-   "puanlar": {},
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-     "link": "https://www.aile.gov.tr/duyurular/sozlesmeli-personel-alimi-sozlu-sinavi-sonuc-duyurusu/",
-     "source_url": "https://www.aile.gov.tr/duyurular/"
-    }
-   ],
-   "diger_kaynaklar": []
   },
   {
    "id": 99248741,
@@ -6548,7 +6524,89 @@
     "Dicle Kalkınma Ajansı",
     "Kariyer Kapısı"
    ],
-   "ai": null,
+   "ai": {
+    "ozet": "Ankara Kalkınma Ajansı, Ankara'da görevlendirilmek üzere KPSS puanı ile 1 uzman ve 1 destek personeli alımı yapacaktır.",
+    "bolum": "belirtilmemis",
+    "egitim": "Lisans",
+    "kpss_turu": "KPSS P3",
+    "taban_puan": "70",
+    "yas_siniri": "belirtilmemis",
+    "ehliyet": "belirtilmemis",
+    "deneyim": "belirtilmemis",
+    "kontenjan": "2",
+    "ozel_sartlar": [
+     "Türk vatandaşı olmak",
+     "Kamu haklarından mahrum bulunmamak",
+     "Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak",
+     "Görevini yapmaya engel akıl hastalığı bulunmamak",
+     "Askerlikle ilişiği bulunmamak"
+    ],
+    "belge_zorunlu": [
+     "Adli sicil kaydı belgesi"
+    ],
+    "belge_avantaj": [],
+    "pozisyonlar": [
+     {
+      "unvan": "Uzman",
+      "egitim": "Lisans",
+      "bolum_kosulu": "belirli_bolumler",
+      "kpss_turu": "KPSS P3",
+      "taban_puan": "80",
+      "kontenjan": "1",
+      "yer": "Ankara",
+      "bolumler": [
+       "İstatistik",
+       "Ekonometri",
+       "İstatistik ve Bilgisayar Bilimleri",
+       "İşletme",
+       "İktisat",
+       "Ekonomi",
+       "Çalışma Ekonomisi ve Endüstri İlişkileri",
+       "Maliye",
+       "Sosyoloji"
+      ],
+      "zorunlu_sartlar": [
+       "YDS veya e-YDS İngilizce dilinden son 5 yıl içinde en az 70 puan almış olmak"
+      ]
+     },
+     {
+      "unvan": "Destek Personeli (Büro Görevlisi)",
+      "egitim": "Lisans",
+      "bolum_kosulu": "belirli_bolumler",
+      "kpss_turu": "KPSS P3",
+      "taban_puan": "70",
+      "kontenjan": "1",
+      "yer": "Ankara",
+      "bolumler": [
+       "Görsel İletişim Tasarımı",
+       "Görsel Sanatlar",
+       "Görsel Sanatlar ve İletişim Tasarımı",
+       "Grafik",
+       "Grafik Tasarımı",
+       "İletişim",
+       "İletişim Bilimleri",
+       "İletişim Sanatları",
+       "İletişim Tasarımı ve Yönetimi",
+       "İletişim ve Tasarımı",
+       "Medya ve İletişim",
+       "Medya ve Görsel Sanatlar",
+       "Radyo, Televizyon ve Sinema",
+       "Reklam Tasarımı ve İletişimi",
+       "Reklamcılık",
+       "Sinema ve Dijital Medya",
+       "Sinema ve Televizyon",
+       "Yeni Medya",
+       "Yeni Medya ve İletişim",
+       "Fotoğraf",
+       "Fotoğraf ve Video"
+      ],
+      "zorunlu_sartlar": [
+       "İlanda belirtilen lisans bölümlerinden mezun olmak"
+      ]
+     }
+    ],
+    "pozisyon_analiz_surumu": 1
+   },
    "description_full_checked": true,
    "personel_alimi": true,
    "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
@@ -7188,38 +7246,6 @@
    "archived_at": "2026-12-19T00:34:06+00:00"
   },
   {
-   "id": 197230027,
-   "institution": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
-   "title": "KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI",
-   "city": "Türkiye geneli",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": null,
-   "application_start": "2026-12-22",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
-   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
-   "source_name": "Kariyer Kapısı",
-   "employment_type": "Diğer",
-   "description": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI TAŞIMACILIK ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - KPSS 2026/2 MERKEZİ YERLEŞTİRME İLE SÖZLEŞMELİ PERSONEL ALIMI (Merkezi Yerleştirme (ÖSYM))",
-   "checked_at": "2026-12-23T11:47:58+00:00",
-   "logo": "https://kariyerkapisi.gov.tr/UPS/513288ed-ed9f-4a87-a746-c7c0b23679ea.png",
-   "akademik": false,
-   "puanlar": {},
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Kariyer Kapısı",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3",
-     "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a38592c5-c8a7-4599-8629-468c6c9e98f3"
-    }
-   ],
-   "diger_kaynaklar": []
-  },
-  {
    "id": 200732221,
    "institution": "İSTANBUL GEDİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İstanbul Gedik Üniversitesi iptal ilanı",
@@ -7374,7 +7400,7 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Emniyet Genel Müdürlüğü bünyesinde sözleşmeli uçak pilotu alımı yapılacağı duyurulmuştur.",
+    "ozet": "Emniyet Genel Müdürlüğü bünyesinde sözleşmeli uçak pilotu alımı yapılacaktır.",
     "bolum": "belirtilmemis",
     "egitim": "belirtilmemis",
     "kpss_turu": "belirtilmemis",
@@ -7385,7 +7411,21 @@
     "kontenjan": "belirtilmemis",
     "ozel_sartlar": [],
     "belge_zorunlu": [],
-    "belge_avantaj": []
+    "belge_avantaj": [],
+    "pozisyonlar": [
+     {
+      "unvan": "Sözleşmeli Pilot (Uçak)",
+      "egitim": "belirtilmemis",
+      "bolum_kosulu": "belirtilmemis",
+      "kpss_turu": "belirtilmemis",
+      "taban_puan": "belirtilmemis",
+      "kontenjan": "belirtilmemis",
+      "yer": "Türkiye geneli",
+      "bolumler": [],
+      "zorunlu_sartlar": []
+     }
+    ],
+    "pozisyon_analiz_surumu": 1
    },
    "personel_alimi": true
   },
@@ -8941,39 +8981,6 @@
    "archived_at": "2026-12-22T00:22:33+00:00"
   },
   {
-   "id": 250763503,
-   "institution": "SAHİL GÜVENLİK KOMUTANLIĞI",
-   "title": "SAHİL GÜVENLİK KOMUTANLIĞI 2026 YILI İKİNCİ DÖNEM UZMAN ERBAŞ TEMİNİ SINAV SONUÇLARI",
-   "city": "Türkiye geneli",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": null,
-   "application_start": null,
-   "link": "https://www.sg.gov.tr/sahil-guvenlik-komutanligi-2026-yili-ikinci-donem-uzman-erbas-temini-sinav-sonuclari",
-   "source_url": "https://www.sg.gov.tr/duyurular",
-   "source_name": "Sahil Güvenlik Komutanlığı",
-   "employment_type": "Diğer",
-   "description": "SAHİL GÜVENLİK KOMUTANLIĞI 2026 YILI İKİNCİ DÖNEM UZMAN ERBAŞ TEMİNİ SINAV SONUÇLARI",
-   "checked_at": "2026-12-23T11:50:38+00:00",
-   "kontrol_gerekli": false,
-   "akademik": false,
-   "puanlar": {},
-   "logo": "https://kariyerkapisi.gov.tr/UPS/35684aab-92b3-4736-bd34-715c409e728f.png",
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Sahil Güvenlik Komutanlığı",
-     "link": "https://www.sg.gov.tr/sahil-guvenlik-komutanligi-2026-yili-ikinci-donem-uzman-erbas-temini-sinav-sonuclari",
-     "source_url": "https://www.sg.gov.tr/duyurular"
-    }
-   ],
-   "diger_kaynaklar": []
-  },
-  {
    "id": 254554021,
    "institution": "Kapadokya Üniversitesi",
    "title": "Kapadokya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
@@ -9235,7 +9242,7 @@
    "source_name": "Diyanet İşleri Başkanlığı",
    "employment_type": "Sözleşmeli personel",
    "description": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) (Taşra) Alımı Sınavı Yer ve Tarih Duyurusu",
-   "checked_at": "2026-12-23T11:50:40+00:00",
+   "checked_at": "2026-12-23T12:13:57+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
@@ -12169,6 +12176,38 @@
    "puan_kontrol_at": "2026-12-20T20:18:06+00:00"
   },
   {
+   "id": 388514879,
+   "institution": "Diyanet İşleri Başkanlığı",
+   "title": "2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımına İlişkin Sonuç Duyurusu",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
+   "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular",
+   "source_name": "Diyanet İşleri Başkanlığı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "2026 Yılı Taşra Teşkilatı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımına İlişkin Sonuç Duyurusu",
+   "checked_at": "2026-12-23T12:13:57+00:00",
+   "kontrol_gerekli": false,
+   "akademik": false,
+   "puanlar": {},
+   "sonuc_ilani": true,
+   "durum": "tarih_belirsiz",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1202/2026-yılı-taşra-teşkilatı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımına-ilişkin-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    }
+   ],
+   "diger_kaynaklar": []
+  },
+  {
    "id": 389221577,
    "institution": "Personel Alımı 23 Kasım 2026Türk Akreditasyon Kurumu",
    "title": "Personel Alımı 23 Kasım 2026Türk Akreditasyon Kurumu Personel Alım İlanıKoruma ve Güvenlik Görevlisi",
@@ -14785,7 +14824,7 @@
    "source_name": "TEİAŞ",
    "employment_type": "İşçi",
    "description": "12 Engelli İşçi Personel Alımı Sözlü/Mülakat Sınavı Sonuçları",
-   "checked_at": "2026-12-23T12:00:37+00:00",
+   "checked_at": "2026-12-23T12:23:59+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
@@ -18037,7 +18076,7 @@
    "source_name": "Türkiye Kömür İşletmeleri (TKİ)",
    "employment_type": "Diğer",
    "description": "KPSS 2023/2 Yerleştirme Sonucuna Göre Kurumumuz Afşin-Elbistan Linyitleri İşletmesi Müdürlüğüne Yerleştirmesi Yapılan Adaylar Hakkında Duyuru",
-   "checked_at": "2026-12-23T12:00:56+00:00",
+   "checked_at": "2026-12-23T12:24:18+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
@@ -18227,38 +18266,6 @@
    "archived_at": "2026-12-18T00:28:02+00:00"
   },
   {
-   "id": 578950225,
-   "institution": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
-   "city": "Bingöl",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": null,
-   "deadline": null,
-   "application_start": "2026-12-17",
-   "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-   "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-   "source_name": "Kariyer Kapısı",
-   "employment_type": "Diğer",
-   "description": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM))",
-   "checked_at": "2026-12-23T11:47:58+00:00",
-   "logo": "https://kariyerkapisi.gov.tr/UPS/a56ac679-2df8-43cd-a4f2-7787a809146d.png",
-   "akademik": false,
-   "puanlar": {},
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Kariyer Kapısı",
-     "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
-     "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85"
-    }
-   ],
-   "diger_kaynaklar": []
-  },
-  {
    "id": 585619102,
    "institution": "Bolu Abant İzzet Baysal Üniversitesi",
    "title": "Bolu Abant İzzet Baysal Üniversitesi Öğretim Üyesi Alım İlanı",
@@ -18333,38 +18340,6 @@
     ],
     "pozisyon_analiz_surumu": 1
    }
-  },
-  {
-   "id": 594214517,
-   "institution": "15 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı",
-   "title": "15 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Tavan ve Taban Puanları Hakkında Duyuru",
-   "city": "Türkiye geneli",
-   "department": "Herhangi",
-   "education_level": "",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 0,
-   "deadline": null,
-   "application_start": null,
-   "link": "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-3-000-sozlesmeli-personel-alimi-tavan-ve-taban-puanlari-hakkinda-duyuru/",
-   "source_url": "https://www.aile.gov.tr/duyurular/",
-   "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-   "employment_type": "Sözleşmeli personel",
-   "description": "15 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Tavan ve Taban Puanları Hakkında Duyuru",
-   "checked_at": "2026-12-23T11:50:30+00:00",
-   "kontrol_gerekli": false,
-   "akademik": false,
-   "puanlar": {},
-   "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-     "link": "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-3-000-sozlesmeli-personel-alimi-tavan-ve-taban-puanlari-hakkinda-duyuru/",
-     "source_url": "https://www.aile.gov.tr/duyurular/"
-    }
-   ],
-   "diger_kaynaklar": []
   },
   {
    "id": 602257207,
@@ -19671,46 +19646,6 @@
    "archived_at": "2026-12-19T00:34:06+00:00"
   },
   {
-   "id": 651410760,
-   "institution": "01 Haziran 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI",
-   "title": "01 Haziran 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU",
-   "city": "Türkiye geneli",
-   "department": "Herhangi",
-   "education_level": "Lisans",
-   "kpss_type": "",
-   "min_kpss": null,
-   "quota": 680,
-   "deadline": "2026-05-22",
-   "application_start": "2026-05-07",
-   "link": "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-sonuc-duyurusu/",
-   "source_url": "https://www.aile.gov.tr/duyurular/",
-   "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-   "employment_type": "Sözleşmeli personel",
-   "description": "01 Haziran 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU | T.C. Aile ve Sosyal Hizmetler Bakanlığı | AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU T.C. Aile ve Sosyal Hizmetler Bakanlığı ana sayfası Ana içeriğe atla Ana menüye atla Aramaya atla 23 Aralık 2026, Çarşamba Sosyal Medya ve Dil Seçenekleri Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanlığı Duyurular Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler İçin 2026 Yılı Iıı. Dönem Tercih İşlemleri Başlıyor Özel Engelli Bakım Merkezi Yeni Başvuru Hakkında Duyuru 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 07.10.2026 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (7.10.2026) 3713 SAYILI TERÖRLE MÜCADELE KANUNU KAPSAMINDA 19.09.2026 TARİHİNDE GERÇEKLEŞTİRİLEN KURA SONUCUNA GÖRE BAKANLIĞIMIZ KADROSUNA ATANMAYA HAK KAZANAN ADAYLARDAN İSTENİLEN BELGELER SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2026 YILI EYLÜL DÖNEMİ TERCİH İŞLEMLERİ BAŞLIYOR Aile ve Sosyal Hizmetler Bakanlığı Sözleşmeli Bilişim Personeli Sınav Sonuç İlanı 2026 YILI YER DEĞİŞTİRME DUYURUSU Hepsini Görüntüle Önceki Sonraki 01 Haziran 2026, Pazartesi Yazdır AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU Aile ve Sosyal Hizmetler Bakanlığı Merkez ve Taşra Teşkilatında 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında çalıştırılmak üzere 07.05.2026 tarihinde yayınlanan 680 Sözleşmeli Personel Alım İlanına 07.05.2026-22.05.2026 tarihleri arasında başvuru yapan adayların başvuruları incelenerek sonuçlar Kariyer Kapısı platformunda ( https://kariyerkapisi.gov.tr/isealim ) yayınlanmıştır. Bakanlığımızca gerçekleştirilen 680 sözleşmeli personel alımı kapsamında sözleşmeli personel pozisyonlarına yerleşen adaylardan istenilen atamaya ilişkin belgeler ile ilgili duyuru daha sonra yayınlanacaktır. Sonucunuzu öğrenmek için tıklayınız. Paylaş Bakanlık Bağlantıları Otizm Farkındalık ve Destek Platformu Otizm Farkındalık ve Destek Platformu İyilik Var İyilik Var Kadın Girişimci Kadın Girişimci İlk Öğretmenim Ailem İlk Öğretmenim Ailem Aile Eğitim Programı Aile Eğitim Programı Aile Sosyal Destek Programı Aile Sosyal Destek Programı Bakanlığımıza Yapılacak Bağışlar ve Yardımlar Bakanlığımıza Yapılacak Bağışlar ve Yardımlar Erişilebilirlik Değerlendirme Modülü Erişilebilirlik Değerlendirme Modülü E-Kütüphane E-Kütüphane Sosyal Politika Çalışmaları Dergisi Sosyal Politika Çalışmaları Dergisi Aile Çocuk Dergisi Aile Çocuk Dergisi Şiddete Maruz Kalındığında... Şiddete Maruz Kalındığında... Şiddet Önleme ve İzleme Merkezi Şiddet Önleme ve İzleme Merkezi AİLEM Engelsiz İletişim Merkezi AİLEM Engelsiz İletişim Merkezi Dijital Aile Dijital Aile Evlenecek Gençlerin Desteklenmesi Projesi Evlenecek Gençlerin Desteklenmesi Projesi Ulusal Eylem Planları ve Strateji Belgeleri Ulusal Eylem Planları ve Strateji Belgeleri T.C. Aile ve Sosyal Hizmetler Bakanlığı © 2026 Tüm Hakları Saklıdır. EBYS (Belgenet) Intranet BİTS Yardım Masası Dış Bağlantılar Erişilebilirlik Menüsü Ekran Okuyucu Seçili Alan Okuyucu Bağlantı Vurgula Büyük Metin Metni Sola Hizala İmleç Okuma Kılavuzu Okuma Maskesi Disleksi Dostu Kontrast Solgunlaştırma Düşük Doygunluk Yüksek Doygunluk Erişilebilirlik Ayarlarını Temizle Bakan Mahinur ÖZDEMİR GÖKTAŞ T.C. Aile ve Sosyal Hizmetler Bakanı Ana Menüye Git Biyografi Bakanımıza Ulaşın Fotoğraflar Videolar Bakanlık Ana Menüye Git Hakkında Önceki Menüye Git Tarihçe Misyon ve Vizyonumuz Hizmet Standartlarımız Kurumsal Kimlik Teşkilat Şeması Etik Komisyonu Kişisel Verilerin Korunması Kanunu Enerji Politikamız Bakanlık Yöneticileri Önceki Menüye Git Bakan Yardımcısı Sevim SAYIM MADAK Bakan Yardımcısı Zafer TARIKDAROĞLU Bakan Yardımcısı Leman YENİGÜN Bakan Yardımcısı Adil ÇALIŞKAN Birim Amirleri Önceki Bakanlarımız Önceki Müsteşarlarımız İzleme Değerlendirme Önceki Menüye Git 2024-2028 Stratejik Planı Stratejik Plan 2019 - 2023 --> Yıllık Faaliyet Raporları Kurumsal Mali Durum ve Beklentiler Raporları Kamu İdari Hesapları Raporları Performans Programı Raporları İstatistikler Projeler Önceki Menüye Git Aile ve Toplum Hizmetleri Genel Müdürlüğü AB ve Dış İlişkiler Dairesi Başkanlığı Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü Kadının Statüsü Genel Müdürlüğü Strateji Geliştirme Başkanlığı Birimler Ana Menüye Git Merkez Teşkilatı (Alfabetik) Önceki Menüye Git Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı Aile ve Toplum Hizmetleri Genel Müdürlüğü Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı Bilgi Teknolojileri Genel Müdürlüğü Çocuk Hizmetleri Genel Müdürlüğü Destek Hizmetleri Dairesi Başkanlığı Eğitim ve Yayın Dairesi Başkanlığı Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü Hukuk Hizmetleri Genel Müdürlüğü İç Denetim Başkanlığı Kadının Statüsü Genel Müdürlüğü Personel Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığı Sosyal Yardımlar Genel Müdürlüğü Strateji Geliştirme Başkanlığı Şehit Yakınları ve Gaziler Genel Müdürlüğü Bağlı, İlgili ve Özel Statülü Kuruluşlar Önceki Menüye Git Özel Kuruluşlar Önceki Menüye Git Darülaceze Başkanlığı Bağlı Kuruluş Önceki Menüye Git Aile Enstitüsü Taşra Teşkilatı (İl Müdürlükleri) Yurt Dışı Teşkilatı Taşra Teşkilatı (İl Müdürlükleri) Yurt Dışı Teşkilatı E-Hizmetler Yayınlar Ana Menüye Git Bültenler Önceki Menüye Git Bakanlık E-Bülten EYHGM E-Bülten Dergiler Önceki Menüye Git Dayanışma Dergisi Özveri Dergisi Aile Çocuk Dergisi Sosyal Politika Çalışmaları Dergisi Yardım ve Dayanışma Dergisi Raporlar Önceki Menüye Git AB ve Dış İlişkiler Aile ve Toplum Çocuk Hizmetleri Engelli ve Yaşlı Hizmetleri Kadının Statüsü Sosyal Yardımlar Uzmanlık Tezleri Önceki Menüye Git Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü Kadının Statüsü Genel Müdürlüğü Sosyal Yardımlar Genel Müdürlüğü Mevzuat İletişim Ana Menüye Git Bakanlık İletişim Bilgileri Önceki Menüye Git Merkez Teşkilatı Taşra Teşkilatı Sosyal Hizmet Merkezleri (SHM) Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV) Şiddet Önleme ve İzleme Merkezi (ŞÖNİM) Yurt Dışı Teşkilatı\n\n[PDF EKI: https://www.aile.gov.tr/media/283153/stratejik-plan-2025_13-02-2026.pdf]\n2024-2028\nSTRATEJİK\nPLANI\nAnkara, 2026\nGüncellenmiş Versiyon (2026)\nSosyoekonomik, teknolojik ve siyasal alanlarda yaşanan hızlı değişim, kamu yönetimi anlayışında da önemli bir \ndönüşümü beraberinde getirmiştir. Bu dönüşüm; kamu hizmetlerinin planlı, ölçülebilir ve katılımcı bir yaklaşımla \nsunulmasını, kamu kaynaklarının etkin ve verimli kullanımını ve hesap verebilirliğin güçlendirilmesini gerekli kıl-\nmıştır. Bu çerçevede stratejik yönetim ve planlama, kamu idarelerinin orta ve uzun vadeli önceliklerini netleştiren \nve uygulamayı izlenebilir kılan temel yönetim aracıdır.\nBu doğrultuda Bakanlığımızın 2024-2028 Stratejik Planı; ilgili mevzuat hükümleri doğrultusunda, paydaş katkıla-\nrıyla hazırlanmış; Türkiye Yüzyılı vizyonu, Bakanlığımızın misyonu ve temel değerleri ile On İkinci Kalkınma Planı \nhedefleri esas alınmıştır. Plan; hak temelli, kapsayıcı ve sürdürülebilir sosyal hizmet ve sosyal yardım politikalarını \ntoplumun tüm kesimlerine ulaştırmayı hedefleyen bir yol haritası olarak tasarlanmıştır.\nSüreç içerisinde 2025 yılının Aile Yılı ilan edilmesi, aile kurumunun korunması ve güçlendirilmesine ilişkin politika-\nlarımızı hızlandıran stratejik bir adım olmuştur. Bu doğrultuda kurulan Aile Enstitüsü; aileye ilişkin bilimsel araştır-\nmaların desteklenmesi, kanıta dayalı politika üretiminin güçlendirilmesi ve aile odaklı hizmetlerin niteliğinin artırıl-\nması açısından kurumsal bir kapasite sağlamıştır. Çocuklardan kadınlara, yaşlılardan engellilere, şehit yakınlarından \ngazilere kadar geniş bir hizmet alanında etkililik ve erişilebilirlik, bu yeni kurumsal yapı ve çalışmalarla daha siste-\nmatik biçimde desteklenmektedir.\nBu çalışmaların devamı niteliğinde, 2026-2035 döneminin Sayın Cumhurbaşkanımızın tensipleriyle “Aile ve Nüfus \n10 Yılı” ilan edilmesi; aile yapısının güçlendirilmesi, nüfus dinamiklerinin sürdürülebilirliğinin sağlanması ve uzun \nvadeli sosyal politikaların kararlılıkla uygulanmasına yönelik güçlü bir stratejik iradeyi ortaya koymaktadır. Bu irade; \nBakanlığımızın hedeflerini daha uzun vadeli sonuçlara odaklayan, ölçülebilir ve izlenebilir bir çerçevede ele alma-\nsını gerekli kılmıştır.\nBu gelişmeler doğrultusunda 2024-2028 Stratejik Planımız gözden geçirilmiş; Aile Yılı uygulamaları, Aile Enstitü-\nsü’nün ürettiği bilimsel katkı ve “Aile ve Nüfus 10 Yılı” perspektifiyle stratejik hedef ve göstergelerimiz güncellen-\nmiştir. Böylece değişen ihtiyaçlara daha hızlı cevap verebilen, aileyi merkeze alan ve toplumsal refahı önceleyen bir \nuygulama zemini güçlendirilmiştir.\nBu sürece katkı sunan tüm çalışma arkadaşlarıma teşekkür ediyor, güncellenen Stratejik Planımızın Türkiye Yüzyılı \nhedeflerine somut katkılar üretmesini temenni ediyorum.\nMahinur ÖZDEMİR GÖKTAŞ\nAile ve Sosyal Hizmetler Bakanı\n\nİÇİNDEKİLER\nI.GİRİŞ 1\nII. BİR BAKIŞTA STRATEJİK PLAN 5\nIII. TEMEL PERFORMANS GÖSTERGELERİ 9\nIV. STRATEJİK PLAN HAZIRLIK SÜRECİ 13\nV. MEVCUT DURUM ANALİZİ 17\n A. Kurumsal Tarihçe 18\n B. 2022-2026 Dönemi Stratejik Planının Değerlendirilmesi 19\n C. Mevzuat Analizi 19\n Ç. Üst Politika Belgelerinin Analizi 30\n D. Program-Alt Program Analizi 32\n E. Faaliyet Alanları ile Ürün ve Hizmetler 39\n F. Paydaş Analizi 45\n G. Kuruluş İçi Analiz 49\n Ğ. PESTLE Analizi 62\n H. GZFT Analizi 66\n I. Tespitler ve İhtiyaçların Belirlenmesi 68\nVI. GELECEĞE BAKIŞ 73\n A. Misyon ve Vizyonumuz 74\nVII. STRATEJİ GELİŞTİRME 77\n A. Hedeflerden Sorumlu ve İş Birliği Yapılacak Birimler 78\n B. Hedef Kartları 80\n C. Hedef Riskleri ve Kontrol Faaliyetleri 124\n Ç. Maliyetlendirme 144\nVII. İZLEME, DEĞERLENDİRME VE KOORDİNASYON SÜRECİ 146\nTABLO LİSTESİ\nŞEKİL LİSTESİ\nGRAFİK LİSTESİ\nŞekil 1: Merkez Teşkilatı 49\nŞekil 2: Taşra Teşkilatı 50\nTablo 1: Amaç ve Hedefler 7\nTablo 2: Temel Performans Göstergeleri 11\nTablo 3: Mevzuat Analizi 20\nTablo 4: 12. Kalkınma Planı (2024-2028) ve Orta Vadeli Programda (2024-2026)                \nBakanlığımızın Sorumlu Olduğu Politika ve Tedbirler 30\nTablo 5: Program-Alt Program Analizi Tablosu 32\nTablo 6: Faaliyet Alanı ile Ürün ve Hizmetler 39\nTablo 7: Paydaş – Ürün / Hizmet Matrisi 46\nTablo 8: Bakanlık Merkez, Taşra, Yurt Dışı ve Döner Sermaye Teşkilatı Personel Sayıları 51\nTablo 9: Personel Eğitim Durumuna Göre Dağılımı 51\nTablo 10: Personelin Cinsiyet Dağılımı 52\nTablo 11: Lisans Mezunlarının Alan/Bölüm Dağılımı 55\nTablo 12: Bakanlık Hizmet Binaları 59\nTablo 13: Hizmet Kuruluşları 59\nTablo 14: Elektronik Ortamda Sunulan Hizmetler 60\nTablo 15: Tahmini Kaynaklar 61\nTablo 16: PESTLE Analizi 62\nTablo 17: GZFT Analizi 66\nTablo 18: GZFT Stratejileri 68\nTablo 19: Amaç - Hedef - Birim İlişkilendirme Tablosu 78\nTablo 20: Tahmini Maliyetlendirme Tablosu 144\nGrafik 1: Bakanlığımızda Çalışan Personelin Cinsiyete Göre Dağılımı 52\nGrafik 2: Merkez Teşkilatında Çalışan Personelin Ünvanlarına Göre Dağılımı 53\nGrafik 3: Taşra Teşkilatında Çalışan Personelin Ünvanlarına Göre Dağılımı 54\nGrafik 4: Yurt Dışı ve Döner Sermaye Teşkilatında Çalışan Personelin Ünvanlarına                 \nGöre Dağılımı 54\nGrafik 5: Bakanlığımız Merkez Teşkilatı Personelinin Yaş Grubuna Göre Dağılımı 55\nGrafik 6: Bakanlığımız Taşra Teşkilatı Personelinin Yaş Grubuna Göre Dağılımı 56\nGrafik 7: Yurt Dışı ve Döner Sermaye Teşkilatı Personelinin Yaş Grubuna Göre Dağılımı 56\nAB : Avrupa Birliği\nABDİDB : Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı\nABS : Aile Bilgi Sistemi\nABTD : Avrupa Birliği Türkiye Delegasyonu\nADEM : Aile Destek Merkezleri\nADNKS : Adrese Dayalı Nüfus Kayıt Sistemi\nAEP : Aile Eğitim Programı\nAFAD : Afet ve Acil Durum Yönetimi Başkanlığı\nAiB : Akdeniz için Birlik\nASDEP : Aile Sosyal Destek Programı\nASHB : Aile ve Sosyal Hizmetler Bakanlığı\nATHGM : Aile ve Toplum Hizmetleri Genel Müdürlüğü\nBHKS : Bakım Hizmetleri Kalite Standartları\nBM : Birleşmiş Milletler\nBSYBS : Bütünleşik Sosyal Yardım Bilgi Sistemi\nBTGM : Bilgi Teknolojileri Genel Müdürlüğü\nCEDAW : Kadınlara Karşı Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi\nCoE : Avrupa Konseyi\nÇATOM : Çok Amaçlı Toplum Merkezleri\nÇEKOM        : Çocuk Evleri Koordinasyon Merkezi\nÇES                  : Çocuk Evleri Sitesi\nÇHGM      : Çocuk Hizmetleri Genel Müdürlüğü\nÇODEM : Çocuk Destek Merkezleri\nÇODEP : Çocuk Destek Programı\nÇOKİM : Çocuk Koruma, İlk Müdahale ve Değerlendirme Birimi\nDHDB : Destek Hizmetleri Dairesi Başkanlığı\nDSMM : Döner Sermaye Merkez Müdürlüğü\nEBYS : Elektronik Belge Yönetim Sistemi\nECHO : Avrupa Topluluğu İnsani Yardım Ofisi\nEKPSS : Engelli Kamu Personeli Seçme Sınavı\nEYDB : Eğitim ve Yayın Dairesi Başkanlığı\nEYHGM : Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü\nGAP : Güneydoğu Anadolu Projesi\nGSYİH : Gayri Safi Yurt İçi Hasıla\nIRAP : İl Afet Risk Azaltma Planı\nİÇES : İhtisaslaştırılmış Çocuk Evleri Sitesi \nİDB : İç Denetim Başkanlığı\nKISALTMALAR\nİİT : İslam İşbirliği Teşkilatı\nİŞKUR : Türkiye İş Kurumu Genel Müdürlüğü\nKALDES : Kalite Değerlendirme Sistemi\nKASAUM : Kadın Araştırma ve Uygulama Merkezi\nKHK : Kanun Hükmünde Kararname\nKSGM : Kadının Statüsü Genel Müdürlüğü\nMEB : Milli Eğitim Bakanlığı\nOECD : Ekonomik İşbirliği ve Kalkınma Örgütü\nÖSYM : Ölçme, Seçme ve Yerleştirme Merkezi\nPGM : Personel Genel Müdürlüğü\nPSD : Psikososyal Destek\nPYS : Personel Yönetim Sistemi\nSED : Sosyal ve Ekonomik Destek\nSGB : Strateji Geliştirme Başkanlığı\nSGK : Sosyal Güvenlik Kurumu\nSHÇEK : Sosyal Hizmetler ve Çocuk Esirgeme Kurumu Genel Müdürlüğü\nSHM : Sosyal Hizmet Merkezi\nSODAM : Sosyal Dayanışma Merkezleri\nSTK : Sivil Toplum Kuruluşları\nSYDTF : Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonu\nSYDV : Sosyal Yardımlaşma ve Dayanışma Vakfı\nSYGM : Sosyal Yardımlar Genel Müdürlüğü\nŞÖNİM : Şiddet Önleme ve İzleme Merkezi\nŞYGGM : Şehit Yakınları ve Gaziler Genel Müdürlüğü\nTAMP : Türkiye Afet Müdahale Planı\nTBM : Türkiye Bağımlılıklarla Mücadele Eğitim Programı\nTBMM : Türkiye Büyük Millet Meclisi\nTÜİK : Türkiye İstatistik Kurumu\nUN WOMEN : Birleşmiş Milletler Kadın Birimi\nUNDP : Birleşmiş Milletler Kalkınma Programı\nUNFPA : Birleşmiş Milletler Nüfus Fonu\nUNHCR : Birleşmiş Milletler Mülteciler Yüksek Komiserliği\nUNICEF : Birleşmiş Milletler Çocuklara Yardım Fonu\nUZEM                                                                                                                                    : Uzaktan Eğitim Modülü\nWHO : Dünya Sağlık Örgütü\nYADES : Yaşlı Destek Programı \nYBS : Yönetim Bilgi Sistemi\nYÖK : Yükseköğretim Kurulu \nGİRİŞ\nI\nT.C. Aile ve Sosyal Hizmetler Bakanlığı\n3\n5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu ile benimsenen yönetim anlayışı gereği, kamu \nidarelerinin faaliyetlerini kalkınma planları, hükümet programları, ilgili mevzuat ve benimsedikleri \ntemel ilkeler çerçevesinde hazırladıkları planlara dayalı olarak gerçekleştirmeleri gerekmektedir. \nPlanlara dayalı stratejik yönetim sürecinde; plan döneminde odaklanılacak önceliklerin belirlenmesi \nve kaynakların stratejik önceliklere göre dağıtılması, bütçenin hazırlanması ve uygulanmasında \nmali disiplinin sağlanması, uygulamanın etkili bir şekilde izlenmesi ve değerlendirilmesi \namaçlanmaktadır. Stratejik planlama ve performans esaslı bütçeleme, bu sistemin önemli unsurları \nolup, kamu idareleri için stratejik plan ve stratejik planlara dayalı performans programı hazırlama \nzorunluluğu getirilmiştir. Bu kapsamda Aile ve Sosyal Hizmetler Bakanlığı tarafından 2024-2028 \nStratejik Planı hazırlanarak yürürlüğe konulmuştur.\nAile ve Sosyal Hizmetler Bakanlığının yetki, görev ve sorumlulukları 10.07.2018 tarihli ve 30474 sayılı Resmi \nGazete’de yayımlanan 1 No’lu Cumhurbaşkanlığı Kararnamesi’nde, 73 No’lu Cumhurbaşkanlığı Kararnamesi \nile yapılan değişiklerle belirlenmiştir.\n28 Mayıs 2023 tarihinde gerçekleştirilen Cumhurbaşkanlığı seçimi ile yeni Cumhurbaşkanı’nın seçilmesi \nakabinde Kamu İdarelerince Hazırlanacak Stratejik Planlar ve Performans Programları ile Faaliyet Raporlarına \nİlişkin Usul ve Esaslar Hakkında Yönetmelik’in 16’ncı maddesinin ikinci fıkrasının “a” ve “b” bentlerinde yer \nverilen hükümler kapsamında Aile ve Sosyal Hizmetler Bakanlığının 2024-2028 dönemini kapsayan Stratejik \nPlanıyla ilgili hazırlık çalışmalarına başlanmıştır. \nHazırlık çalışmaları ilgili mevzuatta öngörülen süreçlere uygun bir şekilde yürütülmüş, ulusal ve uluslararası \ndüzeydeki iyi uygulama örnekleri incelenmiş, katılımcı bir yaklaşımla paydaş katkı, görüş ve önerilerinin her \naşamada alınmasına özen gösterilmiş, ülkemizin ve Bakanlığımızın içinde bulunduğu koşullar göz önünde \nbulundurulmuştur. Ayrıca Bakanlığımızın stratejik amaç ve hedeflerini belirlemek üzere dikkatli bir çalışma \nyürütülmüştür. Bu doğrultuda vizyon, misyon, amaç ve hedefler yeniden değerlendirilmiş; Bakanlığımız \ntarafından sunulan hizmetlere ilişkin performansın en iyi şekilde ölçülmesini sağlayacak etkili amaç, hedef \nve performans göstergeleri belirlenmiştir. Bu doğrultuda Bakanlığımız 2024-2028 Stratejik Planı 2024 \nyılında yürürlüğe girmiş ve 2024 ve 2025 yıllarında uygulanmıştır.\nBununla birlikte Planın yürürlüğe girmesinin akabinde Sayın Cumhurbaşkanımızın tensipleriyle 2025 yılı \n“Aile Yılı”, 2026-2035 dönemi ise “Aile ve Nüfus On Yılı” olarak ilan edilmiştir. Ayrıca planın yürürlüğe girdi-\nği tarih sonrasında Bakanlığımız idari teşkilatında değişiklikler meydana gelmesi ve Bakanlığımız hizmet-\nlerinin günümüz ihtiyaçlarına cevap verecek şekilde geliştirilmesi gerekçeleri ile Bakanlığımız 2024-2028 \nStratejik Planında Kamu İdarelerince Hazırlanacak Stratejik Planlar ve Performans Programları ile Faaliyet \nRaporlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik’in  “Güncelleme”  başlıklı 15’inci maddesi kapsamın-\nda kalan dönem için güncellenmiştir.\nBİR BAKIŞTA \nSTRATEJİK PLAN\nII\nT.C. Aile ve Sosyal Hizmetler BakanlığıStratejik Plan 2024-2028\n7\n6\nTEMEL DEĞERLER\nToplumun her bir ferdine ulaşarak etkin sosyal hizmet \nsunumuyla ülkemizin sosyal kalkınmasında öncü kurum \nolmak\nVİZYON\nBireyin, ailenin ve toplumsal değerlerimizin korunması, \ngüçlendirilmesi ve geliştirilmesine yönelik bütüncül ve \nadil sosyal hizmet modelleri geliştirmek ve uygulamak\nMİSYON\n1. Birey ve Aile Odaklılık \n2. Toplum Odaklı Hizmet Sunumu \n3. Hukuka ve Milli Manevi Değerlere Bağlılık \n4. Sosyal Adalet ve Hak Temellilik \n5. Kadın Erkek Eşitliğine Dayalı Hizmet Anlayışı\n6. Etik Değerlere Bağlılık \n7. Koruyucu ve Önleyici Yaklaşım\n8. Bilimsellik\n9. Şeffaflık ve Hesap Verilebilirlik\n10. Kaynakları Etkili ve Verimli Kullanma\nAMAÇ VE HEDEFLER\nTablo 1: Amaç ve Hedefler\nA.1. Bireyin, ailenin ve toplum yapısının korunması ve güçlendirilmesi\nH.1.1. Aileye yönelik eğitim ve danışmanlık hizmetlerini etkinleştirmek ve yaygınlaştırmak\nH.1.2. Kadınların toplumsal hayatın tüm alanlarında hak, fırsat ve imkanlardan eşit biçimde yararlanmalarını ve \ngüçlenmelerini sağlamak\nH.1.3. Kötü alışkanlıklar ve bağımlılıkların aile, birey ve toplum üzerindeki olumsuz etkilerinin azaltılmasına ve \nbilinçli medya kullanımına katkı sağlamak için farkındalığı artırmak\nH.1.4. Milli ve manevi değerlerimizin korunması ile dinamik ve genç nüfus yapısının korunarak sağlıklı nesillerin \nsürdürülmesine ve doğurganlığın artırılmasına katkı sağlamak\nH.1.5.  Aile ve Nüfus 10 Yılı kapsamında iş ve aile yaşamı uyumlaştırılmasına yönelik politika ve uygulamaların \nyaygınlığını artırmak\nH.1.6.  Kapsayıcı sosyal yardım hizmetleri ile toplumsal kırılganlıkların azaltılmasına katkı sağlamak ve sosyal \nyardım istihdam bağlantısı güçlendirilerek yoksul kesimin istihdam edilebilirliğini artırmak\nA.2. Koruyucu ve önleyici hizmetlerin geliştirilmesi, fırsat eşitliğinin sağlanması\nH.2.1. Çocukların her türlü riskten korunarak aile ortamında yetiştirilmelerini sağlamak\nH.2.2. Risk altındaki çocuklara yönelik yürütülen danışmanlık, yönlendirme ve izleme faaliyetlerinin niteliğini \nartırmak\nH.2.3. Engel, yaş, cinsiyet, sosyal ya da ekonomik durumu nedeniyle özel ihtiyaç sahibi olan kişilerin toplumsal \nhayata katılı",
-   "checked_at": "2026-12-23T11:49:30+00:00",
-   "kontrol_gerekli": false,
-   "akademik": false,
-   "puanlar": {},
-   "egitimler": [
-    "Lisans"
-   ],
-   "egitim_tahmin": false,
-   "basvuru_link": "https://kariyerkapisi.gov.tr/isealim",
-   "basvuru_tur": "genel",
-   "sonuc_ilani": true,
-   "durum": "arsiv",
-   "arsiv_nedeni": "Basvuru son tarihi gecti",
-   "archived_at": "2026-12-23T12:05:34+00:00",
-   "kaynak_baglantilari": [
-    {
-     "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
-     "link": "https://www.aile.gov.tr/duyurular/aile-ve-sosyal-hizmetler-bakanligi-680-sozlesmeli-personel-alim-sonuc-duyurusu/",
-     "source_url": "https://www.aile.gov.tr/duyurular/"
-    }
-   ],
-   "diger_kaynaklar": []
-  },
-  {
    "id": 651918972,
    "institution": "Kemer Belediyesi",
    "title": "Kemer Belediyesi Personel Ltd. Şti. (kamu işçi alımı)",
@@ -20403,9 +20338,9 @@
     "Kariyer Kapısı"
    ],
    "ai": {
-    "ozet": "Orman Genel Müdürlüğü, Ankara'da istihdam edilmek üzere 2026 KPSS puanı ile 76 sözleşmeli silahlı koruma ve güvenlik görevlisi alımı yapacaktır.",
-    "bolum": "belirtilmemis",
-    "egitim": "Ortaöğretim",
+    "ozet": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü, 2026 yılı KPSS puanına göre Ankara ilinde istihdam edilmek üzere 76 sözleşmeli koruma ve güvenlik görevlisi alacaktır.",
+    "bolum": "Ortaöğretim kurumlarının herhangi bir alanı",
+    "egitim": "Ortaöğretim (Lise ve dengi)",
     "kpss_turu": "KPSSP94",
     "taban_puan": "70",
     "yas_siniri": "29/12/1991 ve sonrası doğumlu olmak",
@@ -20413,21 +20348,18 @@
     "deneyim": "belirtilmemis",
     "kontenjan": "76",
     "ozel_sartlar": [
-     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak",
-     "Boy ve kilo uyumuna sahip olmak",
-     "Vardiyalı çalışmaya engel durumu bulunmamak",
-     "Aktif örgün eğitim öğrencisi olmamak"
+     "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak",
+     "Yükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kaydı bulunmamak",
+     "İlan edilen öğrenim düzeyinin üstünde bir öğrenim programından mezun olmamak",
+     "5188 sayılı Kanun şartlarını taşımak ve silahlı özel güvenlik görevlisi kimlik kartına sahip olmak",
+     "Erkekler için en az 170 cm, kadınlar için en az 160 cm boyunda olmak ve boy-kilo şartını sağlamak"
     ],
-    "belge_zorunlu": [
-     "Silahlı Özel Güvenlik Görevlisi Kimlik Kartı",
-     "Sağlık kurulu raporu"
-    ],
+    "belge_zorunlu": [],
     "belge_avantaj": [],
     "pozisyonlar": [
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -20435,16 +20367,15 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak",
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 170 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Erkek adaylar için en az 170 cm boyunda olmak ve boy-kilo şartını sağlamak"
       ]
      },
      {
       "unvan": "Koruma ve Güvenlik Görevlisi (Kadın)",
-      "egitim": "Ortaöğretim",
+      "egitim": "Ortaöğretim (Lise ve dengi)",
       "bolum_kosulu": "herhangi_bir_bolum",
       "kpss_turu": "KPSSP94",
       "taban_puan": "70",
@@ -20452,11 +20383,10 @@
       "yer": "Ankara",
       "bolumler": [],
       "zorunlu_sartlar": [
+       "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak",
        "Silahlı Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak",
-       "En az 160 cm boyunda olmak",
-       "Boy ve kilo uyumuna sahip olmak",
        "29/12/1991 ve sonrası doğumlu olmak",
-       "Vardiyalı çalışmaya engel durumu bulunmamak"
+       "Kadın adaylar için en az 160 cm boyunda olmak ve boy-kilo şartını sağlamak"
       ]
      }
     ],
@@ -23224,8 +23154,8 @@
    "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#turkiye-uzay-ajansi",
    "source_name": "ÖSYM KPSS Tercih Kılavuzu",
    "employment_type": "Memur",
-   "description": "Türkiye Uzay Ajansı, KPSS-2026/2 merkezi yerleştirme kapsamında 5 kadro için 1 ilde personel alacak (Memur). Lisans (P3, 5 kadro): Bilgisayar İşletmeni (3), Mühendis (2). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır.",
-   "checked_at": "2026-12-23T12:01:54+00:00",
+   "description": "Türkiye Uzay Ajansı, KPSS-2026/2 merkezi yerleştirme kapsamında 5 kadro için 1 ilde personel alacak (Memur). Lisans (P3, 5 kadro): Bilgisayar İşletmeni (3), Mühendis (2). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır. | KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvimi Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler 444 OSYM (6796) Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Ana Sayfa Kılavuzlar KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar KPSS-2026/2 TERCİH KILAVUZU Genel Bilgiler TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-2. Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar Özel Koşullar Ortaöğretim Mezunları İçin Nitelik Kodları Ön Lisans Mezunları İçin Nitelik Kodları Lisans Mezunları İçin Nitelik Kodları Mezun Olunan Ortaöğretim Alan/Dallar Mezun Olunan Ön Lisans Programı Mezun Olunan Lisans Programı MENÜ Hakkında Duyurular Kılavuzlar Sayısal Bilgiler Sınav Soru ve Cevapları 444 6796 (OSYM) (Çağrı Merkezi) Üniversiteler Mahallesi İhsan Doğramacı Bulvarı No:4D 06800 Bilkent Çankaya / ANKARA KURUMSAL Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri Faaliyet Bülteni e-İŞLEMLER Aday İşlemleri Görevli İşlemleri Ödeme İşlemleri Sonuç Açıklama Sayfalar Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler © T.C. ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI Erişilebilirlik Menüsü Ekran Okuyucu Seçili Alan Okuyucu Üzerine Gelinen Metni Oku Bağlantı Vurgula Resimleri Gizle Büyük Metin Metni Sola Hizala Satır Aralığı İmleç Okuma Kılavuzu Okuma Maskesi Disleksi Dostu Kontrast Mavi Işık Filtresi Solgunlaştırma Düşük Doygunluk Yüksek Doygunluk Erişilebilirlik Ayarlarını Temizle\n\n[PDF EKI: https://dokuman.osym.gov.tr/web/2026/12/tablo-1ortaogretim-mezunlarinin-tercihleri-arasinda-gosterebilecegi-kadro-ve-pozisyonlar-wc0ydr-16151005.pdf]\n TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026-2\nÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVANI İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6\n102010101 78292 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AFYONKARAHİSAR TÜM İLÇELER MERKEZ 20 2001 6262 7248 7348\n102010108 78291 AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AFYONKARAHİSAR TÜM İLÇELER MERKEZ 1 2071\n102010115 76299 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AĞRI TÜM İLÇELER MERKEZ 1 2001 6514 7302 7348\n102010122 76297 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AĞRI TÜM İLÇELER MERKEZ 9 2001 6262 7348\n102010129 76305 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AĞRI TÜM İLÇELER MERKEZ 1 2011\n102010136 76306 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AĞRI TÜM İLÇELER MERKEZ 1 2023\n102010143 76307 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AĞRI TÜM İLÇELER MERKEZ 1 2071\n102010150 76309 AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AĞRI TÜM İLÇELER MERKEZ 2 2111\n102010157 77776 ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA ÇANKAYA MERKEZ 1 2011\n102010164 77782 ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA ÇANKAYA MERKEZ 1 2111\n102010171 76255 ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA ALTINDAĞ MERKEZ 1 2023\n102010178 76251 ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA ÇUBUK MERKEZ 3 2001 6262 7348\n102010185 76249 ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA ÇUBUK MERKEZ 1 2023\n102010192 77303 ATATÜRK ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ERZURUM MERKEZ MERKEZ 2 1101 2043 7248 7300 7348\n102010199 77313 ATATÜRK ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ERZURUM MERKEZ MERKEZ 5 1103 2043 7248 7300 7348\n102010206 77930 AYDIN ADNAN MENDERES ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AYDIN MERKEZ MERKEZ 38 2001 6262 7248 7300 7348\n102010213 77952 AYDIN ADNAN MENDERES ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN AYDIN MERKEZ MERKEZ 2 2111\n102010220 76952 BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN BALIKESİR TÜM İLÇELER MERKEZ 1 2011 7248 7300\n102010227 76953 BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN BALIKESİR TÜM İLÇELER MERKEZ 2 2023 7248 7300\n102010234 76954 BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN BALIKESİR TÜM İLÇELER MERKEZ 2 2061 7248 7300\n102010241 78077 BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ BİLECİK MERKEZ MERKEZ 6 2001 6262 7348\n102010248 77164 BİNGÖL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN BİNGÖL MERKEZ MERKEZ 1 2061 7248 7257\n102010255 76867 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AMASYA MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010262 76855 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA MERKEZ 9 2001 7348\n102010269 76868 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ BALIKESİR MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010276 76869 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ BOLU MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010283 76870 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ BURSA MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010290 76871 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ SAMSUN MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010297 76872 ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ YALOVA MERKEZ TAŞRA 1 2001 6514 7248 7257 7302 7348\n102010304 78199 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA TÜM İLÇELER TAŞRA 3 2086 7300 7368\n102010311 78264 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN BALIKESİR TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010318 78197 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN EDİRNE TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010325 78267 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN ELAZIĞ TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010332 78269 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN GAZİANTEP TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010339 78271 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN HATAY TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010346 78195 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN İSTANBUL TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010353 78265 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN İZMİR TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010360 78203 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN KIRIKKALE TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010367 78272 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN KÜTAHYA TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010374 78268 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN MALATYA TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010381 78270 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN MERSİN TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010388 78266 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN SİVAS TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010395 78202 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN YOZGAT TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010402 78201 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN ZONGULDAK TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010409 78222 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ BATMAN TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010416 78236 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ ÇANKIRI TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010423 78217 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ DENİZLİ TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010430 78235 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ EDİRNE TÜM İLÇELER TAŞRA 5 2086 7300 7368\n102010437 78223 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ ELAZIĞ TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010444 78239 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ ESKİŞEHİR TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010451 78226 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ HATAY TÜM İLÇELER TAŞRA 3 2086 7300 7368\n102010458 78221 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KARS TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010465 78241 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KAYSERİ TÜM İLÇELER TAŞRA 1 2086 7300 7368\nARANAN NİTELİKLER*\n*Aranan Nitelikleri mutlaka okuyunuz. 1\n TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026-2\nÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVANI İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6\nARANAN NİTELİKLER*\n102010472 78240 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KIRIKKALE TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010479 78225 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KIRKLARELİ TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010486 78233 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KOCAELİ TÜM İLÇELER TAŞRA 5 2086 7300 7368\n102010493 78247 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ KONYA TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010500 78246 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ MERSİN TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010507 78245 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ NİĞDE TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010514 78231 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ SAKARYA TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010521 78220 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ SİVAS TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010528 78219 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ UŞAK TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010535 78242 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ YOZGAT TÜM İLÇELER TAŞRA 2 2086 7300 7368\n102010542 78238 DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL VAGON TEKNİSYENİ ZONGULDAK TÜM İLÇELER TAŞRA 1 2086 7300 7368\n102010549 78133 DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ KİT SÖZLEŞMELİ PERSONEL TEKNİSYEN ANKARA MERKEZ 1 2063 7322\n102010556 76351 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ADANA MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010563 76348 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ADIYAMAN MERKEZ TAŞRA 1 2009 7348\n102010570 76361 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ AKSARAY MERKEZ TAŞRA 1 2009 7348\n102010577 76313 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA MERKEZ 3 2001 6262 7248 7348\n102010584 76581 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANTALYA ALANYA TAŞRA 1 2001 6262 7248 7348\n102010591 76350 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANTALYA FİNİKE TAŞRA 1 2001 6262 7248 7348\n102010598 76584 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANTALYA MANAVGAT TAŞRA 1 2001 6262 7248 7348\n102010605 76355 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ARDAHAN MERKEZ TAŞRA 1 2001 6251 6297 7347 7348\n102010612 76360 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ DENİZLİ MERKEZ TAŞRA 2 2001 6262 7248 7348\n102010619 76362 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ DİYARBAKIR MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010626 76357 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ GAZİANTEP MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010633 76352 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ GÜMÜŞHANE MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010640 76356 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ IĞDIR MERKEZ TAŞRA 1 2001 6251 6297 7347 7348\n102010647 76346 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ISPARTA MERKEZ TAŞRA 2 2001 6262 7248 7348\n102010654 76347 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İSTANBUL MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010661 76353 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KAHRAMANMARAŞ MERKEZ TAŞRA 2 2001 6262 7248 7348\n102010668 76586 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KAHRAMANMARAŞ MERKEZ TAŞRA 1 2009 7348\n102010675 76354 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ MUĞLA FETHİYE TAŞRA 1 2001 6251 6297 7347 7348\n102010682 76349 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ RİZE MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010689 76358 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ŞANLIURFA MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010696 76359 DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ VAN MERKEZ TAŞRA 1 2001 6262 7248 7348\n102010703 78134 DIŞİŞLERİ BAKANLIĞI MEMUR HİZMETLİ ANKARA MERKEZ YH 11 7 2001\n102010710 78132 DIŞİŞLERİ BAKANLIĞI MEMUR ŞOFÖR ANKARA MERKEZ GİH 12 8 2001 6506 7302\n102010717 78130 DIŞİŞLERİ BAKANLIĞI MEMUR TEKNİSYEN ANKARA MERKEZ TH 10 1 2023\n102010724 76344 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İZMİR BORNOVA MERKEZ 20 1101 2043 7248 7300 7348\n102010731 76340 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İZMİR BORNOVA MERKEZ 1 1101 2049 7248 7300 7348\n102010738 76345 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İZMİR BORNOVA MERKEZ 10 1103 2043 7248 7300 7348\n102010745 76341 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İZMİR BORNOVA MERKEZ 1 1103 2049 7248 7300 7348\n102010752 76342 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ İZMİR BORNOVA MERKEZ 15 2001 6262 7248 7300 7348\n102010759 76327 EGE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN İZMİR BORNOVA MERKEZ 3 2023 2027\n102010766 77566 ERCİYES ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KAYSERİ MERKEZ MERKEZ 1 1103 2049 7248 7300 7348\n102010773 77561 ERCİYES ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KAYSERİ MERKEZ MERKEZ 10 2001 6262 7248 7257 7300 7348\n102010780 77534 ERCİYES ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL HEMŞİRE KAYSERİ MERKEZ MERKEZ 33 2125\n102010787 76267 GALATASARAY ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN İSTANBUL BEŞİKTAŞ MERKEZ 1 2111\n102010794 77620 GELİR İDARESİ BAŞKANLIĞI MEMUR HİZMETLİ ANKARA MERKEZ YH 10 10 2001 7325\n102010801 77631 GELİR İDARESİ BAŞKANLIĞI MEMUR HİZMETLİ MUĞLA BODRUM TAŞRA YH 12 1 2001 7325\n102010808 77635 GELİR İDARESİ BAŞKANLIĞI MEMUR TEKNİSYEN ANKARA TÜM İLÇELER TAŞRA TH 10 1 2071 7325\n102010815 76713 GÜMÜŞHANE ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN GÜMÜŞHANE MERKEZ MERKEZ 1 2051\n102010822 78141 HATAY MUSTAFA KEMAL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ HATAY ANTAKYA MERKEZ 5 1101 2043 7348\n102010829 77700 HATAY MUSTAFA KEMAL ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ HATAY ANTAKYA MERKEZ 58 2001 6262 7348\n102010836 76287 KARABÜK ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KARABÜK TÜM İLÇELER MERKEZ 3 2001 6262 7348\n*Aranan Nitelikleri mutlaka okuyunuz. 2\n TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar KPSS 2026-2\nÖSYM KODU SBB KAYIT NO KURUM ADI İSTİHDAM ŞEKLİ KADRO-ÜNVANI İL İLÇE TEŞKİLAT HİZMET SINIFI DERECE ADET Nit1 Nit2 Nit3 Nit4 Nit5 Nit6\nARANAN NİTELİKLER*\n102010843 77184 KENTSEL DÖNÜŞÜM BAŞKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA MERKEZ 2 2001 7348\n102010850 76991 KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KIRŞEHİR MERKEZ MERKEZ 14 2001 6262 7348\n102010857 76986 KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN KIRŞEHİR MERKEZ MERKEZ 2 2011\n102010864 76987 KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN KIRŞEHİR MERKEZ MERKEZ 1 2111\n102010871 76318 KOCAELİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KOCAELİ MERKEZ MERKEZ 4 1101 2043 7248 7300 7348\n102010878 78285 KOCAELİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ KOCAELİ MERKEZ MERKEZ 6 2001 6262 7248 7300 7348\n102010885 76394 KONYA OVASI PROJESİ BÖLGE KALKINMA İDARESİ BAŞKANLIĞI MEMUR TEKNİSYEN KONYA MERKEZ TH 9 1 2023 2027 2051 2061 2111 2112\n102010892 76411 MADEN VE PETROL İŞLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA MERKEZ 2 2001 6262 7348\n102010899 77627 MANİSA CELAL BAYAR ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ MANİSA TÜM İLÇELER MERKEZ 12 2001 6262 7348\n102010906 77174 MİLLİ GÜVENLİK KURULU GENEL SEKRETERLİĞİ MEMUR GARSON ANKARA MERKEZ YH 10 1 2055 2117\n102010913 77173 MİLLİ GÜVENLİK KURULU GENEL SEKRETERLİĞİ MEMUR HİZMETLİ ANKARA MERKEZ YH 10 4 2055 2117\n102010920 77340 NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ NEVŞEHİR MERKEZ MERKEZ 31 2001 6262 7348\n102010927 77342 NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL TEKNİSYEN NEVŞEHİR MERKEZ MERKEZ 2 2023\n102010934 76310 ORDU ÜNİVERSİTESİ SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ORDU ALTINORDU MERKEZ 1 2001 6262 7348\n102010941 77290 ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI MEMUR TEKNİSYEN ANKARA MERKEZ TH 10 2 2011\n102010948 77318 ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI SÖZLEŞMELİ PERSONEL DESTEK PERSONELİ ANKARA MERKEZ 5 2001 6262 7248 7348\n102010955 77355 ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI SÖZL",
+   "checked_at": "2026-12-23T11:36:52+00:00",
    "kontrol_gerekli": false,
    "puanlar": {},
    "egitimler": [
@@ -23241,7 +23171,11 @@
      "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#turkiye-uzay-ajansi"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "kpss_var": true,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#turkiye-uzay-ajansi",
+   "puan_kontrol_at": "2026-12-23T12:27:10+00:00"
   },
   {
    "id": 748641684,
@@ -23876,9 +23810,9 @@
    "link": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
    "source_name": "Kariyer Kapısı",
-   "employment_type": "Diğer",
-   "description": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM))",
-   "checked_at": "2026-12-23T11:47:58+00:00",
+   "employment_type": "Sözleşmeli personel",
+   "description": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM)) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "checked_at": "2026-12-23T11:23:24+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/b2f3b84d-1273-46ea-9e6c-d15425989046.png",
    "akademik": false,
    "puanlar": {},
@@ -23891,7 +23825,10 @@
      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+   "puan_kontrol_at": "2026-12-23T12:27:10+00:00"
   },
   {
    "id": 766477713,
@@ -24258,8 +24195,8 @@
    "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
    "source_name": "Kariyer Kapısı",
    "employment_type": "Diğer",
-   "description": "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM))",
-   "checked_at": "2026-12-23T11:47:58+00:00",
+   "description": "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (Merkezi Yerleştirme (ÖSYM)) | Kariyer Kapısı İlan Numarası İlan Türü Başvuru Başlangıç Başvuru Bitiş Kalan Zaman BAŞVUR © 2026 - Kariyer Kapısı - T.C. Cumhurbaşkanlığı\n",
+   "checked_at": "2026-12-23T11:23:24+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/15c71ba4-c184-4a5f-bdc6-70c002559f47.png",
    "akademik": false,
    "puanlar": {},
@@ -24272,7 +24209,10 @@
      "source_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
+   "puan_kontrol_at": "2026-12-23T12:27:11+00:00"
   },
   {
    "id": 782321293,
@@ -24790,8 +24730,8 @@
    "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#devlet-malzeme-ofisi-genel-mudurlugu-kit",
    "source_name": "ÖSYM KPSS Tercih Kılavuzu",
    "employment_type": "Sözleşmeli personel",
-   "description": "Devlet Malzeme Ofisi Genel Müdürlüğü Kit, KPSS-2026/2 merkezi yerleştirme kapsamında 33 kadro için 2 ilde personel alacak (Sözleşmeli personel). Ön Lisans (P93, 3 kadro): Tekniker (3) Lisans (P3, 30 kadro): Programcı (18), Mühendis (7), Merkezi Satınalma Uzman Yrd. (5). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır.",
-   "checked_at": "2026-12-23T12:01:54+00:00",
+   "description": "Devlet Malzeme Ofisi Genel Müdürlüğü Kit, KPSS-2026/2 merkezi yerleştirme kapsamında 33 kadro için 2 ilde personel alacak (Sözleşmeli personel). Ön Lisans (P93, 3 kadro): Tekniker (3) Lisans (P3, 30 kadro): Programcı (18), Mühendis (7), Merkezi Satınalma Uzman Yrd. (5). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır. | KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvimi Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler 444 OSYM (6796) Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Ana Sayfa Kılavuzlar KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar KPSS-2026/2 TERCİH KILAVUZU Genel Bilgiler TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-2. Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar Özel Koşullar Ortaöğretim Mezunları İçin Nitelik Kodları Ön Lisans Mezunları İçin Nitelik Kodları Lisans Mezunları İçin Nitelik Kodları Mezun Olunan Ortaöğretim Alan/Dallar Mezun Olunan Ön Lisans Programı Mezun Olunan Lisans Programı MENÜ Hakkında Duyurular Kılavuzlar Sayısal Bilgiler Sınav Soru ve Cevapları 444 6796 (OSYM) (Çağrı Merkezi) Üniversiteler Mahallesi İhsan Doğramacı Bulvarı No:4D 06800 Bilkent Çankaya / ANKARA KURUMSAL Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri Faaliyet Bülteni e-İŞLEMLER Aday İşlemleri Görevli İşlemleri Ödeme İşlemleri Sonuç Açıklama Sayfalar Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler © T.C. ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI Erişilebilirlik Menüsü Ekran Okuyucu Seçili Alan Okuyucu Üzerine Gelinen Metni Oku Bağlantı Vurgula Resimleri Gizle Büyük Metin Metni Sola Hizala Satır Aralığı İmleç Okuma Kılavuzu Okuma Maskesi Disleksi Dostu Kontrast Mavi Işık Filtresi Solgunlaştırma Düşük Doygunluk Yüksek Doygunluk Erişilebilirlik Ayarlarını Temizle\n\n[PDF EKI: https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf]\n  \n \n \n \n \n \n \n \n \nKAMU PERSONEL  \nSEÇME SINAVI \nKPSS-2026/2 \nTERCİH KILAVUZU \n \n \n                           \n            \n \n \nADAYLARIN DİKKATİNE! \n     \n1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların \nkoşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih \nyapmamaları son derece önemlidir.  \n2) Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik \nhükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya \npozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan \npuanla başvuruda bulunamazlar.  \n \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n1. GENEL BİLGİLER, TEMEL İLKE VE KURALLAR \n \n1.1 Kamu kurum ve kuruluşlarının bazı kadro ve pozisyonlarına, “Kamu Görevlerine İlk Defa Atanacaklar İçin \nYapılacak Sınavlar Hakkında Genel Yönetmelik” hükümleri uyarınca ÖSYM tarafından yerleştirme yapılacaktır. \n1.2 KPSS-2026/2 Tercih Kılavuzu, ilgili mevzuat uyarınca atama izni alınmış olan kadroları ve pozisyonları, bunlar \niçin aranan nitelikler ile kontenjanlarını kapsamaktadır.  \n1.3 Adayların bu kılavuzda yer alan kadro ve pozisyonları tercih edebilmeleri için, 6 Eylül 2026,  4 Ekim 2026 ve \n25 Ekim 2026 tarihlerinde yapılmış olan Kamu Personel Seçme Sınavlarından   (2026-KPSS Lisans, 2026-KPSS \nÖn Lisans ve 2026-KPSS Ortaöğretim) birine girmiş ve bu sınavların en az birinden ilgili KPSS puanını almış \nolmaları gerekir. \n1.4 Yerleştirme işlemlerinde ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans \nmezunları için KPSSP3 puanı kullanılacaktır.   \n1.5 İlgili Yönetmelik hükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro \nveya pozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan puanla \nbaşvuruda bulunamazlar. \n \n2. TERCİHLERİN YAPILMASI  İÇİN GENEL BİLGİLER  \n \n Tercihlerin geçerli olabilmesi için tercihlerin ÖSYM’ye internetle gönderildiği gün itibarıyla, sınava girilen \nöğrenim düzeyindeki bir okuldan veya programdan mezun olunması zorunludur. Tercihlerin internetle ÖSYM’ye \ngönderildiği gün itibarıyla mezun durumda bulunmayan adayların, yerleştirilmeleri yapılmış olsa bile, atamaları \nyapılmayacaktır.  \n  \n Adayların boş kadrolara ve pozisyonlara yerleştirme işlemlerine alınabilmeleri için tercihlerin kurallara uygun \nolarak yapılması ve yapılan tercihlerin geçerli olması zorunludur. \n \n3. TERCİHLERİN YAPILMASI İLE İLGİLİ İŞLEMLER \n \n3.1 Adaylar tercihlerini 17-24 Aralık 2026 tarihleri arasında internet yoluyla ÖSYM’ye gönderebileceklerdir. \nİnternetten tercih gönderme işlemleri 24 Aralık 2026 günü, saat 23.59’da sona erecektir. Bu süre kesinlikle \nuzatılmayacaktır. \n3.2 Bu kılavuzda kamu kurum ve kuruluşlarının atama yapacakları boş kadro ve pozisyonlarını içeren tablolar yer \nalmaktadır. Tablo-1’de ortaöğretim mezunlarının, Tablo-2’de ön lisans mezunlarının, Tablo-3’te lisans \nmezunlarının tercih edebilecekleri kadro ve pozisyonlar bulunmaktadır.  \n3.3 Tercihlerinizi yaparken size uygun olan kadro ve pozisyonların bulunduğu tablolardaki “Aranan Nitelik \nKodları” sütununda yer alan nitelik kodlarını dikkatle incelemeniz ve size uyup uymadığını belirlemeniz son \nderece önemlidir. Tercihler belirlenmeden önce sistemde kayıtlı mezun olunan alan/program bilgisi mezun olunan \nalan/program tablolarından kontrol edilmelidir.  \n  \n \n       DİKKAT:  \n Koşullarından herhangi birini karşılamadığınız bir kadro ya da pozisyona tercihleriniz arasında yer \nvermeniz ve yerleştirilmeniz halinde ilgili kurum tarafından atamanızın yapılmayacağını göz önünde \nbulundurunuz. Mağduriyete uğramamanız ve diğer adayları mağdur etmemeniz için tercihlerinizi \ninternetle ÖSYM’ye göndermeden önce tüm tercihlerinizin durumunuza uygun olduğundan mutlaka emin \nolunuz.   \n Bir kadro veya pozisyon için mezun olunan program/alan koşulu birden fazla ise bunlardan birinin \nkarşılanması yeterlidir. Ayrıca, bu kılavuzdaki “Başvuru Genel Şartları ve Diğer Hususlar” başlıklı uyarıları \nmutlaka okumanız ve tercihlerinizi yaparken bu uyarıları da göz önünde tutmanız gerekir. \n \n   \n Tercihlerinizi internetle ÖSYM’ye göndermeden önce tüm tercihlerinizin durumunuza uygun olduğundan \nmutlaka emin olunuz. Tercih süresi bitene kadar, sisteme işlenen tercihlerde değişiklik yapılabilecektir. \nTercihlerinde değişiklik yapmak isteyen adaylar bu işlemi, https://ais.osym.gov.tr adresinden elektronik \nortamda yapacaklardır. Tercih süresi tamamlandıktan sonra tercihlerde değişiklik yapılamayacaktır.  \n2 \n \nTercihlerde değişiklik, tercihlerin kısmen ya da tamamen iptali veya mezuniyet tarihinde değişiklik taleplerini \niçeren dilekçelere işlem yapılmayacaktır.  \n3.4 Tercih yapmak istediğiniz kadro ve pozisyonları belirleyiniz ve 30’u geçmemek üzere istek sıranıza göre yazınız. \nBu sıralamada kadro ve pozisyonun size uygunluğu ve sizin bunlara vereceğiniz öncelikler son derece önemlidir. \nTercihlerinizi internete girmenizde kolaylık sağlayacak bir tercih listesi oluşturabilirsiniz ancak, üzerinde çalışma \nyaptığınız listeyi ÖSYM’ye kesinlikle posta ile göndermeyiniz veya elden teslim etmek için girişimde \nbulunmayınız. Böyle bir liste ÖSYM’de hiçbir şekilde işleme konulmayacaktır. Sadece elektronik ortamda \nyapılan tercihler geçerli olacaktır. \n 3.5  İnternet bağlantısı olan herhangi bir bilgisayardan ÖSYM’nin http://www.osym.gov.tr internet adresine giriniz \nve “ADAY İŞLEMLERİ” alanına erişiniz. Buradaki ilgili alana T.C. Kimlik Numaranızı ve şifrenizi giriniz.  \n İnternet erişim şifresini kaybeden ya da unutan adaylar, ÖSYM’nin https://ais.osym.gov.tr internet adresinden \nücretsiz olarak yeniden edinebilirler. Bunun için belirtilen internet adresinden “Şifremi Unuttum” alanına \ngirmeleri burada kendilerine sorulan soruları doğru cevaplandırmaları (Sorulara verilen cevaplar, daha önce \nsistemde şifre değişikliği yapılırken verilen bilgilerle aynı olmalıdır.) gerekmektedir. Bu sorulara doğru cevap \nveremediği için internet erişim şifresini bu yolla yeniden edinemeyen adaylar nüfus cüzdanı veya T.C. Kimlik \nKartı veya geçerlilik süresi dolmamış pasaportlarının aslı ile birlikte ÖSYM Sınav Koordinatörlükleri/yetkili \nbaşvuru merkezlerine şahsen başvurarak ücreti karşılığı yeni şifrelerini edinmek zorundadır. Adaylar \nşifrelerini, daha sonraki gerek tercih gerekse sınavlar ile ilgili işlemlerde de kullanacağından, özenle \nsaklamalıdır. Adayın kişisel bilgisi olan şifreler, başka hiçbir kişiye verilmemektedir.  \n Şifre geri dönüşümsüz ve kriptolu olarak sistemde tutulmaktadır. İlgili adaydan başkasının şifreyi bilmesi, \ngörmesi ve edinmesi mümkün değildir. Bu nedenle şifre kullanılarak yapılan tüm işlemlerin sorumluluğu tümüyle \nadaya aittir. Şifre, aday tarafından özenle korunmalı ve kesinlikle başka hiç kimseyle paylaşılmamalıdır. \n \n3.6 “ADAY İŞLEMLERİ” alanına T.C. Kimlik Numaranızla şifrenizi girdikten ve “Tercih Bildir” alanına \ntıkladıktan sonra size ait bazı bilgiler ekrana gelecektir. Bu bilgilerde düzeltme gereği duyuyorsanız aşağıda 3.7. \nmaddedeki açıklamalara göre hareket ediniz. Sonra hazırlamış olduğunuz tercih listenizdeki kadro ve pozisyon \nkodlarını sırasıyla ekrandaki ilgili alana yazınız.   \nMezun olduğunuz alan/program, tercih etmiş olduğunuz kadro ve pozisyon için aranan nitelikler ile \nuyumlu değilse yapmış olduğunuz tercih/tercihler kaydedilmeyeceğinden tercihinizi onaylamanız sistem \ntarafından engellenecektir. Tercihlerinizi yaparken bu durumu göz önünde bulundurunuz. \n Doğruluğundan emin olduğunuz zaman yaptığınız işlemi ekrandaki uyarılara göre sonlandırınız. Tercihlerinizin \nÖSYM’ye ulaştığından emin olmanız için ekranda “Tercihleriniz ……….. tarihinde ÖSYM’ye bildirilmiştir.”  \n ifadesini görmeniz gerekir. Bu aşamada “Yazdır” alanına tıklayarak bir çıktı alınız ve bu çıktıyı saklayınız. \n  \n3.7  Tercih yapmak için ÖSYM’nin ilgili internet sayfasına girdikten sonra ÖSYM kayıtlarında adaya ait öğrenim \ndüzeyi, mezun olunan program/alan ve mezuniyet tarihi bilgileri ekrana gelecektir. Adayların eğitim bilgileri, \nortaöğretimde MEB e-okul, yükseköğretimde YÖKSİS veya ÖSYM arşivi kaynaklıdır. Tercih işlemlerinde ve \nyerleştirmede Merkezimiz tarafından bu bilgiler kullanılacaktır. Adaylar, https://ais.osym.gov.tr  adresinden \neğitim bilgilerini kontrol edebileceklerdir. Eğitim bilgilerinde eksiklik ve/veya hata olan adaylar, tercih süresi \niçinde kendi okullarına başvurarak bu bilgilerinin ilgili sistemlerde düzeltilmesini sağlayacaklardır. \nOrtaöğretim için MEB e-okul, yükseköğretim için YÖKSİS’te eğitim bilgisi bulunmayan veya hatalı olan adaylar \nokullarının ilgili birimleri ile görüşerek  tercih süresi içerisinde bilgi girişlerini yaptırıp \nhttps://ais.osym.gov.tr adresinden bilgi güncellemelerini gerçekleştirdikten sonra tercihlerini yapabileceklerdir.  \nMEB e-okul ve YÖKSİS’e dahil olmayan askeri okullar, Bakanlıklara bağlı okullar, yurt dışı vb. yükseköğretim \nkurumlarından mezun olan adaylar bilgi güncellemelerini (tercih süresinin son günü saat 16.00’ya kadar) ÖSYM \nSınav Koordinatörlükleri/yetkili başvuru merkezlerinde yapabileceklerdir. Bu bilgilerin sisteme işlenebilmesi için \nadayların, ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerine şahsen gitmeleri ve  giderken \ndiploma/mezuniyet belgesinin onaylı bir örneği ile nüfus cüzdanı veya T.C. Kimlik Kartını veya geçerlilik süresi \ndolmamış pasaportlarının aslını yanlarında bulundurmaları zorunludur. Belgede yer alan eğitim bilgileri, görevli \ntarafından sisteme girildikten sonra onaylı belge görevli tarafından teslim alınacaktır. Adaylar ÖSYM Sınav \nKoordinatörlükleri/yetkili başvuru merkezlerine hizmet ücreti ödeyecektir. Adaylar, eğitim bilgilerini güncelleme \nişlemlerini, ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerinde resmî iş gününde ve resmi iş saatleri \narasında yapabileceklerdir.  \n3 \n \nEğitim bilgileri alanında yapılacak değişikliklerde onaylı belge, ÖSYM Sınav Koordinatörlükleri/yetkili \nbaşvuru merkezlerince teslim alınacağından adaylar, bu belgelerinin onaylı örneğini yanlarında \nbulundurmalıdır. Adayın yanında, belgenin aslı ile birlikte onaysız bir fotokopisinin bulunduğu \ndurumlarda başvuru merkezi görevlisi belgenin aslını inceleyerek fotokopi belgeyi onaylayabilecektir. \nOnaylı belge başvuru merkezi görevlisi tarafından teslim alınacak, belgenin aslı adaya geri verilecektir.  \nBelgelerin asılları ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerine teslim edilmemelidir. \nBu belgeler, teslim alındığı tarihten itibaren en az 1 takvim yılı süresince başvuru merkezlerinde muhafaza \nedilecek ve ÖSYM tarafından talep edilmesi hâlinde başvuru merkezlerince ÖSYM’ye gönderilecektir. Bunun \ndışında başvuru merkezlerine herhangi bir belge teslim edilmeyecek, ÖSYM’ye gönderilmeyecektir. \nTercih işlemleri için Merkezimize gönderilen, diploma/mezuniyet/öğrenim durumu vb. belgelere işlem \nyapılmayacaktır. Sadece ÖSYM Sınav Koordinatörlükleri ve yetkili başvuru merkezleri tarafından yapılacak \ndeğişiklikler, tercih/yerleştirme işlemi için geçerli olacaktır. ÖSYM Sınav Koordinatörlüklerinin ve yetkili \nbaşvuru merkezlerinin adresi, ÖSYM’nin internet sayfasında yer almaktadır. \nEğitim bilgilerinde eksiklik/değişiklik olan adaylar, tercih bildiriminden önce eğitim bilgilerinin \ngüncellenmesini sağlayacak sonra tercihlerini bildireceklerdir. Tercih bildirdikten sonra eğitim bilgi \ndeğişikliği yapıldığı taktirde, adayların tercih süresi içerisinde https://ais.osym.gov.tr adresinden  tercih \ngüncelleme sayfasına girerek tercihlerini yeniden bildirmeleri gerekmektedir. Eğitim bilgilerinde yapılmış \nolan değişiklikler, önceki eğitim bilgisine göre yapılan tercihleri geçersiz hale getirebilecektir. Bu nedenle \nadaylar, yeni eğitim durumlarına uygun olarak tercihlerini güncellemelidirler. Yeni eğitim durumuna \nuygun olarak tercihlerini güncellemeyen adayların yerleştirildiği takdirde atamaları yapılmayabilecektir. \nMEB e-okul sisteminden ve YÖKSİS’ten elektronik ortamda ÖSYM sistemine aktarılan bilgilerde değişiklik \nyapılamayacaktır. Bu bilgiler, MEB e-okul sisteminde ve YÖKSİS’te değiştirildikten sonra ÖSYM kayıtlarına \naday tarafından yansıtılacaktır. \nAynı öğrenim düzeyinde birden fazla diplomaya sahip adaylar, aynı anda tüm diplomalarında yazan \nprogram/alanlarına (sistemde kayıtlı bilgileri doğrultusunda) yönelik tercih yapabileceklerdir.  \nÖSYM Aday İşlemleri Sisteminde uyruğundan biri “T.C.” (Bulgaristan’dan göç dâhil), “KKTC” ve/veya “2527 \nSayılı Kanun Kapsamında Bulunanlar” olarak kayıtlı olan adaylar, KPSS’de tercih yapabilirler.  ÖSYM Aday \nİşlemleri Sisteminde uyruk bilgisi “Yabancı Uyruklular” ve/veya “Mavi Kartlı” olarak kayıtlı olan adaylar, \nKPSS’de tercih yapamazlar. \nKPSS başvuru işlemlerinde, 2527 SAYILI KANUN KAPSAMINDA TÜRK SOYLUYUM beyanı olan \nadaylardan ÖSYM sistemi uyruk bilgilerinde 2527 sayılı kanun kapsamında bulunduğu bilgisi bulunmayan \nadayların, KPSS kapsamında tercih yapabilmeleri için tercih sürecinde 2527 sayılı Kanun kapsamında Türk soylu \nolduklarına ilişkin belgelerini ilgili kurum/kurumlardan edinerek dilekçe ekinde Merkezimize göndermeleri \ngerekmektedir. 2527 sayılı Kanun kapsamında Türk soylu olduklarına ilişkin belgelerini ilgili kurum/kurumlardan \nedinerek süresi içinde Merkezimize göndermeyen adaylar KPSS kapsamında tercih yapamayacaklardır. \nAdayların, diploma veya geçici mezuniyet belgelerine tercihlerin ÖSYM’ye internetle gönderildiği gün itibarıyla \nsahip olmaları; tercih edecekleri kadro ve pozisyonların karşısındaki başvuru şartları arasında yer alan; özel \ngüvenlik görevlisi kimlik kartı, sürücü belgesi, sertifika vb. diğer belgelere ise tercih işlemlerinin son günü \nitibarıyla sahip olmaları gerekmektedir. Adaylardan talep edilen güvenlik görevlisi kimlik kartı, bilgisayar \nsertifikası gibi belgeler ÖSYM’ye gönderilmemelidir. ÖSYM’ye gönderilen belgeler hakkında herhangi bir işlem \nyapılmaz. \n  \n4 \n \n \n \nDİKKAT: 2026 KPSS'de;  \n*  Ortaöğretim düzeyinde sınava başvuran ancak sınava başvurduğu dönemde lisans mezuniyetini \nbildirmeyen adayların (13 Temmuz 2026 tarihi ve öncesinde bir lisans programından mezun olan adaylar), \n*  Ortaöğretim düzeyinde sınava başvuran ancak sınava başvurduğu dönemde ön lisans mezuniyetini \nbildirmeyen adayların (10 Ağustos 2026 tarihi ve öncesinde bir ön lisans diploması almaya hak kazanmış \nadaylar), \n*  Ön lisans düzeyinde sınava başvuran ancak sınava başvurduğu dönemde lisans mezuniyetini bildirmeyen \nadayların (13 Temmuz 2026 tarihi ve öncesinde bir lisans programından mezun olan adaylar)  \n \ntercih yapmaları sistem tarafından engellenmiştir.  \n \n \n4. YERLEŞTİRMENİN YAPILMASI \n \n4.1 Bu kılavuzda yer alan kadro ve pozisyonlara yerleştirme, ÖSYM tarafından merkezi olarak yapılacaktır.  \n4.2 Yerleştirme işlemlerinde aynı puanı alan adaylar arasından mezuniyet tarihi itibarıyla önce mezun olmuş olana, \nbunun aynı olması halinde yaşı büyük olana öncelik tanınacaktır.  \n4.3 Ortaöğretim, ön lisans ve lisans düzeyindeki kadro ve pozisyonlara  yerleştirme yapılırken ÖSYM’ce sınava \ngirilen öğrenim düzeyi, cinsiyet, mezun olunan program/alan ile kadro ve pozisyonlar için aranan nitelikler \narasındaki tutarlılık kontrol edilecek bunlardan birinde bile bir tutarsızlık tespit edildiği takdirde söz konusu tercih \niptal edilecektir.  \n4.4 Yerleştirmede adayların ÖSYM kayıtlarındaki bilgileri esas alınacaktır. Bu bilgilerde gerçeğe uymayan hususlar \ntespit edildiği takdirde, yerleştirmesi yapılan adayların kamu kurum ve kuruluşlarınca atamaları yapılmayacak, \nadaylar bu durumdan dolayı bir hak iddia edemeyeceklerdir.  \n4.5 Yerleştirme işleminde adaylar puanlarına ve tercih sıralarına bakılmak suretiyle kadro ve pozisyonlara  \nyerleştirileceklerdir. Daha yüksek puanlı adaylar yerleştiği için birinci tercihine yerleşemeyen bir aday ikinci \ntercihine, ikinci tercihine yerleşemeyen aday üçüncü tercihine yerleştirilmeye çalışılacak, yerleştirme işlemi bu \nşekilde devam edecektir. Bir adayın son tercihine de daha yüksek puanlı adaylardan biri yerleştirildiği takdirde bu \naday herhangi bir kadro veya pozisyona yerleşememiş olacaktır.  \n4.6 Tercih işlemlerinin ilk günü itibarıyla 65 yaşını doldurmuş olanlar (16 Aralık 1961 ve öncesi tarihte doğanlar) bu \nyerleştirme için tercih yapamayacaklardır. \n \n5. SONUÇLARIN  DUYURULMASI  \n \nAdaylar, yerleştirme sonuçlarını T.C. Kimlik Numaraları ve şifreleri ile ÖSYM’nin internet sayfasından \nöğrenebileceklerdir. Yerleştirme bilgileri, yerleştirme sonuçları ÖSYM’nin internet sayfasından adaylara ve \nkamuoyuna açıklandıktan sonra ÖSYM tarafından ilgili kurumlara elektronik ortamda verilecektir. Yerleştirme \nso",
+   "checked_at": "2026-12-23T11:36:52+00:00",
    "kontrol_gerekli": false,
    "puanlar": {},
    "egitimler": [
@@ -24808,7 +24748,11 @@
      "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#devlet-malzeme-ofisi-genel-mudurlugu-kit"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "kpss_var": true,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#devlet-malzeme-ofisi-genel-mudurlugu-kit",
+   "puan_kontrol_at": "2026-12-23T12:27:25+00:00"
   },
   {
    "id": 795275895,
@@ -25381,6 +25325,38 @@
    "personel_alimi": true
   },
   {
+   "id": 820474036,
+   "institution": "Diyanet İşleri Başkanlığı",
+   "title": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu",
+   "city": "",
+   "department": "Herhangi",
+   "education_level": "",
+   "kpss_type": "",
+   "min_kpss": null,
+   "quota": null,
+   "deadline": null,
+   "application_start": null,
+   "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
+   "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular",
+   "source_name": "Diyanet İşleri Başkanlığı",
+   "employment_type": "Sözleşmeli personel",
+   "description": "2026 Yılı 4/B Sözleşmeli Personel (Destek Personeli, Koruma ve Güvenlik Görevlisi) Alımı Sınavı (Taşra) Sonuç Duyurusu",
+   "checked_at": "2026-12-23T12:13:57+00:00",
+   "kontrol_gerekli": false,
+   "akademik": false,
+   "puanlar": {},
+   "sonuc_ilani": true,
+   "durum": "tarih_belirsiz",
+   "kaynak_baglantilari": [
+    {
+     "source_name": "Diyanet İşleri Başkanlığı",
+     "link": "https://insankaynaklari.diyanet.gov.tr/Detay/1194/2026-yılı-4b-sözleşmeli-personel-(destek-personeli-koruma-ve-güvenlik-görevlisi)-alımı-sınavı-(taşra)-sonuç-duyurusu",
+     "source_url": "https://insankaynaklari.diyanet.gov.tr/icerikler/Duyurular"
+    }
+   ],
+   "diger_kaynaklar": []
+  },
+  {
    "id": 821910111,
    "institution": "TÜRKİYE PETROLLERİ AO.",
    "title": "Diğer Teknisyen ve Teknikerler",
@@ -25635,8 +25611,8 @@
    "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#cerkezkoy-belediye-baskanligi",
    "source_name": "ÖSYM KPSS Tercih Kılavuzu",
    "employment_type": "Sözleşmeli personel",
-   "description": "Çerkezköy Belediye Başkanlığı, KPSS-2026/2 merkezi yerleştirme kapsamında 2 kadro için 1 ilde personel alacak (Sözleşmeli personel). Lisans (P3, 2 kadro): Avukat (2). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır.",
-   "checked_at": "2026-12-23T12:01:54+00:00",
+   "description": "Çerkezköy Belediye Başkanlığı, KPSS-2026/2 merkezi yerleştirme kapsamında 2 kadro için 1 ilde personel alacak (Sözleşmeli personel). Lisans (P3, 2 kadro): Avukat (2). Tercihler ÖSYM Aday İşlemleri Sistemi'nden (ais.osym.gov.tr) yapılır, en fazla 30 tercih hakkı vardır. Tercihler 24.12.2026 saat 23.59'a kadar yapılır. Kadro bazlı özel nitelikler ve il/ilçe dağılımı ÖSYM KPSS Tercih Kılavuzu tablolarındadır. | KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı 444 OSYM (6796) Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler KURUMSAL Başkan Önceki Başkanlar Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri ÖSYM ve Merkezî Sınavlar Tarihi 50. Yıl Özel Sayısı Faaliyet Bülteni E-İŞLEMLER Sonuçlar Ödemeler Aday İşlemleri Görevli İşlemleri SINAVLAR e-TEP YKS KPSS EKPSS ALES TUS YDS DGS DUS YDUS EUS YÖKDİL TR-YÖS Kurum Sınavları ve Diğerleri İLETİŞİM Türkçe English Arabic Sınav Takvimi Türkçe English Arabic Sınav Takvimi Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler 444 OSYM (6796) Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Aday İşlemleri Sistemi https://ais.osym.gov.tr Görevli İşlemleri Sistemi https://gis.osym.gov.tr Ödeme İşlemleri Sistemi https://sanalpos.osym.gov.tr Sonuç Açıklama Sistemi https://sonuc.osym.gov.tr Ana Sayfa Kılavuzlar KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar KPSS-2026/2 TERCİH KILAVUZU Genel Bilgiler TABLO-1. Ortaöğretim Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-2. Ön Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar TABLO-3. Lisans Mezunlarının Tercihleri Arasında Gösterebileceği Kadro ve Pozisyonlar Özel Koşullar Ortaöğretim Mezunları İçin Nitelik Kodları Ön Lisans Mezunları İçin Nitelik Kodları Lisans Mezunları İçin Nitelik Kodları Mezun Olunan Ortaöğretim Alan/Dallar Mezun Olunan Ön Lisans Programı Mezun Olunan Lisans Programı MENÜ Hakkında Duyurular Kılavuzlar Sayısal Bilgiler Sınav Soru ve Cevapları 444 6796 (OSYM) (Çağrı Merkezi) Üniversiteler Mahallesi İhsan Doğramacı Bulvarı No:4D 06800 Bilkent Çankaya / ANKARA KURUMSAL Hakkında Teşkilat Mevzuat Koordinatörlükler e-Sınav Merkezleri Faaliyet Bülteni e-İŞLEMLER Aday İşlemleri Görevli İşlemleri Ödeme İşlemleri Sonuç Açıklama Sayfalar Eşdeğerlikler Dilekçe Hakkında Şifremi Unuttum Sonuç Belgesi Doğrulama Yasaklı ve İzinli Belgeler © T.C. ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI Erişilebilirlik Menüsü Ekran Okuyucu Seçili Alan Okuyucu Üzerine Gelinen Metni Oku Bağlantı Vurgula Resimleri Gizle Büyük Metin Metni Sola Hizala Satır Aralığı İmleç Okuma Kılavuzu Okuma Maskesi Disleksi Dostu Kontrast Mavi Işık Filtresi Solgunlaştırma Düşük Doygunluk Yüksek Doygunluk Erişilebilirlik Ayarlarını Temizle\n\n[PDF EKI: https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-60s0z5-16151004.pdf]\n  \n \n \n \n \n \n \n \n \nKAMU PERSONEL  \nSEÇME SINAVI \nKPSS-2026/2 \nTERCİH KILAVUZU \n \n \n                           \n            \n \n \nADAYLARIN DİKKATİNE! \n     \n1) Adayların tercih işlemini tamamlamadan önce, tercih etmek istediği tüm kadro ve pozisyonların \nkoşullarını dikkatle incelemeleri, koşullarını taşımadıkları kadro ve pozisyonlardan tercih \nyapmamaları son derece önemlidir.  \n2) Kamu Görevlerine İlk Defa Atanacaklar İçin Yapılacak Sınavlar Hakkında Genel Yönetmelik \nhükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro veya \npozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan \npuanla başvuruda bulunamazlar.  \n \n \n \n \n \n \n \n \n \n \n \n \n1 \n \n1. GENEL BİLGİLER, TEMEL İLKE VE KURALLAR \n \n1.1 Kamu kurum ve kuruluşlarının bazı kadro ve pozisyonlarına, “Kamu Görevlerine İlk Defa Atanacaklar İçin \nYapılacak Sınavlar Hakkında Genel Yönetmelik” hükümleri uyarınca ÖSYM tarafından yerleştirme yapılacaktır. \n1.2 KPSS-2026/2 Tercih Kılavuzu, ilgili mevzuat uyarınca atama izni alınmış olan kadroları ve pozisyonları, bunlar \niçin aranan nitelikler ile kontenjanlarını kapsamaktadır.  \n1.3 Adayların bu kılavuzda yer alan kadro ve pozisyonları tercih edebilmeleri için, 6 Eylül 2026,  4 Ekim 2026 ve \n25 Ekim 2026 tarihlerinde yapılmış olan Kamu Personel Seçme Sınavlarından   (2026-KPSS Lisans, 2026-KPSS \nÖn Lisans ve 2026-KPSS Ortaöğretim) birine girmiş ve bu sınavların en az birinden ilgili KPSS puanını almış \nolmaları gerekir. \n1.4 Yerleştirme işlemlerinde ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans \nmezunları için KPSSP3 puanı kullanılacaktır.   \n1.5 İlgili Yönetmelik hükümleri çerçevesinde yapılan merkezi yerleştirme sonucu B grubuna ait herhangi bir kadro \nveya pozisyona yerleştirilen adaylar, daha sonraki personel alımları için yerleştirmelerine esas alınan puanla \nbaşvuruda bulunamazlar. \n \n2. TERCİHLERİN YAPILMASI  İÇİN GENEL BİLGİLER  \n \n Tercihlerin geçerli olabilmesi için tercihlerin ÖSYM’ye internetle gönderildiği gün itibarıyla, sınava girilen \nöğrenim düzeyindeki bir okuldan veya programdan mezun olunması zorunludur. Tercihlerin internetle ÖSYM’ye \ngönderildiği gün itibarıyla mezun durumda bulunmayan adayların, yerleştirilmeleri yapılmış olsa bile, atamaları \nyapılmayacaktır.  \n  \n Adayların boş kadrolara ve pozisyonlara yerleştirme işlemlerine alınabilmeleri için tercihlerin kurallara uygun \nolarak yapılması ve yapılan tercihlerin geçerli olması zorunludur. \n \n3. TERCİHLERİN YAPILMASI İLE İLGİLİ İŞLEMLER \n \n3.1 Adaylar tercihlerini 17-24 Aralık 2026 tarihleri arasında internet yoluyla ÖSYM’ye gönderebileceklerdir. \nİnternetten tercih gönderme işlemleri 24 Aralık 2026 günü, saat 23.59’da sona erecektir. Bu süre kesinlikle \nuzatılmayacaktır. \n3.2 Bu kılavuzda kamu kurum ve kuruluşlarının atama yapacakları boş kadro ve pozisyonlarını içeren tablolar yer \nalmaktadır. Tablo-1’de ortaöğretim mezunlarının, Tablo-2’de ön lisans mezunlarının, Tablo-3’te lisans \nmezunlarının tercih edebilecekleri kadro ve pozisyonlar bulunmaktadır.  \n3.3 Tercihlerinizi yaparken size uygun olan kadro ve pozisyonların bulunduğu tablolardaki “Aranan Nitelik \nKodları” sütununda yer alan nitelik kodlarını dikkatle incelemeniz ve size uyup uymadığını belirlemeniz son \nderece önemlidir. Tercihler belirlenmeden önce sistemde kayıtlı mezun olunan alan/program bilgisi mezun olunan \nalan/program tablolarından kontrol edilmelidir.  \n  \n \n       DİKKAT:  \n Koşullarından herhangi birini karşılamadığınız bir kadro ya da pozisyona tercihleriniz arasında yer \nvermeniz ve yerleştirilmeniz halinde ilgili kurum tarafından atamanızın yapılmayacağını göz önünde \nbulundurunuz. Mağduriyete uğramamanız ve diğer adayları mağdur etmemeniz için tercihlerinizi \ninternetle ÖSYM’ye göndermeden önce tüm tercihlerinizin durumunuza uygun olduğundan mutlaka emin \nolunuz.   \n Bir kadro veya pozisyon için mezun olunan program/alan koşulu birden fazla ise bunlardan birinin \nkarşılanması yeterlidir. Ayrıca, bu kılavuzdaki “Başvuru Genel Şartları ve Diğer Hususlar” başlıklı uyarıları \nmutlaka okumanız ve tercihlerinizi yaparken bu uyarıları da göz önünde tutmanız gerekir. \n \n   \n Tercihlerinizi internetle ÖSYM’ye göndermeden önce tüm tercihlerinizin durumunuza uygun olduğundan \nmutlaka emin olunuz. Tercih süresi bitene kadar, sisteme işlenen tercihlerde değişiklik yapılabilecektir. \nTercihlerinde değişiklik yapmak isteyen adaylar bu işlemi, https://ais.osym.gov.tr adresinden elektronik \nortamda yapacaklardır. Tercih süresi tamamlandıktan sonra tercihlerde değişiklik yapılamayacaktır.  \n2 \n \nTercihlerde değişiklik, tercihlerin kısmen ya da tamamen iptali veya mezuniyet tarihinde değişiklik taleplerini \niçeren dilekçelere işlem yapılmayacaktır.  \n3.4 Tercih yapmak istediğiniz kadro ve pozisyonları belirleyiniz ve 30’u geçmemek üzere istek sıranıza göre yazınız. \nBu sıralamada kadro ve pozisyonun size uygunluğu ve sizin bunlara vereceğiniz öncelikler son derece önemlidir. \nTercihlerinizi internete girmenizde kolaylık sağlayacak bir tercih listesi oluşturabilirsiniz ancak, üzerinde çalışma \nyaptığınız listeyi ÖSYM’ye kesinlikle posta ile göndermeyiniz veya elden teslim etmek için girişimde \nbulunmayınız. Böyle bir liste ÖSYM’de hiçbir şekilde işleme konulmayacaktır. Sadece elektronik ortamda \nyapılan tercihler geçerli olacaktır. \n 3.5  İnternet bağlantısı olan herhangi bir bilgisayardan ÖSYM’nin http://www.osym.gov.tr internet adresine giriniz \nve “ADAY İŞLEMLERİ” alanına erişiniz. Buradaki ilgili alana T.C. Kimlik Numaranızı ve şifrenizi giriniz.  \n İnternet erişim şifresini kaybeden ya da unutan adaylar, ÖSYM’nin https://ais.osym.gov.tr internet adresinden \nücretsiz olarak yeniden edinebilirler. Bunun için belirtilen internet adresinden “Şifremi Unuttum” alanına \ngirmeleri burada kendilerine sorulan soruları doğru cevaplandırmaları (Sorulara verilen cevaplar, daha önce \nsistemde şifre değişikliği yapılırken verilen bilgilerle aynı olmalıdır.) gerekmektedir. Bu sorulara doğru cevap \nveremediği için internet erişim şifresini bu yolla yeniden edinemeyen adaylar nüfus cüzdanı veya T.C. Kimlik \nKartı veya geçerlilik süresi dolmamış pasaportlarının aslı ile birlikte ÖSYM Sınav Koordinatörlükleri/yetkili \nbaşvuru merkezlerine şahsen başvurarak ücreti karşılığı yeni şifrelerini edinmek zorundadır. Adaylar \nşifrelerini, daha sonraki gerek tercih gerekse sınavlar ile ilgili işlemlerde de kullanacağından, özenle \nsaklamalıdır. Adayın kişisel bilgisi olan şifreler, başka hiçbir kişiye verilmemektedir.  \n Şifre geri dönüşümsüz ve kriptolu olarak sistemde tutulmaktadır. İlgili adaydan başkasının şifreyi bilmesi, \ngörmesi ve edinmesi mümkün değildir. Bu nedenle şifre kullanılarak yapılan tüm işlemlerin sorumluluğu tümüyle \nadaya aittir. Şifre, aday tarafından özenle korunmalı ve kesinlikle başka hiç kimseyle paylaşılmamalıdır. \n \n3.6 “ADAY İŞLEMLERİ” alanına T.C. Kimlik Numaranızla şifrenizi girdikten ve “Tercih Bildir” alanına \ntıkladıktan sonra size ait bazı bilgiler ekrana gelecektir. Bu bilgilerde düzeltme gereği duyuyorsanız aşağıda 3.7. \nmaddedeki açıklamalara göre hareket ediniz. Sonra hazırlamış olduğunuz tercih listenizdeki kadro ve pozisyon \nkodlarını sırasıyla ekrandaki ilgili alana yazınız.   \nMezun olduğunuz alan/program, tercih etmiş olduğunuz kadro ve pozisyon için aranan nitelikler ile \nuyumlu değilse yapmış olduğunuz tercih/tercihler kaydedilmeyeceğinden tercihinizi onaylamanız sistem \ntarafından engellenecektir. Tercihlerinizi yaparken bu durumu göz önünde bulundurunuz. \n Doğruluğundan emin olduğunuz zaman yaptığınız işlemi ekrandaki uyarılara göre sonlandırınız. Tercihlerinizin \nÖSYM’ye ulaştığından emin olmanız için ekranda “Tercihleriniz ……….. tarihinde ÖSYM’ye bildirilmiştir.”  \n ifadesini görmeniz gerekir. Bu aşamada “Yazdır” alanına tıklayarak bir çıktı alınız ve bu çıktıyı saklayınız. \n  \n3.7  Tercih yapmak için ÖSYM’nin ilgili internet sayfasına girdikten sonra ÖSYM kayıtlarında adaya ait öğrenim \ndüzeyi, mezun olunan program/alan ve mezuniyet tarihi bilgileri ekrana gelecektir. Adayların eğitim bilgileri, \nortaöğretimde MEB e-okul, yükseköğretimde YÖKSİS veya ÖSYM arşivi kaynaklıdır. Tercih işlemlerinde ve \nyerleştirmede Merkezimiz tarafından bu bilgiler kullanılacaktır. Adaylar, https://ais.osym.gov.tr  adresinden \neğitim bilgilerini kontrol edebileceklerdir. Eğitim bilgilerinde eksiklik ve/veya hata olan adaylar, tercih süresi \niçinde kendi okullarına başvurarak bu bilgilerinin ilgili sistemlerde düzeltilmesini sağlayacaklardır. \nOrtaöğretim için MEB e-okul, yükseköğretim için YÖKSİS’te eğitim bilgisi bulunmayan veya hatalı olan adaylar \nokullarının ilgili birimleri ile görüşerek  tercih süresi içerisinde bilgi girişlerini yaptırıp \nhttps://ais.osym.gov.tr adresinden bilgi güncellemelerini gerçekleştirdikten sonra tercihlerini yapabileceklerdir.  \nMEB e-okul ve YÖKSİS’e dahil olmayan askeri okullar, Bakanlıklara bağlı okullar, yurt dışı vb. yükseköğretim \nkurumlarından mezun olan adaylar bilgi güncellemelerini (tercih süresinin son günü saat 16.00’ya kadar) ÖSYM \nSınav Koordinatörlükleri/yetkili başvuru merkezlerinde yapabileceklerdir. Bu bilgilerin sisteme işlenebilmesi için \nadayların, ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerine şahsen gitmeleri ve  giderken \ndiploma/mezuniyet belgesinin onaylı bir örneği ile nüfus cüzdanı veya T.C. Kimlik Kartını veya geçerlilik süresi \ndolmamış pasaportlarının aslını yanlarında bulundurmaları zorunludur. Belgede yer alan eğitim bilgileri, görevli \ntarafından sisteme girildikten sonra onaylı belge görevli tarafından teslim alınacaktır. Adaylar ÖSYM Sınav \nKoordinatörlükleri/yetkili başvuru merkezlerine hizmet ücreti ödeyecektir. Adaylar, eğitim bilgilerini güncelleme \nişlemlerini, ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerinde resmî iş gününde ve resmi iş saatleri \narasında yapabileceklerdir.  \n3 \n \nEğitim bilgileri alanında yapılacak değişikliklerde onaylı belge, ÖSYM Sınav Koordinatörlükleri/yetkili \nbaşvuru merkezlerince teslim alınacağından adaylar, bu belgelerinin onaylı örneğini yanlarında \nbulundurmalıdır. Adayın yanında, belgenin aslı ile birlikte onaysız bir fotokopisinin bulunduğu \ndurumlarda başvuru merkezi görevlisi belgenin aslını inceleyerek fotokopi belgeyi onaylayabilecektir. \nOnaylı belge başvuru merkezi görevlisi tarafından teslim alınacak, belgenin aslı adaya geri verilecektir.  \nBelgelerin asılları ÖSYM Sınav Koordinatörlükleri/yetkili başvuru merkezlerine teslim edilmemelidir. \nBu belgeler, teslim alındığı tarihten itibaren en az 1 takvim yılı süresince başvuru merkezlerinde muhafaza \nedilecek ve ÖSYM tarafından talep edilmesi hâlinde başvuru merkezlerince ÖSYM’ye gönderilecektir. Bunun \ndışında başvuru merkezlerine herhangi bir belge teslim edilmeyecek, ÖSYM’ye gönderilmeyecektir. \nTercih işlemleri için Merkezimize gönderilen, diploma/mezuniyet/öğrenim durumu vb. belgelere işlem \nyapılmayacaktır. Sadece ÖSYM Sınav Koordinatörlükleri ve yetkili başvuru merkezleri tarafından yapılacak \ndeğişiklikler, tercih/yerleştirme işlemi için geçerli olacaktır. ÖSYM Sınav Koordinatörlüklerinin ve yetkili \nbaşvuru merkezlerinin adresi, ÖSYM’nin internet sayfasında yer almaktadır. \nEğitim bilgilerinde eksiklik/değişiklik olan adaylar, tercih bildiriminden önce eğitim bilgilerinin \ngüncellenmesini sağlayacak sonra tercihlerini bildireceklerdir. Tercih bildirdikten sonra eğitim bilgi \ndeğişikliği yapıldığı taktirde, adayların tercih süresi içerisinde https://ais.osym.gov.tr adresinden  tercih \ngüncelleme sayfasına girerek tercihlerini yeniden bildirmeleri gerekmektedir. Eğitim bilgilerinde yapılmış \nolan değişiklikler, önceki eğitim bilgisine göre yapılan tercihleri geçersiz hale getirebilecektir. Bu nedenle \nadaylar, yeni eğitim durumlarına uygun olarak tercihlerini güncellemelidirler. Yeni eğitim durumuna \nuygun olarak tercihlerini güncellemeyen adayların yerleştirildiği takdirde atamaları yapılmayabilecektir. \nMEB e-okul sisteminden ve YÖKSİS’ten elektronik ortamda ÖSYM sistemine aktarılan bilgilerde değişiklik \nyapılamayacaktır. Bu bilgiler, MEB e-okul sisteminde ve YÖKSİS’te değiştirildikten sonra ÖSYM kayıtlarına \naday tarafından yansıtılacaktır. \nAynı öğrenim düzeyinde birden fazla diplomaya sahip adaylar, aynı anda tüm diplomalarında yazan \nprogram/alanlarına (sistemde kayıtlı bilgileri doğrultusunda) yönelik tercih yapabileceklerdir.  \nÖSYM Aday İşlemleri Sisteminde uyruğundan biri “T.C.” (Bulgaristan’dan göç dâhil), “KKTC” ve/veya “2527 \nSayılı Kanun Kapsamında Bulunanlar” olarak kayıtlı olan adaylar, KPSS’de tercih yapabilirler.  ÖSYM Aday \nİşlemleri Sisteminde uyruk bilgisi “Yabancı Uyruklular” ve/veya “Mavi Kartlı” olarak kayıtlı olan adaylar, \nKPSS’de tercih yapamazlar. \nKPSS başvuru işlemlerinde, 2527 SAYILI KANUN KAPSAMINDA TÜRK SOYLUYUM beyanı olan \nadaylardan ÖSYM sistemi uyruk bilgilerinde 2527 sayılı kanun kapsamında bulunduğu bilgisi bulunmayan \nadayların, KPSS kapsamında tercih yapabilmeleri için tercih sürecinde 2527 sayılı Kanun kapsamında Türk soylu \nolduklarına ilişkin belgelerini ilgili kurum/kurumlardan edinerek dilekçe ekinde Merkezimize göndermeleri \ngerekmektedir. 2527 sayılı Kanun kapsamında Türk soylu olduklarına ilişkin belgelerini ilgili kurum/kurumlardan \nedinerek süresi içinde Merkezimize göndermeyen adaylar KPSS kapsamında tercih yapamayacaklardır. \nAdayların, diploma veya geçici mezuniyet belgelerine tercihlerin ÖSYM’ye internetle gönderildiği gün itibarıyla \nsahip olmaları; tercih edecekleri kadro ve pozisyonların karşısındaki başvuru şartları arasında yer alan; özel \ngüvenlik görevlisi kimlik kartı, sürücü belgesi, sertifika vb. diğer belgelere ise tercih işlemlerinin son günü \nitibarıyla sahip olmaları gerekmektedir. Adaylardan talep edilen güvenlik görevlisi kimlik kartı, bilgisayar \nsertifikası gibi belgeler ÖSYM’ye gönderilmemelidir. ÖSYM’ye gönderilen belgeler hakkında herhangi bir işlem \nyapılmaz. \n  \n4 \n \n \n \nDİKKAT: 2026 KPSS'de;  \n*  Ortaöğretim düzeyinde sınava başvuran ancak sınava başvurduğu dönemde lisans mezuniyetini \nbildirmeyen adayların (13 Temmuz 2026 tarihi ve öncesinde bir lisans programından mezun olan adaylar), \n*  Ortaöğretim düzeyinde sınava başvuran ancak sınava başvurduğu dönemde ön lisans mezuniyetini \nbildirmeyen adayların (10 Ağustos 2026 tarihi ve öncesinde bir ön lisans diploması almaya hak kazanmış \nadaylar), \n*  Ön lisans düzeyinde sınava başvuran ancak sınava başvurduğu dönemde lisans mezuniyetini bildirmeyen \nadayların (13 Temmuz 2026 tarihi ve öncesinde bir lisans programından mezun olan adaylar)  \n \ntercih yapmaları sistem tarafından engellenmiştir.  \n \n \n4. YERLEŞTİRMENİN YAPILMASI \n \n4.1 Bu kılavuzda yer alan kadro ve pozisyonlara yerleştirme, ÖSYM tarafından merkezi olarak yapılacaktır.  \n4.2 Yerleştirme işlemlerinde aynı puanı alan adaylar arasından mezuniyet tarihi itibarıyla önce mezun olmuş olana, \nbunun aynı olması halinde yaşı büyük olana öncelik tanınacaktır.  \n4.3 Ortaöğretim, ön lisans ve lisans düzeyindeki kadro ve pozisyonlara  yerleştirme yapılırken ÖSYM’ce sınava \ngirilen öğrenim düzeyi, cinsiyet, mezun olunan program/alan ile kadro ve pozisyonlar için aranan nitelikler \narasındaki tutarlılık kontrol edilecek bunlardan birinde bile bir tutarsızlık tespit edildiği takdirde söz konusu tercih \niptal edilecektir.  \n4.4 Yerleştirmede adayların ÖSYM kayıtlarındaki bilgileri esas alınacaktır. Bu bilgilerde gerçeğe uymayan hususlar \ntespit edildiği takdirde, yerleştirmesi yapılan adayların kamu kurum ve kuruluşlarınca atamaları yapılmayacak, \nadaylar bu durumdan dolayı bir hak iddia edemeyeceklerdir.  \n4.5 Yerleştirme işleminde adaylar puanlarına ve tercih sıralarına bakılmak suretiyle kadro ve pozisyonlara  \nyerleştirileceklerdir. Daha yüksek puanlı adaylar yerleştiği için birinci tercihine yerleşemeyen bir aday ikinci \ntercihine, ikinci tercihine yerleşemeyen aday üçüncü tercihine yerleştirilmeye çalışılacak, yerleştirme işlemi bu \nşekilde devam edecektir. Bir adayın son tercihine de daha yüksek puanlı adaylardan biri yerleştirildiği takdirde bu \naday herhangi bir kadro veya pozisyona yerleşememiş olacaktır.  \n4.6 Tercih işlemlerinin ilk günü itibarıyla 65 yaşını doldurmuş olanlar (16 Aralık 1961 ve öncesi tarihte doğanlar) bu \nyerleştirme için tercih yapamayacaklardır. \n \n5. SONUÇLARIN  DUYURULMASI  \n \nAdaylar, yerleştirme sonuçlarını T.C. Kimlik Numaraları ve şifreleri ile ÖSYM’nin internet sayfasından \nöğrenebileceklerdir. Yerleştirme bilgileri, yerleştirme sonuçları ÖSYM’nin internet sayfasından adaylara ve \nkamuoyuna açıklandıktan sonra ÖSYM tarafından ilgili kurumlara elektronik ortamda verilecektir. Yerleştirme \nsonuçları ile ilgili olarak adaylara ve ilgili kurumlara postayla herhangi bir belge gönderilmeyecektir.  ",
+   "checked_at": "2026-12-23T11:36:52+00:00",
    "kontrol_gerekli": false,
    "puanlar": {},
    "egitimler": [
@@ -25652,7 +25628,11 @@
      "source_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#cerkezkoy-belediye-baskanligi"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "kpss_var": true,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar#cerkezkoy-belediye-baskanligi",
+   "puan_kontrol_at": "2026-12-23T12:27:41+00:00"
   },
   {
    "id": 837376489,
@@ -25664,19 +25644,19 @@
    "kpss_type": "",
    "min_kpss": null,
    "quota": null,
-   "deadline": null,
-   "application_start": null,
+   "deadline": "2026-05-20",
+   "application_start": "2026-05-20",
    "link": "https://www.aile.gov.tr/duyurular/ozellestirme-kapsaminda-bakanligimiz-sozlesmeli-personel-pozisyonlarina-yerlesen-adaylardan-istenilen-belgeler/",
    "source_url": "https://www.aile.gov.tr/duyurular/",
    "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
    "employment_type": "Sözleşmeli personel",
-   "description": "17 Kasım 2023 Özelleştirme Kapsamında Bakanlığımız Sözleşmeli Personel Pozisyonlarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru",
-   "checked_at": "2026-12-23T11:50:30+00:00",
+   "description": "17 Kasım 2023 Özelleştirme Kapsamında Bakanlığımız Sözleşmeli Personel Pozisyonlarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru | T.C. Aile ve Sosyal Hizmetler Bakanlığı | T.C. Aile ve Sosyal Hizmetler Bakanlığı | Anasayfa T.C. Aile ve Sosyal Hizmetler Bakanlığı ana sayfası Ana içeriğe atla Ana menüye atla Aramaya atla 23 Aralık 2026, Çarşamba Sosyal Medya ve Dil Seçenekleri Türkiye Cumhuriyeti Aile ve Sosyal Hizmetler Bakanlığı Duyurular Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler İçin 2026 Yılı Iıı. Dönem Tercih İşlemleri Başlıyor Özel Engelli Bakım Merkezi Yeni Başvuru Hakkında Duyuru 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 07.10.2026 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (7.10.2026) 3713 SAYILI TERÖRLE MÜCADELE KANUNU KAPSAMINDA 19.09.2026 TARİHİNDE GERÇEKLEŞTİRİLEN KURA SONUCUNA GÖRE BAKANLIĞIMIZ KADROSUNA ATANMAYA HAK KAZANAN ADAYLARDAN İSTENİLEN BELGELER SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2026 YILI EYLÜL DÖNEMİ TERCİH İŞLEMLERİ BAŞLIYOR Aile ve Sosyal Hizmetler Bakanlığı Sözleşmeli Bilişim Personeli Sınav Sonuç İlanı 2026 YILI YER DEĞİŞTİRME DUYURUSU 2828 Sayılı Sosyal Hizmetler Kanunu Kapsamında 20.05.2026 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler Aile ve Sosyal Hizmetler Bakanlığı 2026 Yılı 680 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 09 Aralık 2026 Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler İçin 2026 Yılı Iıı. Dönem Tercih İşlemleri Başlıyor 20 Kasım 2026 Özel Engelli Bakım Merkezi Yeni Başvuru Hakkında Duyuru 23 Ekim 2026 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 07.10.2026 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 07 Ekim 2026 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (7.10.2026) 28 Eylül 2026 3713 SAYILI TERÖRLE MÜCADELE KANUNU KAPSAMINDA 19.09.2026 TARİHİNDE GERÇEKLEŞTİRİLEN KURA SONUCUNA GÖRE BAKANLIĞIMIZ KADROSUNA ATANMAYA HAK KAZANAN ADAYLARDAN İSTENİLEN BELGELER 3713 sayılı Terörle Mücadele Kanunu kapsamında Bakanlığımız kadrolarına yerleşenlere ilişkin sorgulama 14 Eylül 2026 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2026 YILI EYLÜL DÖNEMİ TERCİH İŞLEMLERİ BAŞLIYOR SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2026 YILI EYLÜL DÖNEMİ TERCİH İŞLEMLERİ BAŞLIYOR 03 Eylül 2026 Aile ve Sosyal Hizmetler Bakanlığı Sözleşmeli Bilişim Personeli Sınav Sonuç İlanı 03 Temmuz 2026 2026 YILI YER DEĞİŞTİRME DUYURUSU 11 Haziran 2026 2828 Sayılı Sosyal Hizmetler Kanunu Kapsamında 20.05.2026 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 2828 Sayılı Sosyal Hizmetler Kanunu Kapsamında 20.05.2026 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Ka... 02 Haziran 2026 Aile ve Sosyal Hizmetler Bakanlığı 2026 Yılı 680 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 02 Haziran 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIMI TAVAN VE TABAN PUANLARI HAKKINDA DUYURU 01 Haziran 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU 22 Mayıs 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 24 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI BAŞVURU SONUÇLARI İLE UYGULAMALI VE SÖZLÜ SINAV DUYURUSU 20 Mayıs 2026 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (20.05.2026) 07 Mayıs 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 680 SÖZLEŞMELİ PERSONEL ALIM İLANI 30 Nisan 2026 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2026 YILI I. DÖNEM TERCİH İŞLEMLERİ BAŞLIYOR 01 Nisan 2026 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sınavı Sonucunda Yedek Adayların Yerleştirme İşlemlerine İlişkin Duyuru 30 Mart 2026 2026 Yılı Kurum İçi Yer Değişikliğine İlişkin Duyuru 23 Mart 2026 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Unvan Değişikliği Sınavı Yedek Aday Tercih Duyurusu 23 Mart 2026 3713 sayılı Terörle Mücadele Kanunu kapsamında 17.03.2026 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler. 17 Mart 2026 17 Mart 2026 tarihinde Noter Huzurunda Gerçekleştirilen Şehit Yakını, Gazi ve Gazi Yakınlarımızın Kamu Kurumlarına Yerleştirmesi Kura Sonucu 17 Mart 2026 tarihinde Noter Huzurunda Gerçekleştirilen Şehit Yakını, Gazi ve Gazi Yakınlarımızın Kamu Kurumlarına Yerl... 17 Şubat 2026 Sözleşmeli Bilişim Personeli Alım İlanı 12 Şubat 2026 2024-2028 Stratejik Planı Yayınlanmıştır 2024-2028 Stratejik Planı Yayınlanmıştır 10 Şubat 2026 2828 sayılı Sosyal Sosyal Hizmetler Kanunu Kapsamında Hak Sahipliği Bulunan Öğretmen Adayların Milli Eğitim Akademisine Başvuru İşlemleri Başvuru İşlemleri 05 Şubat 2026 ÖSYM Başkanlığı tarafından 02.02.2026 tarihinde gerçekleştirilen 2026-1 EKPSS/Kura ile Engelli Kamu Personeli Yerleştirme Sonucu ÖSYM Başkanlığı tarafından 02.02.2026 tarihinde gerçekleştirilen 2026-1 EKPSS/Kura ile Engelli Kamu Personeli Yerleştir... 02 Şubat 2026 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sınavı Tercih Yerleştirme İşlemlerine İlişkin Duyuru 20 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Unvan Değişikliği Sınavı Tercih Duyurusu 16 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 15 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı 3.000 Sözleşmeli Personel Alımı Tavan ve Taban Puanları Hakkında Duyuru 15 Ocak 2026 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 3000 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU 13 Ocak 2026 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sınavı Nihai Sonuç Duyurusu 13 Ocak 2026 2828 Sayılı Sosyal Hizmetler Kanunu Kapsamında 30.12.2025 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 30.12.2025 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız ka... 30 Aralık 2025 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (30.12.2025) 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (30.... 16 Aralık 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınav Sonucu Duyurusu 15 Aralık 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 3.000 SÖZLEŞMELİ PERSONEL ALIM İLANI 28 Kasım 2025 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2025 YILI III. DÖNEM TERCİH İŞLEMLERİ BAŞLIYOR 2828 sayılı Sosyal Hizmetler Kanununun Ek 1 inci Maddesi kapsamında tanınan istihdam hakkından yararlanacak hak sahiple... 21 Ekim 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınavı Tarih Değişikliğine İlişkin Duyuru Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınavı Tarih Değişikliğine İlişkin Duyuru 10 Ekim 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınavı Saat Değişikliğine İlişkin Duyuru 09 Ekim 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınavı Tarih ve Saat Değişikliğine İlişkin Duyuru 09 Ekim 2025 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 02.10.2025 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 02.10.2025 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız ka... 02 Ekim 2025 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (02.10.2025) 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (02.... 26 Eylül 2025 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 18.09.2025 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 25 Eylül 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınav Tarihleri Duyurusu Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınav Tarihleri Duyurusu 18 Eylül 2025 18 Eylül 2025 tarihinde Noter Huzurunda Gerçekleştirilen Şehit Yakını, Gazi ve Gazi Yakınlarımızın Kamu Kurumlarına Yerleştirmesi Kura Sonucu 18 Eylül 2025 tarihinde Noter Huzurunda Gerçekleştirilen Şehit Yakını, Gazi ve Gazi Yakınlarımızın Kamu Kurumlarına Yer... 08 Eylül 2025 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2025 YILI II. DÖNEM TERCİH İŞLEMLERİ BAŞLIYOR 2828 sayılı Sosyal Hizmetler Kanununun Ek 1 inci Maddesi kapsamında tanınan istihdam hakkından yararlanacak hak sahiple... 25 Ağustos 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sözlü Sınav Duyurusu 25 Temmuz 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Unvan Değişikliği Yazılı Sınav Sonucunun Açıklanmasına İlişkin Duyuru 01 Temmuz 2025 2025 YILI YER DEĞİŞTİRME DUYURUSU 26 Haziran 2025 2025 Yılı Engelli, Eski Hükümlü/Terörle Mücadelede Malul Sayılmayacak Şekilde Yaralananların (TMY) Sürekli İşçi (Temizlik Görevlisi) Olarak İstihdam Edilmesine Yönelik Duyuru 25 Haziran 2025 2025 Yılı Engelli, Eski Hükümlü/Terörle Mücadelede Malul Sayılmayacak Şekilde Yaralananların (TMY) Sürekli İşçi (Temizlik Görevlisi) Olarak İstihdam Edilmesine Yönelik Sözlü Sınava Girmeye Hak Kazanan Adaylar ile İlgili Kura Sonuç Duyurusu 20 Haziran 2025 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 13.06.2025 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler. 13 Haziran 2025 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (13.06.2025) 12 Haziran 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI GÖREVDE YÜKSELME VE ÜNVAN DEĞİŞİKLİĞİ YAZILI SINAV DUYURUSU AİLE VE SOSYAL HİZMETLER BAKANLIĞI GÖREVDE YÜKSELME VE ÜNVAN DEĞİŞİKLİĞİ YAZILI SINAV DUYURUSU 10 Haziran 2025 Aile ve Sosyal Hizmetler Bakanlığı Engelli, Eski Hükümlü/TMY Kapsamında Sürekli İşçi Alımı: Aile ve Sosyal Hizmetler Bakanlığı Engelli, Eski Hükümlü/TMY Kapsamında Sürekli İşçi Alımı: 03 Haziran 2025 Görevde Yükselme ve Ünvan Değişikliği Sınavı Başvuru İtiraz Sonuç Duyurusu 26 Mayıs 2025 Görevde Yükselme ve Ünvan Değişikliği Sınavı Başvuru İtiraz Duyurusu 16 Mayıs 2025 Aile ve Sosyal Hizmetler Bakanlığı Görevde Yükselme ve Ünvan Değişikliği Sınavıyla İlgili Ek Duyuru 28 Nisan 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI GÖREVDE YÜKSELME VE ÜNVAN DEĞİŞİKLİĞİ SINAV DUYURUSU 25 Nisan 2025 Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler için 2025 Yılı 1. Dönem Tercih İşlemleri Başlıyor 17 Nisan 2025 Aile ve Sosyal Hizmetler Uzman Yardımcılığı Giriş Sınavı Sonuçlarına Göre Atanmaya Hak Kazanan Adaylara İlişkin Duyuru 07 Nisan 2025 Aile ve Sosyal Hizmetler Uzman Yardımcılığı Sözlü Sınav Sonuç Duyurusu 07 Nisan 2025 Kömür ve Linyit Madenlerinin Yer Altı İşlerinde Meydana Gelen İş Kazası Sonucunda Hayatını Kaybeden Sigortalıların Yakınlarının Kamuda İstihdamına İlişkin Usul ve Esaslar Hakkında Yönetmelik Kapsamında Bakanlığımız Sürekli İşçi Kadrolarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 25 Mart 2025 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 20.03.2025 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 3713 sayılı Terörle Mücadele Kanunu kapsamında 20.03.2025 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız ka... 21 Mart 2025 2025 Yılı Kurum İçi Yer Değişikliğine İlişkin Duyuru 10 Mart 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI AİLE VE SOSYAL HİZMETLER UZMAN YARDIMCILIĞI MÜLAKAT TARİHLERİNİN GÜNCELLENMESİ Aile ve Sosyal Hizmetler Uzman Yardımcısı Hukuk ve İstatistik bölümleri sözlü sınav tarihleri ertelenmiştir. Ankara-Türkiye 28 Şubat 2025 Kömür ve Linyit Madenlerinin Yer Altı İşlerinde Meydana Gelen İş Kazası Sonucunda Hayatını Kaybeden Sigortalıların Yakınlarının Kamuda İstihdamına İlişkin Usul ve Esaslar Hakkında Yönetmelik Kapsamında Bakanlığımız Sürekli İşçi Kadrolarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 17 Şubat 2025 2025-1 EKPSS/Kura ile Engelli Kamu Personeli Yerleştirme 11 Şubat 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI AİLE VE SOSYAL HİZMETLER UZMAN YARDIMCILIĞI MÜLAKAT TARİHLERİNİN GÜNCELLENMESİ 03 Şubat 2025 AİLE VE SOSYAL HİZMETLER BAKANLIĞI AİLE VE SOSYAL HİZMETLER UZMAN YARDIMCILIĞI SÖZLÜ SINAVI DUYURUSU Ankara-Türkiye 07 Ocak 2025 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 24.12.2024 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler. 06 Ocak 2025 Kömür ve Linyit Madenlerinin Yer Altı İşlerinde Meydana Gelen İş Kazası Sonucunda Hayatını Kaybeden Sigortalıların Yakınlarının Kamuda İstihdamına İlişkin Usul ve Esaslar Hakkında Yönetmelik Kapsamında Bakanlığımız Sürekli İşçi Kadrolarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 24 Aralık 2024 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları (24.12.2024) 16 Aralık 2024 Aile ve Sosyal Hizmetler Bakanlığı Uzman Yardımcılığı Alım İlanı 28 Kasım 2024 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2024 YILI III. DÖNEM TERCİH İŞLEMLERİ 19 Kasım 2024 Aile ve Sosyal Hizmetler Bakanlığı 2024 Yılı 2.390 Sözleşmeli Personel Alımı Kapsamında Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru Bakanlığımızca gerçekleştirilen 2.390 sözleşmeli personel alımı kapsamında atanmaya hak kazanan adayların aşağıda belir... 18 Kasım 2024 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 2390 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU AİLE VE SOSYAL HİZMETLER BAKANLIĞI 2390 SÖZLEŞMELİ PERSONEL ALIM SONUÇ DUYURUSU 12 Kasım 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı Nihai Sonuçları ile İlgili Duyuru 05 Kasım 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı (2023/1) Sonuçları ile İlgili Duyuru 05 Kasım 2024 AİLE VE SOSYAL HİZMETLER BAKANLIĞI “AİLE TEMALI LOGO TASARIM YARIŞMASI” DÜZENLENİYOR. 15 Ekim 2024 AİLE VE SOSYAL HİZMETLER BAKANLIĞI 2390 SÖZLEŞMELİ PERSONEL ALIM İLANI 03 Ekim 2024 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 30.09.2024 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 01 Ekim 2024 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 30.09.2024 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler. 24 Eylül 2024 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 18.09.2024 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 18.09.2024 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Ka... 18 Eylül 2024 Evlenecek Gençlerin Desteklenmesi Projesi 12 Eylül 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı (2023/1) Sözlü Sınavına Katılmaya Hak Kazananlarla İlgili Duyuru 04 Eylül 2024 Aile ve Sosyal Hizmetler Bakanlığı Sözleşmeli Bilişim Personeli Alımı Sonuç Duyurusu 03 Eylül 2024 Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler İçin 2024 Yılı II. Dönem Tercih İşlemleri Başlıyor 10 Haziran 2024 2024 Yılı Yer Değiştirme Duyurusu 07 Haziran 2024 Aile ve Sosyal Hizmetler Bakanlığı Sözleşmeli Bilişim Personeli Sözlü Sınav Duyurusu 06 Haziran 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı (2023/1) Sözlü Sınavına Katılmaya Hak Kazananlar İle İlgili Duyuru 30 Mayıs 2024 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 22.05.2024 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler. 28 Mayıs 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı Yazılı Sınav (2023/1) Sorularına Yapılan İtirazlar ve Yazılı Sınav Sonuçları İle İlgili Duyuru 22 Mayıs 2024 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları 13 Mayıs 2024 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı Yazılı Sınav (2023/1) Soruları ile ilgili Duyuru 26 Nisan 2024 SOSYAL HİZMETLER KANUNU KAPSAMINDA İSTİHDAM EDİLECEKLER İÇİN 2024 YILI I. DÖNEM TERCİH İŞLEMLERİ BAŞLIYOR 24 Nisan 2024 Müfettiş Yardımcılığı Giriş Sınavı 22 Nisan 2024 Sözleşmeli Bilişim Personeli Alım İlanı 07 Nisan 2024 Aile ve Sosyal Hizmetler Bakanlığı 2024 Yılı 8.000 Sözleşmeli Personel Alımı Kapsamında Asil Sıradan Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 29 Mart 2024 2024 Yılı Yer Değiştirme Atamalarına İlişkin Duyuru 28 Mart 2024 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 22.03.2024 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 22.03.2024 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Ka... 22 Mart 2024 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 22.03.2024 Tarihinde Gerçekleştirilen Atamaya İlişkin Duyuru 23 Şubat 2024 2024-1 EKPSS/Kura ile Engelli Kamu Personeli Yerleştirme 23 Şubat 2024 Müfettiş Yardımcılığı Giriş Sınavına Katılmaya Hak Kazanan Adaylarla İlgili Duyuru 23 Şubat 2024 Kömür ve Linyit Madenlerinin Yer Altı İşlerinde Meydana Gelen İş Kazası Sonucunda Hayatını Kaybeden Sigortalıların Yakınlarının Kamuda İstihdamına İlişkin Usul ve Esaslar Hakkında Yönetmelik Kapsamında Bakanlığımız Sürekli İşçi Kadrolarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 20 Şubat 2024 Aile ve Sosyal Hizmetler Bakanlığı 8000 Sözleşmeli Personel Alım İlanı 15 Şubat 2024 Evlenecek Gençlerin Desteklenmesi Projesi 03 Ocak 2024 2828 sayılı Sosyal Hizmetler Kanunu kapsamında 25.12.2023 tarihinde gerçekleştirilen kura sonucuna göre Bakanlığımız kadrosuna atanmaya hak kazanan adaylardan istenilen belgeler 25 Aralık 2023 2828 Sayılı Kanun Kapsamında Sosyal Hizmet Modellerinden Yararlananların İstihdamına İlişkin Yerleştirme Sonuçları 25 Aralık 2023 Aile ve Sosyal Hizmetler Bakanlığı Müfettiş Yardımcılığı Giriş Sınavı Duyurusu Aile ve Sosyal Hizmetler Bakanlığı Rehberlik ve Teftiş Başkanlığında istihdam edilmek üzere Aile ve Sosyal Hizmetler Mü... 12 Aralık 2023 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 06.12.2023 Tarihinde Gerçekleştirilen Kura Sonucuna Göre Bakanlığımız Kadrosuna Atanmaya Hak Kazanan Adaylardan İstenilen Belgeler 06 Aralık 2023 3713 Sayılı Terörle Mücadele Kanunu Kapsamında 06.12.2023 Tarihinde Gerçekleştirilen Atamaya İlişkin Duyuru 06 Aralık 2023 Facility for Refugees in Turkey (FRIT II) Projesi Danışman Personel Alım İlanı 05 Aralık 2023 Aile ve Sosyal Hizmetler Bakanlığı 2023 Yılı 2.431 Sözleşmeli Personel Alımı Kapsamında Yedek Sıradan Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 30 Kasım 2023 Sosyal Hizmetler Kanunu Kapsamında İstihdam Edilecekler İçin 2023 Yılı III. Dönem Tercih İşlemleri Başlıyor 2828 sayılı Sosyal Hizmetler Kanununun Ek 1 inci Maddesi kapsamında tanınan istihdam hakkından yararlanacak hak sahiple... 17 Kasım 2023 Uzman Öğretmenlik/Başöğretmenlik Unvanları İçin Yazılı Sınav Giriş Adresi 17 Kasım 2023 Özelleştirme Kapsamında Bakanlığımız Sözleşmeli Personel Pozisyonlarına Yerleşen Adaylardan İstenilen Belgelere İlişkin Duyuru 11 Kasım 2023 Bakanlığımız Ders ve Ek Ders Saatlerine İlişkin Esaslarda Değişiklik Yapılmıştır 09 Kasım 2023 Aile ve Sosyal Hizmetler Bakanlığı 2431 Sözleş",
+   "checked_at": "2026-12-23T11:26:02+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
    "sonuc_ilani": true,
-   "durum": "tarih_belirsiz",
+   "durum": "arsiv",
    "kaynak_baglantilari": [
     {
      "source_name": "Aile ve Sosyal Hizmetler Bakanlığı",
@@ -25684,7 +25664,13 @@
      "source_url": "https://www.aile.gov.tr/duyurular/"
     }
    ],
-   "diger_kaynaklar": []
+   "diger_kaynaklar": [],
+   "kpss_var": true,
+   "puan_kontrol_durumu": "resmi_metinde_puan_yok",
+   "puan_kontrol_url": "https://www.aile.gov.tr/duyurular/",
+   "puan_kontrol_at": "2026-12-23T12:27:49+00:00",
+   "arsiv_nedeni": "Basvuru son tarihi gecti",
+   "archived_at": "2026-12-23T12:28:01+00:00"
   },
   {
    "id": 838085848,
@@ -25741,7 +25727,7 @@
    "source_name": "TEİAŞ",
    "employment_type": "Diğer",
    "description": "KPSS 2026-2 Merkezi Yerleştirme Döneminde Teşekkülümüzü Tercih Edecek Adaylar İçin Bilgi Notu",
-   "checked_at": "2026-12-23T12:00:37+00:00",
+   "checked_at": "2026-12-23T12:23:59+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
@@ -32306,7 +32292,7 @@
    "source_name": "Kariyer Kapısı",
    "employment_type": "Diğer",
    "description": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI ) (Merkezi Yerleştirme (ÖSYM))",
-   "checked_at": "2026-12-23T11:47:58+00:00",
+   "checked_at": "2026-12-23T12:10:47+00:00",
    "logo": "https://kariyerkapisi.gov.tr/UPS/ab82469c-d13e-4985-bf20-aaf87419cbcc.png",
    "akademik": false,
    "puanlar": {},
@@ -32405,21 +32391,20 @@
    ],
    "diger_kaynaklar": [],
    "ai": {
-    "ozet": "Mudurnu Belediye Başkanlığı, KPSS puanına göre sıralanacak adaylar arasından 1 sözleşmeli mühendis alımı yapacaktır.",
+    "ozet": "Mudurnu Belediye Başkanlığı, bünyesinde istihdam edilmek üzere KPSS puanı ile 1 adet sözleşmeli mühendis alımı yapacaktır.",
     "bolum": "Harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği",
     "egitim": "Lisans",
     "kpss_turu": "P3",
     "taban_puan": "75",
     "yas_siniri": "belirtilmemis",
-    "ehliyet": "En az B sınıfı sürücü belgesi",
+    "ehliyet": "B sınıfı",
     "deneyim": "belirtilmemis",
     "kontenjan": "1",
     "ozel_sartlar": [
-     "Lisans düzeyinde ilgili mühendislik bölümlerinden mezun olmak.",
-     "KPSS P3 puan türünden en az 75 puan almış olmak.",
-     "En az B sınıfı sürücü belgesine sahip olmak.",
-     "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak.",
-     "Görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak."
+     "Lisans düzeyinde ilgili mühendislik bölümlerinden mezun olmak",
+     "En az B sınıfı sürücü belgesine sahip olmak",
+     "KPSS P3 puan türünden en az 75 puan almış olmak",
+     "657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak"
     ],
     "belge_zorunlu": [],
     "belge_avantaj": [],
@@ -32466,7 +32451,7 @@
    "source_name": "Emniyet Genel Müdürlüğü",
    "employment_type": "İşçi",
    "description": "EGM MERKEZ VE TAŞRA TEŞKİLATINDA İSTİHDAM EDİLMEK ÜZERE İŞKUR ARACILIĞIYLA 16 SÜREKLİ İŞÇİ ALIMI NOTER KURA SONUCU",
-   "checked_at": "2026-12-23T11:50:37+00:00",
+   "checked_at": "2026-12-23T12:13:52+00:00",
    "kontrol_gerekli": false,
    "akademik": false,
    "puanlar": {},
