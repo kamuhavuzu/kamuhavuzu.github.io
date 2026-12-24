@@ -24,7 +24,11 @@ TANITIMLAR = [
     ("KamuHavuzu'nu ana ekranına ekle", ["Siteyi tarayıcıda aç", "Paylaş veya üç nokta menüsü", "Ana ekrana ekle"]),
     ("Favori ilanların ve takvimin", ["İlgilendiğin ilanı favorile", "Tarihleri takvimden izle", "Son günü kaçırma"]),
 ]
-ETIKET = "#KamuHavuzu #KamuPersonelAlımı #MemurAlımı #KPSS #ÖSYM #osym #PersonelAlımı #İşİlanları #Kamuİlanları"
+ETIKET = "#KPSS #osym #KamuHavuzu #MemurAlımı"      # Instagram siniri 5; besincisi konuya gore
+
+
+def etiketler(a):
+    return ETIKET + " " + (konu_etiketi(a).strip() or "#KamuPersonelAlımı")
 
 
 def tarih_yaz(iso):
@@ -93,7 +97,7 @@ def aciklama(a):
         govde = "\n".join(["🏛️ Kurum: " + a["kurum"]] + ["▪️ %s: %s" % x for x in bilgiler(a)]
                           + ["🔗 Resmî ilan / başvuru: " + a["resmi"]])
         soru = "Peki siz bu ilana başvuracak mısınız? 👇\n\n💬 Yorumlara yazın."
-    return "\n\n".join([giris, govde, soru, KAPANIS, konu_etiketi(a) + ETIKET])
+    return "\n\n".join([giris, govde, soru, KAPANIS, etiketler(a)])
 
 
 def _uri(yol, mime):
