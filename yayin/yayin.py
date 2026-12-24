@@ -242,6 +242,12 @@ def plan_yap(dry):
     yay = durum["yayinlanan"]
     for k in [k for k, v in yay.items() if (bugun - datetime.date.fromisoformat(v["tarih"])).days > 45]:
         del yay[k]
+    elle = os.path.join(ROOT, "yayin", "elle.json")      # onaylanmis ozel gonderi: beklemeden bir kez
+    if not dry and os.path.exists(elle):
+        yaz_json(son_yol, {"aday": yukle_json(elle, {})})
+        os.remove(elle)
+        print("secilen: elle hazirlanan gonderi")
+        return
     havuz = adaylar(bugun)
     gorulen, degisti = gorulen_guncelle(havuz, bugun)
     grup = gruplar(havuz, gorulen, bugun, yay)
@@ -268,6 +274,7 @@ def gorsel_uret():
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
     video = None if a["kat"] in ETKILESIM else yol[:-3] + "mp4"
     caption = kart.ciz(a, yol, video=video)
+    caption = a.get("caption") or caption
     # eski gorselleri temizle (dosya adindaki tarihe gore, 3 gunden eski)
     for f in glob.glob(os.path.join(ROOT, "yayin", "gorsel", "*.*")):
         t = tarih(os.path.basename(f))
