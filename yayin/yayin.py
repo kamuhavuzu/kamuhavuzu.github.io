@@ -5,6 +5,8 @@ Kullanim: yayin.py plan [--dry] | ciz | devam"""
 import json, os, random, re, sys, time, base64, datetime, urllib.request, urllib.parse, urllib.error, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "yayin"))
+import kart
 DURUM = os.path.join(ROOT, "yayin", "durum.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "kamuhavuzu/kamuhavuzu.github.io")
 TOKEN = os.environ.get("IG_TOKEN", "")
@@ -48,6 +50,18 @@ def tr_fmt(d):
 AKADEMIK = re.compile(r"öğretim üyesi|öğretim görevlisi|araştırma görevlisi|okutman|doçent|profesör")
 BUYUK_KURUM = re.compile(r"bakanlığı|başkanlığı|genel müdürlüğü|jandarma|emniyet|diyanet|sgk|ptt|tcdd|işkur|cumhurbaşkanlığı")
 
+RESMI = (".gov.tr", ".edu.tr", ".bel.tr", ".tsk.tr", ".pol.tr", ".k12.tr")
+
+
+def resmi_baglanti(x):
+    """Basvuru/ilan adresi resmi bir alan adindaysa onu dondurur."""
+    for alan in ("basvuru_link", "link", "source_url"):
+        u = (x.get(alan) or "").strip()
+        if (urllib.parse.urlparse(u).hostname or "").endswith(RESMI):
+            return u
+    return ""
+
+
 def adaylar(bugun):
     d = json.load(open(os.path.join(ROOT, "ilanlar-site.json"), encoding="utf-8"))
     out = []
@@ -68,6 +82,10 @@ def adaylar(bugun):
         bitis = tarih(x.get("deadline"))
         bas = tarih(x.get("application_start"))
         out.append({
+            "resmi": resmi_baglanti(x),
+            "egitim": "" if x.get("egitim_tahmin") else (x.get("education_level") or ""),
+            "kpss": "" if x.get("kpss_tahmin") or not x.get("min_kpss") else
+                    ("%s en az %g" % (x.get("kpss_type") or "", float(x["min_kpss"]))).strip(),
             "id": "i%s" % x["id"], "kurum": kurum, "baslik": baslik, "link": x.get("link") or "",
             "bitis": tr_fmt(bitis), "bitisD": bitis, "baslangic": tr_fmt(bas), "basD": bas,
             "kadro": kadro if guvenilir else 0, "sonuc": bool(x.get("sonuc_ilani")),
@@ -79,18 +97,6 @@ GORULEN = os.path.join(ROOT, "yayin", "gorulen.json")
 GUNLUK_EN_FAZLA = 5
 ACILIS, KAPANIS = 9, 22          # TR saati; bu aralik disinda paylasim yok
 TANITIM_SAATI = 17               # o gune kadar yeni bir sey cikmazsa tanitim
-
-TANITIMLAR = [
-    ("bildirim", "BİLDİRİM", "Yeni ilanlardan haberin olsun",
-     ["Zil — Sitede bildirimi aç", "Yeni ilanlar — Telefonuna gelsin", "Son gün — Kaçırmadan hatırla"]),
-    ("egitim", "SANA GÖRE", "Eğitim durumuna uygun ilanları gör",
-     ["Lise — Uygun ilanları süz", "Ön lisans — Uygun ilanları süz", "Lisans — Uygun ilanları süz"]),
-    ("anaekran", "UYGULAMA GİBİ", "KamuHavuzu'nu ana ekranına ekle",
-     ["Aç — Siteyi tarayıcıda aç", "Menü — Paylaş veya üç nokta", "Ekle — Ana ekrana ekle"]),
-    ("favori", "TAKİP ET", "Favorilerin ve takvimin elinin altında",
-     ["Favori — İlgilendiğin ilanı kaydet", "Takvim — Tarihleri takip et", "Hesap — İstersen aç"]),
-]
-
 
 def yukle_json(yol, yoksa):
     return json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else yoksa
@@ -123,7 +129,8 @@ def yeni_mi(a, gorulen, bugun):
 def gruplar(havuz, gorulen, bugun, yayinlanan):
     """Paylasmaya deger ilanlar, turlerine gore; her grubun ilk elemani en onemlisi."""
     eski_anahtar = {v.get("anahtar") for v in yayinlanan.values()}
-    taze = [a for a in havuz if a["id"] not in yayinlanan and anahtar(a) not in eski_anahtar]
+    taze = [a for a in havuz if a["id"] not in yayinlanan and anahtar(a) not in eski_anahtar
+            and a["resmi"]]      # resmi kaynagi olmayan ilan paylasilmaz
     g = {"yeni": [], "sonuc": [], "yakinda": [], "songun": []}
     for a in taze:
         b = tr_lower(a["baslik"])
@@ -162,59 +169,31 @@ def karar(simdi, durum, grup, zorla=False, rnd=random):
             return None
         if simdi < datetime.datetime.fromisoformat(plan["sonraki"]):
             return None
+    # ilan disi icerik: gunde en fazla bir tane, ilanlarin arasina karisir
+    etkilesim_var = any(v.get("tur") in ETKILESIM for v in bugunku)
     if grup:
         turler = [t for t in grup if t != plan.get("son_tur")] or list(grup)
+        if bugunku and not etkilesim_var and rnd.random() < 0.3:
+            return etkilesim(plan, bugun)
         tur = rnd.choice(sorted(turler))
         return dict(grup[tur][0], tur=tur)
     if not bugunku and (zorla or simdi.hour >= TANITIM_SAATI):
-        no = plan.get("tanitim_no", 0) % len(TANITIMLAR)
-        ad, ust, baslik, maddeler = TANITIMLAR[no]
-        return {"id": "tanitim-%s-%s" % (ad, bugun), "kat": "tanitim", "tur": "tanitim",
-                "kurum": "KamuHavuzu", "baslik": baslik, "ust": ust, "maddeler": maddeler, "kadro": 0}
+        return etkilesim(plan, bugun)
     return None
 
 
-def tanitim_alanlari(a):
-    metin = ("Kamu ilanlarını tek tek aramaktan yoruldun mu?\n" + a["baslik"] + ".\n"
-             "Görmesini istediğin arkadaşına yolla, kaydetmeyi unutma.\nLink profilde.\n"
-             "#osym #kpss #kamuilanlari #kamupersoneli #kamuhavuzu")
-    return {"rozet": "KAMUHAVUZU", "dikkat": "BİLİYOR MUSUN?", "big": a["ust"], "alt1": "TEK ADRESTE TAKİP",
-            "band": up_tr(a["baslik"]), "k1b": "ÜCRETSİZ", "k1l": "Kullanım", "k2b": "TEK YER", "k2l": "Kamu ilanları",
-            "lbas": "NASIL YAPILIR?", "liste3": "\n".join(a["maddeler"]),
-            "uyari": "Başvuru şartlarını resmî ilandan kontrol et", "caption": metin}
+ETKILESIM = ("anket", "bilgi", "tanitim")
 
 
-def up_tr(s):
-    return s.replace("i", "İ").replace("ı", "I").upper()
+def etkilesim(plan, bugun):
+    """Sirayla anket, bilgi, site tanitimi."""
+    no = plan.get("etkilesim_no", 0)
+    kat = ETKILESIM[no % 3]
+    liste = {"anket": kart.ANKETLER, "bilgi": kart.BILGILER, "tanitim": kart.TANITIMLAR}[kat]
+    baslik, maddeler = liste[(no // 3) % len(liste)]
+    return {"id": "%s-%s" % (kat, bugun), "kat": kat, "tur": kat, "kurum": "KamuHavuzu",
+            "baslik": baslik, "maddeler": maddeler, "kadro": 0}
 
-
-def render(a, cikti):
-    from playwright.sync_api import sync_playwright
-    aday = {k: v for k, v in a.items() if not k.endswith("D")}
-    with sync_playwright() as p:
-        b = p.chromium.launch()
-        pg = b.new_page(viewport={"width": 420, "height": 900})
-        pg.route("**/api/**", lambda r: r.abort())
-        pg.goto("file://" + os.path.join(ROOT, "yayin", "studio.html") + "?k=x")
-        pg.wait_for_timeout(1500)
-        pg.evaluate("Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 20px Poppins'),document.fonts.load('700 20px Poppins'),document.fonts.load('800 20px Poppins')])")
-        if not pg.evaluate("document.fonts.check('100px Anton') && document.fonts.check('700 20px Poppins')"):
-            raise RuntimeError("yazi tipleri yuklenemedi")
-        if a["kat"] == "tanitim":
-            alan = tanitim_alanlari(a)
-            caption = alan.pop("caption")
-            pg.evaluate("o=>{for(const k in o)document.getElementById(k).value=o[k]}", alan)
-            pg.wait_for_timeout(800)
-            pg.evaluate("window.__ciz()")
-        else:
-            pg.evaluate("a=>window.__sec(a)", aday)
-            pg.wait_for_timeout(800)
-            pg.evaluate("window.__ciz()")
-            caption = pg.evaluate("document.getElementById('caption').value")
-        data = pg.evaluate("document.getElementById('cv').toDataURL('image/jpeg',0.9)")
-        b.close()
-    open(cikti, "wb").write(base64.b64decode(data.split(",", 1)[1]))
-    return caption
 
 def http(url, data=None):
     req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data is not None else None)
@@ -291,7 +270,7 @@ def gorsel_uret():
     adi = "%s-%s-%s" % (bugun.isoformat(), a["kat"], re.sub(r"\W", "", a["id"]))
     os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
-    caption = render(a, yol)
+    caption = kart.ciz(a, yol)
     # eski gorselleri temizle (dosya adindaki tarihe gore, 3 gunden eski)
     for f in glob.glob(os.path.join(ROOT, "yayin", "gorsel", "*.jpg")):
         t = tarih(os.path.basename(f))
@@ -336,8 +315,9 @@ def devam():
             kayit["facebook"] = fb
         durum["yayinlanan"][son["id"]] = kayit
         plan["son_tur"] = son["tur"]
-        if son["tur"] == "tanitim":
-            plan["tanitim_no"] = plan.get("tanitim_no", 0) + 1
+        kayit["tur"] = son["tur"]
+        if son["tur"] in ETKILESIM:
+            plan["etkilesim_no"] = plan.get("etkilesim_no", 0) + 1
         bekle = random.randint(120, 200)
     else:
         bekle = 60
