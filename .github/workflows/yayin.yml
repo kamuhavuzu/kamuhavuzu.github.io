@@ -10,12 +10,7 @@ on:
         description: "buyuk | yakinda | aksam (bos = cron veya TR saatine gore)"
         required: false
         default: ""
-        type: choice
-        options:
-          - ""
-          - buyuk
-          - yakinda
-          - aksam
+        type: string
       dry:
         description: "Kuru deneme (Instagram/Facebook'a gonderme)"
         type: boolean
