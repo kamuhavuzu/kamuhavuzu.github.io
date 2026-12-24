@@ -231,6 +231,18 @@ def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
     except Exception as e:
         print("ntfy gonderilemedi:", e)
 
+def havuz_zamani_uygun(simdi, durum):
+    """Ortak havuz gonderileri de normal yayin saatine, gunluk limite ve araliga uyar."""
+    bugun = simdi.date().isoformat()
+    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun]
+    plan = durum.setdefault("plan", {})
+    if plan.get("gun") != bugun or not plan.get("sonraki"):
+        ilk = simdi.replace(hour=ACILIS, minute=0, second=0) + datetime.timedelta(minutes=random.randint(0, 180))
+        plan.update(gun=bugun, sonraki=ilk.isoformat(timespec="minutes"))
+    return (ACILIS <= simdi.hour < KAPANIS and len(bugunku) < GUNLUK_EN_FAZLA
+            and simdi >= datetime.datetime.fromisoformat(plan["sonraki"]))
+
+
 def plan_yap(dry):
     """Simdi paylasim yapilacak mi? Yapilacaksa yayin/son.json yazar."""
     son_yol = os.path.join(ROOT, "yayin", "son.json")
@@ -244,41 +256,46 @@ def plan_yap(dry):
         del yay[k]
     # ChatGPT/Claude ortak havuzu: bekleyen gonderiler otomatik ilanlardan once gelir.
     bekleyen = os.path.join(ROOT, "yayin", "havuz", "bekleyen")
-    for dosya in sorted(glob.glob(os.path.join(bekleyen, "*.json"))):
-        try:
-            item = yukle_json(dosya, {})
-            gerekli = ("id", "image", "caption", "source_url")
-            if not all(item.get(k) for k in gerekli) or item.get("source_verified") is not True or item.get("status", "beklemede") != "beklemede":
-                continue
-            kaynak = os.path.realpath(os.path.join(ROOT, item["image"]))
-            if os.path.commonpath([ROOT, kaynak]) != ROOT or not os.path.isfile(kaynak):
-                print("havuz gorseli yok veya guvenli yol disinda:", dosya)
-                continue
-            if os.path.splitext(kaynak)[1].lower() not in (".jpg", ".jpeg", ".png", ".webp"):
-                print("havuz gorsel turu desteklenmiyor:", dosya)
-                continue
-            if os.path.getsize(kaynak) > 8 * 1024 * 1024:
-                print("havuz gorseli 8 MB sinirini asiyor:", dosya)
-                continue
-            if not str(item["source_url"]).startswith("https://"):
-                print("havuz kaynagi HTTPS olmali:", dosya)
+    if dry or havuz_zamani_uygun(simdi, durum):
+      for dosya in sorted(glob.glob(os.path.join(bekleyen, "*.json"))):
+          try:
+              item = yukle_json(dosya, {})
+              gerekli = ("id", "image", "caption", "source_url")
+              if not all(item.get(k) for k in gerekli) or item.get("source_verified") is not True or item.get("status", "beklemede") != "beklemede":
+                  continue
+              kaynak = os.path.realpath(os.path.join(ROOT, item["image"]))
+              if os.path.commonpath([ROOT, kaynak]) != ROOT or not os.path.isfile(kaynak):
+                  print("havuz gorseli yok veya guvenli yol disinda:", dosya)
+                  continue
+              if os.path.splitext(kaynak)[1].lower() not in (".jpg", ".jpeg", ".png", ".webp"):
+                  print("havuz gorsel turu desteklenmiyor:", dosya)
+                  continue
+              if os.path.getsize(kaynak) > 8 * 1024 * 1024:
+                  print("havuz gorseli 8 MB sinirini asiyor:", dosya)
+                  continue
+              if not str(item["source_url"]).startswith("https://"):
+                  print("havuz kaynagi HTTPS olmali:", dosya)
+                  continue
+              havuz_post_id = "havuz-" + re.sub(r"[^a-zA-Z0-9_-]", "", str(item["id"]))[:70]
+            if havuz_post_id in yay:
+                print("havuz kaydi daha once yayinlanmis, atlaniyor:", item["id"])
                 continue
             aday = {
-                "id": "havuz-" + re.sub(r"[^a-zA-Z0-9_-]", "", str(item["id"]))[:70],
-                "kat": item.get("category", "genel"),
-                "tur": "havuz",
-                "kurum": item.get("institution", "KamuHavuzu"),
-                "baslik": item.get("title", "KamuHavuzu duyurusu"),
-                "caption": item["caption"],
-                "havuz_gorsel": item["image"],
-                "havuz_dosya": os.path.relpath(dosya, ROOT).replace(os.sep, "/"),
-                "havuz_id": item["id"]
-            }
-            yaz_json(son_yol, {"aday": aday, "havuz": True})
-            print("ortak havuzdan secildi:", aday["id"])
-            return
-        except Exception as e:
-            print("havuz dosyasi okunamadi:", dosya, str(e))
+                  "id": havuz_post_id,
+                  "kat": item.get("category", "genel"),
+                  "tur": "havuz",
+                  "kurum": item.get("institution", "KamuHavuzu"),
+                  "baslik": item.get("title", "KamuHavuzu duyurusu"),
+                  "caption": item["caption"],
+                  "havuz_gorsel": item["image"],
+                  "havuz_dosya": os.path.relpath(dosya, ROOT).replace(os.sep, "/"),
+                  "havuz_id": item["id"]
+              }
+              yaz_json(son_yol, {"aday": aday, "havuz": True})
+              print("ortak havuzdan secildi:", aday["id"])
+              return
+          except Exception as e:
+              print("havuz dosyasi okunamadi:", dosya, str(e))
     elle = os.path.join(ROOT, "yayin", "elle.json")      # eski ozel gonderi destegi
     if not dry and os.path.exists(elle):
         yaz_json(son_yol, {"aday": yukle_json(elle, {})})
