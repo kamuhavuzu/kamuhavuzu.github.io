@@ -87,8 +87,6 @@ jobs:
           path: ${{ steps.prepare.outputs.image_path }}
           if-no-files-found: error
           retention-days: 7
-          if-no-files-found: error
-          retention-days: 7
       - name: Gorseli depoya yaz (yalniz canli yayin)
         id: push
         if: steps.prepare.outputs.has_post == '1' && steps.slot.outputs.dry != 'true'
