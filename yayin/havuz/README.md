@@ -1,43 +1,25 @@
 # KamuHavuzu ortak Instagram gönderi havuzu
 
-Bu klasör, ChatGPT'nin hazırladığı görsel ve açıklamaların mevcut KamuHavuzu yayın motoru tarafından paylaşılabilmesi için kullanılır. Ayrı bir yayın sistemi değildir; mevcut Instagram/Facebook yayın akışı korunur.
-
-## Akış
-
-1. Hazır görsel `gorseller/` klasörüne eklenir.
-2. Aynı gönderinin JSON dosyası `bekleyen/` klasörüne eklenir.
-3. Mevcut `Otomatik paylasim` iş akışı çalıştığında bekleyen havuzu önce kontrol eder.
-4. Görsel 1080×1350 JPEG biçimine dönüştürülür ve mevcut Meta yayın motoruna verilir.
-5. Instagram paylaşımı başarılı olursa JSON `yayinlanan/` klasörüne taşınır. Başarısız olursa bekleyen klasöründe kalır; otomatik olarak kaybolmaz.
-
-## Dosya yerleşimi
-
-```
-yayin/havuz/
-  README.md
-  sablon.json
-  gorseller/
-    <id>.jpg
-  bekleyen/
-    <id>.json
-  yayinlanan/
-    <id>.json
-```
+ChatGPT görsel ve açıklamayı hazırlar, mevcut "Otomatik paylasim" iş akışı yayınlar. Sistem kendi görselini üretmez.
 
 ## Gönderi ekleme
 
-- Görseli `gorseller/<id>.jpg` yoluna koy. JPG/JPEG, PNG ve WEBP kabul edilir; en fazla 8 MB.
-- JSON'u `bekleyen/<id>.json` yoluna koy.
-- `id` benzersiz ve dosya adlarıyla uyumlu olmalı.
-- `source_url` resmî duyuru/başvuru sayfasının HTTPS adresi olmalı.
-- `source_verified` yalnızca kaynak gerçekten kontrol edildiyse `true` olmalı. Bu alan olmadan gönderi yayın kuyruğuna alınmaz.
-- Açıklama, kurum ve tarih bilgileri kaynakla karşılaştırılmalı; belirsiz kontenjan veya şart yazılmamalı.
-- Reels otomatik üretilmez. Bu havuz fotoğraf gönderileri içindir.
+Her gönderi için `main` dalına ayrı bir PR açılır. **PR'ı site sahibinin birleştirmesi onaydır.** PR yalnızca iki dosya içerir:
 
-## Güvenlik ve yayın davranışı
+- `gorseller/<id>.jpg`: 1080×1350 JPEG, en fazla 8 MB
+- `bekleyen/<id>.json`: alanlar `sablon.json` ile aynı
 
-- Havuz yalnızca `status: "beklemede"` kayıtlarını işler.
-- Kaynak bağlantısı, görsel yolu, dosya türü ve dosya boyutu kontrol edilir.
-- Instagram yayını başarılı olmadan kayıt `yayinlanan/` klasörüne taşınmaz.
-- `workflow_dispatch` deneme modu açıkken gerçek paylaşım yapılmaz.
-- Bu entegrasyon ana sitedeki ilan toplama koduna dokunmaz.
+Kurallar: `id` yalnız harf, rakam, `-` `_`; `source_url` resmî HTTPS adresi; `source_verified` yalnız kaynak kontrol edildiyse `true`;
+`institution` resmî kurum adı; `kadro` sayı (bilinmiyorsa 0); en fazla 5 etiket. Reels yok.
+
+## Yayın
+
+09:00–22:00 (TR), günde en fazla 5, gönderiler arasında 120–200 dakika. Dosya adı sırasıyla paylaşılır.
+
+## Sonuç
+
+- `yayinlanan/`: paylaşıldı
+- `bekleyen/`: sırada
+- `hatali/`: reddedildi veya yayınlanamadı; nedeni `hata` alanında. Kendiliğinden yeniden denenmez.
+  Düzelttikten sonra `status: "beklemede"` yapıp `bekleyen/` klasörüne geri taşıyın.
+  "Sonucu belirsiz" hatasında önce Instagram'ı kontrol edin.
