@@ -9,7 +9,9 @@ DURUM = os.path.join(ROOT, "yayin", "durum.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "kamuhavuzu/kamuhavuzu.github.io")
 TOKEN = os.environ.get("IG_TOKEN", "")
 IGID = os.environ.get("IG_USER_ID", "")
-NTFY = os.environ.get("NTFY_TOPIC", "")\nFB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")\nFB_PAGE_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "")
+NTFY = os.environ.get("NTFY_TOPIC", "")
+FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+FB_PAGE_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "")
 
 def tr_now():
     return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=3)
