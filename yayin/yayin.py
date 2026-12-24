@@ -310,10 +310,18 @@ def devam():
     pid, hata = yayinla(url, son["caption"])
     durum = json.load(open(DURUM)) if os.path.exists(DURUM) else {"yayinlanan": {}}
     if pid:
-        durum["yayinlanan"][son["id"]] = {"tarih": tr_now().date().isoformat(), "post": pid}
+        fb_pid, fb_hata = facebook_sayfa_yayinla(url, son["caption"])
+        kayit = {"tarih": tr_now().date().isoformat(), "post": pid}
+        if fb_pid:
+            kayit["facebook_post"] = fb_pid
+        durum["yayinlanan"][son["id"]] = kayit
         json.dump(durum, open(DURUM, "w"), indent=1)
-        ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\n")[0] + "\n\nInstagram'da yayında.", 3, "white_check_mark")
-        print("yayinlandi", pid)
+        ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\\n")[0] + "\\n\\nInstagram'da yayında.", 3, "white_check_mark")
+        if fb_hata:
+            ntfy("⚠️ Facebook paylaşımı başarısız", fb_hata, 4, "warning")
+        print("Instagram yayınlandı", pid)
+        if fb_pid:
+            print("Facebook sayfasında yayınlandı", fb_pid)
     else:
         ntfy("❌ Paylaşım başarısız", "Hata: %s\nToken süresi/izin sorunu olabilir." % hata, 5, "x")
         print("HATA", hata)
