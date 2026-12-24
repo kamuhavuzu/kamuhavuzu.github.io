@@ -71,15 +71,22 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           python3 yayin/yayin.py "${{ steps.slot.outputs.slot }}" ${{ steps.slot.outputs.dry == 'true' && '--dry' || '' }}
-          if [ -f yayin/son.json ]; then echo "has_post=1" >> "$GITHUB_OUTPUT"; else echo "has_post=0" >> "$GITHUB_OUTPUT"; fi
+          if [ -f yayin/son.json ]; then
+            IMAGE_PATH="yayin/gorsel/$(python3 -c 'import json; print(json.load(open("yayin/son.json"))["gorsel"].split("/")[-1])')"
+            test -f "$IMAGE_PATH"
+            echo "has_post=1" >> "$GITHUB_OUTPUT"
+            echo "image_path=$IMAGE_PATH" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_post=0" >> "$GITHUB_OUTPUT"
+          fi
       - name: Kuru deneme gorselini ve aciklamasini artifact olarak sun
         if: always() && steps.slot.outputs.dry == 'true' && steps.prepare.outputs.has_post == '1'
         uses: actions/upload-artifact@v4
         with:
           name: kamuhavuzu-instagram-onizleme
-          path: |
-            yayin/son.json
-            yayin/gorsel/*.jpg
+          path: ${{ steps.prepare.outputs.image_path }}
+          if-no-files-found: error
+          retention-days: 7
           if-no-files-found: error
           retention-days: 7
       - name: Gorseli depoya yaz (yalniz canli yayin)
@@ -88,11 +95,22 @@ jobs:
         run: |
           git config user.name "kamuhavuzu-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add yayin/son.json yayin/gorsel/*.jpg
+          git add yayin/son.json "${{ steps.prepare.outputs.image_path }}"
           git diff --cached --quiet && { echo "Gorsel degisikligi yok"; exit 1; }
           git commit -m "KamuHavuzu yayin gorseli"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          pushed=0
+          for i in 1 2 3 4 5; do
+            echo "Gorsel push denemesi $i/5"
+            if git pull --rebase -q origin main && git push -q origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            sleep 6
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "HATA: Gorsel 5 denemede depoya push edilemedi."
+            exit 1
+          fi
           echo "var=1" >> "$GITHUB_OUTPUT"
       - name: Instagram ve Facebook sayfasinda yayinla
         if: steps.push.outputs.var == '1'
@@ -111,5 +129,16 @@ jobs:
           git add yayin/durum.json
           git diff --cached --quiet && exit 0
           git commit -m "KamuHavuzu paylasim durumu"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          pushed=0
+          for i in 1 2 3 4 5; do
+            echo "Paylasim durumu push denemesi $i/5"
+            if git pull --rebase -q origin main && git push -q origin HEAD:main; then
+              pushed=1
+              break
+            fi
+            sleep 6
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "HATA: Paylasim durumu 5 denemede kaydedilemedi."
+            exit 1
+          fi
