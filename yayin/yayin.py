@@ -9,7 +9,7 @@ DURUM = os.path.join(ROOT, "yayin", "durum.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "kamuhavuzu/kamuhavuzu.github.io")
 TOKEN = os.environ.get("IG_TOKEN", "")
 IGID = os.environ.get("IG_USER_ID", "")
-NTFY = os.environ.get("NTFY_TOPIC", "")
+NTFY = os.environ.get("NTFY_TOPIC", "")\nFB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")\nFB_PAGE_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "")
 
 def tr_now():
     return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=3)
@@ -129,7 +129,58 @@ def sec(slot, havuz, bugun, yayinlanan):
             return r
     return None
 
-def render(a, cikti):
+
+def commons_fotograf(a):
+    """Wikimedia Commons'tan lisansi acik ve metaverisi dogrulanabilir foto indirir."""
+    kurum = tr_lower(a.get("kurum", ""))
+    baslik = tr_lower(a.get("baslik", ""))
+    if any(k in kurum + " " + baslik for k in ("jandarma", "polis", "emniyet", "asker", "msb", "savunma")):
+        arama = "police training public service"
+    elif any(k in kurum + " " + baslik for k in ("üniversite", "universite", "akademi", "öğrenci", "ogrenci")):
+        arama = "university campus students"
+    elif any(k in kurum + " " + baslik for k in ("sağlık", "saglik", "hastane", "hemşire", "hemsire")):
+        arama = "hospital healthcare workers"
+    elif any(k in kurum + " " + baslik for k in ("belediye", "şehir", "sehir", "zabıta", "zabita")):
+        arama = "municipal public service workers"
+    elif a.get("sonuc"):
+        arama = "examination university students"
+    else:
+        arama = "public administration office workers"
+    api = "https://commons.wikimedia.org/w/api.php"
+    params = {"action":"query","generator":"search","gsrsearch":arama,"gsrnamespace":6,
+              "gsrlimit":20,"prop":"imageinfo","iiprop":"url|extmetadata",
+              "iiurlwidth":1400,"format":"json"}
+    try:
+        req=urllib.request.Request(api+"?"+urllib.parse.urlencode(params),
+            headers={"User-Agent":"KamuHavuzuPublisher/1.0 (public recruitment information; contact: kamuhavuzu.github.io)"})
+        with urllib.request.urlopen(req,timeout=25) as r: data=json.loads(r.read().decode("utf-8"))
+        pages=(data.get("query") or {}).get("pages") or {}
+        izinli=("cc0","public domain","cc by 4.0","cc by-sa 4.0","cc by 3.0","cc by-sa 3.0")
+        for page in pages.values():
+            info=(page.get("imageinfo") or [{}])[0]
+            meta=info.get("extmetadata") or {}
+            lic=re.sub(r"<[^>]+>"," ",(meta.get("LicenseShortName") or {}).get("value","")).strip()
+            if not any(x in lic.lower() for x in izinli): continue
+            url=info.get("thumburl") or info.get("url")
+            if not url: continue
+            req=urllib.request.Request(url,headers={"User-Agent":"KamuHavuzuPublisher/1.0"})
+            with urllib.request.urlopen(req,timeout=30) as r:
+                mime=r.headers.get_content_type()
+                raw=r.read(4_000_001)
+            if mime not in ("image/jpeg","image/png","image/webp") or len(raw)>4_000_000: continue
+            title=page.get("title","")
+            artist=re.sub(r"<[^>]+>"," ",(meta.get("Artist") or {}).get("value","")).strip()
+            artist=re.sub(r"\\s+"," ",artist)[:180] or "Belirtilmemiş"
+            licurl=(meta.get("LicenseUrl") or {}).get("value","")
+            filepage="https://commons.wikimedia.org/wiki/"+urllib.parse.quote(title.replace(" ","_"))
+            return {"data":"data:"+mime+";base64,"+base64.b64encode(raw).decode("ascii"),
+                    "credit":"Fotoğraf: "+artist+" / "+lic+" — "+filepage,
+                    "license_url":licurl,"file_page":filepage,"license":lic}
+    except Exception as e:
+        print("Commons fotograf aramasi basarisiz:",str(e)[:240])
+    return None
+
+\ndef render(a, cikti):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
     aday["bitis"] = a["bitis"]
@@ -182,7 +233,7 @@ def yayinla(img_url, caption):
         son = "yayin: %s" % p.get("error")
     return None, son
 
-def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
+def facebook_sayfa_yayinla(img_url, caption):\n    """Yalnizca Page ID ve Page Access Token tanimliysa Facebook sayfasina fotograf yollar."""\n    if not FB_PAGE_ID or not FB_PAGE_TOKEN:\n        print("Facebook sayfasi: FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN tanimli degil; atlandi.")\n        return None, None\n    r=http("https://graph.facebook.com/v23.0/%s/photos" % FB_PAGE_ID,\n           {"url":img_url,"caption":caption,"access_token":FB_PAGE_TOKEN})\n    if r.get("id"): return r["id"], None\n    return None, str(r.get("error") or "Facebook API yaniti gecersiz")[:400]\n\ndef ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
     if not NTFY:
         return
     body = json.dumps({"topic": NTFY, "title": baslik, "message": mesaj, "priority": oncelik, "tags": tags.split(",")}).encode()
