@@ -132,54 +132,40 @@ def sec(slot, havuz, bugun, yayinlanan):
     return None
 
 
-def commons_fotograf(a):
-    """Wikimedia Commons'tan lisansi acik ve metaverisi dogrulanabilir foto indirir."""
-    kurum = tr_lower(a.get("kurum", ""))
-    baslik = tr_lower(a.get("baslik", ""))
-    if any(k in kurum + " " + baslik for k in ("jandarma", "polis", "emniyet", "asker", "msb", "savunma")):
-        arama = "police training public service"
-    elif any(k in kurum + " " + baslik for k in ("üniversite", "universite", "akademi", "öğrenci", "ogrenci")):
-        arama = "university campus students"
-    elif any(k in kurum + " " + baslik for k in ("sağlık", "saglik", "hastane", "hemşire", "hemsire")):
-        arama = "hospital healthcare workers"
-    elif any(k in kurum + " " + baslik for k in ("belediye", "şehir", "sehir", "zabıta", "zabita")):
-        arama = "municipal public service workers"
-    elif a.get("sonuc"):
-        arama = "examination university students"
-    else:
-        arama = "public administration office workers"
-    api = "https://commons.wikimedia.org/w/api.php"
-    params = {"action":"query","generator":"search","gsrsearch":arama,"gsrnamespace":6,
-              "gsrlimit":20,"prop":"imageinfo","iiprop":"url|extmetadata",
-              "iiurlwidth":1400,"format":"json"}
+def onayli_fotograf(a):
+    """Yalnizca yayin/fotograf_havuzu.json icinde onaylanmis yerel fotograflari kullanir."""
+    havuz_yolu = os.path.join(ROOT, "yayin", "fotograf_havuzu.json")
     try:
-        req=urllib.request.Request(api+"?"+urllib.parse.urlencode(params),
-            headers={"User-Agent":"KamuHavuzuPublisher/1.0 (public recruitment information; contact: kamuhavuzu.github.io)"})
-        with urllib.request.urlopen(req,timeout=25) as r: data=json.loads(r.read().decode("utf-8"))
-        pages=(data.get("query") or {}).get("pages") or {}
-        izinli=("cc0","public domain","cc by 4.0","cc by-sa 4.0","cc by 3.0","cc by-sa 3.0")
-        for page in pages.values():
-            info=(page.get("imageinfo") or [{}])[0]
-            meta=info.get("extmetadata") or {}
-            lic=re.sub(r"<[^>]+>"," ",(meta.get("LicenseShortName") or {}).get("value","")).strip()
-            if not any(x in lic.lower() for x in izinli): continue
-            url=info.get("thumburl") or info.get("url")
-            if not url: continue
-            req=urllib.request.Request(url,headers={"User-Agent":"KamuHavuzuPublisher/1.0"})
-            with urllib.request.urlopen(req,timeout=30) as r:
-                mime=r.headers.get_content_type()
-                raw=r.read(4_000_001)
-            if mime not in ("image/jpeg","image/png","image/webp") or len(raw)>4_000_000: continue
-            title=page.get("title","")
-            artist=re.sub(r"<[^>]+>"," ",(meta.get("Artist") or {}).get("value","")).strip()
-            artist=re.sub(r"\s+"," ",artist)[:180] or "Belirtilmemiş"
-            licurl=(meta.get("LicenseUrl") or {}).get("value","")
-            filepage="https://commons.wikimedia.org/wiki/"+urllib.parse.quote(title.replace(" ","_"))
-            return {"data":"data:"+mime+";base64,"+base64.b64encode(raw).decode("ascii"),
-                    "credit":"Fotoğraf: "+artist+" / "+lic+" — "+filepage,
-                    "license_url":licurl,"file_page":filepage,"license":lic}
-    except Exception as e:
-        print("Commons fotograf aramasi basarisiz:",str(e)[:240])
+        havuz = json.load(open(havuz_yolu, encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print("Onayli fotograf havuzu okunamadi; fotograf kullanilmiyor:", str(e)[:180])
+        return None
+    kategori = tr_lower(a.get("kat", ""))
+    for item in havuz.get("photos", []):
+        if kategori not in [tr_lower(x) for x in item.get("categories", [])]:
+            continue
+        goreli = item.get("file", "")
+        tam = os.path.realpath(os.path.join(ROOT, "yayin", "fotograflar", goreli))
+        kok = os.path.realpath(os.path.join(ROOT, "yayin", "fotograflar"))
+        if not tam.startswith(kok + os.sep) or not os.path.isfile(tam):
+            continue
+        try:
+            raw = open(tam, "rb").read()
+        except OSError:
+            continue
+        uzanti = os.path.splitext(tam)[1].lower()
+        mime = {".jpg":"image/jpeg", ".jpeg":"image/jpeg", ".png":"image/png", ".webp":"image/webp"}.get(uzanti)
+        if not mime or len(raw) > 4_000_000:
+            continue
+        if not all(item.get(k) for k in ("credit", "license", "source_url")):
+            continue
+        return {
+            "data": "data:" + mime + ";base64," + base64.b64encode(raw).decode("ascii"),
+            "credit": "Fotoğraf: " + item["credit"] + " / " + item["license"] + " — " + item["source_url"],
+            "license": item["license"],
+            "file": tam
+        }
+    print("Bu ilan kategorisi icin onaylanmis foto yok; fotograf eklenmeden tasarim uretiliyor.")
     return None
 
 
@@ -187,7 +173,7 @@ def render(a, cikti):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
     aday["bitis"] = a["bitis"]
-    foto = commons_fotograf(a)
+    foto = onayli_fotograf(a)
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 420, "height": 900})
