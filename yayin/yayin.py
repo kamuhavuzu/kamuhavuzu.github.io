@@ -186,12 +186,15 @@ def commons_fotograf(a):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
     aday["bitis"] = a["bitis"]
+    foto = commons_fotograf(a)
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 420, "height": 900})
         pg.route("**/api/**", lambda r: r.abort())
         pg.goto("file://" + os.path.join(ROOT, "yayin", "studio.html") + "?k=x")
         pg.wait_for_timeout(1500)
+        if foto:
+            pg.evaluate("(d)=>window.__setFoto(d)", foto["data"])
         pg.evaluate("Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 20px Poppins'),document.fonts.load('700 20px Poppins'),document.fonts.load('800 20px Poppins')])")
         if not pg.evaluate("document.fonts.check('100px Anton') && document.fonts.check('700 20px Poppins')"):
             raise RuntimeError("yazi tipleri yuklenemedi")
@@ -202,6 +205,10 @@ def commons_fotograf(a):
         data = pg.evaluate("document.getElementById('cv').toDataURL('image/jpeg',0.9)")
         b.close()
     open(cikti, "wb").write(base64.b64decode(data.split(",", 1)[1]))
+    if foto:
+        caption += "\\n\\n" + foto["credit"]
+    else:
+        print("Lisans kosullarini karsilayan foto bulunamadi; yapay/temsili fotograf eklenmedi.")
     return caption
 
 def http(url, data=None):
