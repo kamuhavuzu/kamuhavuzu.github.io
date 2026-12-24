@@ -170,7 +170,7 @@ def commons_fotograf(a):
             if mime not in ("image/jpeg","image/png","image/webp") or len(raw)>4_000_000: continue
             title=page.get("title","")
             artist=re.sub(r"<[^>]+>"," ",(meta.get("Artist") or {}).get("value","")).strip()
-            artist=re.sub(r"\\s+"," ",artist)[:180] or "Belirtilmemiş"
+            artist=re.sub(r"\s+"," ",artist)[:180] or "Belirtilmemiş"
             licurl=(meta.get("LicenseUrl") or {}).get("value","")
             filepage="https://commons.wikimedia.org/wiki/"+urllib.parse.quote(title.replace(" ","_"))
             return {"data":"data:"+mime+";base64,"+base64.b64encode(raw).decode("ascii"),
@@ -233,7 +233,19 @@ def yayinla(img_url, caption):
         son = "yayin: %s" % p.get("error")
     return None, son
 
-def facebook_sayfa_yayinla(img_url, caption):\n    """Yalnizca Page ID ve Page Access Token tanimliysa Facebook sayfasina fotograf yollar."""\n    if not FB_PAGE_ID or not FB_PAGE_TOKEN:\n        print("Facebook sayfasi: FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN tanimli degil; atlandi.")\n        return None, None\n    r=http("https://graph.facebook.com/v23.0/%s/photos" % FB_PAGE_ID,\n           {"url":img_url,"caption":caption,"access_token":FB_PAGE_TOKEN})\n    if r.get("id"): return r["id"], None\n    return None, str(r.get("error") or "Facebook API yaniti gecersiz")[:400]\n\ndef ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
+def facebook_sayfa_yayinla(img_url, caption):
+    """Yalnizca Page ID ve Page Access Token tanimliysa Facebook sayfasina fotograf yollar."""
+    if not FB_PAGE_ID or not FB_PAGE_TOKEN:
+        print("Facebook sayfasi: FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN tanimli degil; atlandi.")
+        return None, None
+    r = http("https://graph.facebook.com/v23.0/%s/photos" % FB_PAGE_ID,
+             {"url": img_url, "caption": caption, "access_token": FB_PAGE_TOKEN})
+    if r.get("id"):
+        return r["id"], None
+    return None, str(r.get("error") or "Facebook API yaniti gecersiz")[:400]
+
+
+def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
     if not NTFY:
         return
     body = json.dumps({"topic": NTFY, "title": baslik, "message": mesaj, "priority": oncelik, "tags": tags.split(",")}).encode()
