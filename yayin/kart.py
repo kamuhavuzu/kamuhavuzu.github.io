@@ -24,7 +24,7 @@ TANITIMLAR = [
     ("KamuHavuzu'nu ana ekranına ekle", ["Siteyi tarayıcıda aç", "Paylaş veya üç nokta menüsü", "Ana ekrana ekle"]),
     ("Favori ilanların ve takvimin", ["İlgilendiğin ilanı favorile", "Tarihleri takvimden izle", "Son günü kaçırma"]),
 ]
-ETIKET = "#kpss #osym #kamuilanlari #kamupersoneli #kamuhavuzu"
+ETIKET = "#KamuHavuzu #KamuPersonelAlımı #MemurAlımı #KPSS #ÖSYM #osym #PersonelAlımı #İşİlanları #Kamuİlanları"
 
 
 def tarih_yaz(iso):
@@ -67,24 +67,33 @@ def bilgiler(a):
     return out
 
 
+KAPANIS = ("🔎 Güncel kamu personel ilanlarını, başvuru şartlarını ve son başvuru tarihlerini tek yerde incelemek için:\n\n"
+           "🌐 kamuhavuzu.github.io\n\n"
+           "📌 Gönderiyi kaydetmeyi ve kamu personeli olmak isteyen arkadaşlarınızla paylaşmayı unutmayın!")
+
+
 def aciklama(a):
     kat = a["kat"]
     if kat == "anket":
-        sik = "\n".join("%s) %s" % (h, s) for h, s in zip("ABCD", a["maddeler"]))
-        return "%s\n\n%s\n\nCevabını yorumlara yaz, arkadaşını da etiketle.\n\n%s" % (a["baslik"], sik, ETIKET)
-    if kat in ("bilgi", "tanitim"):
-        m = "\n".join("✔ " + s for s in a["maddeler"])
-        soru = "Senin eklemek istediğin var mı? Yorumlara yaz." if kat == "bilgi" else "Ayrıntılar profildeki bağlantıda."
-        return "%s\n\n%s\n\n%s\nKaydet, arkadaşına gönder.\n\n%s" % (a["baslik"], m, soru, ETIKET)
-    if kat == "sonuc":
-        return ("%s sonuç duyurusu yayımlandı.\n%s\n\nResmî duyuru: %s\n\n"
-                "Sınava giren arkadaşını etiketle. Kaydet, sonra kontrol et.\n\n%s%s #sonuc"
-                % (a["kurum"], a["baslik"], a["resmi"], konu_etiketi(a), ETIKET))
-    ust = {"yakinda": "Başvurular yakında açılıyor.", "songun": "Son başvuru günü yaklaşıyor."}.get(kat, "Yeni ilan yayımlandı.")
-    satir = "\n".join("• %s: %s" % b for b in bilgiler(a))
-    return ("%s %s\n%s\n\n%s\n\nResmî ilan / başvuru: %s\nSite bağlantısı profilde.\n\n"
-            "Sence şartlar nasıl? Yorumlara yaz. Kaydet, başvuracak arkadaşına gönder.\n\n%s%s"
-            % (a["kurum"], "• " + ust, a["baslik"], satir, a["resmi"], konu_etiketi(a), ETIKET))
+        giris = "💭 " + a["baslik"]
+        govde = "\n".join("%s) %s" % (h, s) for h, s in zip("ABCD", a["maddeler"]))
+        soru = "💬 Cevabınızı yorumlara yazın 👇"
+    elif kat in ("bilgi", "tanitim"):
+        giris = "📢 " + a["baslik"]
+        govde = "\n".join("✅ " + s for s in a["maddeler"])
+        soru = "💬 Sizin eklemek istediğiniz bir şey var mı? Yorumlara yazın 👇"
+    elif kat == "sonuc":
+        giris = "📢 %s sonuç duyurusu yayımlandı!" % a["kurum"]
+        govde = "%s\n\n🔗 Resmî duyuru: %s" % (a["baslik"], a["resmi"])
+        soru = "💬 Sınava girdiniz mi? Yorumlara yazın 👇"
+    else:
+        ust = {"yakinda": "Başvurular yakında açılıyor, hazır olun!", "songun": "Son başvuru günü yaklaşıyor, kaçırmayın!",
+               "buyuk": "Büyük alım fırsatını kaçırmayın!"}.get(kat, "Yeni ilan yayımlandı, bu fırsatı kaçırmayın!")
+        giris = "📢 %s\n\n%s" % (ust, a["baslik"])
+        govde = "\n".join(["🏛️ Kurum: " + a["kurum"]] + ["▪️ %s: %s" % x for x in bilgiler(a)]
+                          + ["🔗 Resmî ilan / başvuru: " + a["resmi"]])
+        soru = "Peki siz bu ilana başvuracak mısınız? 👇\n\n💬 Yorumlara yazın."
+    return "\n\n".join([giris, govde, soru, KAPANIS, konu_etiketi(a) + ETIKET])
 
 
 def _uri(yol, mime):
