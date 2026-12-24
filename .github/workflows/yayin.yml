@@ -7,11 +7,17 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "buyuk | yakinda | aksam (bos = saate gore)"
+        description: "buyuk | yakinda | aksam (bos = cron veya TR saatine gore)"
         required: false
         default: ""
+        type: choice
+        options:
+          - ""
+          - buyuk
+          - yakinda
+          - aksam
       dry:
-        description: "Kuru deneme (Instagram'a gonderme)"
+        description: "Kuru deneme (Instagram/Facebook'a gonderme)"
         type: boolean
         default: true
 permissions:
@@ -22,62 +28,93 @@ concurrency:
 jobs:
   paylas:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Tarayici kur
+      - name: Tarayici ve bagimliliklari kur
         run: |
           pip install playwright
           playwright install --with-deps chromium
-      - name: Ilan sec ve gorsel uret
+      - name: Slotu cron tetikleyicisinden belirle
+        id: slot
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_SLOT: ${{ inputs.slot }}
+          INPUT_DRY: ${{ inputs.dry }}
+        run: |
+          SLOT="$INPUT_SLOT"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            case "$EVENT_SCHEDULE" in
+              "0 6 * * *") SLOT=buyuk ;;
+              "0 11 * * *") SLOT=yakinda ;;
+              "0 17 * * *") SLOT=aksam ;;
+              *) echo "Bilinmeyen cron tetikleyicisi: $EVENT_SCHEDULE"; exit 1 ;;
+            esac
+          elif [ -z "$SLOT" ]; then
+            H=$(TZ=Europe/Istanbul date +%H)
+            if [ "$H" -lt 11 ]; then SLOT=buyuk; elif [ "$H" -lt 17 ]; then SLOT=yakinda; else SLOT=aksam; fi
+          fi
+          DRY=false
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_DRY" = "true" ]; then DRY=true; fi
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_DRY" = "false" ]; then DRY=false; fi
+          if [ "$DRY" != "true" ] && [ "${{ github.ref }}" != "refs/heads/main" ]; then
+            echo "Canli yayin yalnizca main dalinda calisabilir."; exit 1
+          fi
+          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+          echo "dry=$DRY" >> "$GITHUB_OUTPUT"
+          echo "Secilen slot=$SLOT dry=$DRY"
+      - name: Ilan sec, lisansli fotograf ve gorsel uret
+        id: prepare
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          DRY: ${{ github.event.inputs.dry || 'false' }}
-          SLOT_IN: ${{ github.event.inputs.slot }}
         run: |
-          H=$(date -u +%H)
-          SLOT="$SLOT_IN"
-          if [ -z "$SLOT" ]; then
-            if [ "$H" -lt 9 ]; then SLOT=buyuk; elif [ "$H" -lt 14 ]; then SLOT=yakinda; else SLOT=aksam; fi
-          fi
-          echo "slot=$SLOT dry=$DRY"
-          if [ "$DRY" = "true" ]; then python3 yayin/yayin.py "$SLOT" --dry; else python3 yayin/yayin.py "$SLOT"; fi
-      - name: Gorseli yayinla (push)
+          python3 yayin/yayin.py "${{ steps.slot.outputs.slot }}" ${{ steps.slot.outputs.dry == 'true' && '--dry' || '' }}
+          if [ -f yayin/son.json ]; then echo "has_post=1" >> "$GITHUB_OUTPUT"; else echo "has_post=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Kuru deneme gorselini ve aciklamasini artifact olarak sun
+        if: always() && steps.slot.outputs.dry == 'true' && steps.prepare.outputs.has_post == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kamuhavuzu-instagram-onizleme
+          path: |
+            yayin/son.json
+            yayin/gorsel/*.jpg
+          if-no-files-found: error
+          retention-days: 7
+      - name: Gorseli depoya yaz (yalniz canli yayin)
         id: push
+        if: steps.prepare.outputs.has_post == '1' && steps.slot.outputs.dry != 'true'
         run: |
-          if [ "${{ github.event.inputs.dry || 'false' }}" = "true" ]; then echo "Kuru deneme: depoya yazma ve Instagram yayini atlandi"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ ! -f yayin/son.json ]; then echo "ilan yok"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          echo "var=1" >> "$GITHUB_OUTPUT"
           git config user.name "kamuhavuzu-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add yayin
-          git diff --cached --quiet && exit 0
-          git commit -qm "Paylasim gorseli"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && break
-            sleep 6
-          done
-      - name: Instagram'a yayinla
-        if: steps.push.outputs.var == '1' && (github.event.inputs.dry || 'false') != 'true'
+          git add yayin/son.json yayin/gorsel/*.jpg
+          git diff --cached --quiet && { echo "Gorsel degisikligi yok"; exit 1; }
+          git commit -m "KamuHavuzu yayin gorseli"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "var=1" >> "$GITHUB_OUTPUT"
+      - name: Instagram ve Facebook sayfasinda yayinla
+        if: steps.push.outputs.var == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python3 yayin/yayin.py devam
-      - name: Durumu kaydet
+      - name: Paylasim durumunu kaydet
         if: always() && steps.push.outputs.var == '1'
         run: |
           git config user.name "kamuhavuzu-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add yayin/durum.json 2>/dev/null || true
+          git add yayin/durum.json
           git diff --cached --quiet && exit 0
-          git commit -qm "Paylasim durumu"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && break
-            sleep 6
-          done
+          git commit -m "KamuHavuzu paylasim durumu"
+          git pull --rebase origin main
+          git push origin HEAD:main
