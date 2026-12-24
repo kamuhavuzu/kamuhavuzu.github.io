@@ -272,7 +272,7 @@ def gorsel_uret():
     adi = "%s-%s-%s" % (bugun.isoformat(), a["kat"], re.sub(r"\W", "", a["id"]))
     os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
-    video = None if a["kat"] in ETKILESIM else yol[:-3] + "mp4"
+    video = None      # otomatik Reels kapali: Reels yalnizca kullanicinin gonderdigi sesle, elle hazirlanir
     caption = kart.ciz(a, yol, video=video)
     caption = a.get("caption") or caption
     # eski gorselleri temizle (dosya adindaki tarihe gore, 3 gunden eski)
