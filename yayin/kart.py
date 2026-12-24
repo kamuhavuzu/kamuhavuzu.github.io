@@ -5,19 +5,6 @@ KOK = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(KOK)
 AY = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
-# Ilan disi etkilesim icerikleri: goruse dayali sorular ve genel hatirlatmalar (tarih/sayi iddiasi yok)
-ANKETLER = [
-    ("KPSS'de seni en çok hangisi zorluyor?", ["Matematik", "Türkçe paragraf", "Tarih", "Coğrafya"]),
-    ("Kamuda çalışmak için önceliğin ne?", ["İş güvencesi", "Maaş", "Şehir", "Mesleğimi yapmak"]),
-    ("Ders çalışırken en verimli saatin hangisi?", ["Sabah erken", "Öğle", "Akşam", "Gece"]),
-    ("Atama için şehir değiştirir misin?", ["Her yere giderim", "Yakın şehirlere", "Büyükşehir olursa", "Kendi şehrim"]),
-    ("İlanları en çok nereden takip ediyorsun?", ["Instagram", "Resmî siteler", "Arkadaş çevresi", "Haber siteleri"]),
-]
-BILGILER = [
-    ("Başvurmadan önce 4 kontrol", ["Eğitim ve bölüm şartı", "KPSS puan türü ve taban", "Yaş ve özel şartlar", "Son başvuru günü ve saati"]),
-    ("Belgelerin hazır mı?", ["Mezuniyet belgesi", "KPSS sonuç belgesi", "İlanın istediği sertifikalar", "Güncel fotoğraf"]),
-    ("Sonuç açıklanınca ne yapmalı?", ["Sonucu resmî sayfadan doğrula", "Belge teslim tarihine bak", "Yedek listeyi takip et", "İtiraz süresini kontrol et"]),
-]
 TANITIMLAR = [
     ("Yeni ilanlardan haberin olsun", ["Siteyi aç", "Bildirim butonuna dokun", "Bildirimlere izin ver"]),
     ("Eğitim durumuna uygun ilanları gör", ["Siteyi aç", "Eğitim düzeyini seç", "Uygun ilanları incele"]),
@@ -78,14 +65,10 @@ KAPANIS = ("🔎 Güncel kamu personel ilanlarını, başvuru şartlarını ve s
 
 def aciklama(a):
     kat = a["kat"]
-    if kat == "anket":
-        giris = "💭 " + a["baslik"]
-        govde = "\n".join("%s) %s" % (h, s) for h, s in zip("ABCD", a["maddeler"]))
-        soru = "💬 Cevabınızı yorumlara yazın 👇"
-    elif kat in ("bilgi", "tanitim"):
+    if kat in ("bilgi", "tanitim"):
         giris = "📢 " + a["baslik"]
         govde = "\n".join("✅ " + s for s in a["maddeler"])
-        soru = "💬 Sizin eklemek istediğiniz bir şey var mı? Yorumlara yazın 👇"
+        soru = "💬 Sorunuz varsa yorumlara yazın 👇"
     elif kat == "sonuc":
         giris = "📢 %s sonuç duyurusu yayımlandı!" % a["kurum"]
         govde = "%s\n\n🔗 Resmî duyuru: %s" % (a["baslik"], a["resmi"])
@@ -154,12 +137,8 @@ def sayfa(a, tema):
     kat = a["kat"]
     degisken = ":root{" + "".join("--%s:%s;" % p for p in zip(("bg", "fg", "v", "vy", "v2", "kb", "kf"), TEMALAR[tema])) + "}"
     rozet = {"yakinda": "YAKINDA AÇILIYOR", "songun": "SON GÜNLER", "sonuc": "SONUÇ", "buyuk": "BÜYÜK ALIM",
-             "genel": "YENİ İLAN", "anket": "SEN NE DERSİN?", "bilgi": "KAYDET", "tanitim": "BİLİYOR MUSUN?"}[kat]
-    if kat == "anket":
-        orta = "<h1>%s</h1>" % e(buyuk_harf(a["baslik"])) + "".join(
-            "<div class=sik><i>%s</i>%s</div>" % (h, e(s)) for h, s in zip("ABCD", a["maddeler"]))
-        cta = "Cevabını yorumlara yaz"
-    elif kat in ("bilgi", "tanitim"):
+             "genel": "YENİ İLAN", "bilgi": "KAYDET", "tanitim": "BİLİYOR MUSUN?"}[kat]
+    if kat in ("bilgi", "tanitim"):
         orta = "<h1>%s</h1>" % e(buyuk_harf(a["baslik"])) + "".join(
             "<div class=sik><i>%d</i>%s</div>" % (i, e(s)) for i, s in enumerate(a["maddeler"], 1))
         cta = "Kaydet · Arkadaşına gönder"

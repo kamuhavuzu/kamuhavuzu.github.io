@@ -169,29 +169,23 @@ def karar(simdi, durum, grup, zorla=False, rnd=random):
             return None
         if simdi < datetime.datetime.fromisoformat(plan["sonraki"]):
             return None
-    # ilan disi icerik: gunde en fazla bir tane, ilanlarin arasina karisir
-    etkilesim_var = any(v.get("tur") in ETKILESIM for v in bugunku)
     if grup:
         turler = [t for t in grup if t != plan.get("son_tur")] or list(grup)
-        if bugunku and not etkilesim_var and rnd.random() < 0.3:
-            return etkilesim(plan, bugun)
         tur = rnd.choice(sorted(turler))
         return dict(grup[tur][0], tur=tur)
     if not bugunku and (zorla or simdi.hour >= TANITIM_SAATI):
-        return etkilesim(plan, bugun)
+        return etkilesim(plan, bugun)      # dolgu icerik yok: yalnizca site tanitimi
     return None
 
 
-ETKILESIM = ("anket", "bilgi", "tanitim")
+ETKILESIM = ("tanitim",)
 
 
 def etkilesim(plan, bugun):
-    """Sirayla anket, bilgi, site tanitimi."""
-    no = plan.get("etkilesim_no", 0)
-    kat = ETKILESIM[no % 3]
-    liste = {"anket": kart.ANKETLER, "bilgi": kart.BILGILER, "tanitim": kart.TANITIMLAR}[kat]
-    baslik, maddeler = liste[(no // 3) % len(liste)]
-    return {"id": "%s-%s" % (kat, bugun), "kat": kat, "tur": kat, "kurum": "KamuHavuzu",
+    """Paylasacak ilan yoksa site tanitimi."""
+    no = plan.get("tanitim_no", 0) % len(kart.TANITIMLAR)
+    baslik, maddeler = kart.TANITIMLAR[no]
+    return {"id": "tanitim-%s" % bugun, "kat": "tanitim", "tur": "tanitim", "kurum": "KamuHavuzu",
             "baslik": baslik, "maddeler": maddeler, "kadro": 0}
 
 
@@ -343,7 +337,7 @@ def devam():
         plan["son_tur"] = son["tur"]
         kayit["tur"] = son["tur"]
         if son["tur"] in ETKILESIM:
-            plan["etkilesim_no"] = plan.get("etkilesim_no", 0) + 1
+            plan["tanitim_no"] = plan.get("tanitim_no", 0) + 1
         bekle = random.randint(120, 200)
     else:
         bekle = 60
