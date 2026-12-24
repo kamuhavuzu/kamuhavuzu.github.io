@@ -10,6 +10,8 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "kamuhavuzu/kamuhavuzu.github.io")
 TOKEN = os.environ.get("IG_TOKEN", "")
 IGID = os.environ.get("IG_USER_ID", "")
 NTFY = os.environ.get("NTFY_TOPIC", "")
+FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+FB_PAGE_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "")
 
 def tr_now():
     return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=3)
@@ -129,16 +131,57 @@ def sec(slot, havuz, bugun, yayinlanan):
             return r
     return None
 
+
+def onayli_fotograf(a):
+    """Yalnizca yayin/fotograf_havuzu.json icinde onaylanmis yerel fotograflari kullanir."""
+    havuz_yolu = os.path.join(ROOT, "yayin", "fotograf_havuzu.json")
+    try:
+        havuz = json.load(open(havuz_yolu, encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print("Onayli fotograf havuzu okunamadi; fotograf kullanilmiyor:", str(e)[:180])
+        return None
+    kategori = tr_lower(a.get("kat", ""))
+    for item in havuz.get("photos", []):
+        if kategori not in [tr_lower(x) for x in item.get("categories", [])]:
+            continue
+        goreli = item.get("file", "")
+        tam = os.path.realpath(os.path.join(ROOT, "yayin", "fotograflar", goreli))
+        kok = os.path.realpath(os.path.join(ROOT, "yayin", "fotograflar"))
+        if not tam.startswith(kok + os.sep) or not os.path.isfile(tam):
+            continue
+        try:
+            raw = open(tam, "rb").read()
+        except OSError:
+            continue
+        uzanti = os.path.splitext(tam)[1].lower()
+        mime = {".jpg":"image/jpeg", ".jpeg":"image/jpeg", ".png":"image/png", ".webp":"image/webp"}.get(uzanti)
+        if not mime or len(raw) > 4_000_000:
+            continue
+        if not all(item.get(k) for k in ("credit", "license", "source_url")):
+            continue
+        return {
+            "data": "data:" + mime + ";base64," + base64.b64encode(raw).decode("ascii"),
+            "credit": "Fotoğraf: " + item["credit"] + " / " + item["license"] + " — " + item["source_url"],
+            "license": item["license"],
+            "file": tam
+        }
+    print("Bu ilan kategorisi icin onaylanmis foto yok; fotograf eklenmeden tasarim uretiliyor.")
+    return None
+
+
 def render(a, cikti):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
     aday["bitis"] = a["bitis"]
+    foto = onayli_fotograf(a)
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 420, "height": 900})
         pg.route("**/api/**", lambda r: r.abort())
         pg.goto("file://" + os.path.join(ROOT, "yayin", "studio.html") + "?k=x")
         pg.wait_for_timeout(1500)
+        if foto:
+            pg.evaluate("(d)=>window.__setFoto(d)", foto["data"])
         pg.evaluate("Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 20px Poppins'),document.fonts.load('700 20px Poppins'),document.fonts.load('800 20px Poppins')])")
         if not pg.evaluate("document.fonts.check('100px Anton') && document.fonts.check('700 20px Poppins')"):
             raise RuntimeError("yazi tipleri yuklenemedi")
@@ -149,6 +192,10 @@ def render(a, cikti):
         data = pg.evaluate("document.getElementById('cv').toDataURL('image/jpeg',0.9)")
         b.close()
     open(cikti, "wb").write(base64.b64decode(data.split(",", 1)[1]))
+    if foto:
+        caption += "\n\n" + foto["credit"]
+    else:
+        print("Lisans kosullarini karsilayan foto bulunamadi; yapay/temsili fotograf eklenmedi.")
     return caption
 
 def http(url, data=None):
@@ -181,6 +228,18 @@ def yayinla(img_url, caption):
             return p["id"], None
         son = "yayin: %s" % p.get("error")
     return None, son
+
+def facebook_sayfa_yayinla(img_url, caption):
+    """Yalnizca Page ID ve Page Access Token tanimliysa Facebook sayfasina fotograf yollar."""
+    if not FB_PAGE_ID or not FB_PAGE_TOKEN:
+        print("Facebook sayfasi: FB_PAGE_ID / FB_PAGE_ACCESS_TOKEN tanimli degil; atlandi.")
+        return None, None
+    r = http("https://graph.facebook.com/v23.0/%s/photos" % FB_PAGE_ID,
+             {"url": img_url, "caption": caption, "access_token": FB_PAGE_TOKEN})
+    if r.get("id"):
+        return r["id"], None
+    return None, str(r.get("error") or "Facebook API yaniti gecersiz")[:400]
+
 
 def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
     if not NTFY:
@@ -237,10 +296,18 @@ def devam():
     pid, hata = yayinla(url, son["caption"])
     durum = json.load(open(DURUM)) if os.path.exists(DURUM) else {"yayinlanan": {}}
     if pid:
-        durum["yayinlanan"][son["id"]] = {"tarih": tr_now().date().isoformat(), "post": pid}
+        fb_pid, fb_hata = facebook_sayfa_yayinla(url, son["caption"])
+        kayit = {"tarih": tr_now().date().isoformat(), "post": pid}
+        if fb_pid:
+            kayit["facebook_post"] = fb_pid
+        durum["yayinlanan"][son["id"]] = kayit
         json.dump(durum, open(DURUM, "w"), indent=1)
         ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\n")[0] + "\n\nInstagram'da yayında.", 3, "white_check_mark")
-        print("yayinlandi", pid)
+        if fb_hata:
+            ntfy("⚠️ Facebook paylaşımı başarısız", fb_hata, 4, "warning")
+        print("Instagram yayınlandı", pid)
+        if fb_pid:
+            print("Facebook sayfasında yayınlandı", fb_pid)
     else:
         ntfy("❌ Paylaşım başarısız", "Hata: %s\nToken süresi/izin sorunu olabilir." % hata, 5, "x")
         print("HATA", hata)
