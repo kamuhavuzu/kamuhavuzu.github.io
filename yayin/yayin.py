@@ -248,7 +248,7 @@ def plan_yap(dry):
         try:
             item = yukle_json(dosya, {})
             gerekli = ("id", "image", "caption", "source_url")
-            if not all(item.get(k) for k in gerekli) or item.get("status", "beklemede") != "beklemede":
+            if not all(item.get(k) for k in gerekli) or item.get("source_verified") is not True or item.get("status", "beklemede") != "beklemede":
                 continue
             kaynak = os.path.realpath(os.path.join(ROOT, item["image"]))
             if os.path.commonpath([ROOT, kaynak]) != ROOT or not os.path.isfile(kaynak):
