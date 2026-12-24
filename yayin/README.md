@@ -1,7 +1,7 @@
 # KamuHavuzu yayın motoru — fotoğraf lisans politikası
 
-Yayın motoru yalnızca Wikimedia Commons üzerinden CC0, kamu malı, CC BY ve CC BY-SA lisanslı görselleri kabul eder. Lisans ve sanatçı bilgisi gönderi açıklamasına eklenir. Lisansı doğrulanamayan görseller kullanılmaz; yapay görseller gerçek olay fotoğrafı gibi sunulmaz.
+Yayın motoru yalnızca Onaylı fotoğraf havuzundan (yayin/fotograf_havuzu.json) kategoriye uygun yerel fotoğraflar kullanılır. Havuz şu anda boştur; kullanıcı onayı gelene kadar tasarım fotoğraf eklemeden üretilir.
 
-Dry denemeler Instagram/Facebook'a gönderilmez ve ana dala yazılmaz. Görsel ve açıklama GitHub Actions artifact'ı olarak 7 gün saklanır.
+Dry denemeler Instagram/Facebook'a gönderilmez ve ana dala yazılmaz. Yalnızca o çalıştırmada yeni üretilen JPG, GitHub Actions artifact'ı olarak 7 gün saklanır; eski görseller ve son.json artifact'a eklenmez.
 
 Facebook sayfa yayını isteğe bağlıdır. Bunun için GitHub Secrets'a FB_PAGE_ID ve FB_PAGE_ACCESS_TOKEN eklenmelidir. Mevcut IG_TOKEN, IG_USER_ID ve NTFY_TOPIC değerlerine dokunulmaz.
