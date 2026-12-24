@@ -182,7 +182,8 @@ def commons_fotograf(a):
         print("Commons fotograf aramasi basarisiz:",str(e)[:240])
     return None
 
-\ndef render(a, cikti):
+
+def render(a, cikti):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
     aday["bitis"] = a["bitis"]
@@ -206,7 +207,7 @@ def commons_fotograf(a):
         b.close()
     open(cikti, "wb").write(base64.b64decode(data.split(",", 1)[1]))
     if foto:
-        caption += "\\n\\n" + foto["credit"]
+        caption += "\n\n" + foto["credit"]
     else:
         print("Lisans kosullarini karsilayan foto bulunamadi; yapay/temsili fotograf eklenmedi.")
     return caption
