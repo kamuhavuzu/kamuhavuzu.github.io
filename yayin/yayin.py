@@ -242,7 +242,44 @@ def plan_yap(dry):
     yay = durum["yayinlanan"]
     for k in [k for k, v in yay.items() if (bugun - datetime.date.fromisoformat(v["tarih"])).days > 45]:
         del yay[k]
-    elle = os.path.join(ROOT, "yayin", "elle.json")      # onaylanmis ozel gonderi: beklemeden bir kez
+    # ChatGPT/Claude ortak havuzu: bekleyen gonderiler otomatik ilanlardan once gelir.
+    bekleyen = os.path.join(ROOT, "yayin", "havuz", "bekleyen")
+    for dosya in sorted(glob.glob(os.path.join(bekleyen, "*.json"))):
+        try:
+            item = yukle_json(dosya, {})
+            gerekli = ("id", "image", "caption", "source_url")
+            if not all(item.get(k) for k in gerekli) or item.get("status", "beklemede") != "beklemede":
+                continue
+            kaynak = os.path.realpath(os.path.join(ROOT, item["image"]))
+            if os.path.commonpath([ROOT, kaynak]) != ROOT or not os.path.isfile(kaynak):
+                print("havuz gorseli yok veya guvenli yol disinda:", dosya)
+                continue
+            if os.path.splitext(kaynak)[1].lower() not in (".jpg", ".jpeg", ".png", ".webp"):
+                print("havuz gorsel turu desteklenmiyor:", dosya)
+                continue
+            if os.path.getsize(kaynak) > 8 * 1024 * 1024:
+                print("havuz gorseli 8 MB sinirini asiyor:", dosya)
+                continue
+            if not str(item["source_url"]).startswith("https://"):
+                print("havuz kaynagi HTTPS olmali:", dosya)
+                continue
+            aday = {
+                "id": "havuz-" + re.sub(r"[^a-zA-Z0-9_-]", "", str(item["id"]))[:70],
+                "kat": item.get("category", "genel"),
+                "tur": "havuz",
+                "kurum": item.get("institution", "KamuHavuzu"),
+                "baslik": item.get("title", "KamuHavuzu duyurusu"),
+                "caption": item["caption"],
+                "havuz_gorsel": item["image"],
+                "havuz_dosya": os.path.relpath(dosya, ROOT).replace(os.sep, "/"),
+                "havuz_id": item["id"]
+            }
+            yaz_json(son_yol, {"aday": aday, "havuz": True})
+            print("ortak havuzdan secildi:", aday["id"])
+            return
+        except Exception as e:
+            print("havuz dosyasi okunamadi:", dosya, str(e))
+    elle = os.path.join(ROOT, "yayin", "elle.json")      # eski ozel gonderi destegi
     if not dry and os.path.exists(elle):
         yaz_json(son_yol, {"aday": yukle_json(elle, {})})
         os.remove(elle)
@@ -267,8 +304,26 @@ def plan_yap(dry):
 
 def gorsel_uret():
     son_yol = os.path.join(ROOT, "yayin", "son.json")
-    a = yukle_json(son_yol, {})["aday"]
+    plan = yukle_json(son_yol, {})
+    a = plan["aday"]
     bugun = tr_now().date()
+    if plan.get("havuz"):
+        kaynak = os.path.realpath(os.path.join(ROOT, a["havuz_gorsel"]))
+        if os.path.commonpath([ROOT, kaynak]) != ROOT or not os.path.isfile(kaynak):
+            raise RuntimeError("Ortak havuz gorseli bulunamadi veya guvenli yol disinda.")
+        adi = "%s-havuz-%s" % (bugun.isoformat(), re.sub(r"[^a-zA-Z0-9_-]", "", a["havuz_id"])[:60])
+        os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
+        hedef = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
+        import subprocess
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", kaynak, "-vf",
+                        "scale=1080:1350:force_original_aspect_ratio=increase,crop=1080:1350",
+                        "-frames:v", "1", "-q:v", "2", hedef], check=True)
+        son = {"id": a["id"], "kat": a["kat"], "tur": "havuz", "anahtar": a["havuz_id"],
+               "gorsel": "yayin/gorsel/%s.jpg" % adi, "video": "", "caption": a["caption"],
+               "havuz_dosya": a["havuz_dosya"]}
+        yaz_json(son_yol, son)
+        print(son["caption"])
+        return
     adi = "%s-%s-%s" % (bugun.isoformat(), a["kat"], re.sub(r"\W", "", a["id"]))
     os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
@@ -341,6 +396,20 @@ def devam():
         if fb:
             kayit["facebook"] = fb
         durum["yayinlanan"][son["id"]] = kayit
+        # Yalniz Instagram basarili oldugunda ortak kuyruktaki JSON'u yayinlanan'a tasi.
+        if son.get("havuz_dosya"):
+            kaynak_json = os.path.realpath(os.path.join(ROOT, son["havuz_dosya"]))
+            bekleyen_dir = os.path.realpath(os.path.join(ROOT, "yayin", "havuz", "bekleyen"))
+            if os.path.commonpath([bekleyen_dir, kaynak_json]) == bekleyen_dir and os.path.isfile(kaynak_json):
+                item = yukle_json(kaynak_json, {})
+                item["status"] = "yayinlandi"
+                item["published_at"] = simdi.isoformat(timespec="seconds")
+                item["instagram_post_id"] = pid
+                hedef_dir = os.path.join(ROOT, "yayin", "havuz", "yayinlanan")
+                os.makedirs(hedef_dir, exist_ok=True)
+                hedef_json = os.path.join(hedef_dir, os.path.basename(kaynak_json))
+                yaz_json(hedef_json, item)
+                os.remove(kaynak_json)
         plan["son_tur"] = son["tur"]
         kayit["tur"] = son["tur"]
         if son["tur"] in ETKILESIM:
