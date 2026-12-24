@@ -316,7 +316,7 @@ def devam():
             kayit["facebook_post"] = fb_pid
         durum["yayinlanan"][son["id"]] = kayit
         json.dump(durum, open(DURUM, "w"), indent=1)
-        ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\\n")[0] + "\\n\\nInstagram'da yayında.", 3, "white_check_mark")
+        ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\n")[0] + "\n\nInstagram'da yayında.", 3, "white_check_mark")
         if fb_hata:
             ntfy("⚠️ Facebook paylaşımı başarısız", fb_hata, 4, "warning")
         print("Instagram yayınlandı", pid)
