@@ -77,7 +77,7 @@ jobs:
       - name: Sonucu kaydet
         if: always() && env.DRY != 'true' && steps.yayinla.outcome != 'skipped'
         run: |
-          git add yayin/durum.json
+          git add -A yayin/durum.json yayin/havuz
           git diff --cached --quiet && exit 0
           git commit -qm "Paylasim durumu"
           for i in 1 2 3 4 5; do
