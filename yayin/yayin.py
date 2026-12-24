@@ -205,15 +205,17 @@ def http(url, data=None):
     except Exception as e:
         return {"error": str(e)}
 
-def yayinla(img_url, caption):
+def yayinla(img_url, caption, video_url=None):
     son = None
     for host in ("https://graph.facebook.com/v23.0", "https://graph.instagram.com/v23.0"):
-        r = http("%s/%s/media" % (host, IGID), {"image_url": img_url, "caption": caption, "access_token": TOKEN})
+        veri = {"image_url": img_url} if not video_url else \
+            {"media_type": "REELS", "video_url": video_url, "share_to_feed": "true"}
+        r = http("%s/%s/media" % (host, IGID), dict(veri, caption=caption, access_token=TOKEN))
         if "id" not in r:
             son = "%s: %s" % (host.split("//")[1].split("/")[0], r.get("error"))
             continue
         cid = r["id"]
-        for _ in range(20):
+        for _ in range(75 if video_url else 20):
             time.sleep(4)
             st = http("%s/%s?fields=status_code&access_token=%s" % (host, cid, urllib.parse.quote(TOKEN)))
             if st.get("status_code") == "FINISHED":
@@ -270,15 +272,30 @@ def gorsel_uret():
     adi = "%s-%s-%s" % (bugun.isoformat(), a["kat"], re.sub(r"\W", "", a["id"]))
     os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
-    caption = kart.ciz(a, yol)
+    video = None if a["kat"] in ETKILESIM else yol[:-3] + "mp4"
+    caption = kart.ciz(a, yol, video=video)
     # eski gorselleri temizle (dosya adindaki tarihe gore, 3 gunden eski)
-    for f in glob.glob(os.path.join(ROOT, "yayin", "gorsel", "*.jpg")):
+    for f in glob.glob(os.path.join(ROOT, "yayin", "gorsel", "*.*")):
         t = tarih(os.path.basename(f))
         if t and (bugun - t).days > 3:
             os.remove(f)
     yaz_json(son_yol, {"id": a["id"], "kat": a["kat"], "tur": a["tur"], "anahtar": anahtar(a),
-                       "gorsel": "yayin/gorsel/%s.jpg" % adi, "caption": caption})
+                       "gorsel": "yayin/gorsel/%s.jpg" % adi, "video": "yayin/gorsel/%s.mp4" % adi if video else "", "caption": caption})
     print(caption)
+
+
+def video_adresi(yol):
+    """Dogru dosya turuyle sunan site adresini bekler (yayina cikmasi birkac dakika surebilir)."""
+    adres = "https://kamuhavuzu.github.io/" + yol
+    for _ in range(60):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(adres, method="HEAD"), timeout=20) as r:
+                if r.status == 200 and r.headers.get_content_type() == "video/mp4":
+                    return adres
+        except Exception:
+            pass
+        time.sleep(10)
+    return None
 
 
 def facebook_yayinla(img_url, caption):
@@ -304,7 +321,16 @@ def devam():
                 break
         except Exception:
             time.sleep(5)
-    pid, hata = yayinla(url, son["caption"])
+    pid, hata = None, None
+    if son.get("video"):
+        vurl = video_adresi(son["video"])
+        if vurl:
+            pid, hata = yayinla(url, son["caption"], vurl)
+        if not pid:
+            print("Reels olmadi, fotograf olarak deneniyor:", hata or "video adresi acilmadi")
+            ntfy("⚠️ Reels yerine fotoğraf", str(hata or "video adresi açılmadı")[:300], 4, "warning")
+    if not pid:
+        pid, hata = yayinla(url, son["caption"])
     durum = yukle_json(DURUM, {"yayinlanan": {}})
     plan = durum.setdefault("plan", {})
     simdi = tr_now()

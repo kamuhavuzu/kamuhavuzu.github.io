@@ -1,5 +1,5 @@
 """Gonderi gorseli (1080x1350) ve aciklama metni. Yalniz ilanda bulunan bilgiyi yazar."""
-import base64, datetime, hashlib, html, os
+import base64, datetime, glob, hashlib, html, os, subprocess, tempfile
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(KOK)
@@ -169,7 +169,7 @@ def sayfa(a, tema):
             % (_fontlar(), degisken, CSS, logo, rozet, orta, cta))
 
 
-def ciz(a, cikti, tema=None):
+def ciz(a, cikti, tema=None, video=None):
     from playwright.sync_api import sync_playwright
     if tema is None:
         tema = int(hashlib.sha1(a["id"].encode()).hexdigest(), 16) % len(TEMALAR)
@@ -182,5 +182,37 @@ def ciz(a, cikti, tema=None):
         pg.evaluate("""()=>{const o=document.querySelector('.orta');let z=1;
           while(o.scrollHeight>o.clientHeight+1&&z>0.55){z-=0.03;o.style.zoom=z}}""")
         pg.screenshot(path=cikti, type="jpeg", quality=92)
+        if video:
+            video_yap(pg, a, TEMALAR[tema][0], video)
         b.close()
     return aciklama(a)
+
+
+def video_yap(pg, a, zemin, cikti, sure=9.0):
+    """Kartin parcalari sirayla belirir; 1080x1920 Reels, ozgun fon muzigi."""
+    n = pg.evaluate("""()=>{window.p=[...document.querySelectorAll('.orta>*'),document.querySelector('.cta')];
+        window.p.forEach(e=>e.style.visibility='hidden');return window.p.length}""")
+    with tempfile.TemporaryDirectory() as d:
+        kareler = []
+        for i in range(n + 1):
+            if i:
+                pg.evaluate("i=>window.p[i].style.visibility='visible'", i - 1)
+            kareler.append(os.path.join(d, "%d.png" % i))
+            pg.screenshot(path=kareler[-1])
+        gecis, adim = 0.35, 0.6                  # parcalar ilk saniyelerde gelir, sonra okunur
+        sureler = [adim + gecis] * n + [sure - adim * n]
+        komut = ["ffmpeg", "-y", "-loglevel", "error"]
+        for k, t in zip(kareler, sureler):
+            komut += ["-loop", "1", "-framerate", "30", "-t", "%.2f" % t, "-i", k]
+        muzikler = sorted(glob.glob(os.path.join(KOK, "muzik", "*.m4a")))
+        komut += ["-i", muzikler[int(hashlib.sha1(a["id"].encode()).hexdigest()[8:16], 16) % len(muzikler)]]
+        zincir, onceki = [], "0:v"
+        for i in range(1, n + 1):
+            zincir.append("[%s][%d:v]xfade=transition=fade:duration=%.2f:offset=%.2f[x%d]" % (onceki, i, gecis, adim * i, i))
+            onceki = "x%d" % i
+        zincir.append("[%s]pad=1080:1920:0:285:color=0x%s,format=yuv420p[v]" % (onceki, zemin[1:]))
+        zincir.append("[%d:a]afade=t=out:st=%.2f:d=1.2[s]" % (n + 1, sure - 1.2))
+        komut += ["-filter_complex", ";".join(zincir), "-map", "[v]", "-map", "[s]", "-t", str(sure), "-r", "30",
+                  "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+                  "-ac", "2", "-movflags", "+faststart", cikti]
+        subprocess.run(komut, check=True)
