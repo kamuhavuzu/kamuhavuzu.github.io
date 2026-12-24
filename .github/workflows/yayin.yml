@@ -1,17 +1,15 @@
 name: Otomatik paylasim
 on:
+  # "Ilan guncelleme" 15 dakikada bir calisir; GitHub zamanlayicisi geciktigi icin asil tetik odur.
+  workflow_run:
+    workflows: ["Ilan guncelleme"]
+    types: [completed]
   schedule:
-    - cron: "0 6 * * *"    # 09:00 TR - buyuk alim
-    - cron: "0 11 * * *"   # 14:00 TR - yakinda acilacak / son gun
-    - cron: "0 17 * * *"   # 20:00 TR - sonuc / aksam
+    - cron: "17 6-18 * * *"   # yedek: 09:17-21:17 TR
   workflow_dispatch:
     inputs:
-      slot:
-        description: "buyuk | yakinda | aksam (bos = saate gore)"
-        required: false
-        default: ""
       dry:
-        description: "Kuru deneme (Instagram'a gonderme)"
+        description: "Kuru deneme (hicbir yere gonderme, gorseli dosya olarak ver)"
         type: boolean
         default: true
 permissions:
@@ -23,6 +21,8 @@ jobs:
   paylas:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,54 +30,57 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Tarayici kur
+      - name: Paylasim zamani mi?
+        id: plan
+        run: |
+          if [ "$DRY" = "true" ]; then python3 yayin/yayin.py plan --dry; else python3 yayin/yayin.py plan; fi
+          if [ -f yayin/son.json ] && grep -q '"aday"' yayin/son.json; then echo "var=1" >> "$GITHUB_OUTPUT"; else echo "var=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Gorsel uret
+        if: steps.plan.outputs.var == '1'
         run: |
           pip install playwright
           playwright install --with-deps chromium
-      - name: Ilan sec ve gorsel uret
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          DRY: ${{ github.event.inputs.dry || 'false' }}
-          SLOT_IN: ${{ github.event.inputs.slot }}
-        run: |
-          H=$(date -u +%H)
-          SLOT="$SLOT_IN"
-          if [ -z "$SLOT" ]; then
-            if [ "$H" -lt 9 ]; then SLOT=buyuk; elif [ "$H" -lt 14 ]; then SLOT=yakinda; else SLOT=aksam; fi
-          fi
-          echo "slot=$SLOT dry=$DRY"
-          if [ "$DRY" = "true" ]; then python3 yayin/yayin.py "$SLOT" --dry; else python3 yayin/yayin.py "$SLOT"; fi
-      - name: Gorseli yayinla (push)
+          python3 yayin/yayin.py ciz
+      - name: Kuru deneme dosyasi
+        if: env.DRY == 'true' && steps.plan.outputs.var == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: onizleme
+          path: |
+            yayin/son.json
+            yayin/gorsel/*.jpg
+      - name: Gorseli ve durumu depoya yaz
         id: push
+        if: env.DRY != 'true'
         run: |
-          if [ "${{ github.event.inputs.dry || 'false' }}" = "true" ]; then echo "Kuru deneme: depoya yazma ve Instagram yayini atlandi"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ ! -f yayin/son.json ]; then echo "ilan yok"; echo "var=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          echo "var=1" >> "$GITHUB_OUTPUT"
           git config user.name "kamuhavuzu-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add yayin
+          git add -A yayin
           git diff --cached --quiet && exit 0
-          git commit -qm "Paylasim gorseli"
+          git commit -qm "Paylasim hazirligi"
           for i in 1 2 3 4 5; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && break
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
             sleep 6
           done
-      - name: Instagram'a yayinla
-        if: steps.push.outputs.var == '1' && (github.event.inputs.dry || 'false') != 'true'
+          echo "push basarisiz"; exit 1
+      - name: Yayinla
+        id: yayinla
+        if: env.DRY != 'true' && steps.plan.outputs.var == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python3 yayin/yayin.py devam
-      - name: Durumu kaydet
-        if: always() && steps.push.outputs.var == '1'
+      - name: Sonucu kaydet
+        if: always() && env.DRY != 'true' && steps.yayinla.outcome != 'skipped'
         run: |
-          git config user.name "kamuhavuzu-bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add yayin/durum.json 2>/dev/null || true
+          git add yayin/durum.json
           git diff --cached --quiet && exit 0
           git commit -qm "Paylasim durumu"
           for i in 1 2 3 4 5; do
-            git pull --rebase -q origin main && git push -q origin HEAD:main && break
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
             sleep 6
           done
+          exit 1

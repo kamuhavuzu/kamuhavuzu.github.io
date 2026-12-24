@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""KamuHavuzu otomatik Instagram paylasimi.
-Kullanim: yayin.py <slot: buyuk|yakinda|aksam> [--dry]
-Ilan secer, studio.html ile gorsel uretir, Instagram'a yayinlar, ntfy ile haber verir."""
-import json, os, re, sys, time, base64, datetime, urllib.request, urllib.parse, urllib.error, glob
+"""KamuHavuzu otomatik Instagram/Facebook paylasimi.
+Gunde en fazla 5 gonderi, 09:00-22:00 (TR) arasi karisik saat ve turde; yeni bir sey yoksa 1 site tanitimi.
+Kullanim: yayin.py plan [--dry] | ciz | devam"""
+import json, os, random, re, sys, time, base64, datetime, urllib.request, urllib.parse, urllib.error, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DURUM = os.path.join(ROOT, "yayin", "durum.json")
@@ -75,64 +75,122 @@ def adaylar(bugun):
         })
     return out
 
-def sec(slot, havuz, bugun, yayinlanan):
-    taze = [a for a in havuz if a["id"] not in yayinlanan]
-    aktif = [a for a in taze if not a["sonuc"] and (a["bitisD"] is None or a["bitisD"] >= bugun)]
+GORULEN = os.path.join(ROOT, "yayin", "gorulen.json")
+GUNLUK_EN_FAZLA = 5
+ACILIS, KAPANIS = 9, 22          # TR saati; bu aralik disinda paylasim yok
+TANITIM_SAATI = 17               # o gune kadar yeni bir sey cikmazsa tanitim
 
-    def yayin_penceresi(a):
-        # Normal akista en az 5 tam gun kalmis ilanlar.
-        # 3-4 gun kaldiysa yalnizca buyuk kontenjanli veya onemli kurum ilanlari.
-        # 0-2 gun kalan ilanlar normal akista feed’e alinmaz.
+TANITIMLAR = [
+    ("bildirim", "BİLDİRİM", "Yeni ilanlardan haberin olsun",
+     ["Zil — Sitede bildirimi aç", "Yeni ilanlar — Telefonuna gelsin", "Son gün — Kaçırmadan hatırla"]),
+    ("egitim", "SANA GÖRE", "Eğitim durumuna uygun ilanları gör",
+     ["Lise — Uygun ilanları süz", "Ön lisans — Uygun ilanları süz", "Lisans — Uygun ilanları süz"]),
+    ("anaekran", "UYGULAMA GİBİ", "KamuHavuzu'nu ana ekranına ekle",
+     ["Aç — Siteyi tarayıcıda aç", "Menü — Paylaş veya üç nokta", "Ekle — Ana ekrana ekle"]),
+    ("favori", "TAKİP ET", "Favorilerin ve takvimin elinin altında",
+     ["Favori — İlgilendiğin ilanı kaydet", "Takvim — Tarihleri takip et", "Hesap — İstersen aç"]),
+]
+
+
+def yukle_json(yol, yoksa):
+    return json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else yoksa
+
+
+def yaz_json(yol, veri):
+    with open(yol, "w", encoding="utf-8") as f:
+        json.dump(veri, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def anahtar(a):
+    return "%s|%s" % (tr_lower(a["kurum"]), a["kadro"] or tr_lower(a["baslik"]))
+
+
+def gorulen_guncelle(havuz, bugun):
+    """Ilanin ilk goruldugu gunu tutar. Ilk calismada mevcut ilanlar 'eski' sayilir."""
+    eski = yukle_json(GORULEN, None)
+    yeni = {a["id"]: ("" if eski is None else eski.get(a["id"], bugun.isoformat())) for a in havuz}
+    if eski:
+        for k, v in eski.items():      # kaynaktan gecici dusen ilan yeniden "yeni" olmasin
+            yeni.setdefault(k, v)
+    return yeni, yeni != eski
+
+
+def yeni_mi(a, gorulen, bugun):
+    t = tarih(gorulen.get(a["id"]))
+    return bool(t) and (bugun - t).days <= 1
+
+
+def gruplar(havuz, gorulen, bugun, yayinlanan):
+    """Paylasmaya deger ilanlar, turlerine gore; her grubun ilk elemani en onemlisi."""
+    eski_anahtar = {v.get("anahtar") for v in yayinlanan.values()}
+    taze = [a for a in havuz if a["id"] not in yayinlanan and anahtar(a) not in eski_anahtar]
+    g = {"yeni": [], "sonuc": [], "yakinda": [], "songun": []}
+    for a in taze:
+        b = tr_lower(a["baslik"])
+        if a["sonuc"]:
+            if yeni_mi(a, gorulen, bugun) and "sonuç" in b and not re.search(r"belge|evrak|tercih", b):
+                g["sonuc"].append(dict(a, kat="sonuc"))
+            continue
         if a["bitisD"] is None:
-            return False
+            continue
         kalan = (a["bitisD"] - bugun).days
-        return kalan >= 5 or (3 <= kalan <= 4 and (a["kadro"] >= 100 or a["bakanlik"]))
+        onemli = a["kadro"] >= 100 or a["bakanlik"]
+        acilacak = (a["basD"] - bugun).days if a["basD"] else 0
+        if kalan < 3 or (kalan < 5 and not onemli) or not (a["kadro"] >= 20 or a["bakanlik"]):
+            continue
+        if 1 <= acilacak <= 3:
+            g["yakinda"].append(dict(a, kat="yakinda"))
+        elif yeni_mi(a, gorulen, bugun):
+            g["yeni"].append(dict(a, kat="buyuk" if a["kadro"] >= 100 else "genel"))
+        elif kalan <= 4 and onemli:
+            g["songun"].append(dict(a, kat="songun"))
+    for liste in g.values():
+        liste.sort(key=lambda a: (-a["kadro"], a["id"]))
+    return {k: v for k, v in g.items() if v}
 
-    def buyuk():
-        c = [a for a in aktif if a["kadro"] >= 100 and yayin_penceresi(a)]
-        c.sort(key=lambda a: (-a["kadro"], a["bitisD"]))
-        return dict(c[0], kat="buyuk") if c else None
 
-    def songun():
-        # 3-4 gun kalan onemli ilanlar; 0-2 gun kalanlar feed’de paylasilmaz.
-        c = [a for a in aktif if a["bitisD"] is not None
-             and 3 <= (a["bitisD"] - bugun).days <= 4
-             and (a["kadro"] >= 100 or a["bakanlik"])]
-        c.sort(key=lambda a: (a["bitisD"], -a["kadro"]))
-        return dict(c[0], kat="songun") if c else None
-
-    def yakinda():
-        c = [a for a in aktif if a["basD"] and a["bitisD"]
-             and a["basD"] < a["bitisD"]
-             and 1 <= (a["basD"] - bugun).days <= 14
-             and yayin_penceresi(a)
-             and (a["kadro"] >= 20 or a["bakanlik"])]
-        c.sort(key=lambda a: (a["basD"], -a["kadro"]))
-        return dict(c[0], kat="yakinda") if c else None
-
-    def sonuc():
-        c = [a for a in taze if a["sonuc"] and "sonuç" in tr_lower(a["baslik"])
-             and not re.search(r"belge|evrak|tercih", tr_lower(a["baslik"]))]
-        c.sort(key=lambda a: -a["kadro"])
-        return dict(c[0], kat="sonuc") if c else None
-
-    def genel():
-        c = [a for a in aktif if a["kadro"] >= 20 and yayin_penceresi(a)]
-        c.sort(key=lambda a: -a["kadro"])
-        return dict(c[0], kat="buyuk" if c and c[0]["kadro"] >= 100 else "genel") if c else None
-
-    sira = {"buyuk": [buyuk, genel], "yakinda": [yakinda, songun, buyuk],
-            "aksam": [sonuc, buyuk, songun, genel]}[slot]
-    for f in sira:
-        r = f()
-        if r:
-            return r
+def karar(simdi, durum, grup, zorla=False, rnd=random):
+    """(secim | None) dondurur; durum["plan"] icindeki bir sonraki paylasim saatini yonetir."""
+    bugun = simdi.date().isoformat()
+    bugunku = [v for v in durum["yayinlanan"].values() if v.get("tarih") == bugun]
+    plan = durum.setdefault("plan", {})
+    if plan.get("gun") != bugun:
+        ilk = simdi.replace(hour=ACILIS, minute=0, second=0) + datetime.timedelta(minutes=rnd.randint(0, 180))
+        plan.update(gun=bugun, sonraki=ilk.isoformat(timespec="minutes"))
+    if not zorla:
+        if not ACILIS <= simdi.hour < KAPANIS or len(bugunku) >= GUNLUK_EN_FAZLA:
+            return None
+        if simdi < datetime.datetime.fromisoformat(plan["sonraki"]):
+            return None
+    if grup:
+        turler = [t for t in grup if t != plan.get("son_tur")] or list(grup)
+        tur = rnd.choice(sorted(turler))
+        return dict(grup[tur][0], tur=tur)
+    if not bugunku and (zorla or simdi.hour >= TANITIM_SAATI):
+        no = plan.get("tanitim_no", 0) % len(TANITIMLAR)
+        ad, ust, baslik, maddeler = TANITIMLAR[no]
+        return {"id": "tanitim-%s-%s" % (ad, bugun), "kat": "tanitim", "tur": "tanitim",
+                "kurum": "KamuHavuzu", "baslik": baslik, "ust": ust, "maddeler": maddeler, "kadro": 0}
     return None
+
+
+def tanitim_alanlari(a):
+    metin = ("Kamu ilanlarını tek tek aramaktan yoruldun mu?\n" + a["baslik"] + ".\n"
+             "Görmesini istediğin arkadaşına yolla, kaydetmeyi unutma.\nLink profilde.\n"
+             "#osym #kpss #kamuilanlari #kamupersoneli #kamuhavuzu")
+    return {"rozet": "KAMUHAVUZU", "dikkat": "BİLİYOR MUSUN?", "big": a["ust"], "alt1": "TEK ADRESTE TAKİP",
+            "band": up_tr(a["baslik"]), "k1b": "ÜCRETSİZ", "k1l": "Kullanım", "k2b": "TEK YER", "k2l": "Kamu ilanları",
+            "lbas": "NASIL YAPILIR?", "liste3": "\n".join(a["maddeler"]),
+            "uyari": "Başvuru şartlarını resmî ilandan kontrol et", "caption": metin}
+
+
+def up_tr(s):
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
 
 def render(a, cikti):
     from playwright.sync_api import sync_playwright
     aday = {k: v for k, v in a.items() if not k.endswith("D")}
-    aday["bitis"] = a["bitis"]
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 420, "height": 900})
@@ -142,10 +200,17 @@ def render(a, cikti):
         pg.evaluate("Promise.all([document.fonts.load('100px Anton'),document.fonts.load('600 20px Poppins'),document.fonts.load('700 20px Poppins'),document.fonts.load('800 20px Poppins')])")
         if not pg.evaluate("document.fonts.check('100px Anton') && document.fonts.check('700 20px Poppins')"):
             raise RuntimeError("yazi tipleri yuklenemedi")
-        pg.evaluate("a=>window.__sec(a)", aday)
-        pg.wait_for_timeout(800)
-        pg.evaluate("window.__ciz()")
-        caption = pg.evaluate("document.getElementById('caption').value")
+        if a["kat"] == "tanitim":
+            alan = tanitim_alanlari(a)
+            caption = alan.pop("caption")
+            pg.evaluate("o=>{for(const k in o)document.getElementById(k).value=o[k]}", alan)
+            pg.wait_for_timeout(800)
+            pg.evaluate("window.__ciz()")
+        else:
+            pg.evaluate("a=>window.__sec(a)", aday)
+            pg.wait_for_timeout(800)
+            pg.evaluate("window.__ciz()")
+            caption = pg.evaluate("document.getElementById('caption').value")
         data = pg.evaluate("document.getElementById('cv').toDataURL('image/jpeg',0.9)")
         b.close()
     open(cikti, "wb").write(base64.b64decode(data.split(",", 1)[1]))
@@ -191,42 +256,68 @@ def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
     except Exception as e:
         print("ntfy gonderilemedi:", e)
 
-def main():
+def plan_yap(dry):
+    """Simdi paylasim yapilacak mi? Yapilacaksa yayin/son.json yazar."""
     son_yol = os.path.join(ROOT, "yayin", "son.json")
     if os.path.exists(son_yol):
         os.remove(son_yol)
-    slot = sys.argv[1]
-    dry = "--dry" in sys.argv
-    bugun = tr_now().date()
-    durum = json.load(open(DURUM)) if os.path.exists(DURUM) else {"yayinlanan": {}}
+    simdi = tr_now()
+    bugun = simdi.date()
+    durum = yukle_json(DURUM, {"yayinlanan": {}})
     yay = durum["yayinlanan"]
     for k in [k for k, v in yay.items() if (bugun - datetime.date.fromisoformat(v["tarih"])).days > 45]:
         del yay[k]
-    a = sec(slot, adaylar(bugun), bugun, yay)
+    havuz = adaylar(bugun)
+    gorulen, degisti = gorulen_guncelle(havuz, bugun)
+    grup = gruplar(havuz, gorulen, bugun, yay)
+    a = karar(simdi, durum, grup, zorla=dry)
+    print("bekleyen:", {k: len(v) for k, v in grup.items()}, "| sonraki:", durum["plan"]["sonraki"])
+    if not dry:
+        if degisti:
+            yaz_json(GORULEN, gorulen)
+        yaz_json(DURUM, durum)
     if not a:
-        print("uygun ilan yok")
-        if not dry:
-            ntfy("ℹ️ Otomatik paylaşım atlandı", "Bu saat için güvenle paylaşılabilecek ilan bulunamadı (%s)." % slot)
+        print("su an paylasim yok")
         return
-    adi = "%s-%s-%s" % (bugun.isoformat(), slot, re.sub(r"\W", "", a["id"]))
+    a = {k: (v.isoformat() if isinstance(v, datetime.date) else v) for k, v in a.items()}
+    yaz_json(son_yol, {"aday": a})
+    print("secilen:", a["tur"], a["kurum"], "|", a["baslik"])
+
+
+def gorsel_uret():
+    son_yol = os.path.join(ROOT, "yayin", "son.json")
+    a = yukle_json(son_yol, {})["aday"]
+    bugun = tr_now().date()
+    adi = "%s-%s-%s" % (bugun.isoformat(), a["kat"], re.sub(r"\W", "", a["id"]))
     os.makedirs(os.path.join(ROOT, "yayin", "gorsel"), exist_ok=True)
     yol = os.path.join(ROOT, "yayin", "gorsel", adi + ".jpg")
     caption = render(a, yol)
-    # eski gorselleri temizle (3 gunden eski)
+    # eski gorselleri temizle (dosya adindaki tarihe gore, 3 gunden eski)
     for f in glob.glob(os.path.join(ROOT, "yayin", "gorsel", "*.jpg")):
-        if time.time() - os.path.getmtime(f) > 3 * 86400:
+        t = tarih(os.path.basename(f))
+        if t and (bugun - t).days > 3:
             os.remove(f)
-    print("secilen:", a["kat"], a["kurum"], "|", a["baslik"], "| kadro", a["kadro"])
+    yaz_json(son_yol, {"id": a["id"], "kat": a["kat"], "tur": a["tur"], "anahtar": anahtar(a),
+                       "gorsel": "yayin/gorsel/%s.jpg" % adi, "caption": caption})
     print(caption)
-    json.dump({"id": a["id"], "kat": a["kat"], "gorsel": "yayin/gorsel/%s.jpg" % adi, "caption": caption}, open(os.path.join(ROOT, "yayin", "son.json"), "w"), ensure_ascii=False)
-    if dry:
-        return
-    # gorselin herkese acik adrese ulasmasini beklemek icin: workflow once commit/push yapar, sonra --yayinla ile devam eder
-    print("HAZIR", adi)
+
+
+def facebook_yayinla(img_url, caption):
+    """FB_PAGE_ID ve FB_PAGE_ACCESS_TOKEN tanimliysa sayfaya da gonderir."""
+    sayfa, anahtari = os.environ.get("FB_PAGE_ID", ""), os.environ.get("FB_PAGE_ACCESS_TOKEN", "")
+    if not sayfa or not anahtari:
+        print("Facebook anahtari tanimli degil, atlandi")
+        return None
+    r = http("https://graph.facebook.com/v23.0/%s/photos" % sayfa,
+             {"url": img_url, "caption": caption, "access_token": anahtari})
+    if "id" not in r:
+        ntfy("⚠️ Facebook paylaşımı başarısız", str(r.get("error"))[:300], 4, "warning")
+    return r.get("id")
+
 
 def devam():
-    """Gorsel push edildikten sonra: Instagram'a yayinla."""
-    son = json.load(open(os.path.join(ROOT, "yayin", "son.json"), encoding="utf-8"))
+    """Gorsel push edildikten sonra: Instagram'a (ve Facebook'a) yayinla."""
+    son = yukle_json(os.path.join(ROOT, "yayin", "son.json"), {})
     url = "https://raw.githubusercontent.com/%s/main/%s" % (REPO, son["gorsel"])
     for _ in range(12):
         try:
@@ -235,10 +326,24 @@ def devam():
         except Exception:
             time.sleep(5)
     pid, hata = yayinla(url, son["caption"])
-    durum = json.load(open(DURUM)) if os.path.exists(DURUM) else {"yayinlanan": {}}
+    durum = yukle_json(DURUM, {"yayinlanan": {}})
+    plan = durum.setdefault("plan", {})
+    simdi = tr_now()
     if pid:
-        durum["yayinlanan"][son["id"]] = {"tarih": tr_now().date().isoformat(), "post": pid}
-        json.dump(durum, open(DURUM, "w"), indent=1)
+        kayit = {"tarih": simdi.date().isoformat(), "post": pid, "anahtar": son["anahtar"]}
+        fb = facebook_yayinla(url, son["caption"])
+        if fb:
+            kayit["facebook"] = fb
+        durum["yayinlanan"][son["id"]] = kayit
+        plan["son_tur"] = son["tur"]
+        if son["tur"] == "tanitim":
+            plan["tanitim_no"] = plan.get("tanitim_no", 0) + 1
+        bekle = random.randint(120, 200)
+    else:
+        bekle = 60
+    plan["sonraki"] = (simdi + datetime.timedelta(minutes=bekle)).isoformat(timespec="minutes")
+    yaz_json(DURUM, durum)
+    if pid:
         ntfy("✅ Paylaşıldı: " + son["kat"], son["caption"].split("\n")[0] + "\n\nInstagram'da yayında.", 3, "white_check_mark")
         print("yayinlandi", pid)
     else:
@@ -246,8 +351,14 @@ def devam():
         print("HATA", hata)
         sys.exit(1)
 
+
 if __name__ == "__main__":
-    if sys.argv[1] == "devam":
+    komut = sys.argv[1]
+    if komut == "plan":
+        plan_yap("--dry" in sys.argv)
+    elif komut == "ciz":
+        gorsel_uret()
+    elif komut == "devam":
         devam()
     else:
-        main()
+        sys.exit("kullanim: yayin.py plan [--dry] | ciz | devam")

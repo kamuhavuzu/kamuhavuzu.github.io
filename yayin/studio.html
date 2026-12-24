@@ -149,7 +149,7 @@ function sec(a){cur=a;
  $("k1b").value=a.kat==="yakinda"?(a.baslangic||"Yakında"):a.sonuc?"Sonuç":(a.bitis||"Açıklanmadı");$("k1l").value=a.kat==="yakinda"?"Başvuru başlangıcı":a.sonuc?"Durum":"Son başvuru";
  $("k2b").value=a.kadro?binli(a.kadro):"Resmî ilan";$("k2l").value=a.kadro?(a.sonuc?"Alım sayısı":"Alınacak kişi"):"Kaynak";
  $("lbas").value=a.sonuc?"SONUÇTAN SONRA":"BAŞVURMADAN ÖNCE";
- $("liste3").value=a.kat==="yakinda"?"Başlangıç — "+(a.baslangic||"Yakında")+"\nSon başvuru — "+(a.bitis||"İlanda yazıyor")+"\nHazırlık — Belgelerini şimdiden topla":a.sonuc?"Sonuç — Resmî sayfadan sorgula\nYedek liste — Varsa takip et\nSıradaki adım — Evrak ve sözlü tarihi":"Son başvuru — "+(a.bitis||"İlanı kontrol et")+"\nŞartlar — İlandaki şartları kontrol et\nBaşvuru — Kurumun resmî sayfasından";
+ $("liste3").value=a.kat==="yakinda"?"Başlangıç — "+(a.baslangic||"Yakında")+"\nSon başvuru — "+(a.bitis||"İlanda yazıyor")+"\nHazırlık — Belgelerini şimdiden topla":a.sonuc?"Sonuç — Resmî sayfadan sorgula\nYedek liste — Varsa takip et\nSıradaki adım — Kurumun duyurularını takip et":"Son başvuru — "+(a.bitis||"İlanı kontrol et")+"\nŞartlar — İlandaki şartları kontrol et\nBaşvuru — Kurumun resmî sayfasından";
  $("uyari").value="Şartları resmî ilandan mutlaka kontrol et";
  yenile();git("studyo");
 }
