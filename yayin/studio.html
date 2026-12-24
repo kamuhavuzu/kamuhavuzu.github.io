@@ -183,6 +183,7 @@ function ciz(){
  var v=function(i){return $(i).value};
  cx.clearRect(0,0,W,H);
  var g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,N1);g.addColorStop(1,N2);cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ if(foto.complete&&foto.naturalWidth){cx.save();var sc=Math.max(W/foto.width,H/foto.height),fw=foto.width*sc,fh=foto.height*sc;cx.globalAlpha=.34;cx.drawImage(foto,(W-fw)/2,(H-fh)/2,fw,fh);cx.globalAlpha=1;cx.fillStyle="rgba(10,26,61,.38)";cx.fillRect(0,0,W,H);cx.restore()}
  cx.fillStyle="rgba(255,255,255,.055)";for(var x=27;x<W;x+=54)for(var y=27;y<H;y+=54){cx.beginPath();cx.arc(x,y,3,0,7);cx.fill()}
  cx.fillStyle=T;cx.fillRect(0,0,W,14);cx.fillStyle=P;cx.fillRect(0,14,260,7);
  // başlık
@@ -228,6 +229,7 @@ function ciz(){
  var uy=ny+nh+18;rr(60,uy,960,52,26);cx.fillStyle=P;cx.fill();
  var u=v("uyari"),us=fit(u,"Poppins,sans-serif","700",900,24,14);cx.font="700 "+us+"px Poppins,sans-serif";cx.fillStyle="#fff";cx.textAlign="center";cx.fillText("⚠ "+u,W/2,uy+34);
  cx.fillStyle="rgba(255,255,255,.85)";cx.font="600 21px Poppins,sans-serif";cx.fillText("Görmesini istediğin arkadaşına yolla · Kaydetmeyi unutma · Link profilde",W/2,H-26);cx.textAlign="left";
+ if(foto.complete&&foto.naturalWidth){cx.fillStyle="rgba(255,255,255,.82)";cx.font="600 15px Poppins,sans-serif";cx.fillText("TEMSİLİ FOTOĞRAF",60,H-70)}
 }
 ["rozet","dikkat","big","alt1","band","k1b","k1l","k2b","k2l","lbas","liste3","uyari"].forEach(function(i){$(i).addEventListener("input",function(){clearTimeout(ciz.t);ciz.t=setTimeout(ciz,120)})});
 ["baslik","kurum","bitis"].forEach(function(i){$(i).addEventListener("input",function(){if(cur){cur.baslik=$("baslik").value}})});
