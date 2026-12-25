@@ -24,7 +24,7 @@ jobs:
     env:
       DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - uses: actions/setup-python@v5
