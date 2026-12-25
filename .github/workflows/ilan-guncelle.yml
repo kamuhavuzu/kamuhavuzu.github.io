@@ -26,10 +26,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: site
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: kamuhavuzu/kamuhavuzu-motor
           token: ${{ secrets.MOTOR_TOKEN }}
