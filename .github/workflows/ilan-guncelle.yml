@@ -34,7 +34,7 @@ jobs:
           repository: kamuhavuzu/kamuhavuzu-motor
           token: ${{ secrets.MOTOR_TOKEN }}
           path: motor
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
