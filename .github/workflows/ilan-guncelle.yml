@@ -1,5 +1,7 @@
 name: Ilan guncelleme
 
+# 2026-12-25: Motor başvuru tarihi doğrulama düzeltmesi sonrası tam tarama.
+
 on:
   # Motor/kaynak güncellemeleri push edildiğinde de tam tarama yap.
   # Botun ilanlar.json yayını bu yolları değiştirmediği için döngü oluşturmaz.
