@@ -64,7 +64,7 @@ jobs:
           exit 1
       - name: Tarama raporunu sakla
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: kpss-2026-2-guide-watch
           path: tercih/data/kilavuz-2026-2.json

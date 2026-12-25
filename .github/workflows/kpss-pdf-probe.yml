@@ -61,7 +61,7 @@ jobs:
           fi
       - name: PDF ve kontrol raporunu sakla
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: kpss-2025-2-pdf-probe
           path: |
