@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """KamuHavuzu otomatik Instagram/Facebook paylasimi.
-Gunde en fazla 5 gonderi, 09:00-22:00 (TR) arasi karisik saat ve turde; yeni bir sey yoksa 1 site tanitimi.
+Gunde en az 3, en fazla 5 gonderi; 09:00-22:00 (TR) arasi rastgele saatlerde ilan, sonuc, bilgi ve site tanitimi.
 Kullanim: yayin.py plan [--dry] | ciz | devam"""
 import hashlib, shutil, json, os, random, re, sys, time, base64, datetime, urllib.request, urllib.parse, urllib.error, glob
 
@@ -55,11 +55,24 @@ RESMI = (".gov.tr", ".edu.tr", ".bel.tr", ".tsk.tr", ".pol.tr", ".k12.tr")
 
 def resmi_baglanti(x):
     """Basvuru/ilan adresi resmi bir alan adindaysa onu dondurur."""
-    for alan in ("basvuru_link", "link", "source_url"):
-        u = (x.get(alan) or "").strip()
-        if (urllib.parse.urlparse(u).hostname or "").endswith(RESMI):
-            return u
-    return ""
+    resmiler = [u for u in ((x.get(k) or "").strip() for k in ("basvuru_link", "link", "source_url"))
+                if (urllib.parse.urlparse(u).hostname or "").endswith(RESMI)]
+    return next((u for u in resmiler if ozel_adres(u)), resmiler[0] if resmiler else "")
+
+
+def ozel_adres(u):
+    """Ana sayfa ya da genel basvuru sayfasi degil, tek bir ilana giden adres mi?"""
+    p = urllib.parse.urlparse(u)
+    return bool(p.path.strip("/")) and p.path.rstrip("/").lower() != "/isealim"
+
+
+def egitim_yaz(x):
+    """Ilanda birden cok duzey varsa hepsini yazar."""
+    coklu = x.get("egitimler")
+    if isinstance(coklu, list) and coklu and all(isinstance(e, str) for e in coklu):
+        sira = ["Ortaöğretim", "Ön Lisans", "Lisans"]
+        return " · ".join(sorted(coklu, key=lambda e: sira.index(e) if e in sira else 9))
+    return x.get("education_level") or ""
 
 
 def adaylar(bugun):
@@ -83,12 +96,12 @@ def adaylar(bugun):
         bas = tarih(x.get("application_start"))
         out.append({
             "resmi": resmi_baglanti(x),
-            "egitim": "" if x.get("egitim_tahmin") else (x.get("education_level") or ""),
+            "egitim": "" if x.get("egitim_tahmin") else egitim_yaz(x),
             "kpss": "" if x.get("kpss_tahmin") or not x.get("min_kpss") else
                     ("%s en az %g" % (x.get("kpss_type") or "", float(x["min_kpss"]))).strip(),
             "id": "i%s" % x["id"], "kurum": kurum, "baslik": baslik, "link": x.get("link") or "",
             "bitis": tr_fmt(bitis), "bitisD": bitis, "baslangic": tr_fmt(bas), "basD": bas,
-            "kadro": kadro if guvenilir else 0, "sonuc": bool(x.get("sonuc_ilani")),
+            "kadro": kadro if guvenilir else 0, "kota": int(q or 0), "sonuc": bool(x.get("sonuc_ilani")),
             "bakanlik": bool(BUYUK_KURUM.search(tr_lower(kurum))),
         })
     return out
@@ -96,7 +109,6 @@ def adaylar(bugun):
 GORULEN = os.path.join(ROOT, "yayin", "gorulen.json")
 GUNLUK_EN_FAZLA = 5
 ACILIS, KAPANIS = 9, 22          # TR saati; bu aralik disinda paylasim yok
-TANITIM_SAATI = 17               # o gune kadar yeni bir sey cikmazsa tanitim
 
 def yukle_json(yol, yoksa):
     return json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else yoksa
@@ -156,36 +168,124 @@ def gruplar(havuz, gorulen, bugun, yayinlanan):
     return {k: v for k, v in g.items() if v}
 
 
-def karar(simdi, durum, grup, zorla=False, rnd=random):
-    """(secim | None) dondurur; durum["plan"] icindeki bir sonraki paylasim saatini yonetir."""
+def gun_plani(simdi, durum, rnd=random):
+    """Gun icin en az 3 rastgele paylasim saati; o gun once paylasilanlar sayilir."""
     bugun = simdi.date().isoformat()
-    bugunku = [v for v in durum["yayinlanan"].values() if v.get("tarih") == bugun]
+    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun]
     plan = durum.setdefault("plan", {})
-    if plan.get("gun") != bugun:
-        ilk = simdi.replace(hour=ACILIS, minute=0, second=0) + datetime.timedelta(minutes=rnd.randint(0, 180))
-        plan.update(gun=bugun, sonraki=ilk.isoformat(timespec="minutes"))
-    if not zorla:
-        if not ACILIS <= simdi.hour < KAPANIS or len(bugunku) >= GUNLUK_EN_FAZLA:
-            return None
-        if simdi < datetime.datetime.fromisoformat(plan["sonraki"]):
-            return None
-    if grup:
-        turler = [t for t in grup if t != plan.get("son_tur")] or list(grup)
-        tur = rnd.choice(sorted(turler))
-        return dict(grup[tur][0], tur=tur)
-    if not bugunku and (zorla or simdi.hour >= TANITIM_SAATI):
-        return etkilesim(plan, bugun)      # dolgu icerik yok: yalnizca site tanitimi
+    if plan.get("gun") != bugun or "saatler" not in plan:
+        kalan = max(rnd.choice((3, 3, 4)) - len(bugunku), 0)
+        ilk = max(simdi.replace(second=0, microsecond=0), simdi.replace(hour=ACILIS, minute=0, second=0, microsecond=0))
+        son = simdi.replace(hour=KAPANIS - 1, minute=20, second=0, microsecond=0)
+        dilim = max((son - ilk).total_seconds() / 60, kalan) / max(kalan, 1)
+        saatler = [(ilk + datetime.timedelta(minutes=dilim * (n + rnd.uniform(.15, .85)))).isoformat(timespec="minutes")
+                   for n in range(kalan)]
+        plan.update(gun=bugun, saatler=saatler, taban=len(bugunku), sonraki=ilk.isoformat(timespec="minutes"))
+    return plan, bugunku
+
+
+def zamani_geldi(simdi, durum):
+    plan, bugunku = gun_plani(simdi, durum)
+    sira = len(bugunku) - plan["taban"]
+    return (ACILIS <= simdi.hour < KAPANIS and len(bugunku) < GUNLUK_EN_FAZLA and sira < len(plan["saatler"])
+            and simdi >= datetime.datetime.fromisoformat(plan["saatler"][sira])
+            and simdi >= datetime.datetime.fromisoformat(plan["sonraki"]))
+
+
+def benzer(a, yay):
+    """Ayni kadro sayisi ve ortak kurum adi: baska adla daha once paylasilmis."""
+    genel = {"genel", "müdürlüğü", "bakanlığı", "başkanlığı", "cumhurbaşkanlığı", "rektörlüğü", "ve"}
+    ad = set(tr_lower(a["kurum"]).split()) - genel
+    for v in yay.values():
+        kurum, _, kadro = (v.get("anahtar") or "").rpartition("|")
+        if kadro == str(a["kadro"]) and ad & (set(kurum.split()) - genel):
+            return True
+    return False
+
+
+def ilan_adaylari(havuz, gorulen, bugun, yay, atla):
+    """Once yeni/yakinda/son gun ilanlari, sonra suresi devam eden diger buyuk ilanlar."""
+    # yalniz ilana ozel resmi adresi olanlar; baslikta sayi yoksa resmi kayittaki kontenjan kullanilir
+    havuz = [dict(a, kadro=a["kadro"] or (a["kota"] if not re.search(r"\d", a["baslik"]) else 0))
+             for a in havuz if ozel_adres(a["resmi"])]
+    havuz = [a for a in havuz if a["id"] not in atla and a["kadro"] >= 5 and not benzer(a, yay)
+             and not re.search(r"ikincil|kamupersonel|duyuruları", tr_lower(a["kurum"]))
+             and a["bitisD"] and (a["bitisD"] - bugun).days >= 1]
+    g = gruplar(havuz, gorulen, bugun, yay)
+    oncelikli = [a for t in ("yeni", "yakinda", "songun") for a in g.get(t, [])]
+    secili = {a["id"] for a in oncelikli}
+    eski = {v.get("anahtar") for v in yay.values()}
+    diger = [a for a in havuz if a["id"] not in secili and a["id"] not in yay and anahtar(a) not in eski and a["resmi"]
+             and not a["sonuc"] and (a["kadro"] >= 10 or a["bakanlik"]) and (a["bitisD"] - bugun).days >= 2]
+    diger.sort(key=lambda a: (-a["kadro"], a["id"]))
+    return oncelikli + [dict(a, kat="songun" if (a["bitisD"] - bugun).days <= 3 else "genel") for a in diger]
+
+
+SONUC_GORULEN = os.path.join(ROOT, "yayin", "gorulen_sonuc.json")
+
+
+def sonuc_adaylari(bugun, yay, dry):
+    """sonuclar.json icindeki yeni gorulen, resmi kaynakli sonuc duyurulari."""
+    liste = yukle_json(os.path.join(ROOT, "sonuclar.json"), [])
+    if isinstance(liste, dict):
+        liste = next((v for v in liste.values() if isinstance(v, list)), [])
+    eski = yukle_json(SONUC_GORULEN, None)
+    yeni = dict(eski or {})
+    for x in liste:
+        yeni.setdefault(str(x.get("id")), "" if eski is None else bugun.isoformat())
+    if not dry and yeni != eski:
+        yaz_json(SONUC_GORULEN, yeni)
+    out = []
+    for x in liste:
+        kimlik, b = "s%s" % x.get("id"), tr_lower(x.get("baslik"))
+        t = tarih(yeni.get(str(x.get("id"))))
+        if (kimlik not in yay and t and (bugun - t).days <= 2 and "sonu" in b and not re.search(r"belge|evrak|tercih", b)
+                and resmi_baglanti(x) and x.get("kurum")):
+            out.append({"id": kimlik, "kat": "sonuc", "kurum": x["kurum"].strip(), "baslik": x["baslik"].strip(),
+                        "resmi": resmi_baglanti(x), "kadro": 0})
+    return out
+
+
+def sec(simdi, durum, ilanlar, sonuclar, zorla=False, rnd=random):
+    """Siradaki gonderinin turunu secer: sonuc oncelikli; gunde en az bir ilan; bilgi ve tanitim en fazla birer."""
+    if not zorla and not zamani_geldi(simdi, durum):
+        return None
+    plan, bugunku = gun_plani(simdi, durum)
+    turler = [v.get("tur") for v in bugunku]
+    if sonuclar and "sonuc" not in turler:
+        return dict(sonuclar[0], tur="sonuc")
+    agirlik = {}
+    if ilanlar:
+        agirlik["ilan"] = 6
+    if "bilgi" not in turler:
+        agirlik["bilgi"] = 2
+    if "tanitim" not in turler:
+        agirlik["tanitim"] = 1
+    if ilanlar and not {"ilan", "havuz"} & set(turler):
+        agirlik = {"ilan": 1}
+    if len(agirlik) > 1:
+        agirlik.pop(plan.get("son_tur"), None)
+    # ilan kalmadiysa gunluk en az 3 icin sirada bilgi gonderisi
+    tur = rnd.choices(list(agirlik), weights=list(agirlik.values()))[0] if agirlik else "bilgi"
+    if tur == "ilan":
+        return dict(ilanlar[0], tur="ilan")
+    if tur in ETKILESIM:
+        return etkilesim(plan, "%s-%d" % (bugun_str(simdi), len(bugunku)), tur)
     return None
 
 
-ETKILESIM = ("tanitim",)
+def bugun_str(simdi):
+    return simdi.date().isoformat()
 
 
-def etkilesim(plan, bugun):
-    """Paylasacak ilan yoksa site tanitimi."""
-    no = plan.get("tanitim_no", 0) % len(kart.TANITIMLAR)
-    baslik, maddeler = kart.TANITIMLAR[no]
-    return {"id": "tanitim-%s" % bugun, "kat": "tanitim", "tur": "tanitim", "kurum": "KamuHavuzu",
+ETKILESIM = ("tanitim", "bilgi")
+
+
+def etkilesim(plan, bugun, tur):
+    """Site tanitimi veya bilgi gonderisi (sirayla)."""
+    liste = kart.TANITIMLAR if tur == "tanitim" else kart.BILGILER
+    baslik, maddeler = liste[plan.get(tur + "_no", 0) % len(liste)]
+    return {"id": "%s-%s" % (tur, bugun), "kat": tur, "tur": tur, "kurum": "KamuHavuzu",
             "baslik": baslik, "maddeler": maddeler, "kadro": 0}
 
 
@@ -232,19 +332,7 @@ def ntfy(baslik, mesaj, oncelik=3, tags="loudspeaker"):
         print("ntfy gonderilemedi:", e)
 
 HAVUZ = os.path.join(ROOT, "yayin", "havuz")
-OTOMATIK_URETIM = False      # True: sistem ilanlardan kendi gorselini de uretip paylasir
-
-
-def havuz_zamani_uygun(simdi, durum):
-    """Ortak havuz gonderileri yayin saatine, gunluk limite ve araliga uyar."""
-    bugun = simdi.date().isoformat()
-    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun]
-    plan = durum.setdefault("plan", {})
-    if plan.get("gun") != bugun or not plan.get("sonraki"):
-        ilk = simdi.replace(hour=ACILIS, minute=0, second=0) + datetime.timedelta(minutes=random.randint(0, 180))
-        plan.update(gun=bugun, sonraki=ilk.isoformat(timespec="minutes"))
-    return (ACILIS <= simdi.hour < KAPANIS and len(bugunku) < GUNLUK_EN_FAZLA
-            and simdi >= datetime.datetime.fromisoformat(plan["sonraki"]))
+OTOMATIK_URETIM = True       # True: sistem ilanlardan kendi gorselini de uretip paylasir
 
 
 def jpeg_olcu(yol):
@@ -325,7 +413,7 @@ def havuz_kontrol(item, dosya, yay):
 
 def havuz_sec(simdi, durum, dry):
     """Siradaki gecerli gonderi; hatalilar hatali/ klasorune ayrilir ve sirayi tikamaz."""
-    if not dry and not havuz_zamani_uygun(simdi, durum):
+    if not dry and not zamani_geldi(simdi, durum):
         return None
     for dosya in sorted(glob.glob(os.path.join(HAVUZ, "bekleyen", "*.json"))):
         try:
@@ -374,9 +462,10 @@ def plan_yap(dry):
         return
     havuz = adaylar(bugun)
     gorulen, degisti = gorulen_guncelle(havuz, bugun)
-    grup = gruplar(havuz, gorulen, bugun, yay)
-    a = karar(simdi, durum, grup, zorla=dry)
-    print("bekleyen:", {k: len(v) for k, v in grup.items()}, "| sonraki:", durum["plan"]["sonraki"])
+    ilanlar = ilan_adaylari(havuz, gorulen, bugun, yay, set(yukle_json(os.path.join(ROOT, "yayin", "atla.json"), [])))
+    sonuclar = sonuc_adaylari(bugun, yay, dry)
+    a = sec(simdi, durum, ilanlar, sonuclar, zorla=dry)
+    print("bekleyen: ilan", len(ilanlar), "sonuc", len(sonuclar), "| saatler:", durum.get("plan", {}).get("saatler"))
     if not dry:
         if degisti:
             yaz_json(GORULEN, gorulen)
@@ -486,8 +575,8 @@ def devam():
         plan["son_tur"] = son["tur"]
         kayit["tur"] = son["tur"]
         if son["tur"] in ETKILESIM:
-            plan["tanitim_no"] = plan.get("tanitim_no", 0) + 1
-        bekle = random.randint(120, 200)
+            plan[son["tur"] + "_no"] = plan.get(son["tur"] + "_no", 0) + 1
+        bekle = 60
     else:
         bekle = 60
         if son.get("havuz_dosya"):

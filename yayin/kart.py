@@ -1,5 +1,5 @@
 """Gonderi gorseli (1080x1350) ve aciklama metni. Yalniz ilanda bulunan bilgiyi yazar."""
-import base64, datetime, glob, hashlib, html, os, subprocess, tempfile
+import base64, datetime, html, os
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(KOK)
@@ -68,7 +68,7 @@ def aciklama(a):
     if kat in ("bilgi", "tanitim"):
         giris = "📢 " + a["baslik"]
         govde = "\n".join("✅ " + s for s in a["maddeler"])
-        soru = "💬 Sorunuz varsa yorumlara yazın 👇"
+        soru = "💬 Aklınıza takılanı yorumlara yazın 👇"
     elif kat == "sonuc":
         giris = "📢 %s sonuç duyurusu yayımlandı!" % a["kurum"]
         govde = "%s\n\n🔗 Resmî duyuru: %s" % (a["baslik"], a["resmi"])
@@ -101,110 +101,179 @@ def _fontlar():
     return "".join(css)
 
 
-CSS = """
-*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;overflow:hidden;font-family:P;background:var(--bg);color:var(--fg)}
-.k{height:100%;padding:72px;display:flex;flex-direction:column}
-.ust{display:flex;align-items:center;justify-content:space-between}
-.marka{display:flex;align-items:center;gap:22px;font:800 38px P}
-.marka img{width:96px;height:96px}
-.rozet{background:var(--v);color:var(--vy);border-radius:60px;padding:14px 30px;font:800 28px P}
-.orta{flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px;min-height:0}
-.kurum{font:800 40px/1.25 P;color:var(--v2)}
-h1{font:400 108px/1.14 A;letter-spacing:.5px}
-.dev{font:400 330px/1.05 A;color:var(--v2)}
-.alt{font:800 52px P}
-.kutu{background:var(--kb);color:var(--kf);border-radius:36px;padding:18px 44px}
-.sat{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:24px 0;border-bottom:2px solid rgba(10,26,61,.12);font:500 32px P}
-.sat:last-child{border:0}
-.sat b{font:800 36px/1.25 P;text-align:right}
-.sik{display:flex;align-items:center;gap:28px;background:var(--kb);color:var(--kf);border-radius:28px;padding:30px 36px;font:700 40px P}
-.sik i{font-style:normal;background:var(--v);color:var(--vy);min-width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 34px P}
-.cta{font:700 32px P;text-align:center;border-top:3px solid var(--v);padding-top:34px}
-"""
-
-# (zemin, yazi, vurgu, vurgu ustu yazi, ikinci vurgu, kutu zemini, kutu yazisi)
-TEMALAR = [
-    ("#0a1a3d", "#ffffff", "#19d3c5", "#0a1a3d", "#19d3c5", "#ffffff", "#0a1a3d"),
-    ("#eef6fb", "#0a1a3d", "#0a1a3d", "#ffffff", "#0b7f86", "#ffffff", "#0a1a3d"),
-    ("#12306b", "#ffffff", "#ff4f8b", "#ffffff", "#7fe7dd", "#ffffff", "#0a1a3d"),
-    ("#dff7f3", "#0a1a3d", "#12306b", "#ffffff", "#12306b", "#ffffff", "#0a1a3d"),
+BILGILER = [
+    ("KPSS puan türünü karıştırma", ["Lisans kadroları genellikle P3 puanı ister", "Ön lisans kadroları P93 puanı ister", "Lise kadroları P94 puanı ister", "İlandaki puan türünü mutlaka kontrol et"]),
+    ("Başvurunu göndermeden önce", ["Eğitim ve bölüm şartını kontrol et", "Yaş sınırını kontrol et", "İstenen belge ve sertifikaları hazırla", "Son başvuru günü ve saatini not al"]),
+    ("Kariyer Kapısı'nda son kontrol", ["e-Devlet ile giriş yap", "Bilgi ve belgelerini güncelle", "Başvurunu tamamla", "Başvurularım ekranından durumu kontrol et"]),
+    ("4/B sözleşmeli ilanında neye bakmalı?", ["KPSS puan türü ve taban puan", "Görev yapılacak il", "Sözlü veya uygulama sınavı olup olmadığı", "Başvurulabilecek pozisyon sayısı"]),
+    ("Son günü beklemek neden riskli?", ["Eksik belge sonradan fark edilebilir", "Sistemde yoğunluk yaşanabilir", "Bazı ilanlar gün bitmeden, belirli saatte kapanır", "Mümkünse birkaç gün önce başvur"]),
+    ("Güvenlik görevlisi ilanlarında dikkat", ["Özel güvenlik kimlik kartı şartı", "Silahlı veya silahsız ayrımı", "Boy, kilo ve yaş şartları", "Kartın geçerlilik süresi"]),
+    ("İşçi alımına nereden başvurulur?", ["Çoğu kamu işçi ilanı İŞKUR'da yayımlanır", "İlandaki başvuru yerini kontrol et", "İkamet şartı olup olmadığına bak", "Kura veya sınav bilgisini takip et"]),
+    ("KPSS puanın ne kadar geçerli?", ["B grubu puanları 2 yıl kullanılır", "İlan hangi yılın puanını istiyor, bak", "Puan türünün doğru olduğundan emin ol", "Sonuç belgeni hazır tut"]),
+    ("Belediye ilanlarında dikkat", ["Başvurunun şahsen mi online mı olduğuna bak", "İstenen belgelerin aslını hazırla", "Yaş, boy ve ehliyet şartlarını oku", "Başvuru saatlerini not al"]),
+    ("Sözlü sınava çağrılma nasıl olur?", ["Adaylar genellikle puana göre sıralanır", "Kadronun belirli katı kadar aday çağrılır", "Katsayı ilandan ilana değişir", "Sonuçları kurumun sitesinden takip et"]),
+    ("Sahte ilanlara karşı dikkat", ["İlanı resmî kaynaktan doğrula", "Başvuru için para isteyenlere güvenme", "e-Devlet şifreni kimseyle paylaşma", "Adresin gov.tr ile bittiğini kontrol et"]),
+    ("Başvurudan sonra ne yapmalı?", ["Başvuru çıktısını sakla", "Kurum duyurularını takip et", "Sınav yeri ve tarihini not al", "Evrak teslim süresini kaçırma"]),
 ]
 
+ACIK = "#46c3dc"
 
-def sayfa(a, tema):
+
+def _agac(x, y, h, c):
+    w = h * .42
+    return ('<path fill="%s" d="M%.0f %.0fL%.0f %.0fH%.0fL%.0f %.0fH%.0fL%.0f %.0fH%.0fL%.0f %.0fH%.0fL%.0f %.0fH%.0fZ"/>' % (
+        c, x, y - h, x + w * .35, y - h * .62, x + w * .18, x + w * .5, y - h * .28, x + w * .28, x + w * .62, y,
+        x - w * .62, x - w * .28, y - h * .28, x - w * .5, x - w * .18, y - h * .62, x - w * .35))
+
+
+def tema_bul(a):
+    m = (a.get("kurum", "") + " " + a.get("baslik", "")).replace("İ", "i").replace("I", "ı").lower()
+    for tema, kelimeler in (("orman", ("orman", "tarım", "doğa koruma")), ("adalet", ("adalet", "mahkeme", "yargı", "danıştay", "sayıştay")),
+                            ("hava", ("hava meydan", "havacılık", "dhmi")), ("saglik", ("sağlık", "hastane")),
+                            ("teknoloji", ("siber", "bilişim", "teknoloji", "nükleer", "enerji")),
+                            ("egitim", ("üniversite", "eğitim", "arşiv", "kütüphane"))):
+        if any(k in m for k in kelimeler):
+            return tema
+    return "kurum"
+
+
+def cizim(tema):
+    """Sag ustteki konuya uygun cizim (gercek fotograf yerine)."""
+    s = ('<svg width="1080" height="640" viewBox="0 0 1080 640"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">'
+         '<stop offset="0" stop-color="#123a63"/><stop offset=".55" stop-color="#5f8f9c"/><stop offset=".8" stop-color="#e3b978"/>'
+         '</linearGradient></defs><rect width="1080" height="640" fill="url(#g)"/><circle cx="905" cy="300" r="66" fill="#ffe2a8" opacity=".85"/>')
+    koyu, cam = "#0a1d33", "#ffd27a"
+    if tema == "orman":
+        s += '<path fill="#4f7f8c" d="M0 430L190 300L330 390L520 250L700 400L860 310L1080 430V640H0Z"/>'
+        for c, y, h, n in (("#1f4c55", 520, 110, 30), ("#143a44", 580, 150, 22), ("#0c2a3a", 660, 190, 18)):
+            for i in range(n):
+                s += _agac(i * 1080 / n + (i * 37) % 41 - 10, y + (i * 23) % 29 - 14, h * (.75 + (i * 13) % 9 / 22), c)
+        return s + '</svg>'
+    s += '<path fill="#2f6270" d="M0 500L240 410L430 480L650 390L880 490L1080 420V640H0Z"/>'
+    pencere = lambda x0, y0, sut, sat, dx, dy: "".join(
+        '<rect x="%d" y="%d" width="18" height="24" fill="%s" opacity=".85"/>' % (x0 + i * dx, y0 + j * dy, cam)
+        for i in range(sut) for j in range(sat))
+    if tema == "hava":
+        s += ('<path fill="%s" d="M905 640L920 370H962L977 640ZM892 320H990L976 372H906ZM938 270h6v50h-6z"/>' % koyu
+              + '<rect x="906" y="330" width="70" height="28" fill="%s"/>' % cam
+              + '<path fill="#e8f3f8" d="M720 250l150-28 40-52 22 4-20 52 60-10 24-22 14 3-14 34 8 30-15 2-18-20-60 12 6 56-22 8-34-54-98 20q-42 2-43-35z"/>')
+    elif tema == "adalet":
+        s += ('<g stroke="%s" stroke-width="12" fill="none" stroke-linecap="round"><path d="M925 270V600M860 600H990M820 320H1030"/>'
+              '<path d="M820 320L785 420M820 320L855 420M1030 320L995 420M1030 320L1065 420" stroke-width="5"/></g>'
+              '<g fill="%s"><path d="M775 420h90q-8 40-45 40t-45-40zM985 420h90q-8 40-45 40t-45-40z"/><circle cx="925" cy="268" r="18"/></g>') % (koyu, koyu)
+    elif tema == "saglik":
+        s += ('<rect x="810" y="330" width="230" height="310" fill="%s"/>' % koyu + pencere(832, 440, 5, 4, 40, 48)
+              + '<circle cx="925" cy="385" r="38" fill="#e8f3f8"/><path fill="#d94f5c" d="M915 362h20v13h13v20h-13v13h-20v-13h-13v-20h13z"/>')
+    elif tema == "teknoloji":
+        s += ('<path d="M925 220l105 40v90q-10 105-105 150-95-45-105-150v-90z" fill="%s" stroke="%s" stroke-width="6"/>'
+              '<rect x="888" y="340" width="74" height="60" rx="8" fill="%s"/><path d="M902 340v-22a23 23 0 0146 0v22" fill="none" stroke="%s" stroke-width="10"/>'
+              ) % (koyu, ACIK, cam, cam)
+    elif tema == "egitim":
+        s += '<rect x="790" y="300" width="270" height="340" fill="%s"/>' % koyu
+        for j in range(5):
+            x = 805
+            for i in range(10):
+                w, h = 14 + (i * 7 + j) % 11, 40 + (i * 5 + j * 3) % 17
+                s += '<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % (x, 370 + j * 66 - h, w, h, (cam, ACIK, "#d8e6ee")[(i + j) % 3])
+                x += w + 5
+                if x > 1025:
+                    break
+    else:
+        s += ('<path fill="%s" d="M770 370L915 270L1060 370ZM785 380h260v22H785zM780 570h270v70H780z"/>' % koyu
+              + "".join('<rect x="%d" y="405" width="26" height="165" fill="%s"/>' % (805 + i * 46, koyu) for i in range(5))
+              + '<circle cx="915" cy="338" r="16" fill="%s"/>' % cam)
+    return s + '</svg>'
+
+
+def _ikon(d):
+    return ('<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+            'stroke-linecap="round" stroke-linejoin="round">%s</svg>' % d)
+
+
+KEP = _ikon('<path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6"/>')
+BEL = _ikon('<path d="M6 2h9l4 4v16H6zM9 14l2 2 4-4"/>')
+TAK = _ikon('<path d="M3 5h18v16H3zM3 10h18M8 2v5M16 2v5"/>')
+AG = _ikon('<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c4 4 4 16 0 20M12 2c-4 4-4 16 0 20"/>')
+
+CSS = """*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0d2244;color:#fff;font-family:P;position:relative}
+.art{position:absolute;top:0;left:0}
+.ort{position:absolute;top:0;left:0;right:0;height:645px;background:linear-gradient(90deg,#0d2244 18%,rgba(13,34,68,.78) 50%,rgba(13,34,68,0) 88%),linear-gradient(180deg,rgba(13,34,68,.35),rgba(13,34,68,0) 45%,#0d2244 98%)}
+.et{position:absolute;top:52px;left:64px;border:2px solid #2fa9c4;background:#14345f;border-radius:14px;padding:14px 24px;font:700 27px P}
+.marka{position:absolute;top:40px;right:56px;display:flex;gap:18px;align-items:center;font:800 40px/1.08 P}.marka img{width:112px;height:112px;border-radius:24px;border:3px solid #fff}
+.govde{position:absolute;top:185px;bottom:135px;left:64px;right:64px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+h1{font:800 76px/1.18 P;text-shadow:0 3px 14px rgba(0,0,0,.45);max-height:390px}
+h1 small{display:block;font:800 .62em/1.25 P;color:#46c3dc;margin-bottom:8px}h1 em{display:block;font-style:normal;color:#e9b04e}
+.rz{align-self:flex-start;display:flex;align-items:center;gap:20px;border:3px solid #2f8fc0;border-radius:18px;background:#123562;padding:0 28px;font:800 36px/86px P}
+.rz b{background:#d9a13f;color:#0d2244;padding:0 26px;transform:skewX(-10deg);font-size:54px}
+.kart{border-radius:24px;background:#f6f4ec;color:#0d2244;border:4px solid #2f9fbd}
+.liste{padding:22px 34px;list-style:none}.liste li{display:flex;gap:20px;align-items:center;font:700 33px/1.3 P;padding:13px 0;border-bottom:2px solid #dde3e8}.liste li:last-child{border:0}
+.liste i{font-style:normal;flex:none;width:52px;height:52px;border-radius:50%;background:#14508a;color:#fff;display:flex;align-items:center;justify-content:center;font:800 26px P}
+.iki{display:grid;grid-template-columns:1fr 1fr;padding:22px 8px;border-color:#fff}.iki>div{padding:0 26px;font:500 30px/1.4 P;border-left:2px solid #cdd3dc}.iki>div:first-child{border:0}.iki b{display:block;font:800 28px P;margin:4px 0}.iki svg{color:#14508a}
+.son{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-color:#d9a13f}
+.son>div{display:flex;gap:20px;align-items:center;padding:22px 28px;font:500 23px/1.35 P}.son>div+div{background:#e4f4f6}.son small{display:block;font:800 25px P;color:#b07a17}.son>div+div small{color:#11748a}.son b{display:block;font:800 36px P}.son svg{flex:none;width:58px;height:58px;color:#b07a17}.son>div+div svg{color:#11748a}
+.ayak{position:absolute;left:0;right:0;bottom:0;height:120px;border-top:5px solid #2fa9c4;background:#0a1a36;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.ayak .s{display:flex;gap:18px;align-items:center;font:800 34px/1.15 P}.ayak img{width:74px;height:74px}.ayak small{display:block;font:500 21px P;color:#c8d6ea}
+.ayak .w{border:3px solid #2fa9c4;border-radius:50px;padding:12px 26px;font:700 29px P;display:flex;gap:12px;align-items:center}.ayak .w svg{width:34px;height:34px}
+"""
+
+TEMALAR = [("#0d2244",)]
+
+
+def _liste(maddeler, numarali=True):
+    return "<ul class='kart liste'>%s</ul>" % "".join(
+        "<li><i>%s</i>%s</li>" % (i if numarali else "✓", html.escape(s)) for i, s in enumerate(maddeler, 1))
+
+
+def _alt(baslik1, deger, not1, baslik2, deger2, not2):
+    return ("<div class='kart son'><div>%s<div><small>%s</small><b>%s</b>%s</div></div>"
+            "<div>%s<div><small>%s</small><b>%s</b>%s</div></div></div>" % (TAK, baslik1, deger, not1, AG, baslik2, deger2, not2))
+
+
+def sayfa(a, tema=None):
     e = html.escape
     kat = a["kat"]
-    degisken = ":root{" + "".join("--%s:%s;" % p for p in zip(("bg", "fg", "v", "vy", "v2", "kb", "kf"), TEMALAR[tema])) + "}"
-    rozet = {"yakinda": "YAKINDA AÇILIYOR", "songun": "SON GÜNLER", "sonuc": "SONUÇ", "buyuk": "BÜYÜK ALIM",
-             "genel": "YENİ İLAN", "bilgi": "KAYDET", "tanitim": "BİLİYOR MUSUN?"}[kat]
-    if kat in ("bilgi", "tanitim"):
-        orta = "<h1>%s</h1>" % e(buyuk_harf(a["baslik"])) + "".join(
-            "<div class=sik><i>%d</i>%s</div>" % (i, e(s)) for i, s in enumerate(a["maddeler"], 1))
-        cta = "Kaydet · Arkadaşına gönder"
-    elif kat == "sonuc":
-        orta = "<div class=kurum>%s</div><h1 style='font-size:170px'>SONUÇLAR<br>AÇIKLANDI</h1><div class=alt>%s</div>" % (
-            e(a["kurum"]), e(a["baslik"]))
-        cta = "Sınava giren arkadaşını etiketle"
-    else:
-        satirlar = [b for b in bilgiler(a) if b[0] != "Kadro" or not a.get("kadro")]
-        if a.get("kadro"):
-            bas = "<div><div class=dev>%s</div><div class=alt>KİŞİLİK ALIM</div></div>" % binli(a["kadro"])
-        else:
-            bas = "<h1>PERSONEL<br>ALIMI</h1>"
-        orta = "<div class=kurum>%s</div>%s<div class=kutu>%s</div>" % (
-            e(a["kurum"]), bas, "".join("<div class=sat>%s<b>%s</b></div>" % (e(k), e(v)) for k, v in satirlar))
-        cta = "Kaydet · Başvuracak arkadaşına gönder"
     logo = _uri(os.path.join(SITE, "icon-512.png"), "image/png")
-    return ("<!doctype html><meta charset=utf-8><style>%s%s%s</style><div class=k><div class=ust><div class=marka>"
-            "<img src='%s'>KamuHavuzu</div><div class=rozet>%s</div></div><div class=orta>%s</div><div class=cta>%s</div></div>"
-            % (_fontlar(), degisken, CSS, logo, rozet, orta, cta))
+    if kat in ("bilgi", "tanitim"):
+        etiket = "BİLGİ KÖŞESİ" if kat == "bilgi" else "KAMUHAVUZU"
+        govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
+    elif kat == "sonuc":
+        etiket = "SONUÇ DUYURUSU"
+        govde = "<h1><small>%s</small><em>SONUÇ</em>DUYURUSU YAYIMLANDI</h1>%s%s" % (
+            e(buyuk_harf(a["kurum"])), _liste([a["baslik"]], False),
+            _alt("NE YAPMALI?", "Sonucunu kontrol et", "Resmî duyuruyu oku", "RESMÎ KAYNAK", "Kurum duyurusu", "Bağlantı açıklamada"))
+    else:
+        etiket = {"songun": "SON GÜNLER", "yakinda": "YAKINDA AÇILIYOR"}.get(kat, "KAMU PERSONELİ ALIMI")
+        kadro = a.get("kadro")
+        govde = "<h1><small>%s</small>%s</h1>" % (
+            e(buyuk_harf(a["kurum"])), "<em>%s KİŞİLİK</em>PERSONEL ALIMI" % binli(kadro) if kadro else "<em>PERSONEL</em>ALIMI")
+        if kadro:
+            govde += "<div class=rz>TOPLAM <b>%s</b> PERSONEL ALIMI</div>" % binli(kadro)
+        govde += ("<div class='kart iki'><div>%s<b>Eğitim:</b>%s</div><div>%s<b>KPSS:</b>%s</div></div>" % (
+            KEP, e(a.get("egitim") or "İlanda kontrol et"), BEL, e(a.get("kpss") or "İlanda kontrol et")))
+        bas = a.get("basD")
+        if kat == "yakinda" and bas:
+            sol = ("BAŞVURU BAŞLIYOR:", tarih_yaz(bas), "Son gün: %s" % tarih_yaz(a.get("bitisD")))
+        else:
+            sol = ("SON BAŞVURU:", tarih_yaz(a.get("bitisD")), "Saati ilandan kontrol et")
+        govde += _alt(*sol, "BAŞVURU / İLAN:", "Resmî kaynak", "Bağlantı açıklamada")
+    return ("<!doctype html><meta charset=utf-8><style>%s%s</style><div class=art>%s</div><div class=ort></div>"
+            "<div class=et>%s</div><div class=marka><img src='%s'><div>KAMU<br>HAVUZU</div></div><div class=govde>%s</div>"
+            "<div class=ayak><div class=s><img src='%s'><div>KamuHavuzu<small>Tüm kamu alımları tek havuzda.</small></div></div>"
+            "<div class=w>%skamuhavuzu.github.io</div></div>" % (_fontlar(), CSS, cizim(tema_bul(a)), etiket, logo, govde, logo, AG))
 
 
 def ciz(a, cikti, tema=None, video=None):
     from playwright.sync_api import sync_playwright
-    if tema is None:
-        tema = int(hashlib.sha1(a["id"].encode()).hexdigest(), 16) % len(TEMALAR)
     with sync_playwright() as p:
         b = p.chromium.launch()
         pg = b.new_page(viewport={"width": 1080, "height": 1350})
-        pg.set_content(sayfa(a, tema))
+        pg.set_content(sayfa(a))
         pg.evaluate("document.fonts.ready")
-        # uzun metinde icerik tasmasin: orta bolumu sigana kadar kucult
-        pg.evaluate("""()=>{const o=document.querySelector('.orta');let z=1;
-          while(o.scrollHeight>o.clientHeight+1&&z>0.55){z-=0.03;o.style.zoom=z}}""")
+        # uzun kurum adi veya liste tasmasin
+        pg.evaluate("""()=>{const h=document.querySelector('h1'),g=document.querySelector('.govde');let f=76;
+          while((h.scrollHeight>390||h.scrollWidth>h.clientWidth)&&f>40){f-=2;h.style.fontSize=f+'px'}
+          let z=1;while(g.scrollHeight>g.clientHeight+1&&z>0.6){z-=0.03;g.style.zoom=z}}""")
         pg.screenshot(path=cikti, type="jpeg", quality=92)
-        if video:
-            video_yap(pg, a, TEMALAR[tema][0], video)
         b.close()
     return aciklama(a)
-
-
-def video_yap(pg, a, zemin, cikti, sure=9.0):
-    """Kartin parcalari sirayla belirir; 1080x1920 Reels, ozgun fon muzigi."""
-    n = pg.evaluate("""()=>{window.p=[...document.querySelectorAll('.orta>*'),document.querySelector('.cta')];
-        window.p.forEach(e=>e.style.visibility='hidden');return window.p.length}""")
-    with tempfile.TemporaryDirectory() as d:
-        kareler = []
-        for i in range(n + 1):
-            if i:
-                pg.evaluate("i=>window.p[i].style.visibility='visible'", i - 1)
-            kareler.append(os.path.join(d, "%d.png" % i))
-            pg.screenshot(path=kareler[-1])
-        gecis, adim = 0.35, 0.6                  # parcalar ilk saniyelerde gelir, sonra okunur
-        sureler = [adim + gecis] * n + [sure - adim * n]
-        komut = ["ffmpeg", "-y", "-loglevel", "error"]
-        for k, t in zip(kareler, sureler):
-            komut += ["-loop", "1", "-framerate", "30", "-t", "%.2f" % t, "-i", k]
-        muzikler = sorted(glob.glob(os.path.join(KOK, "muzik", "*.m4a")))
-        komut += ["-i", muzikler[int(hashlib.sha1(a["id"].encode()).hexdigest()[8:16], 16) % len(muzikler)]]
-        zincir, onceki = [], "0:v"
-        for i in range(1, n + 1):
-            zincir.append("[%s][%d:v]xfade=transition=fade:duration=%.2f:offset=%.2f[x%d]" % (onceki, i, gecis, adim * i, i))
-            onceki = "x%d" % i
-        zincir.append("[%s]pad=1080:1920:0:285:color=0x%s,format=yuv420p[v]" % (onceki, zemin[1:]))
-        zincir.append("[%d:a]afade=t=out:st=%.2f:d=1.2[s]" % (n + 1, sure - 1.2))
-        komut += ["-filter_complex", ";".join(zincir), "-map", "[v]", "-map", "[s]", "-t", str(sure), "-r", "30",
-                  "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
-                  "-ac", "2", "-movflags", "+faststart", cikti]
-        subprocess.run(komut, check=True)
