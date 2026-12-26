@@ -399,6 +399,12 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 :root{--bg:#f4f7fb;--kart:#fff;--yazi:#17243a;--soluk:#65758b;--cizgi:#e2e9f2;--lacivert:#102a4c;--mavi:#28669f;--sari:#e8b923;--gol:0 8px 28px rgba(16,42,76,.065)}
 @media(prefers-color-scheme:dark){:root:not([data-tema="acik"]){--bg:#0b1424;--kart:#142238;--yazi:#edf4ff;--soluk:#a8b8ce;--cizgi:#293b54;--lacivert:#081426;--mavi:#83b9f2;--gol:0 8px 28px rgba(0,0,0,.2)}}
 :root[data-tema="koyu"]{--bg:#0b1424;--kart:#142238;--yazi:#edf4ff;--soluk:#a8b8ce;--cizgi:#293b54;--lacivert:#081426;--mavi:#83b9f2;--gol:0 8px 28px rgba(0,0,0,.2)}
+/* Logo yanındaki marka yazısı: Kamu mavi, Havuzu sarı */
+.kr-yeni .logo .kh-brand-name{display:inline-flex;gap:0;align-items:center}
+.kr-yeni .logo .kh-brand-blue{color:#28669f}
+.kr-yeni .logo .kh-brand-yellow{color:#e8b923}
+:root[data-tema="koyu"] .kr-yeni .logo .kh-brand-blue{color:#75baff}
+:root[data-tema="koyu"] .kr-yeni .logo .kh-brand-yellow{color:#ffd34e}
 .kr-yeni .duyuru{background:#edf3f9;color:#4b6078;font-size:11px;font-weight:600;padding:7px 12px}
 .kr-yeni .duyuru span{color:#9a6c00}
 .kr-yeni header.ust{background:#fff;color:#17243a;border-bottom:1px solid #e7edf4;box-shadow:0 2px 12px rgba(16,42,76,.035)}
@@ -814,7 +820,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
 <header class="ust">
   <div class="kap">
-    <a class="logo" href="#" aria-label="KamuHavuzu ana sayfa"><img src="logo-simge.png" alt="" width="36" height="36"> <span>KamuHavuzu</span></a>
+    <a class="logo" href="#" aria-label="KamuHavuzu ana sayfa"><img src="logo-simge.png" alt="" width="36" height="36"> <span class="kh-brand-name"><span class="kh-brand-blue">Kamu</span><span class="kh-brand-yellow">Havuzu</span></span></a>
     <details class="menu-katalog">
       <summary aria-label="Menüyü aç">☰ Menü</summary>
       <nav class="menu" aria-label="Ana menü">
