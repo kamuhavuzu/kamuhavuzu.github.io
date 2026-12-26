@@ -75,6 +75,19 @@ def egitim_yaz(x):
     return x.get("education_level") or ""
 
 
+def kpss_yaz(x):
+    """Puan turleri birden fazlaysa hepsini yazar; yanlis tek tur gostermez."""
+    if x.get("kpss_tahmin"):
+        return ""
+    puanlar = x.get("puanlar")
+    if isinstance(puanlar, dict) and len(puanlar) > 1:
+        return " · ".join("%s en az %g" % (k, float(v)) for k, v in puanlar.items() if v)
+    if not x.get("min_kpss"):
+        return ""
+    tur = "" if len(x.get("egitimler") or []) > 1 else (x.get("kpss_type") or "")
+    return ("%s en az %g" % (tur, float(x["min_kpss"]))).strip()
+
+
 def adaylar(bugun):
     d = json.load(open(os.path.join(ROOT, "ilanlar-site.json"), encoding="utf-8"))
     out = []
@@ -97,8 +110,7 @@ def adaylar(bugun):
         out.append({
             "resmi": resmi_baglanti(x),
             "egitim": "" if x.get("egitim_tahmin") else egitim_yaz(x),
-            "kpss": "" if x.get("kpss_tahmin") or not x.get("min_kpss") else
-                    ("%s en az %g" % (x.get("kpss_type") or "", float(x["min_kpss"]))).strip(),
+            "kpss": kpss_yaz(x),
             "id": "i%s" % x["id"], "kurum": kurum, "baslik": baslik, "link": x.get("link") or "",
             "bitis": tr_fmt(bitis), "bitisD": bitis, "baslangic": tr_fmt(bas), "basD": bas,
             "kadro": kadro if guvenilir else 0, "kota": int(q or 0), "sonuc": bool(x.get("sonuc_ilani")),
