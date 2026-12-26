@@ -88,7 +88,7 @@ let karsilastirma=new Set((()=>{try{return JSON.parse(oku('k_compare')||'[]').ma
 const KURUM_KURALLARI=[
  ['MSB / TSK',/MILLI SAVUNMA|GENELKURMAY|KARA KUVVETLERI|DENIZ KUVVETLERI|HAVA KUVVETLERI|\bTSK\b|ASKERI/],
  ['Jandarma / Sahil Güvenlik',/JANDARMA|SAHIL GUVENLIK/],
- ['Polis / Emniyet',/EMNIYET|POLIS|POMEM|PMYO|PAEM/],
+ ['Polis / Emniyet',/(?<!KIYI )EMNIYET|POLIS|POMEM|PMYO|PAEM/],
  ['Üniversite',/UNIVERSITE|YUKSEKOKUL|REKTORLUK/],
  ['Belediye / İl Özel İdaresi',/BELEDIYE|IL OZEL IDARE|BUYUKSEHIR|SU VE KANALIZASYON|\bISKI\b/],
  ['Hastane / Sağlık',/HASTANE|SAGLIK|ILCE SAGLIK|TIP MERKEZI|AGIZ VE DIS/],
@@ -668,7 +668,7 @@ function modalAc(id){
     document.querySelectorAll('article.ilan').forEach(x=>{if(x.dataset.id===id)x.classList.add('gorulmus')})}
   try{zilCiz()}catch(x){}
   const S=[];
-  const durumMetni=i.kalan!==null&&i.kalan<0?'Süresi doldu':(i.bas&&i.bas>new Date()?'Başvuru henüz başlamadı':'Başvuru açık');
+  const durumMetni=i.sonuc_ilani?'Sonuç / süreç duyurusu (yeni alım değil)':i.kalan!==null&&i.kalan<0?'Süresi doldu':(i.bas&&i.bas>new Date()?'Başvuru henüz başlamadı':'Başvuru açık');
   S.push(['Durum',durumMetni]);
   if(i.bas) S.push(['Başvuru başlangıcı',gunFmt(i.bas)]);
   S.push(['Son başvuru',i.bitis?`${gunFmt(i.bitis)}${i.kalan>=0?` (${i.kalan===0?'bugün':i.kalan+' gün kaldı'})`:''}`:'Belirtilmemiş']);
@@ -688,6 +688,9 @@ function modalAc(id){
   if(i.yds) S.push(['Yabancı dil','İlanda geçiyor, şartı kontrol et']);
   if(i.deney) S.push(['Deneyim','İlanda geçiyor, şartı kontrol et']);
   S.push(['Kaynak',esc(i.kaynak)+((i.diger_kaynaklar||[]).length?' <small>(ayrıca: '+esc(i.diger_kaynaklar.join(', '))+')</small>':'')]);
+  const eklenme=Date.parse(i.checked_at||''), tarama=Date.parse(veriMeta.son_kontrol||veriMeta.guncelleme||'');
+  if(eklenme) S.push(['Listeye eklenme',gunFmt(new Date(eklenme))]);
+  if(tarama) S.push(['Kaynakların son taraması',new Date(tarama).toLocaleString('tr-TR',{dateStyle:'short',timeStyle:'short'})]);
   if(i.ai&&typeof i.ai==='object'){
     const v=x=>{x=String(x||'').trim();return (!x||/^belirtilmemi[sş]/i.test(x))?'':esc(x)};
     const A=[]; if(v(i.ai.ozet)) A.push(['Özet',v(i.ai.ozet)]);
@@ -701,7 +704,8 @@ function modalAc(id){
   }
   const d=durum();
   let fit;
-  if(d.puan>0&&i.durum!=='notr'){
+  if(i.sonuc_ilani) fit='';
+  else if(d.puan>0&&i.durum!=='notr'){
     const em=i.tahminDurum, tb=em?i.emsal:i.minP, on=em?'~':'';
     const emNot=em?` Bu bir tahmin: ilan taban puanı yazmıyor; ${i.emsalK==='kurum'?'bu kurumun':'benzer kurumların'} geçmiş ilanlarına göre hesaplandı. Resmî ilanı kontrol et.`:'';
     const m=i.gerekmez?['r-yesil','🟢 KPSS puanı gerekmiyor','Bu ilanda KPSS şartı görünmüyor; başvuru şartlarını yine de ilan metninden kontrol et.']:{yesil:['r-yesil',em?'🟢 Büyük ihtimalle yetiyor':'🟢 Puanın yetiyor',`Taban ${on}${virg(tb)}, senin puanın ${virg(d.puan)}.${emNot}`],
@@ -710,6 +714,7 @@ function modalAc(id){
       bilinmiyor:['',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'⚪ Taban puan ilanda yazmıyor':'⚪ Taban puan henüz okunamadı',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'Alım puan sırasına göre yapılıyor olabilir. Benzer geçmiş ilan bulunamadığı için tahmin yok; biliyorsan aşağıya yaz.':'Sistem resmî ilanı ve PDF eklerini yeniden tarıyor.']}[i.durum];
     fit=`<div class="mfit ${m[0]}"><b>${m[1]}</b><br>${m[2]}</div>`;
   } else fit='<div class="mfit"><b>Sana göre değerlendirme</b><br>Soldaki filtrelerden eğitim durumunu ve KPSS puanını girersen burada uygun olup olmadığını görürsün.</div>';
+  if(!i.sonuc_ilani&&d.puan>0&&i.durum!=='notr') fit+='<small style="display:block;margin:6px 0">Bu değerlendirme girdiğin bilgileri ('+esc([d.egitim,'KPSS '+virg(d.puan)].filter(x=>x&&x!=='Tümü').join(', '))+') ilandan otomatik okunan şartlarla karşılaştırır. Yaş, sağlık, belge gibi diğer şartları resmî ilandan kontrol et.</small>';
   const analizKart='';
   const giris=(i.durum==='bilinmiyor')?`<div class="puan-giris"><input type="number" step="0.01" min="40" max="100" placeholder="Taban puanı biliyorsan yaz" data-id="${esc(i.id)}"><button type="button" data-kaydet="${esc(i.id)}">Kaydet</button></div>`:'';
   const f=favoriler.has(id), kopya=String(i.link).includes('#');
