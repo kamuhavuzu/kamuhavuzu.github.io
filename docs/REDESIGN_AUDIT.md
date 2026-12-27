@@ -1,0 +1,82 @@
+# KamuHavuzu yenileme denetimi
+
+Tarih: 27.12.2026
+İncelenen temel sürüm: `main` @ `b961222fb70a36697526e9892159ffe8c0af2133`
+Güvenli geri dönüş dalı: `backup/pre-redesign-2026-12-27`
+Çalışma dalı: `redesign/kamuhavuzu-next`
+
+## Güvenlik ve kapsam
+
+- Canlı `main` dalına bu çalışma kapsamında henüz dokunulmadı.
+- Yenileme ayrı dalda yapılacak; yayın ancak inceleme ve kabul sonrasında.
+- Logo görseli ve marka oranları korunacak.
+- İlan verileri, tercih simülasyonu, hesap, bildirim, başvuru takibi, Instagram yayın otomasyonu ve ilişkili Worker servisleri izinsiz yeniden yazılmayacak.
+- Geri dönüş yalnızca HTML/CSS/JS dosyalarını değil; veri şeması, Worker/D1 değişiklikleri ve PWA önbellek sürümünü de kapsayacak şekilde planlanmalı.
+
+## Mevcut mimari
+
+- GitHub Pages üzerinde statik site; depo kökünde `index.html`, `app.js`, `uygulama.js`, `uygulama.css` ve ayrı sayfa/araçlar bulunuyor.
+- Depoda 185 dosya var. Ana sayfa yaklaşık 1117 satır / 109 KB; `app.js` yaklaşık 132 KB.
+- İlan verileri büyük JSON dosyalarında tutuluyor: `ilanlar.json` yaklaşık 12.6 MB, `ilanlar-site.json` yaklaşık 3.8 MB.
+- İsteğe bağlı hesap servisi `kamuhavuzu-hesap` Worker'ına, push bildirimleri `kamuhavuzu-push` Worker'ına bağlı.
+- Service worker statik kabuğu ve ilan JSON'larını önbelleğe alıyor.
+- Otomasyonlar GitHub Actions üzerinden çalışıyor.
+
+## Zaten mevcut olan ve korunacak işlevler
+
+- Kurum, unvan, şehir ve gelişmiş ilan filtreleri.
+- Eğitim, bölüm, KPSS, yaş, ehliyet, SGK, staj ve belge bazlı kişisel eşleştirme.
+- Başvuru takibi, uygun değil listesi, favoriler ve kayıtlı aramalar.
+- İlan karşılaştırma, istatistikler, yaklaşan ilanlar ve arşiv.
+- Web Push bildirim ayarları ve isteğe bağlı hesap/senkronizasyon.
+- KPSS Tercih Simülasyonu ve rehber/keşfet sayfaları.
+- PWA kurulum ve çevrimdışı kabuk.
+- Instagram içerik havuzu ve yayın otomasyonu.
+
+Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katmanını iyileştirmeli; veri/iş mantığı değişiklikleri ayrı ve gerekçeli PR'larda ele alınmalı.
+
+## İlk denetimde görülen riskler ve düzeltme öncelikleri
+
+1. **Stil dağınıklığı:** Ana sayfanın CSS'i büyük ölçüde HTML içinde ve çok sayıda ardışık `style` bloğunda. Yeni tasarım ayrı, sürümlenebilir bir CSS dosyasında tutulmalı; eski CSS ilk aşamada silinmemeli.
+2. **Güncelleme sıklığı tutarsızlığı:** Ana sayfa SSS'si ilanların yaklaşık 15 dakikada bir tarandığını söylüyor; `.github/workflows/ilan-guncelle.yml` cron'u `7,37 * * * *` (saatte iki kez). Gerçek çalışma sıklığı ve kaynak bazlı istisnalar doğrulanmadan kullanıcıya 15 dakika vaadi verilmemeli.
+3. **Gizlilik metni / reklam uyumu:** `cerez.js` mevcut durumda reklam ve davranış takibi kodu yüklenmediğini belirtiyor. AdSense etkinleştirilmeden önce çerez/gizlilik açıklaması, rıza yönetimi ve reklam teknolojileriyle tutarlı hâle getirilmeli.
+4. **Hesap ve başvuru takibi metinleri:** Ana sayfadaki bazı metinler başvuru takibinin hesapla eşitlenmediğini söylüyor; `hesap.js` senkron anahtarlarında `k_basvuru` da bulunuyor. Gerçek davranış test edilip açıklama tekleştirilmeli.
+5. **Ana dal koruması:** `main` dalı için GitHub branch protection kapalı görünüyor. PR incelemesi ve gerekli kontroller olmadan doğrudan yayın riski var. Koruma ayarı kullanıcı/organizasyon kararı gerektirdiği için ayrıca ele alınmalı.
+6. **PWA önbelleği:** `sw.js` sürümlü cache kullanıyor. CSS/JS değişikliklerinde cache sürümü ve eski istemci davranışı test edilmeli; kullanıcıya eski tasarımın takılı kalması önlenmeli.
+7. **Büyük veri dosyaları:** 12 MB üzerindeki ilan JSON'u mobil ağ ve ilk açılış performansı için ölçülmeli. Sıkıştırma, veri bölme veya indeksleme kararı gerçek yükleme ölçümlerine göre verilmeli.
+8. **İçerik doğruluğu:** Otomatik ayrıştırılan yaş, KPSS, eğitim, kontenjan ve son tarih alanları kaynak metniyle karşılaştırılmalı; bilinmeyen değerler kesin uygunluk gibi gösterilmemeli.
+
+## Yenileme tasarım ilkeleri
+
+- Daha açık, ferah, modern ve mobil öncelikli arayüz; lacivert baskın tema olmayacak.
+- Logo ve mevcut marka kimliği korunacak.
+- Ana sayfada ilk sırada arama ve kullanıcıya en çok gereken kısa yollar.
+- Kişisel eşleştirme, başvuru takibi ve ilan listesi bilgi mimarisi sadeleştirilecek; işlevler kaybolmayacak.
+- Renkler anlamlı durumlar için kullanılacak; her butonun ayrı ve tutarlı tasarım dili olacak.
+- Erişilebilir kontrast, klavye odağı, okunabilir yazı boyutları ve düşük hareket tercihi gözetilecek.
+- Reklam alanları içerikten ve tıklama kontrollerinden ayrılacak; reklam yoğunluğu kullanıcı deneyimini bozmayacak.
+
+## Yayın kapısı
+
+Aşağıdakiler tamamlanmadan yeni sürüm `main` dalına birleştirilmemeli:
+
+- Mobil ve masaüstü ekran kontrolü.
+- JavaScript sözdizimi ve HTML/CSS kontrolü.
+- İlan arama/filtreleme, eşleştirme, başvuru takibi, favori, hesap ve bildirim regresyon testleri.
+- Tercih Simülasyonu, rehber, keşfet ve doğrudan URL kontrolleri.
+- PWA/service worker cache kontrolü.
+- AdSense ve gizlilik metinlerinin tutarlılık kontrolü.
+- Canlıya geçiş öncesi D1/Worker ve dosya yedeklerinin doğrulanması.
+- Geri dönüş prosedürünün test edilmesi.
+
+## Geri dönüş
+
+Bu yenilemenin başlangıç noktası commit'i:
+
+`b961222fb70a36697526e9892159ffe8c0af2133`
+
+İlk sürüm geri dönüş dalı:
+
+`backup/pre-redesign-2026-12-27`
+
+Her önemli aşama ayrı commit/PR olarak tutulacak. Geri dönüşte yalnızca kod değil, varsa veri şeması ve servis değişiklikleri de geriye uyumlu şekilde ele alınacak.
