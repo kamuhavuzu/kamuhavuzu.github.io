@@ -6,7 +6,7 @@
 - Yönetici paneli PR #15 ile özel motor deposuna birleştirildi ve Cloudflare Worker `kamuhavuzu-push` için version 34 olarak dağıtıldı.
 - Worker'ın önceki üretim sürümü version 33 (`498b9eb6-ebce-4ad5-ae6a-7787c6e9b3e8`) geri dönüş noktası olarak korunuyor.
 - Kaynak sağlığı verisi KV'de `admin:kaynak-durum` anahtarıyla 7 gün tutuluyor; yalnızca yönetici oturumundan okunabiliyor. Worker version 34 dağıtımından sonraki ilk tarama 97 kaynak / 24 erişim hatası / 0 yeni aday verisini KV'ye başarıyla yazdı; kayıt API üzerinden doğrulandı.
-- Motor onarımı PR #14 ve kaynak kataloğu düzeltmesi PR #16 birleştirildi.
+- Motor onarımı PR #14, kaynak kataloğu PR #16, yavaş kaynak zaman aşımı PR #17 ve resmî BDDK/Antalya/Türksat adres düzeltmeleri PR #18 özel motorun `main` dalına birleştirildi.
 - Son ana ilan güncelleme yeniden çalıştırması hâlâ devam ediyor; ilan JSON'larının yeni commit'i oluştuğunda sonuç tekrar doğrulanmalı.
 
 
