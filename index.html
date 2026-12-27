@@ -1043,9 +1043,10 @@ window.addEventListener('unhandledrejection',function(e){var c=document.getEleme
       // Site sahibi: ?ben=1 bu cihazı sayaçtan çıkarır, ?ben=0 geri alır.
       var ben = new URLSearchParams(location.search).get("ben");
       if (ben === "1" || ben === "0") {
+        var onceki = localStorage.getItem("kh_ben") === "1";
         if (ben === "1") localStorage.setItem("kh_ben", "1"); else localStorage.removeItem("kh_ben");
         history.replaceState(null, "", location.pathname + location.hash);
-        setTimeout(function () { alert(ben === "1" ? "Bu cihaz artık ziyaretçi sayılmayacak." : "Bu cihaz yeniden sayılacak."); }, 300);
+        if (onceki !== (ben === "1")) setTimeout(function () { alert(ben === "1" ? "Bu cihaz artık ziyaretçi sayılmayacak." : "Bu cihaz yeniden sayılacak."); }, 300);
       }
       if (localStorage.getItem("kh_ben") === "1") return;
     } catch (e) {}
