@@ -46,8 +46,6 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 .kr-yeni .duyuru{background:#e5f4ef!important;color:#24564d!important;border-bottom:1px solid #d3e9e1;font-size:12px;padding:7px 12px}
 .kr-yeni header.ust{background:rgba(255,255,255,.94)!important;color:#183c3a!important;border-bottom:1px solid #dce7e4;box-shadow:0 3px 18px rgba(20,55,50,.055);backdrop-filter:blur(14px)}
 .kr-yeni .ust .kap{min-height:66px;height:66px;gap:14px}
-.kr-yeni .logo{color:#173b38!important;font-size:20px}
-.kr-yeni .logo img{border-radius:11px}
 .kr-yeni .menu-katalog>summary{border:1px solid #dce7e4!important;border-radius:11px!important;background:#f5f9f7!important;color:#244440!important;font-weight:750!important}
 .kr-yeni .kh-theme-toggle,.kr-yeni .kh-header-notify{background:#f1f6f4!important;color:#254a45!important;border:1px solid #dce7e4!important;border-radius:11px!important}
 .kr-yeni .kh-header-notify .zil-sayi{background:#d95d54!important}
@@ -172,7 +170,6 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 :root[data-tema="koyu"] .kr-yeni .yakin-et{background:#493522!important;color:#ffd2a6!important}
 @media(max-width:700px){
  .kr-yeni .ust .kap{min-height:58px!important;height:auto!important;padding-top:8px!important;padding-bottom:8px!important;gap:8px!important}
- .kr-yeni .logo{font-size:17px!important}
  .kr-yeni .hero.kr-hero{padding:34px 0 45px!important}
  .kr-yeni .hero.kr-hero h1{font-size:clamp(30px,8vw,40px)!important}
  .kr-yeni .kr-main{padding-left:12px!important;padding-right:12px!important}
