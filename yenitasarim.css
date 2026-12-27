@@ -190,3 +190,61 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 @media(prefers-reduced-motion:reduce){
  .kr-yeni *, .kr-yeni *:before,.kr-yeni *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Bildirim, ilan detaylari ve belge secici: ana arayuzle ayni tasarim dili */
+.kr-yeni .zil-panel{background:var(--kart)!important;color:var(--yazi)!important;border:1px solid var(--cizgi)!important;border-radius:16px!important;box-shadow:0 20px 55px rgba(15,45,40,.18)!important}
+.kr-yeni .zil-bas{background:var(--kart)!important;border-color:var(--cizgi)!important}
+.kr-yeni .zil-bas b{color:var(--yazi)!important}
+.kr-yeni .zil-bas button{color:var(--soluk)!important}
+.kr-yeni .zil-sek{background:var(--bg)!important;border-bottom:1px solid var(--cizgi)!important}
+.kr-yeni .zil-sek button{color:var(--soluk)!important;border-radius:9px!important}
+.kr-yeni .zil-sek button[aria-selected="true"]{background:#e5f4ef!important;color:#176e64!important}
+.kr-yeni .modal{background:rgba(9,25,23,.58)!important;backdrop-filter:blur(5px)}
+.kr-yeni .modal-ic{background:var(--kart)!important;color:var(--yazi)!important;border:1px solid var(--cizgi)!important;border-radius:20px!important;box-shadow:0 24px 70px rgba(0,0,0,.24)!important}
+.kr-yeni .modal-ic h2,.kr-yeni .modal-ic h3{color:var(--yazi)!important;letter-spacing:-.35px}
+.kr-yeni .m-kapat{background:var(--bg)!important;color:var(--yazi)!important;border:1px solid var(--cizgi)!important}
+.kr-yeni .btn-ana{background:#187f75!important;color:#fff!important;border:1px solid #187f75!important;border-radius:11px!important}
+.kr-yeni .btn-ana:hover{background:#116b63!important}
+.kr-yeni .btn-share{background:#e7f5ed!important;color:#176b49!important;border:1px solid #cce8d8!important}
+.kr-yeni .kh-doc-modal{background:rgba(9,25,23,.58)!important;backdrop-filter:blur(5px)}
+.kr-yeni .kh-doc-sheet{background:var(--kart)!important;color:var(--yazi)!important;border:1px solid var(--cizgi)!important;border-radius:20px 20px 0 0!important}
+.kr-yeni .kh-doc-head{border-bottom:1px solid var(--cizgi)!important}
+.kr-yeni .kh-doc-head h3{color:var(--yazi)!important}
+.kr-yeni .kh-doc-head button,.kr-yeni .kh-doc-open,.kr-yeni .kh-doc-other button{background:#187f75!important;color:#fff!important;border:0!important;border-radius:10px!important}
+.kr-yeni .kh-doc-search{background:var(--bg)!important;border:1px solid var(--cizgi)!important;border-radius:11px!important;color:var(--soluk)!important}
+.kr-yeni .kh-doc-search input{background:transparent!important;color:var(--yazi)!important}
+.kr-yeni .kh-doc-option{background:var(--bg)!important;border:1px solid var(--cizgi)!important;border-radius:10px!important;color:var(--yazi)!important}
+.kr-yeni .kh-doc-chip{background:#e7f5ef!important;border-color:#cce8dc!important;color:#225e50!important;border-radius:999px!important}
+.kr-yeni .kh-doc-chip button{color:#a44747!important}
+.kr-yeni .kh-doc-other{background:var(--bg)!important;border:1px solid var(--cizgi)!important;border-radius:12px!important}
+.kr-yeni .kh-doc-other p,.kr-yeni .kh-doc-count,.kr-yeni .kh-doc-empty{color:var(--soluk)!important}
+:root[data-tema="koyu"] .kr-yeni .zil-sek button[aria-selected="true"]{background:#234a40!important;color:#aee8d4!important}
+:root[data-tema="koyu"] .kr-yeni .btn-share{background:#203a34!important;color:#bce8d4!important;border-color:#365a4f!important}
+:root[data-tema="koyu"] .kr-yeni .kh-doc-chip{background:#203a34!important;border-color:#365a4f!important;color:#d2eee2!important}
+@media(prefers-color-scheme:dark){
+ :root:not([data-tema="acik"]) .kr-yeni .duyuru{background:#1c3732!important;color:#c6eee1!important;border-color:#294b43!important}
+ :root:not([data-tema="acik"]) .kr-yeni header.ust{background:rgba(23,39,38,.96)!important;color:#edf5f2!important;border-color:#304342!important}
+ :root:not([data-tema="acik"]) .kr-yeni .logo,:root:not([data-tema="acik"]) .kr-yeni .logo .kh-brand-blue{color:#e4f3ef!important}
+ :root:not([data-tema="acik"]) .kr-yeni .logo .kh-brand-yellow{color:#f0ad70!important}
+ :root:not([data-tema="acik"]) .kr-yeni .menu-katalog>summary,:root:not([data-tema="acik"]) .kr-yeni .kh-theme-toggle,:root:not([data-tema="acik"]) .kr-yeni .kh-header-notify{background:#243a38!important;color:#e7f2ee!important;border-color:#405a55!important}
+ :root:not([data-tema="acik"]) .kr-yeni header.ust details.menu-katalog .menu{background:#1a2929!important;border-color:#405451!important}
+ :root:not([data-tema="acik"]) .kr-yeni header.ust .menu a,:root:not([data-tema="acik"]) .kr-yeni header.ust .menu button{color:#dcebe6!important}
+ :root:not([data-tema="acik"]) .kr-yeni .hero.kr-hero{background:linear-gradient(118deg,#1b3330 0%,#202d2a 58%,#3b2b22 100%)!important;border-color:#304342!important}
+ :root:not([data-tema="acik"]) .kr-yeni .hero.kr-hero h1{color:#edf5f2!important}
+ :root:not([data-tema="acik"]) .kr-yeni .hero.kr-hero h1 em{color:#71d0bf!important}
+ :root:not([data-tema="acik"]) .kr-yeni .hero.kr-hero p,:root:not([data-tema="acik"]) .kr-yeni .kr-eyebrow{color:#b5d8ce!important}
+ :root:not([data-tema="acik"]) .kr-yeni .arama{background:#1a2929!important;border-color:#405451!important}
+ :root:not([data-tema="acik"]) .kr-yeni .arama input{color:#edf5f2!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-trust{color:#c4d9d3!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-analytics,:root:not([data-tema="acik"]) .kr-yeni .kr-kurum-rehberi{background:#1a2929!important;border-color:#405451!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-analytics summary,:root:not([data-tema="acik"]) .kr-yeni .kr-kurum-rehberi summary,:root:not([data-tema="acik"]) .kr-yeni .kr-analytics h3{color:#9cdecf!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-analytics summary span,:root:not([data-tema="acik"]) .kr-yeni .kr-kurum-rehberi summary span,:root:not([data-tema="acik"]) .kr-yeni .kr-bar-row{color:#afc5bd!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-kurum-grid button{background:#243a38!important;color:#bce5d9!important;border-color:#405a55!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-side-note .kr-help-card{background:#203a34!important;border-color:#365a4f!important;color:#d5eee4!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kr-side-note .kr-help-card p{color:#b8d4c9!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kh-track-tabs button[aria-pressed="true"],:root:not([data-tema="acik"]) .kr-yeni .zil-sek button[aria-selected="true"]{background:#234a40!important;color:#aee8d4!important;border-color:#3b7564!important}
+ :root:not([data-tema="acik"]) .kr-yeni .aktifbar{background:#203a34!important;color:#d5eee4!important;border-color:#477e6d!important}
+ :root:not([data-tema="acik"]) .kr-yeni .yakin-et{background:#493522!important;color:#ffd2a6!important}
+ :root:not([data-tema="acik"]) .kr-yeni .btn-share{background:#203a34!important;color:#bce8d4!important;border-color:#365a4f!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kh-doc-chip{background:#203a34!important;border-color:#365a4f!important;color:#d2eee2!important}
+}
