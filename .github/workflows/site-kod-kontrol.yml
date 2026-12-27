@@ -6,6 +6,9 @@ on:
     paths:
       - "**/*.js"
       - "**/*.html"
+      - "**/*.css"
+      - "**/*.webmanifest"
+      - "sitemap.xml"
       - ".github/workflows/site-kod-kontrol.yml"
   pull_request:
     branches: [main]
@@ -58,4 +61,65 @@ jobs:
                   print(f"OK INLINE: {path} #{i}")
                   count += 1
           print(f"Toplam {count} JavaScript kontrolü başarılı.")
+          PY
+
+      - name: CSS, PWA önbelleği ve sitemap kontrolü
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import pathlib, re
+          root = pathlib.Path(".")
+          css_count = 0
+          for path in sorted(root.rglob("*.css")):
+              if ".git" in path.parts:
+                  continue
+              source = re.sub(r"/\*.*?\*/", "", path.read_text(encoding="utf-8"), flags=re.S)
+              depth = 0
+              for ch in source:
+                  if ch == "{":
+                      depth += 1
+                  elif ch == "}":
+                      depth -= 1
+                  if depth < 0:
+                      raise SystemExit(f"CSS blok kapanışı hatalı: {path}")
+              if depth:
+                  raise SystemExit(f"CSS blokları dengeli değil: {path} ({depth})")
+              print(f"OK CSS: {path}")
+              css_count += 1
+
+          for path in sorted(root.rglob("*.html")):
+              if ".git" in path.parts:
+                  continue
+              source = path.read_text(encoding="utf-8")
+              for href in re.findall(r'<link\b[^>]*rel=["\']stylesheet["\'][^>]*href=["\']([^"\']+)', source, re.I):
+                  if "://" in href or href.startswith("data:"):
+                      continue
+                  local = href.split("?", 1)[0].split("#", 1)[0].lstrip("/")
+                  if local and not (root / local).is_file():
+                      raise SystemExit(f"Eksik stil dosyası: {path} -> {href}")
+
+          sw = root / "sw.js"
+          if sw.exists():
+              source = sw.read_text(encoding="utf-8")
+              match = re.search(r"const SHELL=\[([^\]]+)\]", source)
+              if match:
+                  for item in re.findall(r'["\']([^"\']+)["\']', match.group(1)):
+                      local = item.replace("./", "", 1).split("?", 1)[0]
+                      if not local:
+                          continue
+                      target = root / local
+                      if not target.is_file() and not (target / "index.html").is_file():
+                          raise SystemExit(f"Eksik PWA önbellek dosyası: {item}")
+
+          sitemap = root / "sitemap.xml"
+          if sitemap.exists():
+              for url in re.findall(r"<loc>https://kamuhavuzu\.github\.io/([^<]*)</loc>", sitemap.read_text(encoding="utf-8")):
+                  local = url or "index.html"
+                  if local.endswith("/"):
+                      local += "index.html"
+                  if not (root / local).is_file():
+                      raise SystemExit(f"Sitemap dosyası bulunamadı: /{url}")
+
+          print(f"CSS kontrolü başarılı: {css_count} dosya; yerel stiller, PWA shell ve sitemap doğrulandı.")
           PY
