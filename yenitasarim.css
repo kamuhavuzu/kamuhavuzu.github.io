@@ -48,8 +48,6 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 .kr-yeni .ust .kap{min-height:66px;height:66px;gap:14px}
 .kr-yeni .logo{color:#173b38!important;font-size:20px}
 .kr-yeni .logo img{border-radius:11px}
-.kr-yeni .logo .kh-brand-blue{color:#176e69!important}
-.kr-yeni .logo .kh-brand-yellow{color:#d58a3c!important}
 .kr-yeni .menu-katalog>summary{border:1px solid #dce7e4!important;border-radius:11px!important;background:#f5f9f7!important;color:#244440!important;font-weight:750!important}
 .kr-yeni .kh-theme-toggle,.kr-yeni .kh-header-notify{background:#f1f6f4!important;color:#254a45!important;border:1px solid #dce7e4!important;border-radius:11px!important}
 .kr-yeni .kh-header-notify .zil-sayi{background:#d95d54!important}
@@ -153,8 +151,6 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 .kr-yeni button:focus-visible,.kr-yeni a:focus-visible,.kr-yeni input:focus-visible,.kr-yeni select:focus-visible,.kr-yeni summary:focus-visible{outline:3px solid rgba(35,153,135,.42)!important;outline-offset:2px!important}
 :root[data-tema="koyu"] .kr-yeni .duyuru{background:#1c3732!important;color:#c6eee1!important;border-color:#294b43!important}
 :root[data-tema="koyu"] .kr-yeni header.ust{background:rgba(23,39,38,.96)!important;color:#edf5f2!important;border-color:#304342!important}
-:root[data-tema="koyu"] .kr-yeni .logo,:root[data-tema="koyu"] .kr-yeni .logo .kh-brand-blue{color:#e4f3ef!important}
-:root[data-tema="koyu"] .kr-yeni .logo .kh-brand-yellow{color:#f0ad70!important}
 :root[data-tema="koyu"] .kr-yeni .menu-katalog>summary,:root[data-tema="koyu"] .kr-yeni .kh-theme-toggle,:root[data-tema="koyu"] .kr-yeni .kh-header-notify{background:#243a38!important;color:#e7f2ee!important;border-color:#405a55!important}
 :root[data-tema="koyu"] .kr-yeni header.ust details.menu-katalog .menu{background:#1a2929!important;border-color:#405451!important}
 :root[data-tema="koyu"] .kr-yeni header.ust .menu a,:root[data-tema="koyu"] .kr-yeni header.ust .menu button{color:#dcebe6!important}
