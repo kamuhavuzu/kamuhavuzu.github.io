@@ -261,7 +261,7 @@ function uygun(i,d,durumHaric){
   if(d.calisma&&i.employment_type!==d.calisma) return false;
   if(d.kaynak&&d.kaynak!=='Tümü'&&i.kaynak!==d.kaynak) return false;
   if(!d.akademik&&!cip.has('akademik')&&i.akademik) return false;
-  if(!d.bitmis&&i.kalan!==null&&i.kalan<0) return false;
+  if(!d.bitmis&&(i.durum==="arsiv"||(i.kalan!==null&&i.kalan<0))) return false;
   if(d.q&&!d.q.split(/\s+/).every(w=>i.aranan.includes(w))) return false;
   if(cip.has('sartsiz')&&i.kpssVar!==false) return false;
   if(cip.has('hafta')&&!(i.kalan!==null&&i.kalan>=0&&i.kalan<=7)) return false;
@@ -650,7 +650,9 @@ function aramaUygula(x){
 }
 function analitikCiz(){
  const el=$("krAnalytics");if(!el)return;
- const acik=tum.filter(i=>!i.iptal&&(i.kalan===null||i.kalan>=0));
+ const acik=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&i.kalan!==null&&i.kalan>=0);
+   const belirsiz=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&i.kalan===null);
+   $('sBelirsiz').textContent=belirsiz.length;
  const groups=[["Eğitim düzeyi",i=>i.egitimler[0]||i.education_level||"Belirtilmemiş"],["Kurum türü",i=>i.tur||"Diğer"],["Şehir",i=>i.city||"Belirtilmemiş"]];
  el.innerHTML='<div class="kr-analytics-grid">'+groups.map(([title,fn])=>{
   const counts={};acik.forEach(i=>{const k=fn(i);counts[k]=(counts[k]||0)+1});
@@ -846,10 +848,12 @@ let sekme='hepsi';
 const bugunGun=()=>Math.floor(Date.now()/864e5);
 const basladiMi=(i,bugun)=>!(i.bas&&i.bas>bugun);
 function sekmeGecer(i,d,bugun,s){
-  if(s==='yakin') return !!(i.bas&&i.bas>bugun&&!i.akademik);
-  if(s==='yeni7') return !i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
-  if(s==='son') return !i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
-  if(s==='sartsiz') return !i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
+  if(s==='arsiv') return i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0);
+  if(s==='tarihsiz') return i.kalan===null&&i.durum!=='arsiv';
+  if(s==='yakin') return i.durum!=='arsiv'&&!!(i.bas&&i.bas>bugun&&!i.akademik);
+  if(s==='yeni7') return i.durum!=='arsiv'&&!i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
+  if(s==='son') return i.durum!=='arsiv'&&!i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
+  if(s==='sartsiz') return i.durum!=='arsiv'&&!i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
   if(s==='uygun'){
     if(!(d.puan>0))return false;
     if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length){
@@ -861,9 +865,9 @@ function sekmeGecer(i,d,bugun,s){
   return true;
 }
 function sekmeCiz(d,bugun){
-  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde']];
+  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
-    const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
+    const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:k==='arsiv'?tum.filter(i=>!i.iptal&&(i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0))).length:tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
 }
 function yeniAnahtar(i){
@@ -902,7 +906,7 @@ function kyKaydir(yol,yon){
   yol.scrollBy({left:yon*(k.getBoundingClientRect().width+14),behavior:'smooth'});
 }
 function yaklasanCiz(aday){
-  const y=aday.filter(i=>i.kalan!==null&&i.kalan>=0&&i.kalan<=5).sort((a,b)=>a.kalan-b.kalan).slice(0,12);
+  const y=aday.filter(i=>i.durum!=='arsiv'&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5).sort((a,b)=>a.kalan-b.kalan).slice(0,12);
   $('yaklasan').innerHTML=y.length?`<div class="serit-baslik"><h2>⏰ Son başvurusu yaklaşanlar</h2></div><div class="serit">${y.map(i=>`<a class="mini" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"><b>${esc(i.title)}</b><span>${esc(i.institution)} <em class="mini-deadline">· ${i.kalan===0?'bugün':i.kalan+' gün'}</em></span></a>`).join('')}</div>`:'';
 }
 
@@ -924,9 +928,9 @@ function istatistik(){
   $('sKontenjan').parentNode.style.display=kont>0?'':'none';   // kontenjan verisi yoksa kutuyu gizle
   $('sKurum').textContent=new Set(acik.map(i=>i.institution)).size;
   $('sBugun').textContent=acik.filter(i=>i.kalan!==null&&i.kalan<=1).length;
-  $('sYakin').textContent=tum.filter(i=>!i.iptal&&!i.akademik&&i.bas&&i.bas>bugun).length;
-  $('sYeni7').textContent=tum.filter(i=>!i.iptal&&!i.akademik&&basladiMi(i,bugun)&&(i.kalan===null||i.kalan>=0)&&yeniAnahtar(i)[0]>=bugunGun()-7).length;
-  $('sArsiv').textContent=tum.filter(i=>!i.iptal&&i.kalan!==null&&i.kalan<0).length;
+  $('sYakin').textContent=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&!i.akademik&&i.bas&&i.bas>bugun).length;
+  $('sYeni7').textContent=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&!i.akademik&&basladiMi(i,bugun)&&(i.kalan===null||i.kalan>=0)&&yeniAnahtar(i)[0]>=bugunGun()-7).length;
+  $('sArsiv').textContent=tum.filter(i=>!i.iptal&&(i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0))).length;
   analitikCiz();
 }
 
@@ -1072,11 +1076,11 @@ $('fBelge').addEventListener('input',()=>yenidenCiz());
 $('fPuan').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fYas').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fEhliyet').addEventListener('change',()=>{kaydet();yenidenCiz()});
-function sekmeAc(k){sekme=k;yenidenCiz();ilanlaraKaydir()}
+function sekmeAc(k){sekme=k;if(k!=='arsiv')$('fBitmis').checked=false;yenidenCiz();ilanlaraKaydir()}
 $('sekmeler').addEventListener('click',e=>{const b=e.target.closest('.sekme');if(b)sekmeAc(b.dataset.sekme)});
 document.querySelectorAll('.sayac[data-sekme]').forEach(x=>x.addEventListener('click',()=>sekmeAc(x.dataset.sekme)));
 document.querySelectorAll('.sayac[data-arsiv]').forEach(x=>x.addEventListener('click',()=>{
-  $('fBitmis').checked=true; kaydet(); yenidenCiz(); ilanlaraKaydir();
+  $('fBitmis').checked=true; sekme='arsiv'; kaydet(); yenidenCiz(); ilanlaraKaydir();
 }));
 let zaman; $('q').addEventListener('input',()=>{clearTimeout(zaman);zaman=setTimeout(yenidenCiz,200)});
 $('btnAra').addEventListener('click',()=>{clearTimeout(zaman);yenidenCiz();ilanlaraKaydir()});
@@ -1351,7 +1355,8 @@ window.addEventListener('online',()=>veriYenile(false));
   if(P.get('sehir')) $('fSehir').value=P.get('sehir');
   if(P.get('calisma')) $('fCalisma').value=P.get('calisma');
   if(P.get('q')) $('q').value=P.get('q').slice(0,80);
-  if(['uygun','yakin','yeni7','son','sartsiz'].includes(P.get('sekme'))) sekme=P.get('sekme');
+  if(['uygun','yakin','yeni7','son','sartsiz','tarihsiz','arsiv'].includes(P.get('sekme'))) sekme=P.get('sekme');
+   if(sekme==='arsiv') $('fBitmis').checked=true;
   try{JSON.parse(oku('k_cip')||'[]').forEach(k=>CIP_LISTE.some(c=>c[0]===k)&&cip.add(k))}catch(x){}
   cipCiz();
   kayitliAramaCiz();
