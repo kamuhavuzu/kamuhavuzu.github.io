@@ -64,6 +64,15 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 - Rehber, keşfet, bilgi ve Tercih Simülasyonu giriş sayfaları ortak görsel tema dosyasına bağlandı. Bu ilk kapsam, bütün alt rehber makalelerinin ve şehir sayfalarının tek tek görsel denetiminin tamamlandığı anlamına gelmez.
 - KPSS Tercih Simülasyonu açıklaması, geçmiş puanların yerleşme olasılığı göstermediğini daha açık ifade edecek şekilde düzeltildi.
 
+## Yönetim paneli yenilemesi
+
+Cloudflare Worker içindeki yönetici giriş ekranı ve yönetim paneli için ayrı bir taslak PR hazırlandı: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/15
+- Lacivert ağırlıklı panel, açık ve mobil uyumlu arayüze taşındı; sistem koyu tema tercihini de destekliyor.
+- Trafik, ilanlar/kurumlar ve yeni duyurular sekmeleri; grafikler, dönem seçici ve duyuru durum butonları görsel olarak yenilendi.
+- Oturum doğrulaması, HMAC çerezi, D1/KV sorguları ve push endpoint'leri değiştirilmedi.
+- Worker sözdizimi ve panel CSS bütünlüğü kontrolleri başarılı.
+- PR taslak; canlı Worker'a deploy edilmedi.
+
 ## Üretim ilan motoru için ayrı bakım bulgusu
 
 27.12.2026 kontrolünde genel site deposundaki son başarılı `Ilan guncelleme` çalışması 18:30 UTC civarındaydı; daha sonraki çalıştırmalar, ilan toplamaya başlamadan önce `calistir.sh` içindeki eski İŞKUR test HTML'i nedeniyle doğrulamada duruyordu. `ilanlar.json` ve `ilanlar-site.json` için görülen son veri commit'i 18:53 UTC'dir.
