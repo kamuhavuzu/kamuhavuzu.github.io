@@ -64,6 +64,18 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 - Rehber, keşfet, bilgi ve Tercih Simülasyonu giriş sayfaları ortak görsel tema dosyasına bağlandı. Bu ilk kapsam, bütün alt rehber makalelerinin ve şehir sayfalarının tek tek görsel denetiminin tamamlandığı anlamına gelmez.
 - KPSS Tercih Simülasyonu açıklaması, geçmiş puanların yerleşme olasılığı göstermediğini daha açık ifade edecek şekilde düzeltildi.
 
+## Üretim ilan motoru için ayrı bakım bulgusu
+
+27.12.2026 kontrolünde genel site deposundaki son başarılı `Ilan guncelleme` çalışması 18:30 UTC civarındaydı; daha sonraki çalıştırmalar, ilan toplamaya başlamadan önce `calistir.sh` içindeki eski İŞKUR test HTML'i nedeniyle doğrulamada duruyordu. `ilanlar.json` ve `ilanlar-site.json` için görülen son veri commit'i 18:53 UTC'dir.
+
+Özel motor deposunda ayrı bir taslak PR hazırlandı: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/14
+- İŞKUR smoke test örneği güncel ayrıştırıcı biçimine uyarlandı.
+- CI test bağımlılıkları eksiksiz kurulur hâle getirildi.
+- Hızlı tarama kaynaklarının hata nedenleri artık sonuç dosyasında saklanıyor.
+- 39 Python testi ve CI kontrolleri bu bakım dalında başarılı.
+
+Bu bakım PR'ı birleştirilmeden üretim motoru eski doğrulama adımıyla çalışmaya devam eder. Üretim ilan verileri ve özel motorun `main` dalı bu tasarım PR'ında değiştirilmedi.
+
 ## AdSense hazırlık değerlendirmesi
 
 Bu çalışma AdSense kodu eklemez ve reklamları etkinleştirmez. Mevcut gizlilik metnindeki “şu anda AdSense reklamı yayınlanmaz” açıklaması, reklamlar gerçekten etkinleştirilene kadar korunmalı.
