@@ -1039,7 +1039,16 @@ window.addEventListener('unhandledrejection',function(e){var c=document.getEleme
 (function () {
   try {
     if (location.hostname !== "kamuhavuzu.github.io") return;
-    try { if (localStorage.getItem("kh_ben") === "1") return; } catch (e) {}
+    try {
+      // Site sahibi: ?ben=1 bu cihazı sayaçtan çıkarır, ?ben=0 geri alır.
+      var ben = new URLSearchParams(location.search).get("ben");
+      if (ben === "1" || ben === "0") {
+        if (ben === "1") localStorage.setItem("kh_ben", "1"); else localStorage.removeItem("kh_ben");
+        history.replaceState(null, "", location.pathname + location.hash);
+        setTimeout(function () { alert(ben === "1" ? "Bu cihaz artık ziyaretçi sayılmayacak." : "Bu cihaz yeniden sayılacak."); }, 300);
+      }
+      if (localStorage.getItem("kh_ben") === "1") return;
+    } catch (e) {}
     var W = "https://kamuhavuzu-push.nazanamk.workers.dev";
     function gonder(yol, v) {
       try { fetch(W + yol, { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify(v) }).catch(function () {}); } catch (e) {}
