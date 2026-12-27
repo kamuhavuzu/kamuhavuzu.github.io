@@ -256,3 +256,6 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 @media(prefers-color-scheme:dark){
  :root:not([data-tema="acik"]) .kr-yeni .kh-header-guide{background:#203a34!important;color:#bce8d4!important;border-color:#365a4f!important}
 }
+
+.kr-yeni .kr-stat-unknown b{color:#a66a31!important}
+:root[data-tema="koyu"] .kr-yeni .kr-stat-unknown b{color:#f0ad70!important}
