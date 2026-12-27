@@ -56,6 +56,14 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 - Erişilebilir kontrast, klavye odağı, okunabilir yazı boyutları ve düşük hareket tercihi gözetilecek.
 - Reklam alanları içerikten ve tıklama kontrollerinden ayrılacak; reklam yoğunluğu kullanıcı deneyimini bozmayacak.
 
+## Ek doğrulama bulguları ve düzeltmeler
+
+- Sitemap içindeki `/tercih/` adresinin depoda karşılık gelen bir `tercih/index.html` dosyası yoktu. Adres, gerçek araç sayfası olan `/tercih/simulasyon.html` olarak düzeltildi; 61 sitemap URL'sinin tamamı depo dosyalarıyla eşleşiyor.
+- Service worker önbellek listesinde mevcut olmayan `./tercih/index.html` bulunuyordu. `cache.addAll()` bu dosya bulunamadığında kurulum önbelleğini bütünüyle başarısız kılabilir. Kırık yol kaldırıldı; gerçek simülasyon sayfası, keşfet ve rehber giriş sayfaları eklendi.
+- PWA renkleri yeni açık tema ile eşitlendi; otomatik koyu tema ve manuel koyu tema stilleri ayrı ayrı ele alındı.
+- Rehber, keşfet, bilgi ve Tercih Simülasyonu giriş sayfaları ortak görsel tema dosyasına bağlandı. Bu ilk kapsam, bütün alt rehber makalelerinin ve şehir sayfalarının tek tek görsel denetiminin tamamlandığı anlamına gelmez.
+- KPSS Tercih Simülasyonu açıklaması, geçmiş puanların yerleşme olasılığı göstermediğini daha açık ifade edecek şekilde düzeltildi.
+
 ## Yayın kapısı
 
 Aşağıdakiler tamamlanmadan yeni sürüm `main` dalına birleştirilmemeli:
