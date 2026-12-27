@@ -64,6 +64,27 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 - Rehber, keşfet, bilgi ve Tercih Simülasyonu giriş sayfaları ortak görsel tema dosyasına bağlandı. Bu ilk kapsam, bütün alt rehber makalelerinin ve şehir sayfalarının tek tek görsel denetiminin tamamlandığı anlamına gelmez.
 - KPSS Tercih Simülasyonu açıklaması, geçmiş puanların yerleşme olasılığı göstermediğini daha açık ifade edecek şekilde düzeltildi.
 
+## AdSense hazırlık değerlendirmesi
+
+Bu çalışma AdSense kodu eklemez ve reklamları etkinleştirmez. Mevcut gizlilik metnindeki “şu anda AdSense reklamı yayınlanmaz” açıklaması, reklamlar gerçekten etkinleştirilene kadar korunmalı.
+
+Google'ın yayımladığı site hazırlık ölçütleri; özgün ve ilgi çekici içerik, açık gezinme ve iyi kullanıcı deneyimi istiyor. Derlenmiş ilanlar tek başına özgün içerik sayılmayabileceği için her ilan detayında KamuHavuzu'nun sağladığı ayrı değer (doğrulanmış özet, son tarih, şartların sade açıklaması, resmî başvuru bağlantısı ve güncelleme durumu) belirgin olmalı. Kategori/şehir sayfaları gerçek ilan içeriği taşımıyorsa boş veya birbirinin kopyası sayfalar olarak indekslenmemeli.
+
+Reklam açılmadan önce:
+- Gizlilik ve çerez metni, gerçek AdSense işleyişi ve reklam teknolojisi sağlayıcılarıyla tutarlı biçimde güncellenmeli.
+- EEA/UK/İsviçre ziyaretçilerine kişiselleştirilmiş reklam sunulacaksa Google sertifikalı ve IAB TCF entegre CMP kullanılmalı; Google Privacy & Messaging veya uygun sertifikalı sağlayıcı değerlendirilmeli.
+- Reklamlar ilan başvuru düğmelerinden, menüden, filtrelerden ve kullanıcı etkileşim kontrollerinden görsel olarak ayrılmalı; yanıltıcı yerleşim yapılmamalı.
+- `ads.txt` yalnızca AdSense hesabından gerçek yayıncı kimliği alındıktan sonra eklenmeli.
+- Reklam yerleşimi önce sınırlı sayıda sayfada test edilmeli; mobil hız ve kullanıcı deneyimi ölçülmeli.
+- AdSense onayı garanti değildir; son değerlendirme Google'a aittir.
+
+Resmî Google kaynakları:
+- Eligibility: https://support.google.com/adsense/answer/9724
+- Site pages ready: https://support.google.com/adsense/answer/7299563
+- Site approval / connection: https://support.google.com/adsense/answer/7584263
+- CMP requirements: https://support.google.com/adsense/answer/13554116
+- Cookie disclosure: https://support.google.com/adsense/answer/7549925
+
 ## Yayın kapısı
 
 Aşağıdakiler tamamlanmadan yeni sürüm `main` dalına birleştirilmemeli:
