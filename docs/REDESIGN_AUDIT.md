@@ -64,6 +64,8 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 - Rehber, keşfet, bilgi ve Tercih Simülasyonu giriş sayfaları ortak görsel tema dosyasına bağlandı. Bu ilk kapsam, bütün alt rehber makalelerinin ve şehir sayfalarının tek tek görsel denetiminin tamamlandığı anlamına gelmez.
 - KPSS Tercih Simülasyonu açıklaması, geçmiş puanların yerleşme olasılığı göstermediğini daha açık ifade edecek şekilde düzeltildi.
 
+Son üretim hızlı taraması, kaynak kataloğu düzeltmelerinden sonra 97 etkin kaynağı kontrol etti: 25 erişim hatası, 0 yeni aday. Önceki bakım dalı taramasında bulunan Bursa zabıta ilanı zaten yönetici paneline aktarılmıştı; sonraki kontrolde yeni ilan tekrarı üretilmedi.
+
 ## Yönetim paneli yenilemesi
 
 Cloudflare Worker içindeki yönetici giriş ekranı ve yönetim paneli için ayrı bir taslak PR hazırlandı: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/15
