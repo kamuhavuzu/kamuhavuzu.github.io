@@ -292,7 +292,7 @@ function son(i){
   if(i.kalan<0) return `<span class="son bitti">Süresi doldu · ${gunFmt(i.bitis)}</span>`;
   if(i.kalan===0) return '<span class="son acil">⏰ Bugün son gün</span>';
   if(i.kalan===1) return '<span class="son acil">⏰ Yarın son gün</span>';
-  return `<span class="son ${i.kalan<=3?'acil':''}">Son: ${gunFmt(i.bitis)} · ${i.kalan} gün</span>`;
+  return `<span class="son ${i.kalan<=3?'acil':''}"${i.deadline_hesaplandi?' title="Resmî yayım tarihine ilandaki süre eklenerek hesaplandı; kaynağı kontrol et"':''}>Son: ${gunFmt(i.bitis)} · ${i.kalan} gün${i.deadline_hesaplandi?' (hesaplandı)':''}</span>`;
 }
 const virg=n=>String(n).replace('.',',');
 function profilUyumu(i,d){
@@ -671,7 +671,7 @@ function modalAc(id){
   const durumMetni=i.sonuc_ilani?'Sonuç / süreç duyurusu (yeni alım değil)':i.kalan!==null&&i.kalan<0?'Süresi doldu':(i.bas&&i.bas>new Date()?'Başvuru henüz başlamadı':'Başvuru açık');
   S.push(['Durum',durumMetni]);
   if(i.bas) S.push(['Başvuru başlangıcı',gunFmt(i.bas)]);
-  S.push(['Son başvuru',i.bitis?`${gunFmt(i.bitis)}${i.kalan>=0?` (${i.kalan===0?'bugün':i.kalan+' gün kaldı'})`:''}`:'Belirtilmemiş']);
+  S.push(['Son başvuru',i.bitis?`${gunFmt(i.bitis)}${i.kalan>=0?` (${i.kalan===0?'bugün':i.kalan+' gün kaldı'})`:''}${i.deadline_hesaplandi?' · yayım tarihinden hesaplandı':''}`:'Belirtilmemiş']);
   S.push(['Kurum',esc(i.institution)]); S.push(['İl',esc(i.city||'Belirtilmemiş')]); S.push(['Kurum türü',esc(i.tur)]);
   S.push(['Çalışma türü',esc(i.employment_type||'Diğer')]);
   let kp;
