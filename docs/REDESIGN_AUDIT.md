@@ -85,6 +85,10 @@ Cloudflare Worker içindeki yönetici giriş ekranı ve yönetim paneli için ay
 - İstihdam destek ve finansman programlarının personel ilanı gibi bildirilmesini engelleyen filtre eklendi.
 - 40 Python testi ve motor CI kontrolleri başarılı; ana motor commit'i: `0b0b82b96ff08e45ae9afea0f98fc98ac696c1de`.
 
+Ek kaynak katalog PR'ı #16 da birleştirildi: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/16
+- Resmî Gazete'nin güncel `/ilanlar/` adresi kullanılıyor ve anahtar kelimeler personel alımına daraltıldı.
+- TPAO'nun ihale/satın alma sayfası personel ilanı kaynağı olmaktan çıkarıldı.
+
 Bakım dalındaki sessiz kaynak taraması 98 etkin kaynağı denetledi: 26 erişim hatası ve 1 gerçek yeni personel ilanı adayı buldu (Bursa Büyükşehir Belediyesi 90 zabıta memuru ilanı). KOSGEB destek programları sahte aday olarak ayıklandı. Üretim ana dalındaki hızlı tarama ve ilan güncelleme çalışmaları yeniden başlatıldı; güncelleme çalışmasının sonucu henüz bekleniyor.
 
 ## AdSense hazırlık değerlendirmesi
