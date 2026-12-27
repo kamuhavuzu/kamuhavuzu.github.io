@@ -15,6 +15,9 @@ on:
     paths:
       - "**/*.js"
       - "**/*.html"
+      - "**/*.css"
+      - "**/*.webmanifest"
+      - "sitemap.xml"
       - ".github/workflows/site-kod-kontrol.yml"
 
 permissions:
