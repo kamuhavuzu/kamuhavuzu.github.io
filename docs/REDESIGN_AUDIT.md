@@ -76,6 +76,12 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 
 Son üretim hızlı taraması, kaynak kataloğu düzeltmelerinden sonra 97 etkin kaynağı kontrol etti: 25 erişim hatası, 0 yeni aday. Önceki bakım dalı taramasında bulunan Bursa zabıta ilanı zaten yönetici paneline aktarılmıştı; sonraki kontrolde yeni ilan tekrarı üretilmedi.
 
+## AdSense hazırlık notu
+
+- `ads.txt` dosyasında yayıncı kaydı mevcut.
+- Ana sayfada ve `cerez.js` içinde AdSense reklam yükleme kodu bulunmuyor; gizlilik bildirimi şu anda reklam/analiz çerezi yüklenmediğini söylüyor.
+- Bu nedenle reklam gösterimi henüz etkin değil. AdSense hesabının site onayı doğrulanmadan reklam script'i eklenmemeli. Onay sonrası reklam kodu, içerik güvenliği politikası (CSP), çerez/gizlilik metni ve gerekli rıza yönetimi birlikte güncellenmeli.
+
 ## Yönetim paneli yenilemesi
 
 Cloudflare Worker içindeki yönetici giriş ekranı ve yönetim paneli için ayrı bir taslak PR hazırlandı: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/15
