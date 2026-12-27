@@ -1054,7 +1054,8 @@ window.addEventListener('unhandledrejection',function(e){var c=document.getEleme
     function gonder(yol, v) {
       try { fetch(W + yol, { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify(v) }).catch(function () {}); } catch (e) {}
     }
-    gonder("/say", { sayfa: location.pathname, ref: document.referrer });
+    var kk = new URLSearchParams(location.search).get("k");
+    gonder("/say", { sayfa: location.pathname, ref: kk === "instagram" || kk === "tiktok" ? "https://" + kk + ".com/" : document.referrer });
     var harita = null, bekle = [], yukleniyor = false, gonderildi = {};
     function bitir() { bekle.forEach(function (f) { f(); }); bekle = []; }
     function dene(adresler) {
