@@ -1,5 +1,15 @@
 # KamuHavuzu yenileme denetimi
 
+## Canlıya geçiş durumu — 27.12.2026
+
+- Ana site yenilemesi PR #76 ile `main` dalına birleştirildi; GitHub Pages dağıtımı başarılı.
+- Yönetici paneli PR #15 ile özel motor deposuna birleştirildi ve Cloudflare Worker `kamuhavuzu-push` için version 34 olarak dağıtıldı.
+- Worker'ın önceki üretim sürümü version 33 (`498b9eb6-ebce-4ad5-ae6a-7787c6e9b3e8`) geri dönüş noktası olarak korunuyor.
+- Kaynak sağlığı verisi KV'de `admin:kaynak-durum` anahtarıyla 7 gün tutuluyor; yalnızca yönetici oturumundan okunabiliyor.
+- Motor onarımı PR #14 ve kaynak kataloğu düzeltmesi PR #16 birleştirildi.
+- Son ana ilan güncelleme yeniden çalıştırması hâlâ devam ediyor; ilan JSON'larının yeni commit'i oluştuğunda sonuç tekrar doğrulanmalı.
+
+
 Tarih: 27.12.2026
 İncelenen temel sürüm: `main` @ `b961222fb70a36697526e9892159ffe8c0af2133`
 Güvenli geri dönüş dalı: `backup/pre-redesign-2026-12-27`
