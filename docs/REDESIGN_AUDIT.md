@@ -76,6 +76,10 @@ Bu nedenle yenileme, çalışan özellikleri baştan yazmak yerine tasarım katm
 
 Son üretim hızlı taraması, kaynak kataloğu düzeltmelerinden sonra 97 etkin kaynağı kontrol etti: 25 erişim hatası, 0 yeni aday. Önceki bakım dalı taramasında bulunan Bursa zabıta ilanı zaten yönetici paneline aktarılmıştı; sonraki kontrolde yeni ilan tekrarı üretilmedi.
 
+## İlan durumu ve arşiv doğruluğu
+
+PR #80 ile aktif, tarihi belirsiz ve arşiv kayıtları birbirinden ayrıldı. Son kontrol edilen `ilanlar.json` verisinde 956 kayıt vardı: 186'sı son tarihi bilinen açık ilan, 145'i son tarihi belirsiz, 625'i arşiv durumunda. Arşiv kayıtları dosyada korunur; varsayılan aktif listede gösterilmez. Tarihi belirsiz ilanlar ayrı sayaç ve filtreyle gösterilir.
+
 ## AdSense hazırlık notu
 
 - `ads.txt` dosyasında yayıncı kaydı mevcut.
