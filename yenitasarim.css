@@ -263,6 +263,8 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 /* İstatistik kartları: açık, tarihi belirsiz ve arşiv sayıları her görünümde erişilebilir. */
 .kr-yeni .kr-stats .kr-stat-kontenjan,
 .kr-yeni .kr-stats .kr-stat-kurum{display:none!important}
+html.uyg .kr-yeni .kr-stats .kr-stat-kontenjan,
+html.uyg .kr-yeni .kr-stats .kr-stat-kurum{display:flex!important}
 .kr-yeni .kr-stats .kr-stat-unknown,
 .kr-yeni .kr-stats [data-arsiv]{display:flex!important}
 @media(min-width:901px){
