@@ -77,13 +77,15 @@ Cloudflare Worker içindeki yönetici giriş ekranı ve yönetim paneli için ay
 
 27.12.2026 kontrolünde genel site deposundaki son başarılı `Ilan guncelleme` çalışması 18:30 UTC civarındaydı; daha sonraki çalıştırmalar, ilan toplamaya başlamadan önce `calistir.sh` içindeki eski İŞKUR test HTML'i nedeniyle doğrulamada duruyordu. `ilanlar.json` ve `ilanlar-site.json` için görülen son veri commit'i 18:53 UTC'dir.
 
-Özel motor deposunda ayrı bir taslak PR hazırlandı: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/14
-- İŞKUR smoke test örneği güncel ayrıştırıcı biçimine uyarlandı.
-- CI test bağımlılıkları eksiksiz kurulur hâle getirildi.
-- Hızlı tarama kaynaklarının hata nedenleri artık sonuç dosyasında saklanıyor.
-- 39 Python testi ve CI kontrolleri bu bakım dalında başarılı.
+Özel motor deposundaki bakım PR'ı birleştirildi: https://github.com/kamuhavuzu/kamuhavuzu-motor/pull/14
+- İŞKUR smoke test örneği güncel ayrıştırıcı biçimine uyarlandı; eski URL beklentisi düzeltildi.
+- CI tam `requirements.txt` bağımlılıklarını kuruyor.
+- Hızlı tarama kaynak hata nedenlerini sonuç dosyasına ve Actions loguna kaydediyor.
+- Doğrulanmış kaynak URL'leri güncellendi; yinelenen/uygun olmayan iki kaynak pasife alındı.
+- İstihdam destek ve finansman programlarının personel ilanı gibi bildirilmesini engelleyen filtre eklendi.
+- 40 Python testi ve motor CI kontrolleri başarılı; ana motor commit'i: `0b0b82b96ff08e45ae9afea0f98fc98ac696c1de`.
 
-Bu bakım PR'ı birleştirilmeden üretim motoru eski doğrulama adımıyla çalışmaya devam eder. Üretim ilan verileri ve özel motorun `main` dalı bu tasarım PR'ında değiştirilmedi.
+Bakım dalındaki sessiz kaynak taraması 98 etkin kaynağı denetledi: 26 erişim hatası ve 1 gerçek yeni personel ilanı adayı buldu (Bursa Büyükşehir Belediyesi 90 zabıta memuru ilanı). KOSGEB destek programları sahte aday olarak ayıklandı. Üretim ana dalındaki hızlı tarama ve ilan güncelleme çalışmaları yeniden başlatıldı; güncelleme çalışmasının sonucu henüz bekleniyor.
 
 ## AdSense hazırlık değerlendirmesi
 
