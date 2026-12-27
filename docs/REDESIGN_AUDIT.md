@@ -157,4 +157,6 @@ Bu yenilemenin başlangıç noktası commit'i:
 
 `backup/pre-redesign-2026-12-27`
 
+Yalnızca aktif/arşiv ayrımını geri almak gerekirse `backup/pre-archive-clarity-2026-12-27` dalı kullanılabilir.
+
 Her önemli aşama ayrı commit/PR olarak tutulacak. Geri dönüşte yalnızca kod değil, varsa veri şeması ve servis değişiklikleri de geriye uyumlu şekilde ele alınacak.
