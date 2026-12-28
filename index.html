@@ -859,6 +859,13 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/icon-512.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
 <link rel="stylesheet" href="yenitasarim.css?v=3">
+
+<style id="kh-single-filter-trigger">
+/* Tek giriş düğmesi: masaüstü ve mobilde bütün profil + ilan şartları aynı panelde açılır. */
+.kr-yeni .mobil-filtre{display:flex!important;align-items:center;justify-content:center;min-height:48px;margin:0 0 10px;font-size:14px;cursor:pointer}
+.kr-yeni .panel.filtre{display:none!important}
+.kr-yeni .panel.filtre.acik{display:block!important}
+</style>
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
@@ -940,7 +947,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
   </div>
   <div class="cipler" id="cipler"></div>
   <div class="kr-filter-card">
-    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">İlanları filtrele</button>
+    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Tüm filtreleri aç</button>
     <div class="panel filtre" id="filtrePanel">
       <div class="kr-filter-unified-head"><b>Tek filtre formu</b><span>Kişisel bilgilerini ve ilan şartlarını burada bir kez belirle.</span></div>
       <section class="kr-quick-match" aria-labelledby="krQuickTitle">
