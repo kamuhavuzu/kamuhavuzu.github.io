@@ -598,3 +598,14 @@ html:not(.uyg) .kr-yeni .hero.kr-hero .arama-kutu{margin-top:14px!important}
  .kr-yeni .kr-filter-card .kr-filter-actions .cip,
  .kr-yeni .kr-filter-card .kr-filter-actions .btn-tamam{flex:1;justify-content:center;min-height:36px!important}
 }
+
+
+/* KamuHavuzu marka yazısı — yeşil kimlik, tema uyumlu */
+.kr-yeni .kh-brand-blue{color:#176b4d!important}
+.kr-yeni .kh-brand-yellow{color:#102f25!important}
+:root[data-tema="koyu"] .kr-yeni .kh-brand-blue{color:#67d7b0!important}
+:root[data-tema="koyu"] .kr-yeni .kh-brand-yellow{color:#e3f5eb!important}
+@media(prefers-color-scheme:dark){
+ :root:not([data-tema="acik"]) .kr-yeni .kh-brand-blue{color:#67d7b0!important}
+ :root:not([data-tema="acik"]) .kr-yeni .kh-brand-yellow{color:#e3f5eb!important}
+}
