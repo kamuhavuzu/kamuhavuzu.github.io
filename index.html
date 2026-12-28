@@ -816,7 +816,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/icon-512.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
-<link rel="stylesheet" href="yenitasarim.css?v=2">
+<link rel="stylesheet" href="yenitasarim.css?v=3">
 </head>
 <body class="kr-yeni">
 <div class="duyuru"><span>Bilgilendirme:</span> KamuHavuzu resmî kurum sitesi değildir. Başvurunu mutlaka resmî kaynaktan yap.</div>
@@ -863,7 +863,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 <section class="hero kr-hero">
   <div class="kap kr-hero-inner">
     <div class="kr-eyebrow"><span class="kr-pulse"></span> TÜM KAMU ALIMLARI TEK HAVUZDA</div>
-    <h1>Kamuya açılan fırsatları<br><em>kaçırma.</em></h1>
+    <h1>Kamuya açılan fırsatları <br><em>kaçırma.</em></h1>
     <p>Bakanlık, üniversite, belediye ve diğer kamu kurumlarının personel alımlarını tek yerde bul.</p>
     <a class="kr-hero-cta" href="#krQuickTitle">Puanıma göre ilan bul <span aria-hidden="true">↓</span></a>
     <div class="arama-kutu kr-search-wrap">
@@ -910,13 +910,6 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
     <div class="kr-quick-actions"><button type="button" id="krQuickApply">Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset">Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
   </section>
 
-  <section class="kh-track-panel" id="khTrack" aria-labelledby="khTrackTitle">
-    <div class="kh-track-head"><div><span class="kr-kicker">KİŞİSEL TAKİP</span><h2 id="khTrackTitle">Başvurularım</h2><p>İlgilendiğin ilanları ve başvuru aşamalarını tek yerde takip et.</p></div><button type="button" id="khTrackCalendar" class="btn-ikinci">📅 Takvime aktar</button></div>
-    <div class="kh-track-tabs" role="group" aria-label="Başvuru takibi görünümü"><button type="button" class="btn-ikinci" id="khTrackShowTracked" aria-pressed="true">Takip ettiklerim</button><button type="button" class="btn-ikinci" id="khTrackShowUnsuitable" aria-pressed="false">Bana uygun değil</button></div>
-    <div class="kh-track-counts" id="khTrackCounts"></div>
-    <div id="khTrackList" class="kh-track-list"><p class="kh-track-empty">Bir ilanın detayını açıp takip etmeye başlayabilirsin.</p></div>
-    <p class="kh-track-note">Üye olmadan kayıtların bu cihazda tutulur. Giriş yaptığında başvuru takibin hesabınla eşitlenir ve diğer cihazlarında da kullanılabilir.</p>
-  </section>
   <div class="kr-stats">
     <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
     <div class="sayac kr-stat kr-stat-unknown kr-stat-link" data-sekme="tarihsiz" title="Son tarihi belirtilmeyen ilanları göster"><b id="sBelirsiz">0</b><span>son tarihi belirsiz</span></div>
@@ -929,14 +922,11 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
     <div class="kr-live" id="canli">İlan verileri yükleniyor…</div>
   </div>
 
-  <details class="kr-analytics"><summary>📊 Kamu alımları istatistikleri <span>Şehir, eğitim ve kurum türüne göre dağılım</span></summary><div id="krAnalytics"></div></details>
   <div class="yeniler" id="yeniler"></div>
   <div class="kr-section-heading">
     <div><span class="kr-kicker">SANA UYGUN İLANLAR</span><h2>Aramaya başla</h2><p>Önce ilanları keşfet, istersen kişisel bilgilerine göre daralt.</p></div>
   </div>
   <div class="cipler" id="cipler"></div>
-  <details class="kr-kurum-rehberi"><summary><b>Kurum türüne göre keşfet</b><span> Bakanlık · Üniversite · Belediye · Sağlık · Adalet · Güvenlik</span></summary><div class="kr-kurum-grid"><button type="button" data-kurum-sec="Bakanlık / Genel Müdürlük">Bakanlık / Genel Müdürlük</button><button type="button" data-kurum-sec="Üniversite">Üniversite</button><button type="button" data-kurum-sec="Belediye / İl Özel İdaresi">Belediye / İl Özel İdaresi</button><button type="button" data-kurum-sec="Hastane / Sağlık">Hastane / Sağlık</button><button type="button" data-kurum-sec="Adalet / Mahkeme">Adalet / Mahkeme</button><button type="button" data-kurum-sec="MSB / TSK">MSB / TSK</button><button type="button" data-kurum-sec="Jandarma / Sahil Güvenlik">Jandarma / Sahil Güvenlik</button><button type="button" data-kurum-sec="Polis / Emniyet">Polis / Emniyet</button></div></details>
-
   <div class="kr-filter-card">
     <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Filtreleri aç</button>
     <div class="panel filtre" id="filtrePanel">
@@ -1002,6 +992,16 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
       <a target="_blank" rel="noopener" href="https://www.uab.gov.tr/duyurular">Ulaştırma ve Altyapı Bakanlığı</a>
     </div>
   </div>
+  <section class="kh-track-panel" id="khTrack" aria-labelledby="khTrackTitle">
+    <div class="kh-track-head"><div><span class="kr-kicker">KİŞİSEL TAKİP</span><h2 id="khTrackTitle">Başvurularım</h2><p>İlgilendiğin ilanları ve başvuru aşamalarını tek yerde takip et.</p></div><button type="button" id="khTrackCalendar" class="btn-ikinci">📅 Takvime aktar</button></div>
+    <div class="kh-track-tabs" role="group" aria-label="Başvuru takibi görünümü"><button type="button" class="btn-ikinci" id="khTrackShowTracked" aria-pressed="true">Takip ettiklerim</button><button type="button" class="btn-ikinci" id="khTrackShowUnsuitable" aria-pressed="false">Bana uygun değil</button></div>
+    <div class="kh-track-counts" id="khTrackCounts"></div>
+    <div id="khTrackList" class="kh-track-list"><p class="kh-track-empty">Bir ilanın detayını açıp takip etmeye başlayabilirsin.</p></div>
+    <p class="kh-track-note">Üye olmadan kayıtların bu cihazda tutulur. Giriş yaptığında başvuru takibin hesabınla eşitlenir ve diğer cihazlarında da kullanılabilir.</p>
+  </section>
+  <details class="kr-analytics"><summary>📊 Kamu alımları istatistikleri <span>Şehir, eğitim ve kurum türüne göre dağılım</span></summary><div id="krAnalytics"></div></details>
+  <details class="kr-kurum-rehberi"><summary><b>Kurum türüne göre keşfet</b><span> Bakanlık · Üniversite · Belediye · Sağlık · Adalet · Güvenlik</span></summary><div class="kr-kurum-grid"><button type="button" data-kurum-sec="Bakanlık / Genel Müdürlük">Bakanlık / Genel Müdürlük</button><button type="button" data-kurum-sec="Üniversite">Üniversite</button><button type="button" data-kurum-sec="Belediye / İl Özel İdaresi">Belediye / İl Özel İdaresi</button><button type="button" data-kurum-sec="Hastane / Sağlık">Hastane / Sağlık</button><button type="button" data-kurum-sec="Adalet / Mahkeme">Adalet / Mahkeme</button><button type="button" data-kurum-sec="MSB / TSK">MSB / TSK</button><button type="button" data-kurum-sec="Jandarma / Sahil Güvenlik">Jandarma / Sahil Güvenlik</button><button type="button" data-kurum-sec="Polis / Emniyet">Polis / Emniyet</button></div></details>
+
 </main>
 <section class="kap sss" id="sss">
   <h2>Nasıl çalışır?</h2>

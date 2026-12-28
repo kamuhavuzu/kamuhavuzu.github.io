@@ -115,6 +115,7 @@ function basla(m){
 window.khTurBaslat=function(m){basla(m||"tam")};
 function otomatik(){
  if(/[?&]ilan=/.test(location.search))return;
+ if(document.documentElement.classList.contains("uyg"))return; // uygulama gorunumunde otomatik tur menuyu acik birakiyordu
  var ilk=!ls(K),g=gorulen();
  if(!ilk&&!STEPS.some(function(s){return g.indexOf(s.id)<0}))return; // yeni adım yoksa sessiz
  var m=ilk?"hizli":"yeni";
