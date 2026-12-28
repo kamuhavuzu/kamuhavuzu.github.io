@@ -259,3 +259,19 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 
 .kr-yeni .kr-stat-unknown b{color:#a66a31!important}
 :root[data-tema="koyu"] .kr-yeni .kr-stat-unknown b{color:#f0ad70!important}
+
+/* İstatistik görünürlüğü: aktif, tarihi belirsiz ve arşiv sayıları açıkça ayrılır. */
+.kr-yeni .kr-stats .kr-stat-kontenjan,
+.kr-yeni .kr-stats .kr-stat-kurum{display:none!important}
+html.uyg .kr-yeni .kr-stats .kr-stat-kontenjan,
+html.uyg .kr-yeni .kr-stats .kr-stat-kurum{display:flex!important}
+.kr-yeni .kr-stats .kr-stat-unknown,
+.kr-yeni .kr-stats [data-arsiv]{display:flex!important}
+@media(min-width:901px){
+ .kr-yeni .kr-stats{grid-template-columns:1.35fr repeat(5,minmax(0,1fr))!important}
+ html.uyg .kr-yeni .kr-stats{grid-template-columns:repeat(8,minmax(0,1fr))!important}
+}
+@media(max-width:900px){
+ html:not(.uyg) .kr-yeni .kr-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ html:not(.uyg) .kr-yeni .kr-stats .kr-stat-primary{grid-column:1/-1}
+}
