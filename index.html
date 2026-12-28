@@ -938,11 +938,11 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
   </div>
   <div class="cipler" id="cipler"></div>
   <div class="kr-filter-card">
-    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Filtreleri aç</button>
+    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">İlanları filtrele</button>
     <div class="panel filtre" id="filtrePanel">
-      <div class="kr-filter-unified-head"><b>Profiline göre eşleştirme</b><span>Kişisel bilgilerin ve ek filtrelerin birlikte uygulanır.</span></div>
+      <div class="kr-filter-unified-head"><b>Tek filtre formu</b><span>Kişisel bilgilerini ve ilan şartlarını burada bir kez belirle.</span></div>
       <section class="kr-quick-match" aria-labelledby="krQuickTitle">
-    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL EŞLEŞTİRME</span><h2 id="krQuickTitle">Profiline göre ilanları eşleştir</h2><p>Profil bilgilerin diğer filtrelerle birlikte kullanılır. Eşleşme bu cihazda hesaplanır.</p></div>
+    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL BİLGİLER</span><h2 id="krQuickTitle">Sana uygun ilanları belirle</h2><p>Bu bilgiler aşağıdaki ilan şartlarıyla birlikte değerlendirilir.</p></div>
     <div class="kr-quick-grid">
       <label>Eğitim düzeyi<select id="krQuickEdu"><option value="">Fark etmez</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select></label>
       <label>Şehir<select id="krQuickCity"><option value="">Tüm Türkiye</option></select></label>
@@ -971,8 +971,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
     <div class="kr-quick-actions"><button type="button" id="krQuickApply" hidden>Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset" hidden>Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
   </section>
 
-      <details class="kr-advanced">
-        <summary><span class="kr-filter-symbol">☷</span><span><b>Diğer filtreler</b><small>Bölüm, belge, KPSS türü, kurum, çalışma türü ve kaynak</small></span><span class="kr-summary-end">İsteğe bağlı　⌄</span></summary>
+      <div class="kr-filter-secondary-fields">
         <div hidden aria-hidden="true">
           <select id="fEgitim"><option value="">Hepsi</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select>
           <input id="fBolumYaz" type="text">
@@ -981,7 +980,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
           <input id="fYas" type="number">
           <select id="fEhliyet"><option value="">Belirtme</option><option>Var</option><option>Yok</option></select>
         </div>
-        <div class="kr-filter-grid">
+      <div class="kr-filter-grid">
           <div class="alan"><label for="fBolum">Bölüm</label><select id="fBolum"><option value="Tümü">Tümü</option></select></div>
           <div class="alan"><label for="fBelge">Belge / sertifika (ilanda geçen)</label><input id="fBelge" placeholder="Örn. ilk yardım, SRC, ECDL"></div>
           <div class="alan"><label for="fTur">KPSS türü</label><select id="fTur"></select></div>
@@ -993,7 +992,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
           <input type="checkbox" id="fListe" checked hidden>
         </div>
         
-      </details>
+      </div>
       <div class="kr-filter-actions"><button type="button" class="cip" id="btnTemizle">Temizle</button><button type="button" class="btn-tamam" id="btnTamam"><span class="ik">⌕</span><span class="mt">Filtreleri uygula</span></button></div>
     </div>
   </div>
