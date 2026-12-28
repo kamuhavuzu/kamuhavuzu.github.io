@@ -528,6 +528,38 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
  .kr-filter-actions{padding:0 12px 12px}
  .kr-results-head{align-items:start;gap:8px;flex-direction:column}
  .kr-results-note{font-size:10px}
+ .kr-yeni .cipler,
+ .kr-yeni .sekmeler,
+ .kr-yeni .durumlar{
+   display:flex;
+   flex-wrap:nowrap;
+   width:100%;
+   max-width:100%;
+   min-width:0;
+   overflow-x:auto;
+   overflow-y:hidden;
+   -webkit-overflow-scrolling:touch;
+   overscroll-behavior-x:contain;
+   touch-action:pan-x;
+   scrollbar-width:thin;
+   scrollbar-color:var(--sari) transparent;
+   padding:5px 3px 11px;
+   scroll-snap-type:x proximity;
+ }
+ .kr-yeni .cipler>.cip,
+ .kr-yeni .sekmeler>.sekme,
+ .kr-yeni .durumlar>.durum-btn{
+   flex:0 0 auto;
+   max-width:none;
+   white-space:nowrap;
+   scroll-snap-align:start;
+ }
+ .kr-yeni .cipler::-webkit-scrollbar,
+ .kr-yeni .sekmeler::-webkit-scrollbar,
+ .kr-yeni .durumlar::-webkit-scrollbar{height:4px}
+ .kr-yeni .cipler::-webkit-scrollbar-thumb,
+ .kr-yeni .sekmeler::-webkit-scrollbar-thumb,
+ .kr-yeni .durumlar::-webkit-scrollbar-thumb{background:var(--sari);border-radius:99px}
  .kr-yeni .sekme{font-size:10px;padding:7px 9px}
  .kr-yeni .ozet{align-items:flex-start;flex-direction:column}
  .kr-yeni .ozet select{width:100%}
@@ -604,6 +636,14 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 :root[data-tema="koyu"] .kh-pos-bad .kh-pos-top>span{background:#4a2222;color:#ffcaca}
 @media(max-width:850px){.kr-quick-match{grid-template-columns:1fr}.kr-quick-actions{grid-column:1}.kr-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kr-analytics-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.kr-quick-match{padding:13px}.kr-quick-grid{grid-template-columns:1fr 1fr}.kr-analytics-grid{grid-template-columns:1fr}.kr-saved-search select{flex:1;min-width:120px}}
+.kr-filter-unified-head{display:flex;flex-direction:column;gap:3px;margin:0 0 10px}
+.kr-filter-unified-head b{font-size:17px;color:var(--yazi)}
+.kr-filter-unified-head span{font-size:12px;color:var(--soluk)}
+.kr-filter-card .kr-quick-match{margin:0;padding:12px 0 18px;border:0;border-bottom:1px solid var(--cizgi);border-radius:0;box-shadow:none}
+.kr-filter-card .kr-quick-copy p{font-size:12px}
+.kr-filter-card .kr-advanced{margin-top:14px}
+.kr-filter-card .panel.filtre{padding:16px}
+.kr-filter-card .kr-quick-actions{display:none}
 </style>
 <style>
 .kh-profile-extra{grid-column:1/-1;border:1px solid var(--cizgi);border-radius:12px;padding:11px;background:var(--bg);color:var(--yazi)}
@@ -880,8 +920,29 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 
 <main class="kap kr-main" id="ilanlar">
   <section class="kh-ozet" id="khOzet" aria-label="Benim özetim" hidden></section>
-  <section class="kr-quick-match" aria-labelledby="krQuickTitle">
-    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL İLAN EŞLEŞTİRMESİ</span><h2 id="krQuickTitle">Sana uygun ilanları bul</h2><p>Eğitim, bölüm, KPSS, yaş ve ehliyet bilgilerini gir; eşleşme tarayıcında hesaplanır.</p></div>
+    <div class="kr-stats">
+    <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
+    <div class="sayac kr-stat kr-stat-unknown kr-stat-link" data-sekme="tarihsiz" title="Son tarihi belirtilmeyen ilanları göster"><b id="sBelirsiz">0</b><span>son tarihi belirsiz</span></div>
+    <div class="sayac kr-stat kr-stat-kontenjan"><b id="sKontenjan">0</b><span>toplam kontenjan</span></div>
+    <div class="sayac kr-stat kr-stat-kurum"><b id="sKurum">0</b><span>kurum</span></div>
+    <div class="sayac kr-stat kr-stat-deadline kr-stat-link" data-sekme="son" title="Son başvurusu yaklaşan ilanlar"><b id="sBugun">0</b><span>bugün / yarın bitiyor</span></div>
+    <div class="sayac kr-stat kr-stat-link" data-sekme="yakin" title="Başvurusu henüz başlamamış ilanlar"><b id="sYakin">0</b><span>yakında açılacak</span></div>
+    <div class="sayac kr-stat kr-stat-link" data-sekme="yeni7" title="Son 7 günde eklenen ilanlar"><b id="sYeni7">0</b><span>yeni eklenen</span></div>
+    <div class="sayac kr-stat kr-stat-link" data-arsiv="1" title="Arşiv ilanlarını göster"><b id="sArsiv">0</b><span>arşiv</span></div>
+    <div class="kr-live" id="canli">İlan verileri yükleniyor…</div>
+  </div>
+
+  <div class="yeniler" id="yeniler"></div>
+  <div class="kr-section-heading">
+    <div><span class="kr-kicker">TEK NOKTADAN FİLTRELEME</span><h2>İlanları filtrele</h2><p>Profil bilgilerini ve ilan şartlarını aynı alandan belirle.</p></div>
+  </div>
+  <div class="cipler" id="cipler"></div>
+  <div class="kr-filter-card">
+    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Filtreleri aç</button>
+    <div class="panel filtre" id="filtrePanel">
+      <div class="kr-filter-unified-head"><b>Profiline göre eşleştirme</b><span>Kişisel bilgilerin ve ek filtrelerin birlikte uygulanır.</span></div>
+      <section class="kr-quick-match" aria-labelledby="krQuickTitle">
+    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL EŞLEŞTİRME</span><h2 id="krQuickTitle">Profiline göre ilanları eşleştir</h2><p>Profil bilgilerin diğer filtrelerle birlikte kullanılır. Eşleşme bu cihazda hesaplanır.</p></div>
     <div class="kr-quick-grid">
       <label>Eğitim düzeyi<select id="krQuickEdu"><option value="">Fark etmez</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select></label>
       <label>Şehir<select id="krQuickCity"><option value="">Tüm Türkiye</option></select></label>
@@ -907,41 +968,23 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
         <div class="kh-profile-sgk"><a href="https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu" target="_blank" rel="noopener">↗ e-Devlet SGK Tescil ve Hizmet Dökümü'nü aç</a><small>SGK gününü e-Devlet'ten kontrol edip kendin gir. Staj günleri kurumun ilan şartlarına göre ayrıca değerlendirilebilir.</small></div>
       </details>
     </div>
-    <div class="kr-quick-actions"><button type="button" id="krQuickApply">Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset">Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
+    <div class="kr-quick-actions"><button type="button" id="krQuickApply" hidden>Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset" hidden>Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
   </section>
 
-  <div class="kr-stats">
-    <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
-    <div class="sayac kr-stat kr-stat-unknown kr-stat-link" data-sekme="tarihsiz" title="Son tarihi belirtilmeyen ilanları göster"><b id="sBelirsiz">0</b><span>son tarihi belirsiz</span></div>
-    <div class="sayac kr-stat kr-stat-kontenjan"><b id="sKontenjan">0</b><span>toplam kontenjan</span></div>
-    <div class="sayac kr-stat kr-stat-kurum"><b id="sKurum">0</b><span>kurum</span></div>
-    <div class="sayac kr-stat kr-stat-deadline kr-stat-link" data-sekme="son" title="Son başvurusu yaklaşan ilanlar"><b id="sBugun">0</b><span>bugün / yarın bitiyor</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-sekme="yakin" title="Başvurusu henüz başlamamış ilanlar"><b id="sYakin">0</b><span>yakında açılacak</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-sekme="yeni7" title="Son 7 günde eklenen ilanlar"><b id="sYeni7">0</b><span>yeni eklenen</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-arsiv="1" title="Arşiv ilanlarını göster"><b id="sArsiv">0</b><span>arşiv</span></div>
-    <div class="kr-live" id="canli">İlan verileri yükleniyor…</div>
-  </div>
-
-  <div class="yeniler" id="yeniler"></div>
-  <div class="kr-section-heading">
-    <div><span class="kr-kicker">SANA UYGUN İLANLAR</span><h2>Aramaya başla</h2><p>Önce ilanları keşfet, istersen kişisel bilgilerine göre daralt.</p></div>
-  </div>
-  <div class="cipler" id="cipler"></div>
-  <div class="kr-filter-card">
-    <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Filtreleri aç</button>
-    <div class="panel filtre" id="filtrePanel">
       <details class="kr-advanced">
-        <summary><span class="kr-filter-symbol">☷</span><span><b>Gelişmiş filtreler</b><small>KPSS, eğitim, şehir ve diğer şartlara göre daralt</small></span><span class="kr-summary-end">İsteğe bağlı　⌄</span></summary>
+        <summary><span class="kr-filter-symbol">☷</span><span><b>Diğer filtreler</b><small>Bölüm, belge, KPSS türü, kurum, çalışma türü ve kaynak</small></span><span class="kr-summary-end">İsteğe bağlı　⌄</span></summary>
+        <div hidden aria-hidden="true">
+          <select id="fEgitim"><option value="">Hepsi</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select>
+          <input id="fBolumYaz" type="text">
+          <select id="fSehir"></select>
+          <input id="fPuan" type="number">
+          <input id="fYas" type="number">
+          <select id="fEhliyet"><option value="">Belirtme</option><option>Var</option><option>Yok</option></select>
+        </div>
         <div class="kr-filter-grid">
-          <div class="alan"><label for="fEgitim">Eğitim durumu</label><select id="fEgitim"><option value="">Hepsi</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select></div>
           <div class="alan"><label for="fBolum">Bölüm</label><select id="fBolum"><option value="Tümü">Tümü</option></select></div>
           <div class="alan"><label for="fBelge">Belge / sertifika (ilanda geçen)</label><input id="fBelge" placeholder="Örn. ilk yardım, SRC, ECDL"></div>
-          <div class="alan"><label for="fBolumYaz">Bölüm listede yoksa yaz</label><input id="fBolumYaz" placeholder="Örn. harita, veteriner"></div>
-          <div class="alan"><label for="fSehir">Şehir</label><select id="fSehir"></select></div>
           <div class="alan"><label for="fTur">KPSS türü</label><select id="fTur"></select></div>
-          <div class="alan"><label for="fPuan">KPSS puanım</label><input id="fPuan" type="number" step="0.01" min="0" max="100" placeholder="Örn. 78,50"></div>
-          <div class="alan"><label for="fYas">Yaşım</label><input id="fYas" type="number" min="15" max="70" placeholder="Yaş"></div>
-          <div class="alan"><label for="fEhliyet">Sürücü belgem</label><select id="fEhliyet"><option value="">Belirtme</option><option>Var</option><option>Yok</option></select></div>
           <div class="alan"><label for="fKurum">Kurum türü</label><select id="fKurum"></select></div>
           <div class="alan"><label for="fCalisma">Çalışma türü</label><select id="fCalisma"><option value="">Hepsi</option><option>Memur</option><option>Sözleşmeli personel</option><option>İşçi</option><option>Diğer</option></select></div>
           <div class="alan"><label for="fKaynak">Kaynak</label><select id="fKaynak"></select></div>
@@ -949,8 +992,9 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
           <input type="checkbox" id="fBitmis" hidden>
           <input type="checkbox" id="fListe" checked hidden>
         </div>
-        <div class="kr-filter-actions"><button type="button" class="cip" id="btnTemizle">Temizle</button><button type="button" class="btn-tamam" id="btnTamam"><span class="ik">⌕</span><span class="mt">Filtreleri uygula</span></button></div>
+        
       </details>
+      <div class="kr-filter-actions"><button type="button" class="cip" id="btnTemizle">Temizle</button><button type="button" class="btn-tamam" id="btnTamam"><span class="ik">⌕</span><span class="mt">Filtreleri uygula</span></button></div>
     </div>
   </div>
 
