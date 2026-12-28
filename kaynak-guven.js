@@ -17,8 +17,8 @@
     return String(host || "")
       .trim()
       .toLowerCase()
-      .replace(/\\.$/, "")
-      .replace(/^www\\./, "");
+      .replace(/\.$/, "")
+      .replace(/^www\./, "");
   }
 
   function eslesir(host, domain) {
