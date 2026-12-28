@@ -1,5 +1,5 @@
-const CACHE_NAME="kamuhavuzu-shell-v100";
-const SHELL=["./","./index.html","./bilgi.html","./videolar.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./kaynak-guven.js","./app.js","./hesap.js","./bildirim.js","./basvuru-takip.js","./tur.js","./uygulama.css","./yenitasarim.css?v=3","./ortak-tema.css?v=1","./uygulama.js","./kesfet/index.html","./rehber/index.html","./tercih/simulasyon.html","./tercih/app.js","./tercih/auto.js","./tercih/guide.js","./tercih/data.js","./tercih/data/kilavuz-2026-2.json"];
+const CACHE_NAME="kamuhavuzu-shell-v101";
+const SHELL=["./","./index.html","./bilgi.html","./videolar.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./1798460822609.png","./kaynak-guven.js","./app.js","./hesap.js","./bildirim.js","./basvuru-takip.js","./tur.js","./uygulama.css","./yenitasarim.css?v=3","./ortak-tema.css?v=1","./uygulama.js","./kesfet/index.html","./rehber/index.html","./tercih/simulasyon.html","./tercih/app.js","./tercih/auto.js","./tercih/guide.js","./tercih/data.js","./tercih/data/kilavuz-2026-2.json"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
 });
@@ -60,7 +60,7 @@ self.addEventListener("fetch",event=>{
 });
 self.addEventListener("push",event=>{
  let d={};try{d=event.data?event.data.json():{}}catch(e){}
- event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./icon-192.png",badge:"./logo-simge.png",tag:d.tag||("kh-"+Date.now()),renotify:true,data:{url:d.url||"./"}}));
+ event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./1798460822609.png",badge:"./1798460822609.png",tag:d.tag||("kh-"+Date.now()),renotify:true,data:{url:d.url||"./"}}));
 });
 self.addEventListener("notificationclick",event=>{
  event.notification.close();
