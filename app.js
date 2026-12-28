@@ -648,11 +648,16 @@ function aramaUygula(x){
  $("fBelge").value=x.belge||"";$("fYas").value=x.yas||"";$("fEhliyet").value=x.ehliyet||"";$("fAkademik").checked=true;$("fListe").checked=true;$("fBitmis").checked=!!x.bitmis;
  cip=new Set(x.cip||[]);kaydet();cipCiz();yenidenCiz();
 }
+function ilanDurumlariniAyir(liste){
+ const aktif=liste.filter(i=>!i.iptal&&i.durum!=='arsiv');
+ return {
+  acik:aktif.filter(i=>i.kalan!==null&&i.kalan>=0),
+  tarihsiz:aktif.filter(i=>i.kalan===null)
+ };
+}
 function analitikCiz(){
  const el=$("krAnalytics");if(!el)return;
- const acik=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&i.kalan!==null&&i.kalan>=0);
-   const belirsiz=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&i.kalan===null);
-   $('sBelirsiz').textContent=belirsiz.length;
+ const {acik}=ilanDurumlariniAyir(tum);
  const groups=[["Eğitim düzeyi",i=>i.egitimler[0]||i.education_level||"Belirtilmemiş"],["Kurum türü",i=>i.tur||"Diğer"],["Şehir",i=>i.city||"Belirtilmemiş"]];
  el.innerHTML='<div class="kr-analytics-grid">'+groups.map(([title,fn])=>{
   const counts={};acik.forEach(i=>{const k=fn(i);counts[k]=(counts[k]||0)+1});
@@ -921,8 +926,9 @@ function cipSayilari(){cipCiz()}
 
 function istatistik(){
   const bugun=new Date();bugun.setHours(0,0,0,0);
-  const acik=tum.filter(i=>!i.iptal&&(i.kalan===null||i.kalan>=0));
+  const {acik,tarihsiz}=ilanDurumlariniAyir(tum);
   $('sAcik').textContent=acik.length;
+  $('sBelirsiz').textContent=tarihsiz.length;
   const kont=acik.reduce((t,i)=>t+(parseInt(i.quota)||0),0);
   $('sKontenjan').textContent=kont.toLocaleString('tr-TR');
   $('sKontenjan').parentNode.style.display=kont>0?'':'none';   // kontenjan verisi yoksa kutuyu gizle
