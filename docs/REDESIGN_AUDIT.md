@@ -4,6 +4,7 @@
 
 - Ana site yenilemesi PR #76 ile `main` dalına birleştirildi; GitHub Pages dağıtımı başarılı.
 - İstatistik/sitemap düzeltmesi PR #85 ile birleştirildi; GitHub Pages build ve deploy başarılı. Tarihi belirsiz ve arşiv sayaçları görünür; sitemap `/tercih/simulasyon.html` adresini kullanıyor.
+- Kaynak rozeti düzeltmesi PR #89 ile birleştirildi: üniversite, belediye, TSK, polis ve doğrulanmış kamu kurumu alan adları resmî olarak sınıflandırılıyor; üçüncü taraf alan adları otomatik resmî sayılmıyor. PWA cache v96.
 - Motor kaynak bakımı PR #22, #26, #27, #30 ve #32 ile genişletildi: doğrulanmış alternatif kaynak adresleri, alternatif URL davranış testi, KGM/TÜSEB duyuru sayfaları ve hızlı taramada sertifika doğrulamasını kapatmayan TLS/curl fallback. PR #34 ile sitemap'in gerçek üreticisi de düzeltildi; artık sonraki ilan güncellemesi `/tercih/simulasyon.html` adresini yazmalı.
 - Hızlı tarayıcıdaki ilk TLS fallback denemesinde üretim ortamında `curl_cffi` bağımlılığının kurulmadığı tespit edildi; PR #32 ile hızlı tarama workflow'una gerekli bağımlılıklar eklendi. Bu düzeltmenin etkisi, bağımlılık eklemesinden sonraki ilk başarılı üretim taramasında ölçülecek. DNS/bağlantı/read timeout ve 403 sorunları tamamen çözülmüş kabul edilmiyor.
 - PR #32 sonrasındaki ilk hızlı tarama 97 kaynağı kontrol etti ve hata sayısı 24'ten 20'ye indi; `curl_cffi` eksikliği artık raporlanmıyor. Kalan hatalar ağırlıklı olarak bağlantı/okuma zaman aşımı ve 403. KGM/TÜSEB yeni URL'leri bir sonraki taramada ayrıca doğrulanacak.
