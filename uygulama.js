@@ -256,26 +256,6 @@ function kur(){
 
 
  /* ===== Ilan sayfasinda sart-sart uygunluk karti ===== */
- window.khUygUygunluk=function(i){
-  try{
-   var dd=durum(),R=[],bos=0;
-   function ekle(ad,ok,not){R.push({ad:ad,ok:ok,not:not||""})}
-   var egs=(i.egitimler&&i.egitimler.length)?i.egitimler:(i.education_level?[i.education_level]:[]);
-   if(egs.length){ekle("Eğitim: "+egs.join(" / "),dd.egitim?egs.indexOf(dd.egitim)>=0:null,dd.egitim?"":"Profilde eğitim seçilmedi")}
-   var taban=0;if(dd.tur&&i.puanlar&&i.puanlar[dd.tur])taban=i.puanlar[dd.tur];else if(i.minP>0)taban=i.minP;
-   if(taban>0){ekle("KPSS en az "+String(taban).replace(".",","),dd.puan>0?dd.puan>=taban:null,dd.puan>0?"":"KPSS puanı girilmedi")}
-   if(i.yasMax>0)ekle("Yaş şartı",dd.yas>0?yasSartiUygun(i,dd.yas):null,dd.yas>0?"":"Yaş girilmedi");
-   if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
-   var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
-   if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
-   if(!R.length)return "";
-   var ok=R.filter(function(x){return x.ok===true}).length,no=R.filter(function(x){return x.ok===false}).length,bl=R.length-ok-no;
-   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Başvurabilirsin: "+R.length+" şartın tamamı uygun"));
-   return '<div class="uyg-sart '+cls+'"><div class="uyg-sart-b"><span>'+(no?"⚠️":bl?"ℹ️":"✅")+'</span><b>'+bas+'</b></div><ul>'+R.map(function(x){
-    return '<li class="'+(x.ok===true?"y":x.ok===false?"k":"b")+'"><span>'+(x.ok===true?"✓":x.ok===false?"✕":"?")+'</span>'+esc(x.ad)+(x.not?' <small>'+esc(x.not)+'</small>':'')+'</li>'}).join("")+'</ul>'+
-    (bl?'<button type="button" class="uyg-btn" data-uyg-profil>Profilini tamamla</button>':'')+'<small class="uyg-sart-n">Bu değerlendirme ilan metninden otomatik çıkarılır; resmî ilanı mutlaka kontrol et.</small></div>';
-  }catch(e){return ""}
- };
  d.addEventListener("click",function(e){
   if(!e.target.closest||!e.target.closest("[data-uyg-profil]"))return;
   if(typeof modalKapat==="function")modalKapat();
