@@ -1060,7 +1060,7 @@ function karsilastirmaTik(e){
 function yenidenCiz(){gorunen=SAYFA;listele()}
 $('btnTamam').addEventListener('click',()=>{
   hizliProfilDoldur(true);
-  if(window.matchMedia('(max-width:900px)').matches){$('filtrePanel').classList.remove('acik');$('mobilFiltre').setAttribute('aria-expanded','false');$('mobilFiltre').textContent='Tüm filtreleri aç'}
+  if(window.matchMedia('(max-width:900px)').matches){$('filtrePanel').classList.remove('acik');$('mobilFiltre').setAttribute('aria-expanded','false');$('mobilFiltre').textContent='Sana uygun ilanları belirle'}
   const b=$('btnTamam'),ik=b.querySelector('.ik'),mt=b.querySelector('.mt');
   kaydet(); b.classList.remove('tamam'); b.classList.add('yukleniyor'); ik.textContent='⟳'; mt.textContent='Filtreleniyor...';
   setTimeout(()=>{gorunen=SAYFA;const n=listele();b.classList.remove('yukleniyor');b.classList.add('tamam');ik.textContent='✓';mt.textContent=`Tamam · ${n} ilan listelendi`;
@@ -1319,7 +1319,7 @@ $('modal').addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('modal').hidden)modalKapat();
   if(e.key==='Enter'&&e.target.matches&&e.target.matches('article.ilan')) modalAc(e.target.dataset.id)});
-$('mobilFiltre').addEventListener('click',()=>{const acik=$('filtrePanel').classList.toggle('acik');$('mobilFiltre').setAttribute('aria-expanded',String(acik));$('mobilFiltre').textContent=acik?'Filtreleri kapat':'Tüm filtreleri aç'});
+$('mobilFiltre').addEventListener('click',()=>{const acik=$('filtrePanel').classList.toggle('acik');$('mobilFiltre').setAttribute('aria-expanded',String(acik));$('mobilFiltre').textContent=acik?'Filtreleri kapat':'Sana uygun ilanları belirle'});
 $('btnTema').addEventListener('click',()=>{const r=document.documentElement,k=matchMedia('(prefers-color-scheme:dark)').matches;
   const simdi=r.dataset.tema||(k?'koyu':'acik');const yeni=simdi==='koyu'?'acik':'koyu';r.dataset.tema=yeni;yaz('k_tema',yeni)});
 
