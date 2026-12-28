@@ -275,3 +275,16 @@ html.uyg .kr-yeni .kr-stats .kr-stat-kurum{display:flex!important}
  html:not(.uyg) .kr-yeni .kr-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
  html:not(.uyg) .kr-yeni .kr-stats .kr-stat-primary{grid-column:1/-1}
 }
+
+/* 28.12.2026 duzeltmeleri: baslik ortalama, arama butonu, dar ekranda ust menu */
+.kr-yeni .hero.kr-hero h1{margin-left:auto!important;margin-right:auto!important}
+.kr-yeni .arama button{align-self:stretch;min-height:42px}
+@media(max-width:480px){
+ .kr-yeni header.ust .kap{padding-left:10px!important;padding-right:10px!important;gap:5px!important;flex-wrap:nowrap!important}
+ .kr-yeni header.ust .logo{flex:1 1 auto;min-width:0;gap:6px!important;font-size:15px!important}
+ .kr-yeni header.ust .logo img{width:30px;height:30px}
+ .kr-yeni header.ust details.menu-katalog>summary{padding:8px 10px!important;min-width:0!important;font-size:13px!important}
+ .kr-yeni header.ust details.menu-katalog>summary:after{display:none!important}
+ .kr-yeni header.ust .kh-header-guide{padding:0 8px}
+}
+@media(max-width:360px){.kr-yeni header.ust .kh-brand-name{display:none}.kr-yeni header.ust .logo{flex:0 0 auto}.kr-yeni header.ust .kap{justify-content:space-between}}
