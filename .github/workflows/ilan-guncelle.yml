@@ -56,12 +56,13 @@ jobs:
           MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
         run: |
           LOG_FILE="$RUNNER_TEMP/kamuhavuzu-motor.log"
-          if ! SITE_DIR="$GITHUB_WORKSPACE/site" bash motor/calistir.sh > "$LOG_FILE" 2>&1; then
-            echo "Motor calismasi basarisiz. Hata kaydi:"
-            cat "$LOG_FILE"
+          # Motor çıktısını hem Actions ekranına anlık aktar hem de hata incelemesi için sakla.
+          # Eski yönlendirme tüm çıktıyı dosyada tuttuğu için 22 dakika boyunca adım donmuş gibi görünüyordu.
+          set -o pipefail
+          if ! SITE_DIR="$GITHUB_WORKSPACE/site" bash motor/calistir.sh 2>&1 | tee "$LOG_FILE"; then
+            echo "Motor calismasi basarisiz. Canli log yukarida; tam kayit: $LOG_FILE"
             exit 1
           fi
-          cat "$LOG_FILE"
       - name: Bildirim zamani geldi mi (ozel depodaki zamanlayici guvenilmez; buradan tetiklenir)
         if: always()
         continue-on-error: true
