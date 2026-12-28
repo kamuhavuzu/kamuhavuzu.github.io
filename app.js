@@ -628,11 +628,11 @@ function sehirSecimineKaydir(){
  /* Menüden şehirler açıldığında şehir düğmelerini görünür alana getir. */
  hedefeKaydir('#iller');
 }
-function hizliProfilDoldur(){
+function hizliProfilDoldur(sessiz=false){
  const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value,age=$("krQuickAge").value,license=$("krQuickLicense").value;
  $("fEgitim").value=edu;bolumDoldur();otoTur();$("fSehir").value=city||"Tümü";$("fPuan").value=score;$("fBolumYaz").value=dept;$("fYas").value=age;$("fEhliyet").value=license;
  kaydet();yaz("k_quick_edu",edu);yaz("k_quick_city",city);yaz("k_quick_score",score);yaz("k_quick_dept",dept);
- yenidenCiz();ilanlaraKaydir();
+ yenidenCiz();if(!sessiz)ilanlaraKaydir();
 }
 function kayitliAramaCiz(){
  const el=$("krSavedSearches");if(!el)return;let a=[];try{a=JSON.parse(oku("k_saved_searches")||"[]")}catch(e){}
@@ -1059,6 +1059,7 @@ function karsilastirmaTik(e){
 /* ---------- olaylar ---------- */
 function yenidenCiz(){gorunen=SAYFA;listele()}
 $('btnTamam').addEventListener('click',()=>{
+  hizliProfilDoldur(true);
   if(window.matchMedia('(max-width:900px)').matches){$('filtrePanel').classList.remove('acik');$('mobilFiltre').setAttribute('aria-expanded','false');$('mobilFiltre').textContent='Filtreleri aç'}
   const b=$('btnTamam'),ik=b.querySelector('.ik'),mt=b.querySelector('.mt');
   kaydet(); b.classList.remove('tamam'); b.classList.add('yukleniyor'); ik.textContent='⟳'; mt.textContent='Filtreleniyor...';
@@ -1094,7 +1095,7 @@ $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();cle
 document.querySelectorAll('a[href="#ilanlar"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();ilanlaraKaydir()}));
 $('btnDaha').addEventListener('click',()=>{gorunen+=SAYFA;listele()});
 $('aktifBar').addEventListener('click',e=>{if(e.target.id==='btnHepsiniKaldir')$('btnTemizle').click()});
-$('btnTemizle').addEventListener('click',()=>{$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fTur').value='P3';$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';$('fSira').value='uygun';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
+$('btnTemizle').addEventListener('click',()=>{$('krQuickReset').click();$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fTur').value='P3';$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';$('fSira').value='uygun';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
 $('cipler').addEventListener('click',e=>{const b=e.target.closest('.cip');if(!b)return;const k=b.dataset.cip;
   if(EG[k]){$('fEgitim').value=$('fEgitim').value===EG[k]?'':EG[k];bolumDoldur();otoTur();kaydet()}
   else{cip.has(k)?cip.delete(k):cip.add(k);kaydet()} yenidenCiz()});
