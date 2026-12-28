@@ -66,6 +66,9 @@ jobs:
           print(f"Toplam {count} JavaScript kontrolü başarılı.")
           PY
 
+      - name: İlan durum sayacı mantık testi
+        run: node tests/listing-status.test.cjs
+
       - name: CSS, PWA önbelleği ve sitemap kontrolü
         shell: bash
         run: |
