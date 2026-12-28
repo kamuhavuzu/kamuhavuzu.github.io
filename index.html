@@ -528,6 +528,38 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
  .kr-filter-actions{padding:0 12px 12px}
  .kr-results-head{align-items:start;gap:8px;flex-direction:column}
  .kr-results-note{font-size:10px}
+ .kr-yeni .cipler,
+ .kr-yeni .sekmeler,
+ .kr-yeni .durumlar{
+   display:flex;
+   flex-wrap:nowrap;
+   width:100%;
+   max-width:100%;
+   min-width:0;
+   overflow-x:auto;
+   overflow-y:hidden;
+   -webkit-overflow-scrolling:touch;
+   overscroll-behavior-x:contain;
+   touch-action:pan-x;
+   scrollbar-width:thin;
+   scrollbar-color:var(--sari) transparent;
+   padding:5px 3px 11px;
+   scroll-snap-type:x proximity;
+ }
+ .kr-yeni .cipler>.cip,
+ .kr-yeni .sekmeler>.sekme,
+ .kr-yeni .durumlar>.durum-btn{
+   flex:0 0 auto;
+   max-width:none;
+   white-space:nowrap;
+   scroll-snap-align:start;
+ }
+ .kr-yeni .cipler::-webkit-scrollbar,
+ .kr-yeni .sekmeler::-webkit-scrollbar,
+ .kr-yeni .durumlar::-webkit-scrollbar{height:4px}
+ .kr-yeni .cipler::-webkit-scrollbar-thumb,
+ .kr-yeni .sekmeler::-webkit-scrollbar-thumb,
+ .kr-yeni .durumlar::-webkit-scrollbar-thumb{background:var(--sari);border-radius:99px}
  .kr-yeni .sekme{font-size:10px;padding:7px 9px}
  .kr-yeni .ozet{align-items:flex-start;flex-direction:column}
  .kr-yeni .ozet select{width:100%}
