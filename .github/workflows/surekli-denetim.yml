@@ -1,0 +1,135 @@
+name: KamuHavuzu sürekli sağlık denetimi
+
+on:
+  schedule:
+    # İlan motorunun 07/37 taramalarından sonra, yaklaşık her 30 dakikada bir denetle.
+    - cron: "22,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: kamuhavuzu-surekli-denetim
+  cancel-in-progress: false
+
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v7
+
+      - name: Node ve Python kur
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Canlı site ve ilan verisini kontrol et
+        id: live
+        shell: bash
+        run: |
+          set -uo pipefail
+          REPORT="$RUNNER_TEMP/denetim-raporu.txt"
+          : > "$REPORT"
+          FAIL=0
+
+          if ! curl -fsSL --max-time 25 https://kamuhavuzu.github.io/ -o "$RUNNER_TEMP/index.html"; then
+            echo "KRİTİK: Canlı ana sayfa HTTP isteği başarısız." | tee -a "$REPORT"
+            FAIL=1
+          elif ! grep -qi "KamuHavuzu" "$RUNNER_TEMP/index.html"; then
+            echo "KRİTİK: Canlı ana sayfa beklenen KamuHavuzu içeriğini taşımıyor." | tee -a "$REPORT"
+            FAIL=1
+          else
+            echo "OK: Canlı ana sayfa erişilebilir." | tee -a "$REPORT"
+          fi
+
+          if ! curl -fsSL --max-time 45 https://kamuhavuzu.github.io/ilanlar-site.json -o "$RUNNER_TEMP/live-ilanlar.json"; then
+            echo "KRİTİK: Canlı ilanlar-site.json indirilemedi." | tee -a "$REPORT"
+            FAIL=1
+          else
+            if ! python - "$RUNNER_TEMP/live-ilanlar.json" <<'PY' >> "$REPORT" 2>&1
+          import json, sys
+          from datetime import datetime, timezone
+          p=sys.argv[1]
+          with open(p,encoding="utf-8") as f: d=json.load(f)
+          if not isinstance(d,dict): raise SystemExit("KRİTİK: İlan veri kökü nesne değil.")
+          ads=d.get("ilanlar")
+          if not isinstance(ads,list): raise SystemExit("KRİTİK: ilanlar alanı dizi değil.")
+          if not ads: raise SystemExit("KRİTİK: Canlı ilan listesi tamamen boş.")
+          stamp=d.get("guncelleme") or d.get("son_kontrol")
+          if not stamp: raise SystemExit("KRİTİK: Güncelleme zamanı bulunamadı.")
+          dt=datetime.fromisoformat(stamp.replace("Z","+00:00"))
+          age=(datetime.now(timezone.utc)-dt.astimezone(timezone.utc)).total_seconds()/60
+          if age > 100: raise SystemExit(f"KRİTİK: Canlı ilan verisi {age:.0f} dakikadır güncellenmemiş.")
+          sources=d.get("kaynaklar") or {}
+          bad=[(n,v.get("durum"),v.get("mesaj","")) for n,v in sources.items() if isinstance(v,dict) and v.get("durum") in ("hata","eski")]
+          print(f"OK: Canlı JSON geçerli; {len(ads)} ilan, {len(sources)} kaynak, son güncelleme {age:.0f} dakika önce.")
+          print(f"BİLGİ: {len(bad)} kaynak hata/eski durumunda.")
+          for n,s,m in bad[:15]: print(f"  - {n}: {s} {m}")
+          PY
+            then
+              FAIL=1
+            fi
+          fi
+
+          echo "status=$([ "$FAIL" -eq 0 ] && echo success || echo failure)" >> "$GITHUB_OUTPUT"
+          echo "report<<KH_REPORT" >> "$GITHUB_OUTPUT"
+          cat "$REPORT" >> "$GITHUB_OUTPUT"
+          echo "KH_REPORT" >> "$GITHUB_OUTPUT"
+          cat "$REPORT"
+
+      - name: Tarayıcı testlerini çalıştır
+        id: browser
+        continue-on-error: true
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          node scripts/site_browser_test.mjs
+
+      - name: Hata raporunu GitHub Issue olarak bildir
+        if: always() && (steps.live.outputs.status == 'failure' || steps.browser.outcome == 'failure')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE_STATUS: ${{ steps.live.outputs.status }}
+          BROWSER_STATUS: ${{ steps.browser.outcome }}
+          LIVE_REPORT: ${{ steps.live.outputs.report }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          BODY="## Otomatik denetim bulgusu
+
+          - Canlı veri kontrolü: ${LIVE_STATUS:-çalıştırılamadı}
+          - Tarayıcı testi: ${BROWSER_STATUS:-çalıştırılamadı}
+
+          ### Canlı kontrol raporu
+          ${LIVE_REPORT:-Rapor üretilemedi; Actions çalışma kayıtlarına bakın.}
+
+          ### Çalıştırma
+          $RUN_URL
+
+          Bu kayıt otomatik açıldı. Önce kök neden doğrulanmalı; ilan veya kullanıcı verisi silinmemeli. Düzeltme ayrı bir dal/PR üzerinden yapılmalı ve test edilmelidir."
+          EXISTING=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search 'in:title "[OTOMATİK DENETİM] Site sağlık kontrolü"' --json number -q '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" -R "$GITHUB_REPOSITORY" --body "$BODY"
+          else
+            gh issue create -R "$GITHUB_REPOSITORY" --title "[OTOMATİK DENETİM] Site sağlık kontrolü başarısız" --label "bug" --body "$BODY" || gh issue create -R "$GITHUB_REPOSITORY" --title "[OTOMATİK DENETİM] Site sağlık kontrolü başarısız" --body "$BODY"
+          fi
+
+      - name: Denetim başarısızsa çalıştırmayı başarısız işaretle
+        if: always()
+        env:
+          LIVE_STATUS: ${{ steps.live.outputs.status }}
+          BROWSER_STATUS: ${{ steps.browser.outcome }}
+        run: |
+          if [ "$LIVE_STATUS" = "failure" ] || [ "$BROWSER_STATUS" = "failure" ]; then
+            echo "KamuHavuzu sağlık denetimi başarısız."
+            exit 1
+          fi
+          echo "KamuHavuzu sağlık denetimi başarılı."
