@@ -74,6 +74,8 @@ jobs:
         run: node tests/active-orgun-student.test.cjs
       - name: Site yapılandırma ve profil senkronizasyonu testi
         run: node tests/site-config.test.cjs
+      - name: Android TWA yapılandırma testi
+        run: node tests/android-twa-config.test.cjs
       - name: Tüm HTML yerel bağlantı testi
         run: node tests/local-links.test.cjs
 
