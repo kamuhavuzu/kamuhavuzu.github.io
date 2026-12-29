@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import fs from "node:fs";
+import http from "node:http";
+import path from "node:path";
+
+const root = process.cwd();
+const mime = {
+  ".html": "text/html; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".svg": "image/svg+xml",
+  ".ico": "image/x-icon",
+  ".webmanifest": "application/manifest+json",
+  ".woff2": "font/woff2"
+};
+
+const server = http.createServer((req, res) => {
+  try {
+    const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    const relative = pathname.endsWith("/") ? pathname + "index.html" : pathname;
+    const file = path.resolve(root, "." + relative);
+    if (!file.startsWith(root + path.sep)) {
+      res.writeHead(403); res.end("Forbidden"); return;
+    }
+    const body = fs.readFileSync(file);
+    res.writeHead(200, { "Content-Type": mime[path.extname(file)] || "application/octet-stream" });
+    res.end(body);
+  } catch {
+    res.writeHead(404); res.end("Not found");
+  }
+});
+await new Promise(resolve => server.listen(8000, "127.0.0.1", resolve));
+const browser = await chromium.launch({ headless: true });
+try {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const errors = [];
+  page.on("pageerror", e => errors.push(String(e)));
+  await page.goto("http://127.0.0.1:8000/", { waitUntil: "domcontentloaded" });
+  await page.locator("#khOrgunStudent").waitFor({ state: "attached", timeout: 15000 });
+  await page.waitForFunction(() => document.querySelectorAll("#liste .ilan").length > 0,
+    null, { timeout: 25000 });
+
+  const listingCount = await page.locator("#liste .ilan").count();
+  assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
+
+  const menu = page.locator("details.menu-katalog");
+  await page.locator("details.menu-katalog > summary").click();
+  assert.equal(await menu.evaluate(el => el.open), true, "mobile menu should open");
+  await menu.locator('a[href="#ilanlar"]').click();
+  assert.equal(await menu.evaluate(el => el.open), false, "mobile menu should close after navigation");
+
+  await page.locator("#mobilFiltre").click();
+  assert.equal(await page.locator("#filtrePanel").evaluate(el => el.classList.contains("acik")), true,
+    "mobile filter panel should open");
+  await page.locator("#khOrgunStudent").selectOption("var");
+  await page.waitForFunction(() =>
+    JSON.parse(localStorage.getItem("k_aday_ek") || "{}").orgunOgrenci === "var",
+    null, { timeout: 5000 });
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.locator("#khOrgunStudent").waitFor({ state: "attached" });
+  assert.equal(await page.locator("#khOrgunStudent").inputValue(), "var",
+    "active örgün student profile should persist after reload");
+
+  await page.locator("#btnZil").click();
+  assert.equal(await page.locator("#zilPanel").evaluate(el => !el.hidden), true,
+    "notification panel should open");
+  await page.locator("#zilKapat").click();
+  assert.equal(await page.locator("#zilPanel").evaluate(el => el.hidden), true,
+    "notification panel should close");
+  await page.locator("#btnTema").click();
+  const theme = await page.locator("html").getAttribute("data-tema");
+  assert.ok(["acik", "koyu"].includes(theme), "theme toggle should set a valid theme");
+
+  const mobile = await page.evaluate(() => ({
+    width: document.documentElement.clientWidth,
+    scrollWidth: document.documentElement.scrollWidth
+  }));
+  assert(mobile.scrollWidth <= mobile.width + 1,
+    "homepage must not overflow horizontally on a 390px viewport: " + JSON.stringify(mobile));
+  assert.deepEqual(errors, [], "homepage browser runtime errors: " + errors.join("; "));
+  console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
+} finally {
+  await browser.close();
+  await new Promise(resolve => server.close(resolve));
+}
