@@ -154,6 +154,15 @@ try{
  for(const id of ["#khTrackShowTracked","#khTrackShowUnsuitable"]){
   if(await page.locator(id).count()&&await page.locator(id).isVisible()){await page.locator(id).click();pass("Başvuru/uygun değil görünümü",id);}
  }
+ // Click-smoke every button in an isolated test browser session; no user data or live site state is touched.
+ await page.reload({waitUntil:"domcontentloaded"});
+ await page.waitForFunction(()=>document.querySelectorAll("#liste .ilan").length>0,null,{timeout:35000});
+ const sweep=await page.evaluate(async()=>{
+  const list=[...document.querySelectorAll("button")];let clicked=0,disabled=0;
+  for(const b of list){if(b.disabled){disabled++;continue;}try{b.click();clicked++;await new Promise(r=>setTimeout(r,12));}catch(e){throw new Error((b.id||b.textContent||"button")+": "+e.message)}}
+  return {total:list.length,clicked,disabled};
+ });
+ pass("Tüm sayfa düğmelerinde tıklama/JS hata taraması",JSON.stringify(sweep));
  // Check navigation destinations for internal pages: all local hrefs must resolve to existing files.
  const internal=await page.locator('a[href]').evaluateAll(as=>as.map(a=>a.getAttribute("href")).filter(h=>h&&!h.startsWith("#")&&!/^(https?:|mailto:|tel:|javascript:|intent:)/i.test(h)));
  const unique=[...new Set(internal.map(h=>h.split("?")[0].split("#")[0]))].filter(Boolean);
