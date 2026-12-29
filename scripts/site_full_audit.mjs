@@ -221,6 +221,11 @@ try{
   assert.equal(audit.unlabeled,0,"unlabeled buttons on "+route);
   assert.ok(audit.scrollWidth<=audit.width+1,"mobile overflow on "+route);
   routeButtons+=audit.buttons;routePages++;
+  await rp.evaluate(async()=>{
+   const bs=[...document.querySelectorAll("button")];
+   for(const b of bs){if(!b.disabled){b.click();await new Promise(r=>setTimeout(r,10));}}
+  });
+  await rp.waitForTimeout(80);
   await rp.close();
  }
  assert.deepEqual(routeErrors,[],"public content page runtime/network errors: "+routeErrors.join("; "));
