@@ -237,7 +237,8 @@ function uygun(i,d,durumHaric){
     const eslesmeler=pozisyonDurumlari(i,d)||[];
     if(eslesmeler.length&&eslesmeler.every(x=>x.durum==='uygun-degil'))return false;
   }else{
-    if(aktifOrgunOgrenciSarti(metin)&&d.orgunOgrenci==='var')return false;
+    const aktifOrgunSarti=aktifOrgunOgrenciSarti(metin);
+    if(aktifOrgunSarti&&d.orgunOgrenci==='var')return false;
     if(d.sehir&&d.sehir!=='Tümü'&&norm(i.city)!==norm(d.sehir)) return false;
     if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
     if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
@@ -249,8 +250,8 @@ function uygun(i,d,durumHaric){
     if(d.belgeler.length&&i.ai&&Array.isArray(i.ai.belge_zorunlu)&&i.ai.belge_zorunlu.length){const req=i.ai.belge_zorunlu.map(x=>norm(x));if(req.some(x=>!d.belgeler.some(y=>norm(y).includes(x)||x.includes(norm(y)))))return false;}
     if(/(?:engelli[^.]{0,45}(?:kadro|aday|stat[uü]|rapor|olmak)|ekpss)/i.test(metin)&&!d.engelli)return false;
     if(/(?:özel güvenlik kimlik kartı|silahlı güvenlik kimlik|silahsız güvenlik kimlik)/i.test(metin)&&!d.guvenlik)return false;
-    const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
-    const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
+    const ogrenciOlmamak=!aktifOrgunSarti&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
+    const ogrenciOlmak=!aktifOrgunSarti&&!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
     if(ogrenciOlmamak&&d.ogrenci)return false;
     if(ogrenciOlmak&&!d.ogrenci)return false;
     const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
