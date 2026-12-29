@@ -120,8 +120,8 @@ function otomatik(){
  if(!ilk&&!STEPS.some(function(s){return g.indexOf(s.id)<0}))return; // yeni adım yoksa sessiz
  var m=ilk?"hizli":"yeni",etkilesim=false,iv=null;
  // Kullanıcı aramaya, filtreye veya sayfaya dokunduysa sonradan tur açıp etkileşimi kesme.
- var olaylar=["pointerdown","touchstart","keydown","input","scroll"];
- function temizle(){olaylar.forEach(function(e){document.removeEventListener(e,kullanici,e=== "scroll"?true:true)})}
+ var olaylar=["pointerdown","touchstart","keydown","input","click","scroll"];
+ function temizle(){olaylar.forEach(function(e){document.removeEventListener(e,kullanici,true)})}
  function kullanici(){etkilesim=true;if(iv)clearInterval(iv);temizle()}
  olaylar.forEach(function(e){document.addEventListener(e,kullanici,{once:true,capture:true,passive:true})});
  var n=0;iv=setInterval(function(){
