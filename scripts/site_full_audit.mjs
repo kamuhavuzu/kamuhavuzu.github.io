@@ -185,7 +185,7 @@ try{
   const doc=page.locator("#khDocModal");
   if(await doc.count()){
    assert.equal(await doc.evaluate(e=>getComputedStyle(e).display!=="none"&&e.getAttribute("aria-hidden")!=="true"),true);
-   await page.locator("[data-doc-close]").first().click();
+   await page.locator(".kh-doc-head [data-doc-close]").click();
    pass("Belge seçici penceresi aç/kapat");
   }
  }
