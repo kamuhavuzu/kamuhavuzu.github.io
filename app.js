@@ -1458,13 +1458,14 @@ window.addEventListener('online',()=>veriYenile(false));
    if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
    var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
    if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
+   if(!i.ai||(!(i.ai.pozisyonlar||[]).length&&i.ai.kpss_turu==="belirtilmemis"&&i.ai.yas_siniri==="belirtilmemis"))ekle("Diğer özel şartlar",null,"Bu ilanın şartları tam okunamadı; öğrenci olmama gibi ek şartlar olabilir");
    if(i.yds)ekle("Yabancı dil şartı",null,"İlanda geçiyor, metinden kontrol et");
    if(i.deney)ekle("Deneyim şartı",null,"İlanda geçiyor, metinden kontrol et");
    var bz=i.ai&&Array.isArray(i.ai.belge_zorunlu)?i.ai.belge_zorunlu.filter(Boolean):[];
    if(bz.length)ekle("Zorunlu belge: "+bz.slice(0,3).join(", "),null,"Elinde olduğunu kontrol et");
    if(!R.length)return "";
    var ok=R.filter(function(x){return x.ok===true}).length,no=R.filter(function(x){return x.ok===false}).length,bl=R.length-ok-no;
-   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Kontrol edilen "+R.length+" şartın tamamı uygun"));
+   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Kontrol edilen "+R.length+" şart uyuyor; ilanda başka şartlar olabilir"));
    return '<div class="uyg-sart '+cls+'"><div class="uyg-sart-b" role="heading" aria-level="3"><span>'+(no?"⚠️":bl?"ℹ️":"✅")+'</span><b>'+bas+'</b></div><ul>'+R.map(function(x){
     return '<li class="'+(x.ok===true?"y":x.ok===false?"k":"b")+'"><span>'+(x.ok===true?"✓":x.ok===false?"✕":"?")+'</span>'+esc(x.ad)+(x.not?' <small>'+esc(x.not)+'</small>':'')+'</li>'}).join("")+'</ul>'+
     (bl?'<button type="button" class="uyg-btn" data-uyg-profil>Profilini tamamla</button>':'')+'<small class="uyg-sart-n">Bu değerlendirme ilan metninden otomatik çıkarılır; resmî ilanı mutlaka kontrol et.</small></div>';
