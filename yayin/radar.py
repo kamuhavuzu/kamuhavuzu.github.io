@@ -1,6 +1,6 @@
 """Duyuru radari: haber akisinda yeni 'aciklandi' duyurularini yakalar, saat beklemeden paylasilacak aday uretir.
 Paylasim sarti: resmi (.gov.tr) kaynak ya da en az iki ayri haber sitesi."""
-import datetime, email.utils, re, urllib.parse, urllib.request
+import datetime, email.utils, re, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 TAZE_SAAT, GUNDE, ARA_DK, TEKRAR_GUN = 14, 3, 20, 10
@@ -115,6 +115,7 @@ def aday(simdi, durum, dry=False, liste=None):
         liste, hata = [], 0
         for k in KONULAR:
             try:
+                time.sleep(2)                          # haber akisi art arda istekte 429 veriyor
                 liste += list(haberler(k[3]))
             except Exception as e:
                 hata += 1
