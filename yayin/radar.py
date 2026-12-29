@@ -54,10 +54,22 @@ def haberler(sorgu):
         yield baslik, (urllib.parse.urlparse(s.get("url") or "").hostname or "") if s is not None else "", zaman
 
 
+def netlestir(basliklar, olay):
+    """Basliklarin cogunda gecen donem ve sonuc turunu duyuru metnine ekler."""
+    yari = len(basliklar) / 2
+    donem = [m.group(0) for b in basliklar for m in [re.search(r"20\d\d[/-]\d\b", b)] if m]
+    metin = olay[1]
+    if olay[0] == "sonuc" and sum(bool(re.search(r"yerleştirme|tercih|atama", b)) for b in basliklar) >= yari:
+        metin = "yerleştirme " + metin
+    if donem:
+        metin = max(set(donem), key=donem.count).replace("-", "/") + " " + metin
+    return olay if metin == olay[1] else (olay[0], metin, olay[2])
+
+
 def bul(liste, simdi):
     """liste: [(baslik, site, zaman)]. Paylasim sartini saglayan (konu, olay) gruplari."""
     sinir = (simdi - datetime.timedelta(hours=3, minutes=0)).replace(tzinfo=datetime.timezone.utc)
-    arti, eksi = {}, {}
+    arti, eksi, basliklar = {}, {}, {}
     for baslik, site, zaman in liste:
         b = kucuk(baslik)
         if not site or not (datetime.timedelta(0) <= sinir - zaman <= datetime.timedelta(hours=TAZE_SAAT)):
@@ -75,11 +87,15 @@ def bul(liste, simdi):
         olay = next((o for o in OLAYLAR if re.search(o[2], b)), None)
         if olay:
             arti.setdefault((konu[0], olay), set()).add(site.removeprefix("www."))
+            basliklar.setdefault((konu[0], olay), []).append(b)
     out = []
     for (konu, olay), siteler in arti.items():
         resmi = any(s.endswith(".gov.tr") for s in siteler)
         if resmi or (len(siteler) >= 2 and len(siteler) > len(eksi.get(konu[0], ()))):
-            out.append((konu, olay, sorted(siteler), resmi))
+            ek = netlestir(basliklar[(konu, olay)], olay)
+            if konu[0] == "kpss" and ek == olay:       # hangi KPSS oldugu belli degilse paylasma
+                continue
+            out.append((konu, ek, sorted(siteler), resmi))
     out.sort(key=lambda x: (not x[3], -len(x[2])))
     return out
 
