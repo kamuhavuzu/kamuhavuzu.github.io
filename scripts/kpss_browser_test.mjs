@@ -83,7 +83,7 @@ try {
   // Verify the real modal search and selection flow against a program in the official catalog.
   const modalSample = samples.lisans;
   await page.locator("#khProgramPicker").click();
-  await page.locator("#khGlobalSearch").fill(modalSample.programName);
+  await page.locator("#khGlobalSearch").fill(modalSample.programCode);
   await page.waitForFunction(() =>
     Array.from(document.querySelectorAll("#khGlobalSearchResults button[data-kh-item]"))
       .some(x => x.innerText.includes("BÖLÜM")), null, { timeout: 10000 });
