@@ -76,7 +76,17 @@ const guvenliHref=u=>/^https?:\/\//i.test(String(u||'').trim())?esc(String(u).tr
 const oku=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
 const yaz=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const gorulen=new Set((()=>{try{return JSON.parse(oku('k_gorulen')||'[]').map(String)}catch(e){return[]}})());
-const norm=s=>String(s??'').replace(/İ/g,'I').replace(/ı/g,'I').replace(/Ö/g,'O').replace(/ö/g,'O').replace(/Ü/g,'U').replace(/ü/g,'U').replace(/Ş/g,'S').replace(/ş/g,'S').replace(/Ç/g,'C').replace(/ç/g,'C').replace(/Ğ/g,'G').replace(/ğ/g,'G').toUpperCase();
+/* norm ve pahalı kontroller aynı metinler için defalarca çağrılıyor; sonuçları saklıyoruz (telefonlarda takılmayı önler). */
+const NORM_HARF={'İ':'I','ı':'I','Ö':'O','ö':'O','Ü':'U','ü':'U','Ş':'S','ş':'S','Ç':'C','ç':'C','Ğ':'G','ğ':'G'};
+const NORM_BELLEK=new Map();
+const norm=s=>{const a=String(s??'');let r=NORM_BELLEK.get(a);if(r===undefined){r=a.replace(/[İıÖöÜüŞşÇçĞğ]/g,c=>NORM_HARF[c]).toUpperCase();if(NORM_BELLEK.size>60000)NORM_BELLEK.clear();NORM_BELLEK.set(a,r)}return r};
+let CIZIM=null; /* yalnızca tek bir listele() çalışması boyunca geçerli */
+function cizimBellegi(ad,d,i,hesapla){
+  if(!CIZIM)return hesapla();
+  let a=CIZIM[ad].get(d);if(!a)CIZIM[ad].set(d,a=new Map());
+  if(!a.has(i))a.set(i,hesapla());
+  return a.get(i);
+}
 const KISALTMALAR=[['petrolleri','tpao'],['boru hatlari','botas'],['devlet demiryollari','tcdd'],['posta ve telgraf','ptt'],['sosyal guvenlik kurumu','sgk'],['devlet su isleri','dsi'],['makine ve kimya','mke'],['elektrik iletim','teias'],['elektrik uretim','euas'],['karayollari genel','kgm'],['devlet hava meydanlari','dhmi'],['turkiye is kurumu','iskur'],['ziraat bankasi','ziraat'],['halk bankasi','halkbank'],['vakif bank','vakifbank'],['kizilay','kizilay'],['milli egitim','meb']].map(([a,b])=>[norm(a),norm(b)]);
 function kisaltmaEk(k){const n=norm(k||'');let e='';for(const [a,b] of KISALTMALAR){if(n.includes(a))e+=' '+b}return e}
 
@@ -215,8 +225,11 @@ function yasSartiUygun(i,yas,ekMetin){
 }
 
 function aktifOrgunOgrenciSarti(metin){
-  const t=norm(String(metin||''));
-return /\b(?:AKTIF\s+)?ORGUN(?:\s+(?:EGITIM|OGRETIM|OGRENIM))?[\s\S]{0,120}\b(?:OGRENCI(?:SI)?|KAYDI|KAYITLI)\b[\s\S]{0,120}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN|KAYITLI\s+OLMAMAK|KAYITLI\s+OLMAMASI)\b/.test(t);
+  const a=String(metin||''),B=aktifOrgunOgrenciSarti.bellek||(aktifOrgunOgrenciSarti.bellek=new Map());
+  let r=B.get(a);if(r!==undefined)return r;
+  const t=norm(a);
+  if(!t.includes('ORGUN'))r=false;else r=/\b(?:AKTIF\s+)?ORGUN(?:\s+(?:EGITIM|OGRETIM|OGRENIM))?[\s\S]{0,120}\b(?:OGRENCI(?:SI)?|KAYDI|KAYITLI)\b[\s\S]{0,120}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN|KAYITLI\s+OLMAMAK|KAYITLI\s+OLMAMASI)\b/.test(t);
+  if(B.size>20000)B.clear();B.set(a,r);return r;
 }
 
 function aktifOrgunGenelPozisyonKontrol(i,d,ps){
@@ -232,7 +245,8 @@ function aktifOrgunGenelPozisyonKontrol(i,d,ps){
  return {ok,detay:ok===false?'Profilinde aktif örgün eğitim öğrencisi olduğunu belirttin':ok===true?'Aktif örgün eğitim kaydın bulunmadığını belirttin':'Aktif örgün eğitim durumun profilde belirtilmedi'};
 }
 
-function uygun(i,d,durumHaric){
+function uygun(i,d,durumHaric){return cizimBellegi('uygun',d,i,()=>uygunHesapla(i,d,durumHaric))}
+function uygunHesapla(i,d,durumHaric){
   // Kullanıcının "Bana uygun değil" olarak işaretlediği ilanları ana listeden gizle.
   try {
     const takip=JSON.parse(localStorage.getItem('k_basvuru')||'{}');
@@ -398,7 +412,8 @@ function egitimSeviyesiEslesir(ilanEgitimi, profilEgitimi){
   if(/^LISANS$/.test(p))return /\bLISANS\b/.test(e);
   return e===p||e.includes(p)||p.includes(e);
 }
-function pozisyonDurumlari(i,d){
+function pozisyonDurumlari(i,d){return cizimBellegi('pozisyon',d,i,()=>pozisyonHesapla(i,d))}
+function pozisyonHesapla(i,d){
  const ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];
  if(!ps.length)return null;
  const sayi=v=>{const m=String(v||'').replace(',','.').match(/\d+(?:\.\d+)?/);return m?Number(m[0]):0};
@@ -809,6 +824,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-oz]');if(!
   else if(a==='puan'){const q=$('krQuickScore');if(q){q.scrollIntoView({behavior:'smooth',block:'center'});q.focus()}}});
 document.addEventListener('change',e=>{if(e.target&&e.target.id==='emsalSw'){emsalAcik=e.target.checked;try{localStorage.setItem('k_emsal',emsalAcik?'1':'0')}catch(x){};listele()}});
 function listele(){
+  CIZIM={uygun:new WeakMap(),pozisyon:new WeakMap()};
+  try{listeleIc()}finally{CIZIM=null}
+}
+function listeleIc(){
   const d=durum(), bugun=new Date(); bugun.setHours(0,0,0,0);
   tum.forEach(i=>{
     i.kalan=i.bitis?Math.round((i.bitis-bugun)/864e5):null;
