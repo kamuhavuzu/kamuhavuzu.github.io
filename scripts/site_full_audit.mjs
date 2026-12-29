@@ -52,6 +52,13 @@ try{
  record("Arayüz envanteri",JSON.stringify(census));
  assert.equal(census.unlabeledButtons.length,0,"visible buttons must have a text label, aria-label or title");
 
+ // First-visit guided tour intentionally blocks the page; verify its Skip control releases the UI.
+ if(await page.locator(".kt-ov").count()){
+  assert.ok(await page.locator(".kt-tip .kt-atla").isVisible(),"first-visit tour should expose a visible Skip button");
+  await page.locator(".kt-tip .kt-atla").click();
+  await page.waitForFunction(()=>!document.querySelector(".kt-ov"),null,{timeout:3000});
+  pass("İlk ziyaret tanıtım turu güvenle atlanabiliyor");
+ }
  // Search and clear.
  await page.locator("#q").fill("personel");
  await page.locator("#btnAra").click();
