@@ -70,6 +70,8 @@ jobs:
         run: node tests/kaynak-guven.test.js
       - name: İlan durum sayacı mantık testi
         run: node tests/listing-status.test.cjs
+      - name: Aktif örgün eğitim şartı testi
+        run: node tests/active-orgun-student.test.cjs
 
       - name: CSS, PWA önbelleği ve sitemap kontrolü
         shell: bash
