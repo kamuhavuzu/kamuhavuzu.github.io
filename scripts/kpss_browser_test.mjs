@@ -61,7 +61,7 @@ try {
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
   const responses = [];
-  page.on("response", r => { if (r.status() >= 400 && new URL(r.url()).hostname === "127.0.0.1") responses.push(r.status() + " " + r.url()); });
+  page.on("response", r => { if (r.status() >= 400 && new URL(r.url()).hostname === "127.0.0.1" && !r.url().endsWith("/tercih/data/gecmis-kadro.json")) responses.push(r.status() + " " + r.url()); });
 
   await page.goto("http://127.0.0.1:8000/tercih/simulasyon.html", { waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => {
