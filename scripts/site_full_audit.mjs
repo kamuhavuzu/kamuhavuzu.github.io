@@ -86,10 +86,12 @@ try{
  pass("Arama ve aramayı temizleme");
 
  // Every filter select must have options and be operable; apply with a valid education choice.
- const selects=["#fEgitim","#fBolum","#fSehir","#fEhliyet","#fTur","#fKurum","#fCalisma","#fKaynak","#fSira"];
+ await page.locator("#krQuickTitle").click();
+ await page.waitForTimeout(100);
+ const selects=["#krQuickEdu","#krQuickCity","#krQuickLicense","#khOrgunStudent","#fBolum","#fTur","#fKurum","#fCalisma","#fKaynak","#fSira"];
  const selectInfo=[];
  for(const sel of selects){const el=page.locator(sel);if(await el.count()){const n=await el.locator("option").count();selectInfo.push(sel+":"+n);assert.ok(n>0,sel+" options missing");}}
- const edu=page.locator("#fEgitim");
+ const edu=page.locator("#krQuickEdu");
  const eduOptions=await edu.locator("option").evaluateAll(os=>os.map(o=>o.value).filter(Boolean));
  if(eduOptions.length){await edu.selectOption(eduOptions[0]);await page.locator("#btnTamam").click();await page.waitForTimeout(300);}
  pass("Filtre seçenekleri ve uygula düğmesi",selectInfo.join(", "));
