@@ -1,6 +1,6 @@
 name: Ilan guncelleme
 
-# 2026-12-25: Motor başvuru tarihi doğrulama düzeltmesi sonrası tam tarama.
+# 2026-12-29: Kaynak taraması 15 dakikalık aralığa alındı; 7,22,37,52. dakikalarda çalışır.
 
 on:
   # Motor/kaynak güncellemeleri push edildiğinde de tam tarama yap.
@@ -10,7 +10,7 @@ on:
       - ".github/workflows/ilan-guncelle.yml"
       - "source-update.txt"
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
