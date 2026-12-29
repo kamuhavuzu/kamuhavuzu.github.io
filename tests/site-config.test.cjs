@@ -8,8 +8,8 @@ const html = fs.readFileSync("index.html", "utf8");
 const app = fs.readFileSync("app.js", "utf8");
 const account = fs.readFileSync("hesap.js", "utf8");
 
-assert.match(workflow, /^\s+- cron:\s*"7,22,37,52 \* \* \* \*"\s*$/m,
-  "İlan güncelleme 15 dakikalık 7/22/37/52 dakikalarında çalışmalı");
+assert.match(workflow, /^\s+- cron:\s*"7,37 \* \* \* \*"?\s*$/m,
+  "İlan güncelleme 30 dakikalık 7/37 dakikalarında çalışmalı");
 assert.match(sw, /CACHE_NAME\s*=\s*["']kamuhavuzu-shell-v106["']/,
   "PWA cache version must be bumped when shell assets change");
 
