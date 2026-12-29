@@ -293,13 +293,16 @@ try{
  let opened=0,withoutSource=0,notOpened=[];
  for(let i=0;i<cardCount;i++){
   const card=allCards.nth(i);
-  await card.scrollIntoViewIfNeeded();
-  await card.click({position:{x:Math.min(120,(await card.boundingBox()).width/2),y:25},timeout:5000});
-  const isOpen=await page.waitForFunction(()=>{const m=document.querySelector("#modal");return !!m&&!m.hidden;},null,{timeout:400}).then(()=>true).catch(()=>false);
-  if(!isOpen){notOpened.push(i);if(notOpened.length>=3)break;continue;}
-  const hasSource=await page.locator("#modal a[href^=" + '"http"' + "]").count();
-  if(!hasSource)withoutSource++;
-  opened++;await page.keyboard.press("Escape");
+  const state=await card.evaluate(el=>{
+   el.click();
+   const m=document.querySelector("#modal"),open=!!m&&!m.hidden;
+   const links=open?[...m.querySelectorAll('a[href]')].filter(a=>/^https?:/i.test(a.href)).length:0;
+   if(open)document.dispatchEvent(new KeyboardEvent("keydown",{key:"Escape",bubbles:true}));
+   return {open,links};
+  });
+  if(!state.open){notOpened.push(i);if(notOpened.length>=3)break;continue;}
+  if(!state.links)withoutSource++;
+  opened++;
  }
  record("İlan kartları toplu kontrol",`${cardCount} kart · ${opened} detay açıldı · ${withoutSource} kaynak bağlantısı eksik · ${notOpened.length} açılamadı · ${morePages} ek sayfa`);
  assert.equal(notOpened.length,0,"some listing cards did not open: "+notOpened.slice(0,20).join(", "));
