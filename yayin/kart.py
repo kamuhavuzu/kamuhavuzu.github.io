@@ -214,6 +214,13 @@ h1 small{display:block;font:800 .62em/1.25 P;color:#2fc9b2;margin-bottom:8px}h1 
 .iki{display:grid;grid-template-columns:1fr 1fr;padding:22px 8px;border-color:#fff}.iki>div{padding:0 26px;font:500 30px/1.4 P;border-left:2px solid #c5d6d4}.iki>div:first-child{border:0}.iki b{display:block;font:800 28px P;margin:4px 0}.iki svg{color:#15584e}
 .son{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-color:#d9a13f}
 .son>div{display:flex;gap:20px;align-items:center;padding:22px 28px;font:500 23px/1.35 P}.son>div+div{background:#e2f5f0}.son small{display:block;font:800 25px P;color:#b07a17}.son>div+div small{color:#1c7769}.son b{display:block;font:800 36px P}.son svg{flex:none;width:58px;height:58px;color:#b07a17}.son>div+div svg{color:#1c7769}
+.kontrol{padding:18px 30px 22px}.kontrol h3{font:800 27px P;color:#15584e;margin-bottom:10px}.kontrol div{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.kontrol span{display:flex;gap:12px;align-items:center;font:700 25px/1.25 P}.kontrol i{font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;background:#15584e;color:#fff;display:flex;align-items:center;justify-content:center;font:800 20px P}
+.buyuk li{padding:26px 0;font-size:37px}.buyuk i{width:62px;height:62px;font-size:30px}
+.ipucu{border-radius:20px;border:3px solid #d9a13f;background:#0e3c35;padding:20px 30px;font:500 28px/1.4 P}.ipucu b{display:block;font:800 30px P;color:#e9b04e}
+.eylem{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.eylem div{border:2px solid #2aae9a;border-radius:16px;background:#0e3b34;text-align:center;font:700 27px/72px P}
+.govde>*{flex-shrink:0}
+.sik .iki{padding:14px 8px;font-size:26px}.sik .iki>div{font-size:26px}.sik .iki svg{display:none}.sik .son>div{padding:14px 24px}.sik .kontrol{padding:12px 30px 14px}.sik .liste li{padding:9px 0}
 .ayak{position:absolute;left:0;right:0;bottom:0;height:120px;border-top:5px solid #2aae9a;background:#071e1b;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
 .ayak .s{display:flex;gap:18px;align-items:center;font:800 34px/1.15 P}.ayak img{width:74px;height:74px}.ayak small{display:block;font:500 21px P;color:#abdfd7}
 .ayak .w{border:3px solid #2aae9a;border-radius:50px;padding:12px 26px;font:700 29px P;display:flex;gap:12px;align-items:center}.ayak .w svg{width:34px;height:34px}
@@ -232,6 +239,15 @@ def _alt(baslik1, deger, not1, baslik2, deger2, not2):
             "<div>%s<div><small>%s</small><b>%s</b>%s</div></div></div>" % (TAK, baslik1, deger, not1, AG, baslik2, deger2, not2))
 
 
+KONTROL = ["Özel şartları oku", "Puan ve mezuniyetini kontrol et", "Belgelerini hazırla", "Son günü bekleme"]
+EYLEM = "<div class=eylem><div>📌 Kaydet</div><div>📤 Arkadaşına yolla</div><div>➕ Takip et</div></div>"
+
+
+def _kontrol(baslik="BAŞVURMADAN ÖNCE", maddeler=KONTROL):
+    return "<div class='kart kontrol'><h3>%s</h3><div>%s</div></div>" % (
+        baslik, "".join("<span><i>✓</i>%s</span>" % m for m in maddeler))
+
+
 def sayfa(a, tema=None):
     e = html.escape
     kat = a["kat"]
@@ -241,19 +257,19 @@ def sayfa(a, tema=None):
         govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
     elif kat in ("bilgi", "tanitim"):
         etiket = "BİLGİ KÖŞESİ" if kat == "bilgi" else "KAMUHAVUZU"
-        govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
+        govde = "<h1>%s</h1>%s%s%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]).replace("kart liste", "kart liste buyuk"),
+            "<div class=ipucu><b>UNUTMA</b>Kesin bilgi her zaman ilanın resmî metnindedir. Güncel ilanlar KamuHavuzu'nda.</div>", EYLEM)
     elif kat == "sonuc":
         etiket = "SONUÇ DUYURUSU"
         govde = "<h1><small>%s</small><em>SONUÇ</em>DUYURUSU YAYIMLANDI</h1>%s%s" % (
             e(buyuk_harf(a["kurum"])), _liste([a["baslik"]], False),
             _alt("NE YAPMALI?", "Sonucunu kontrol et", "Resmî duyuruyu oku", "RESMÎ KAYNAK", "Kurum duyurusu", "Bağlantı açıklamada"))
+        govde += _kontrol("SONUÇTAN SONRA", ["İstenen belgeleri not al", "Teslim tarihini kontrol et", "Sınav yerini doğrula", "Duyuruları takip et"]) + EYLEM
     else:
         etiket = {"songun": "SON GÜNLER", "yakinda": "YAKINDA AÇILIYOR"}.get(kat, "KAMU PERSONELİ ALIMI")
         kadro = a.get("kadro")
         govde = "<h1><small>%s</small>%s</h1>" % (
             e(buyuk_harf(a["kurum"])), "<em>%s KİŞİLİK</em>PERSONEL ALIMI" % binli(kadro) if kadro else "<em>PERSONEL</em>ALIMI")
-        if kadro:
-            govde += "<div class=rz>TOPLAM <b>%s</b> PERSONEL ALIMI</div>" % binli(kadro)
         govde += ("<div class='kart iki'><div>%s<b>Eğitim:</b>%s</div><div>%s<b>KPSS:</b>%s</div></div>" % (
             KEP, e(a.get("egitim") or "İlanda kontrol et"), BEL, e(a.get("kpss") or "İlanda kontrol et")))
         bas = a.get("basD")
@@ -262,6 +278,7 @@ def sayfa(a, tema=None):
         else:
             sol = ("SON BAŞVURU:", tarih_yaz(a.get("bitisD")), "Saati ilandan kontrol et")
         govde += _alt(*sol, "BAŞVURU / İLAN:", "Resmî kaynak", "Bağlantı açıklamada")
+        govde += _kontrol() + EYLEM
     return ("<!doctype html><meta charset=utf-8><style>%s%s</style><div class=art>%s</div><div class=ort></div>"
             "<div class=et>%s</div><div class=marka><img src='%s'><div>KAMU<br>HAVUZU</div></div><div class=govde>%s</div>"
             "<div class=ayak><div class=s><img src='%s'><div>KamuHavuzu<small>Tüm kamu alımları tek havuzda.</small></div></div>"
@@ -278,7 +295,11 @@ def ciz(a, cikti, tema=None, video=None):
         # uzun kurum adi veya liste tasmasin
         pg.evaluate("""()=>{const h=document.querySelector('h1'),g=document.querySelector('.govde');let f=76;
           while((h.scrollHeight>390||h.scrollWidth>h.clientWidth)&&f>40){f-=2;h.style.fontSize=f+'px'}
-          let z=1;while(g.scrollHeight>g.clientHeight+1&&z>0.6){z-=0.03;g.style.zoom=z}}""")
+          const tas=()=>g.scrollHeight>g.clientHeight+1;
+          if(tas())g.classList.add('sik');
+          while(tas()&&f>40){f-=2;h.style.fontSize=f+'px'}
+          for(const s of ['.kontrol','.ipucu','.eylem']){const x=g.querySelector(s);if(tas()&&x)x.remove()}
+          let z=1;while(tas()&&z>0.6){z-=0.03;g.style.zoom=z}}""")
         pg.screenshot(path=cikti, type="jpeg", quality=92)
         b.close()
     return aciklama(a)
