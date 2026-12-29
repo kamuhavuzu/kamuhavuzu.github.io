@@ -1469,7 +1469,12 @@ window.addEventListener('online',()=>veriYenile(false));
  qm.classList.add('kr-kapali');
  qm.addEventListener('click',function(e){if(qm.classList.contains('kr-kapali')){qm.classList.remove('kr-kapali');e.preventDefault()}});
  var cta=document.querySelector('.kr-hero-cta');
- if(cta)cta.addEventListener('click',function(){qm.classList.remove('kr-kapali')});
+ if(cta)cta.addEventListener('click',function(){
+  qm.classList.remove('kr-kapali');
+  var panel=document.getElementById('filtrePanel'),trigger=document.getElementById('mobilFiltre');
+  if(panel)panel.classList.add('acik');
+  if(trigger){trigger.setAttribute('aria-expanded','true');trigger.textContent='Filtreleri kapat'}
+ });
  var t=document.getElementById('krQuickTitle');
  if(t)t.addEventListener('click',function(e){if(!qm.classList.contains('kr-kapali')&&e.detail>1)qm.classList.add('kr-kapali')});
 })();
