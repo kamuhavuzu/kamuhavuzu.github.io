@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - "**/*.js"
+      - "**/*.mjs"
+      - "**/*.cjs"
+      - "tests/**"
+      - "scripts/**"
       - "**/*.html"
       - "**/*.css"
       - "**/*.webmanifest"
@@ -14,6 +18,10 @@ on:
     branches: [main]
     paths:
       - "**/*.js"
+      - "**/*.mjs"
+      - "**/*.cjs"
+      - "tests/**"
+      - "scripts/**"
       - "**/*.html"
       - "**/*.css"
       - "**/*.webmanifest"

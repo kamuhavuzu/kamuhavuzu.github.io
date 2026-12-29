@@ -1,12 +1,14 @@
-name: KPSS Tercih Analizi uçtan uca testi
+name: KPSS Tercih Simülasyonu uçtan uca testi
 
 on:
   push:
     branches: [main]
     paths:
-      - "tercih/auto.js"
-      - "tercih/app.js"
       - "tercih/simulasyon.html"
+      - "tercih/simulasyon.js"
+      - "tercih/arama.js"
+      - "tercih/data.js"
+      - "tercih/data/**"
       - "scripts/test_kpss_data.py"
       - "scripts/kpss_browser_test.mjs"
       - ".github/workflows/kpss-browser-test.yml"

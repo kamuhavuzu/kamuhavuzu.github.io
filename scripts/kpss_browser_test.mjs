@@ -80,28 +80,29 @@ try {
     level: "lisans", score: "", program: "", title: "", city: ""
   }, "current simulation must load with neutral candidate inputs");
 
-  // Verify the real modal search and selection flow against a program in the official catalog.
-  const modalSample = samples.lisans;
-  await page.locator("#khProgramPicker").click();
-  await page.locator("#khGlobalSearch").fill(modalSample.programCode);
-  await page.waitForFunction(() =>
-    Array.from(document.querySelectorAll("#khGlobalSearchResults button[data-kh-item]"))
-      .some(x => x.innerText.includes("BÖLÜM")), null, { timeout: 10000 });
-  const programResult = page.locator("#khGlobalSearchResults button[data-kh-item]")
-    .filter({ hasText: modalSample.programName }).first();
-  assert.ok(await programResult.count(), "official program should appear in modal search");
-  await programResult.click();
-  await page.waitForFunction(code => document.querySelector("#program")?.value === code,
-    modalSample.programCode, { timeout: 5000 });
-  assert.equal(await page.locator("#khPickerModal").getAttribute("aria-hidden"), "true",
-    "program picker should close after selection");
+  // Use the visible program picker for every level; the backing select is intentionally hidden.
+  async function chooseProgram(level, sample) {
+    await page.locator("#level").selectOption(level);
+    await page.locator("#khProgramPicker").click();
+    await page.locator("#khGlobalSearch").fill(sample.programCode);
+    await page.waitForFunction(() =>
+      Array.from(document.querySelectorAll("#khGlobalSearchResults button[data-kh-item]"))
+        .some(x => x.innerText.includes("BÖLÜM")), null, { timeout: 10000 });
+    const result = page.locator("#khGlobalSearchResults button[data-kh-item]")
+      .filter({ hasText: sample.programName })
+      .filter({ hasText: sample.programCode })
+      .first();
+    assert.ok(await result.count(), "official program should appear in modal search: " + sample.programCode);
+    await result.click();
+    await page.waitForFunction(code => document.querySelector("#program")?.value === code,
+      sample.programCode, { timeout: 5000 });
+    assert.equal(await page.locator("#khPickerModal").getAttribute("aria-hidden"), "true",
+      "program picker should close after selection");
+  }
 
   for (const level of levels) {
     const sample = samples[level];
-    await page.locator("#level").selectOption(level);
-    await page.waitForFunction(() => document.querySelector("#program")?.options.length > 1,
-      null, { timeout: 10000 });
-    await page.locator("#program").selectOption(sample.programCode);
+    await chooseProgram(level, sample);
     await page.locator("#score").fill("80");
     await page.locator("#run").click();
     await page.waitForFunction(() => /kadro/i.test(document.querySelector("#output")?.innerText || ""),

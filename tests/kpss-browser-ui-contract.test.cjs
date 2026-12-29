@@ -10,4 +10,6 @@ for (const id of ["#level", "#score", "#program", "#city", "#run", "#reset", "#o
 }
 assert.doesNotMatch(script, /#ogr|#puan|#bolum|#autoBuild|#autoResults|#rapor/,
   "browser test must not use selectors from the retired preference page");
+assert.match(script, /page\.locator\("#khProgramPicker"\)/, "browser test must use the visible program picker");
+assert.doesNotMatch(script, /locator\("#program"\)\.selectOption/, "hidden backing select must not be operated as a visible control");
 console.log("KPSS tarayıcı testi ile güncel arayüz sözleşmesi eşleşiyor.");
