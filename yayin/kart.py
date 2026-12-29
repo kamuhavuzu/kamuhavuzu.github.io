@@ -233,7 +233,7 @@ def _alt(baslik1, deger, not1, baslik2, deger2, not2):
 def sayfa(a, tema=None):
     e = html.escape
     kat = a["kat"]
-    logo = _uri(os.path.join(SITE, "icon-512.png"), "image/png")
+    logo = _uri(os.path.join(SITE, "1798460822609.png"), "image/png")
     if kat in ("bilgi", "tanitim"):
         etiket = "BİLGİ KÖŞESİ" if kat == "bilgi" else "KAMUHAVUZU"
         govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
