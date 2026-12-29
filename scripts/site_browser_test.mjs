@@ -42,7 +42,7 @@ try {
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
   await page.goto("http://127.0.0.1:8000/", { waitUntil: "domcontentloaded" });
-  await page.waitForSelector("#khOrgunStudent", { timeout: 15000 });
+  await page.locator("#khOrgunStudent").waitFor({ state: "attached", timeout: 15000 });
   await page.waitForFunction(() => document.querySelectorAll("#liste .ilan").length > 0,
     null, { timeout: 25000 });
 
@@ -63,7 +63,7 @@ try {
     JSON.parse(localStorage.getItem("k_aday_ek") || "{}").orgunOgrenci === "var",
     null, { timeout: 5000 });
   await page.reload({ waitUntil: "domcontentloaded" });
-  await page.waitForSelector("#khOrgunStudent");
+  await page.locator("#khOrgunStudent").waitFor({ state: "attached" });
   assert.equal(await page.locator("#khOrgunStudent").inputValue(), "var",
     "active örgün student profile should persist after reload");
 
