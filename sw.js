@@ -60,7 +60,7 @@ self.addEventListener("fetch",event=>{
 });
 self.addEventListener("push",event=>{
  let d={};try{d=event.data?event.data.json():{}}catch(e){}
- event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./logo-simge.png?v=5",badge:"./badge-96.png","./acilis.js?v=1",tag:d.tag||("kh-"+Date.now()),renotify:true,data:{url:d.url||"./"}}));
+ event.waitUntil(self.registration.showNotification(d.baslik||"KamuHavuzu",{body:d.govde||"",icon:"./logo-simge.png?v=5",badge:"./badge-96.png",tag:d.tag||("kh-"+Date.now()),renotify:true,data:{url:d.url||"./"}}));
 });
 self.addEventListener("notificationclick",event=>{
  event.notification.close();
