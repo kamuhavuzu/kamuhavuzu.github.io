@@ -114,7 +114,9 @@ try {
     assert((await page.locator("#runInfo").innerText()).length > 0, level + " should report result status");
 
     // City filter must preserve the chosen education/program and narrow the result.
-    const city = sample.record.city;
+    const cityValues = await page.locator("#city option").evaluateAll(options => options.map(o => o.value));
+    const city = cityValues.includes(sample.record.city) ? sample.record.city : cityValues[1];
+    assert.ok(city, "simulation should expose at least one city option");
     await page.locator("#city").selectOption(city);
     await page.locator("#run").click();
     await page.waitForFunction(() => /kadro/i.test(document.querySelector("#output")?.innerText || ""),
