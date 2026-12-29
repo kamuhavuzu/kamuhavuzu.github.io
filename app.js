@@ -226,8 +226,12 @@ function aktifOrgunGenelPozisyonKontrol(i,d,ps){
   const z=p&&p.zorunlu_sartlar;
   return aktifOrgunOgrenciSarti(Array.isArray(z)?z.join(' '):String(z||''));
  });
- if(pozisyonlardaVar)return null;
- if(ps.length!==1)return {ok:null,detay:'İlanın genel metninde aktif örgün eğitim şartı var; birden fazla pozisyon için kapsamı ayrı ayrı doğrulanamadı'};
+ const tumPozisyonlardaVar=ps.length>0&&ps.every(p=>{
+  const z=p&&p.zorunlu_sartlar;
+  return aktifOrgunOgrenciSarti(Array.isArray(z)?z.join(' '):String(z||''));
+ });
+ if(tumPozisyonlardaVar)return null;
+ if(ps.length!==1)return {ok:null,detay:'İlanın genel metninde aktif örgün eğitim şartı var; bu pozisyonun kapsamı ayrı ayrı doğrulanamadı'};
  const ok=d.orgunOgrenci==='var'?false:d.orgunOgrenci==='yok'?true:null;
  return {ok,detay:ok===false?'Profilinde aktif örgün eğitim öğrencisi olduğunu belirttin':ok===true?'Aktif örgün eğitim kaydın bulunmadığını belirttin':'Aktif örgün eğitim durumun profilde belirtilmedi'};
 }
