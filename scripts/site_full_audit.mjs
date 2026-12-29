@@ -191,7 +191,13 @@ try{
  livePerf.contentReadyMs-=liveStarted;
  record("CANLI ana sayfa performansı",JSON.stringify(livePerf));
  assert.ok(livePerf.contentReadyMs<60000,"live homepage listings took more than 60s");
- assert.ok(livePerf.transferKB<20000,"live homepage transferred more than 20MB");
+ const perfProblems=[];
+ if(livePerf.ttfb>2500)perfProblems.push("TTFB "+livePerf.ttfb+"ms > 2500ms");
+ if(livePerf.contentReadyMs>8000)perfProblems.push("ilanlarin görünmesi "+livePerf.contentReadyMs+"ms > 8000ms");
+ if(livePerf.lcp>5000)perfProblems.push("LCP "+livePerf.lcp+"ms > 5000ms");
+ if(livePerf.transferKB>4096)perfProblems.push("aktarilan veri "+livePerf.transferKB+"KB > 4096KB");
+ if(perfProblems.length)record("PERFORMANS UYARISI",perfProblems.join("; "));
+ assert.deepEqual(perfProblems,[],"live homepage performance thresholds exceeded: "+perfProblems.join("; "));
  await livePage.close();
  // Layout checks on desktop and mobile.
  for(const viewport of [{width:1440,height:1000},{width:390,height:844},{width:360,height:800}]){
