@@ -1,0 +1,14 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const links = JSON.parse(fs.readFileSync(".well-known/assetlinks.json", "utf8"));
+const readme = fs.readFileSync("android/README.md", "utf8");
+const setup = fs.readFileSync("android/kurulum.ps1", "utf8");
+const target = links.find(x => x.relation.includes("delegate_permission/common.handle_all_urls"));
+assert.ok(target, "Android App Links statement missing");
+const packageName = target.target.package_name;
+assert.equal(packageName, "io.github.kamuhavuzu.twa");
+assert.ok(target.target.sha256_cert_fingerprints.length > 0, "Signing fingerprint missing");
+assert.ok(readme.includes(packageName), "README package ID differs from assetlinks.json");
+assert.ok(setup.includes(packageName), "Setup script package ID differs from assetlinks.json");
+assert.ok(readme.includes("imza sertifikasi") || readme.includes("imza parmak izi"), "README must explain signing fingerprint matching");
+console.log("Android TWA package ID and Digital Asset Links configuration match.");
