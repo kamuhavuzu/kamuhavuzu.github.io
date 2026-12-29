@@ -28,6 +28,22 @@ try{
  const interactiveReady=Date.now()-started;
  pass("Ana sayfa açılıyor ve ilan kartları yükleniyor",`${await page.locator("#liste .ilan").count()} kart · ${interactiveReady} ms`);
 
+ // A first interaction must cancel the delayed onboarding overlay instead of interrupting the user.
+ await page.locator("#q").click();
+ await page.locator("#q").fill("personel");
+ await page.waitForTimeout(850);
+ assert.equal(await page.locator(".kt-ov").count(),0,"onboarding tour must not appear after the user starts searching");
+ pass("Kullanıcı aramaya başladıktan sonra tanıtım turu araya girmiyor");
+ // A separate untouched first-visit session still gets the tour and can dismiss it.
+ const tourPage=await browser.newPage({viewport:{width:1440,height:1000}});
+ await tourPage.goto(origin+"/",{waitUntil:"domcontentloaded",timeout:45000});
+ await tourPage.waitForFunction(()=>document.querySelectorAll("#liste .ilan").length>0,null,{timeout:35000});
+ await tourPage.waitForTimeout(1500);
+ assert.ok(await tourPage.locator(".kt-ov").count(),"first-visit onboarding should still appear when the visitor has not interacted");
+ await tourPage.locator(".kt-tip .kt-atla").click();
+ await tourPage.waitForFunction(()=>!document.querySelector(".kt-ov"),null,{timeout:3000});
+ pass("İlk ziyaret tanıtım turu açılıyor ve atlanabiliyor");
+ await tourPage.close();
  // Capture navigation and resource performance; report timings and enforce only severe regressions.
  const perf=await page.evaluate(()=>{
   const n=performance.getEntriesByType("navigation")[0];
