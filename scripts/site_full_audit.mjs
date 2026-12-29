@@ -70,6 +70,16 @@ try{
  const eduOptions=await edu.locator("option").evaluateAll(os=>os.map(o=>o.value).filter(Boolean));
  if(eduOptions.length){await edu.selectOption(eduOptions[0]);await page.locator("#btnTamam").click();await page.waitForTimeout(300);}
  pass("Filtre seçenekleri ve uygula düğmesi",selectInfo.join(", "));
+ // Exercise every selectable option, not just the first value.
+ let optionTotal=0;
+ for(const sel of selects){
+  const el=page.locator(sel);if(!(await el.count()))continue;
+  const original=await el.inputValue().catch(()=>"");
+  const values=await el.locator("option").evaluateAll(os=>os.filter(o=>!o.disabled).map(o=>o.value));
+  for(const value of values){try{await el.selectOption(value);optionTotal++;}catch(err){throw new Error("Select option failed "+sel+"="+value+": "+err.message)}}
+  if(values.includes(original))await el.selectOption(original).catch(()=>{});
+ }
+ pass("Filtrelerdeki tüm seçenekler seçilebilir",`${optionTotal} seçenek denendi`);
  // Clear filters; status chips and tabs.
  if(await page.locator("#btnTemizle").count()){await page.locator("#btnTemizle").click();await page.waitForTimeout(250);}
  const tabs=page.locator("[data-sekme]");
@@ -151,6 +161,22 @@ try{
  for(const href of unique){const pth=path.resolve(root,decodeURIComponent(href.replace(/^\.\//,"")));if(!pth.startsWith(root+path.sep)&&pth!==path.join(root,"index.html"))continue;if(!fs.existsSync(pth))missing.push(href);}
  assert.deepEqual(missing,[],"internal navigation links point to missing files: "+missing.join(", "));
  pass("Ana sayfadaki iç bağlantılar",`${unique.length} farklı hedef`);
+ // Measure the real deployed homepage, not only the local test server.
+ const livePage=await browser.newPage({viewport:{width:390,height:844}});
+ const liveStarted=Date.now();
+ const liveResponse=await livePage.goto("https://kamuhavuzu.github.io/",{waitUntil:"domcontentloaded",timeout:60000});
+ assert.equal(liveResponse.status(),200,"live homepage HTTP status");
+ await livePage.waitForFunction(()=>document.querySelectorAll("#liste .ilan").length>0,null,{timeout:60000});
+ const livePerf=await livePage.evaluate(()=>{
+  const n=performance.getEntriesByType("navigation")[0],rs=performance.getEntriesByType("resource");
+  let lcp=0;try{const es=performance.getEntriesByType("largest-contentful-paint");if(es.length)lcp=Math.round(es[es.length-1].startTime)}catch(e){}
+  return {ttfb:Math.round(n.responseStart),domContentLoaded:Math.round(n.domContentLoadedEventEnd),load:Math.round(n.loadEventEnd),lcp,transferKB:Math.round(rs.reduce((s,r)=>s+(r.transferSize||0),0)/1024),resources:rs.length,contentReadyMs:Date.now()};
+ });
+ livePerf.contentReadyMs-=liveStarted;
+ record("CANLI ana sayfa performansı",JSON.stringify(livePerf));
+ assert.ok(livePerf.contentReadyMs<60000,"live homepage listings took more than 60s");
+ assert.ok(livePerf.transferKB<20000,"live homepage transferred more than 20MB");
+ await livePage.close();
  // Layout checks on desktop and mobile.
  for(const viewport of [{width:1440,height:1000},{width:390,height:844},{width:360,height:800}]){
   await page.setViewportSize(viewport);await page.waitForTimeout(100);
@@ -167,6 +193,27 @@ try{
   await mobileFilter.click();
   pass("Mobil filtre aç/kapat");
  }
+ // Expand the listing feed and open every rendered listing card.
+ let morePages=0;
+ while(morePages<20 && await page.locator("#btnDaha").isVisible().catch(()=>false)){
+  await page.locator("#btnDaha").click();morePages++;await page.waitForTimeout(120);
+ }
+ const allCards=page.locator("#liste article.ilan");
+ const cardCount=await allCards.count();
+ let opened=0,withoutSource=0,notOpened=[];
+ for(let i=0;i<cardCount;i++){
+  const card=allCards.nth(i);
+  await card.scrollIntoViewIfNeeded();
+  await card.click({position:{x:Math.min(120,(await card.boundingBox()).width/2),y:25},timeout:5000});
+  const isOpen=await page.waitForFunction(()=>{const m=document.querySelector("#modal");return !!m&&!m.hidden;},null,{timeout:900}).then(()=>true).catch(()=>false);
+  if(!isOpen){notOpened.push(i);continue;}
+  const hasSource=await page.locator("#modal a[href^=" + '"http"' + "]").count();
+  if(!hasSource)withoutSource++;
+  opened++;await page.keyboard.press("Escape");
+ }
+ record("İlan kartları toplu kontrol",`${cardCount} kart · ${opened} detay açıldı · ${withoutSource} kaynak bağlantısı eksik · ${notOpened.length} açılamadı · ${morePages} ek sayfa`);
+ assert.equal(notOpened.length,0,"some listing cards did not open: "+notOpened.slice(0,20).join(", "));
+ assert.equal(withoutSource,0,"some listing detail modals have no external source link");
  // Image integrity.
  const imageState=await page.locator("img").evaluateAll(imgs=>({total:imgs.length,broken:imgs.filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.src).slice(0,10)}));
  record("Görsel kontrolü",JSON.stringify(imageState));
