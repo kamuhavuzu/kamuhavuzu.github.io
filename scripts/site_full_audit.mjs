@@ -34,7 +34,7 @@ try{
   const resources=performance.getEntriesByType("resource");
   const bytes=resources.reduce((s,r)=>s+(r.transferSize||0),0);
   const slow=resources.filter(r=>r.duration>1500).map(r=>({url:r.name,duration:Math.round(r.duration)})).slice(0,8);
-  return {ttfb:Math.round(n.responseStart),domContentLoaded:Math.round(n.domContentLoadedEventEnd),load:Math.round(n.loadEventEnd),transferKB:Math.round(bytes/1024),resourceCount:resources.length,slow};
+  return {ttfb:Math.round(n.responseStart),domContentLoaded:Math.round(n.domContentLoadedEventEnd),load:Math.round(n.loadEventEnd),transferKB:Math.round(bytes/1024),resourceCount:resources.length,slow,largest:resources.map(r=>({url:r.name.split("/").pop().slice(0,90),transferKB:Math.round((r.transferSize||0)/1024),duration:Math.round(r.duration)})).sort((a,b)=>b.transferKB-a.transferKB).slice(0,8)};
  });
  record("Performans ölçümü",JSON.stringify({...perf,interactiveReady}));
  assert.ok(perf.ttfb<10000,"TTFB severe regression >10s");
@@ -46,7 +46,7 @@ try{
   links:document.querySelectorAll("a[href]").length,
   selects:document.querySelectorAll("select").length,
   inputs:document.querySelectorAll("input:not([type=hidden])").length,
-  unlabeledButtons:[...document.querySelectorAll("button")].filter(b=>{const s=getComputedStyle(b);return s.display!=="none"&&s.visibility!=="hidden"&&!b.hidden&&!(b.innerText||"").trim()&&!b.getAttribute("aria-label")&&!b.title}).map(b=>b.outerHTML.slice(0,180)).slice(0,12),
+  unlabeledButtons:[...document.querySelectorAll("button")].filter(b=>{const s=getComputedStyle(b);return b.getClientRects().length>0&&s.display!=="none"&&s.visibility!=="hidden"&&!b.hidden&&!(b.innerText||"").trim()&&!b.getAttribute("aria-label")&&!b.title}).map(b=>b.outerHTML.slice(0,180)).slice(0,12),
   emptyLinks:[...document.querySelectorAll("a[href]")].filter(a=>!a.getAttribute("href")||a.getAttribute("href")==="#").map(a=>a.outerHTML.slice(0,180)).slice(0,12)
  }));
  record("Arayüz envanteri",JSON.stringify(census));
