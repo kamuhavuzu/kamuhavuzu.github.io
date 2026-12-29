@@ -7,6 +7,7 @@ import hashlib, shutil, json, os, random, re, sys, time, base64, datetime, urlli
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "yayin"))
 import kart
+import radar
 DURUM = os.path.join(ROOT, "yayin", "durum.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "kamuhavuzu/kamuhavuzu.github.io")
 TOKEN = os.environ.get("IG_TOKEN", "")
@@ -183,7 +184,7 @@ def gruplar(havuz, gorulen, bugun, yayinlanan):
 def gun_plani(simdi, durum, rnd=random):
     """Gun icin en az 3 rastgele paylasim saati; o gun once paylasilanlar sayilir."""
     bugun = simdi.date().isoformat()
-    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun]
+    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun and v.get("tur") != "radar"]
     plan = durum.setdefault("plan", {})
     if plan.get("gun") != bugun or "saatler" not in plan:
         kalan = max(rnd.choice((3, 3, 4)) - len(bugunku), 0)
@@ -459,6 +460,18 @@ def plan_yap(dry):
     yay = durum["yayinlanan"]
     for k in [k for k, v in yay.items() if (bugun - datetime.date.fromisoformat(v["tarih"])).days > 45]:
         del yay[k]
+    try:                                                 # duyuru radari: saat beklemez
+        a = radar.aday(simdi, durum, dry)
+    except Exception as e:
+        a = None
+        print("radar hatasi:", e)
+    if a:
+        if not dry:
+            durum.setdefault("plan", {})["radar_son"] = simdi.isoformat(timespec="minutes")
+            yaz_json(DURUM, durum)
+        yaz_json(son_yol, {"aday": a})
+        print("radar duyurusu:", a["baslik"])
+        return
     a = havuz_sec(simdi, durum, dry)
     if a:
         yaz_json(son_yol, {"aday": a, "havuz": True})

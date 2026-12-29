@@ -65,6 +65,8 @@ KAPANIS = ("🔎 Güncel kamu personel ilanlarını, başvuru şartlarını ve s
 
 def aciklama(a):
     kat = a["kat"]
+    if kat == "duyuru":
+        return a["caption"]
     if kat in ("bilgi", "tanitim"):
         giris = "📢 " + a["baslik"]
         govde = "\n".join("✅ " + s for s in a["maddeler"])
@@ -234,7 +236,10 @@ def sayfa(a, tema=None):
     e = html.escape
     kat = a["kat"]
     logo = _uri(os.path.join(SITE, "1798460822609.png"), "image/png")
-    if kat in ("bilgi", "tanitim"):
+    if kat == "duyuru":
+        etiket = "DUYURU"
+        govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
+    elif kat in ("bilgi", "tanitim"):
         etiket = "BİLGİ KÖŞESİ" if kat == "bilgi" else "KAMUHAVUZU"
         govde = "<h1>%s</h1>%s" % (e(buyuk_harf(a["baslik"])), _liste(a["maddeler"]))
     elif kat == "sonuc":
