@@ -29,4 +29,18 @@ for (const [text, expected] of cases) {
   assert.equal(isRequired(text), expected, "Unexpected classification: " + text);
 }
 
+
+const generalMatch = source.match(/function aktifOrgunGenelPozisyonKontrol\(i,d,ps\)\s*\{[\s\S]*?\n\}/);
+assert.ok(generalMatch, "global position fallback helper must exist");
+const globalCheck = new Function("aktifOrgunOgrenciSarti", generalMatch[0] + "; return aktifOrgunGenelPozisyonKontrol;")(isRequired);
+const globalText = "Aktif örgün eğitim öğrencisi olarak kaydı bulunmamak";
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [] }]).ok, false,
+  "a single position must fail when the candidate is an active örgün student");
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "yok" }, [{ zorunlu_sartlar: [] }]).ok, true,
+  "a single position must pass when the candidate has no active örgün record");
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [] }, { zorunlu_sartlar: [] }]).ok, null,
+  "multi-position global conditions must be marked for manual review, not auto-suitable");
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [globalText] }, { zorunlu_sartlar: [] }]), null,
+  "position-specific student conditions must remain position-specific");
+
 console.log("Aktif örgün eğitim şartı testleri başarılı.");
