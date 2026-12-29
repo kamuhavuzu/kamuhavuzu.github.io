@@ -216,7 +216,7 @@ function yasSartiUygun(i,yas,ekMetin){
 
 function aktifOrgunOgrenciSarti(metin){
   const t=norm(String(metin||''));
-  return /AKTIF\s+ORGUN(?:\s+EGITIM)?[\s\S]{0,100}\bOGRENCI(?:SI)?\b[\s\S]{0,100}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(t);
+  return /AKTIF\s+ORGUN(?:\s+EGITIM)?[\s\S]{0,100}\b(?:OGRENCI(?:SI)?|KAYDI)\b[\s\S]{0,100}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(t);
 }
 
 function uygun(i,d,durumHaric){
