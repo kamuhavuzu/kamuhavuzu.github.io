@@ -87,6 +87,12 @@ try{
 
  // Every filter select must have options and be operable; apply with a valid education choice.
  await page.locator(".kr-hero-cta").click();
+ assert.equal(await page.locator("#filtrePanel").evaluate(e=>e.classList.contains("acik")),true,"hero CTA should open the filter panel");
+ await page.locator("#mobilFiltre").click();
+ assert.equal(await page.locator("#filtrePanel").evaluate(e=>e.classList.contains("acik")),false,"filter trigger should close the panel");
+ await page.locator("#mobilFiltre").click();
+ assert.equal(await page.locator("#filtrePanel").evaluate(e=>e.classList.contains("acik")),true,"filter trigger should reopen the panel");
+ pass("Ana sayfa profil bağlantısı ve filtre paneli aç/kapat");
  await page.waitForTimeout(100);
  const selects=["#krQuickEdu","#krQuickCity","#krQuickLicense","#khOrgunStudent","#fBolum","#fTur","#fKurum","#fCalisma","#fKaynak","#fSira"];
  const selectInfo=[];
