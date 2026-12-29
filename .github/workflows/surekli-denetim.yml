@@ -1,6 +1,9 @@
 name: KamuHavuzu sürekli sağlık denetimi
 
 on:
+  pull_request:
+    paths:
+      - ".github/workflows/surekli-denetim.yml"
   schedule:
     # İlan motorunun 07/37 taramalarından sonra, yaklaşık her 30 dakikada bir denetle.
     - cron: "22,52 * * * *"
@@ -94,7 +97,7 @@ jobs:
           node scripts/site_browser_test.mjs
 
       - name: Hata raporunu GitHub Issue olarak bildir
-        if: always() && (steps.live.outputs.status == 'failure' || steps.browser.outcome == 'failure')
+        if: always() && github.event_name != 'pull_request' && (steps.live.outputs.status == 'failure' || steps.browser.outcome == 'failure')
         env:
           GH_TOKEN: ${{ github.token }}
           LIVE_STATUS: ${{ steps.live.outputs.status }}
