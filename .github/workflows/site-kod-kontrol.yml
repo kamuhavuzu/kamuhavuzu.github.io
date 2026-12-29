@@ -74,6 +74,8 @@ jobs:
         run: node tests/active-orgun-student.test.cjs
       - name: Site yapılandırma ve profil senkronizasyonu testi
         run: node tests/site-config.test.cjs
+      - name: KPSS tarayıcı testi rota doğrulaması
+        run: node tests/kpss-browser-route.test.cjs
 
       - name: CSS, PWA önbelleği ve sitemap kontrolü
         shell: bash
