@@ -1458,7 +1458,7 @@ window.addEventListener('online',()=>veriYenile(false));
    if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
    var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
    if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
-   if(!i.ai)ekle("Diğer özel şartlar",null,"Bu ilanın şart metni okunamadı; öğrenci olmama gibi ek şartlar olabilir");
+   if(!i.ai||(!(i.ai.pozisyonlar||[]).length&&i.ai.kpss_turu==="belirtilmemis"&&i.ai.yas_siniri==="belirtilmemis"))ekle("Diğer özel şartlar",null,"Bu ilanın şartları tam okunamadı; öğrenci olmama gibi ek şartlar olabilir");
    if(i.yds)ekle("Yabancı dil şartı",null,"İlanda geçiyor, metinden kontrol et");
    if(i.deney)ekle("Deneyim şartı",null,"İlanda geçiyor, metinden kontrol et");
    var bz=i.ai&&Array.isArray(i.ai.belge_zorunlu)?i.ai.belge_zorunlu.filter(Boolean):[];
