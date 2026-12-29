@@ -72,6 +72,8 @@ jobs:
         run: node tests/listing-status.test.cjs
       - name: Aktif örgün eğitim şartı testi
         run: node tests/active-orgun-student.test.cjs
+      - name: Site yapılandırma ve profil senkronizasyonu testi
+        run: node tests/site-config.test.cjs
 
       - name: CSS, PWA önbelleği ve sitemap kontrolü
         shell: bash
