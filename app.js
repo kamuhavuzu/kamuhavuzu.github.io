@@ -203,6 +203,12 @@ function durum(){return{
   yas:parseInt($('fYas').value)||0, ehliyet:$('fEhliyet').value, kaynak:$('fKaynak').value, akademik:$('fAkademik').checked, bitmis:$('fBitmis').checked, liste:$('fListe').checked, ...adayEkBilgi()}}
 function kaydet(){const d=durum();['egitim','bolum','tur','puan','sehir','kurum','calisma','kaynak','yas','ehliyet'].forEach(k=>yaz('k_'+k,d[k]));yaz('k_cip',JSON.stringify([...cip]));yaz('k_aday_ek',JSON.stringify({sgkGun:d.sgkGun,stajGun:d.stajGun,ehliyetSiniflari:d.ehliyetSiniflari,belgeler:d.belgeler,engelli:d.engelli,guvenlik:d.guvenlik,ogrenci:d.ogrenci,sigortali:d.sigortali,hicCalismadi:d.hicCalismadi}));try{window.khSenkron&&khSenkron()}catch(x){}}
 
+/* İlan "aktif (örgün) öğrenci olmamak" istiyor mu? Başlık/metin ve pozisyon şartlarına bakar. */
+function ogrenciOlmamakSarti(i){
+  const t=String(i.metinN||'')+' . '+norm(i.ai?JSON.stringify(i.ai):'');
+  return /OGRENC[^.]{0,65}(?:OLMAMAK|OLMAMASI|OLMAMALI|OLMAYAN|BULUNMAMAK|BULUNMAMASI|BULUNMAYAN)/.test(t)||/YUKSEKOGRETIM[^.]{0,60}KAYITLI[^.]{0,40}OLMAMAK/.test(t);
+}
+
 function yasSartiUygun(i,yas,ekMetin){
   if(!(yas>0))return null;
   const t=norm(String(ekMetin||'')+' '+String(i.metinN||''));
@@ -225,6 +231,7 @@ function uygun(i,d,durumHaric){
     if(['applied','exam','placed','reserve','notplaced','cancelled','result'].includes(durum)) return false;
   } catch(e) {}
   if(i.iptal) return false;
+  if(d.ogrenci&&!(i.ai&&i.ai.pozisyonlar&&i.ai.pozisyonlar.length)&&ogrenciOlmamakSarti(i)) return false;
   if(!d.liste&&String(i.link).includes('#')) return false;
   const metin=i.metinN||norm((i.title||'')+' '+(i.description||''));
   const pozisyonlu=!!(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length);
@@ -306,7 +313,7 @@ function profilUyumu(i,d){
  const metin=i.metinN||'';
  const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
  const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
- if(ogrenciOlmamak)kriter.push(d.ogrenci?0:1);else if(ogrenciOlmak)kriter.push(d.ogrenci?1:0);
+ if(ogrenciOlmamak||ogrenciOlmamakSarti(i))kriter.push(d.ogrenci?0:1);else if(ogrenciOlmak)kriter.push(d.ogrenci?1:0);
  const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
  if(sigortaSarti&&(d.sigortali||d.sgkGun>0))kriter.push(1);
  const sgkSarti=metin.match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
@@ -384,6 +391,8 @@ function pozisyonDurumlari(i,d){
  const sonuc=ps.map(p=>{
   const C=[];
   const ekle=(ad,ok,detay)=>C.push({ad,ok,detay:detay||''});
+  const genel=Object.assign({},i.ai,{pozisyonlar:undefined});
+  if(ogrenciOlmamakSarti({metinN:'',ai:[genel,p]}))ekle('Aktif örgün öğrenci kaydı olmamak',d.ogrenci?false:null,d.ogrenci?'Profilinde öğrenci işaretli':'Ön lisans/lisans kaydın devam ediyorsa başvuramayabilirsin');
   const eg=temiz(p.egitim);
   if(/^(HERHANGI|TUM EGITIM DUZEYLERI|YOK|ISTENMIYOR)$/.test(eg)){
    ekle('Öğrenim düzeyi',true,'Pozisyon için belirli bir öğrenim düzeyi kısıtı görünmüyor');
@@ -1425,13 +1434,15 @@ window.addEventListener('online',()=>veriYenile(false));
    if(i.ehlZorunlu)ekle("Sürücü belgesi"+(i.ehlSinif?" ("+i.ehlSinif+")":""),dd.ehliyet?dd.ehliyet==="Var":null,dd.ehliyet?"":"Ehliyet bilgisi yok");
    var m=(i.metinN||"").match(/(?:EN AZ|ASGARI)\s*(\d{2,5})\s*(?:GUN|PRIM GUNU)\s*(?:SIGORTALI|CALISMA|HIZMET|PRIM|SGK)/);
    if(m)ekle("En az "+m[1]+" gün SGK",dd.sgkGun>0?dd.sgkGun>=+m[1]:null,dd.sgkGun>0?"":"SGK günü girilmedi");
+   if(ogrenciOlmamakSarti(i))ekle("Aktif örgün öğrenci kaydı olmamak",dd.ogrenci?false:null,dd.ogrenci?"Profilinde öğrenci işaretli":"Ön lisans/lisans kaydın devam ediyorsa başvuramayabilirsin");
+   if(!i.ai)ekle("Diğer özel şartlar",null,"Bu ilanın şart metni okunamadı; öğrencilik gibi ek şartlar olabilir");
    if(i.yds)ekle("Yabancı dil şartı",null,"İlanda geçiyor, metinden kontrol et");
    if(i.deney)ekle("Deneyim şartı",null,"İlanda geçiyor, metinden kontrol et");
    var bz=i.ai&&Array.isArray(i.ai.belge_zorunlu)?i.ai.belge_zorunlu.filter(Boolean):[];
    if(bz.length)ekle("Zorunlu belge: "+bz.slice(0,3).join(", "),null,"Elinde olduğunu kontrol et");
    if(!R.length)return "";
    var ok=R.filter(function(x){return x.ok===true}).length,no=R.filter(function(x){return x.ok===false}).length,bl=R.length-ok-no;
-   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Kontrol edilen "+R.length+" şartın tamamı uygun"));
+   var cls=no?"k":(bl?"b":"y"),bas=no?("Dikkat: "+no+" şart uygun değil"):(bl?("Şu ana kadar "+ok+" şart uygun, "+bl+" şart kontrol edilemedi"):("Kontrol edilen "+R.length+" şart uyuyor; ilanda başka şartlar olabilir"));
    return '<div class="uyg-sart '+cls+'"><div class="uyg-sart-b" role="heading" aria-level="3"><span>'+(no?"⚠️":bl?"ℹ️":"✅")+'</span><b>'+bas+'</b></div><ul>'+R.map(function(x){
     return '<li class="'+(x.ok===true?"y":x.ok===false?"k":"b")+'"><span>'+(x.ok===true?"✓":x.ok===false?"✕":"?")+'</span>'+esc(x.ad)+(x.not?' <small>'+esc(x.not)+'</small>':'')+'</li>'}).join("")+'</ul>'+
     (bl?'<button type="button" class="uyg-btn" data-uyg-profil>Profilini tamamla</button>':'')+'<small class="uyg-sart-n">Bu değerlendirme ilan metninden otomatik çıkarılır; resmî ilanı mutlaka kontrol et.</small></div>';
