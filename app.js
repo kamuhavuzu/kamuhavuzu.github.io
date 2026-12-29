@@ -1020,10 +1020,21 @@ function veriAdresleri(){
   return a;
 }
 async function yukle(){
+  let sonHata=null;
   for(const u of veriAdresleri()){
-    try{const r=await fetch(u,{cache:'no-store'});
-      if(!r.ok) continue; const j=await r.json(); return Array.isArray(j)?{ilanlar:j}:j;}catch(e){}
-  } return null;
+    try{
+      const r=await fetch(u,{cache:'no-store'});
+      if(!r.ok) continue;
+      const j=await r.json();
+      // Kaynak durum/istatistik dosyasi ilan verisi degildir.
+      // Yalnizca dogrudan dizi veya ilanlar dizisi iceren dosyayi kabul et.
+      if(Array.isArray(j)) return {ilanlar:j};
+      if(j && typeof j==='object' && Array.isArray(j.ilanlar)) return j;
+      sonHata=new Error('Dosyada ilanlar dizisi bulunamadi: '+u);
+    }catch(e){sonHata=e;}
+  }
+  if(sonHata) console.error('KamuHavuzu ilan verisi yuklenemedi:',sonHata);
+  return null;
 }
 let veriYenileme=null;
 async function veriYenile(ilk){
