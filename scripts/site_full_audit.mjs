@@ -86,7 +86,7 @@ try{
  pass("Arama ve aramayı temizleme");
 
  // Every filter select must have options and be operable; apply with a valid education choice.
- await page.locator("#krQuickTitle").click();
+ await page.locator(".kr-hero-cta").click();
  await page.waitForTimeout(100);
  const selects=["#krQuickEdu","#krQuickCity","#krQuickLicense","#khOrgunStudent","#fBolum","#fTur","#fKurum","#fCalisma","#fKaynak","#fSira"];
  const selectInfo=[];
