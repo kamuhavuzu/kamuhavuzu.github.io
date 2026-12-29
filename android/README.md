@@ -16,7 +16,7 @@ Bu klasor, mevcut https://kamuhavuzu.github.io/ sitesini Android uygulamasina do
 
    \`powershell -ExecutionPolicy Bypass -File .\\kurulum.ps1\`
 
-4. Bubblewrap sorularinda uygulama adini **KamuHavuzu**, paket kimligini **io.github.kamuhavuzu** olarak birak/ayarla.
+4. Bubblewrap sorularinda uygulama adini **KamuHavuzu**, paket kimligini **io.github.kamuhavuzu.twa** olarak birak/ayarla.
 5. Imzalama anahtari icin guclu bir sifre belirle. Sifreyi ve olusan \`android.keystore\` dosyasini guvenli, yedekli bir yerde sakla. Bu dosyayi GitHub'a, sohbete veya herkese acik bir yere yukleme.
 6. Android SDK/JDK otomatik kurulumunu kabul et.
 
@@ -33,7 +33,7 @@ Bubblewrap, imzali test APK'si ve App Bundle olusturur. Resmi Bubblewrap belgesi
 
 ## Alan adi dogrulamasi (TWA tam ekran)
 
-Uygulamanin Chrome arayuzu olmadan guvenilir TWA olarak acilmasi icin imzalama sertifikasinin SHA-256 parmak izi gerekir. Bu parmak izi olusturulduktan sonra web sitesinde \`.well-known/assetlinks.json\` dosyasi yayinlanir. Parmak izi henuz olusmadigi icin bu dosya bilerek eklenmedi.
+Web sitesinde \`.well-known/assetlinks.json\` dosyasi yayindadir. Dosya \`io.github.kamuhavuzu.twa\` paket kimligini ve SHA-256 imza parmak izini tanimlar. APK/AAB olustururken ayni paket kimligini kullan. TWA'nin Chrome arayuzu olmadan acilmasi icin olusturdugun APK'nin imza sertifikasi bu dosyadaki parmak iziyle ayni olmalidir; farkli bir keystore kullanirsan dosyadaki parmak izi guncellenmeden tam ekran dogrulamasi calismaz.
 
 ## Guvenlik
 

@@ -20,7 +20,7 @@ if ($LASTEXITCODE -ne 0) { throw "Bubblewrap kurulumu basarisiz oldu." }
 Write-Host ""
 Write-Host "Simdi Bubblewrap sorular soracak." -ForegroundColor Yellow
 Write-Host "Uygulama adi: KamuHavuzu"
-Write-Host "Paket kimligi (package ID): io.github.kamuhavuzu"
+Write-Host "Paket kimligi (package ID): io.github.kamuhavuzu.twa"
 Write-Host "Baslangic adresi: https://kamuhavuzu.github.io/"
 Write-Host "Imzalama anahtari dosyasi: android.keystore"
 Write-Host ""
