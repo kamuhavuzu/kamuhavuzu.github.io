@@ -46,7 +46,7 @@ try {
   const page = await browser.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
-  await page.goto("http://127.0.0.1:8000/tercih/", { waitUntil: "networkidle" });
+  await page.goto("http://127.0.0.1:8000/tercih/simulasyon.html", { waitUntil: "networkidle" });
   const defaults = await page.evaluate(() => ({
     education: document.querySelector("#ogr").value,
     score: document.querySelector("#puan").value,
