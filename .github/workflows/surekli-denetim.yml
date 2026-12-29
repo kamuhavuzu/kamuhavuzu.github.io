@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - ".github/workflows/surekli-denetim.yml"
+      - "scripts/site_full_audit.mjs"
+      - "scripts/site_browser_test.mjs"
   schedule:
     # İlan motorunun 07/37 taramalarından sonra, yaklaşık her 30 dakikada bir denetle.
     - cron: "22,52 * * * *"
