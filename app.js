@@ -219,6 +219,19 @@ function aktifOrgunOgrenciSarti(metin){
 return /\b(?:AKTIF\s+)?ORGUN(?:\s+(?:EGITIM|OGRETIM|OGRENIM))?[\s\S]{0,120}\b(?:OGRENCI(?:SI)?|KAYDI|KAYITLI)\b[\s\S]{0,120}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN|KAYITLI\s+OLMAMAK|KAYITLI\s+OLMAMASI)\b/.test(t);
 }
 
+function aktifOrgunGenelPozisyonKontrol(i,d,ps){
+ const metin=i.metinN||((i.title||'')+' '+(i.description||''));
+ if(!aktifOrgunOgrenciSarti(metin))return null;
+ const tumPozisyonlardaVar=ps.length>0&&ps.every(p=>{
+  const z=p&&p.zorunlu_sartlar;
+  return aktifOrgunOgrenciSarti(Array.isArray(z)?z.join(' '):String(z||''));
+ });
+ if(tumPozisyonlardaVar)return null;
+ if(ps.length!==1)return {ok:null,detay:'İlanın genel metninde aktif örgün eğitim şartı var; bu pozisyonun kapsamı ayrı ayrı doğrulanamadı'};
+ const ok=d.orgunOgrenci==='var'?false:d.orgunOgrenci==='yok'?true:null;
+ return {ok,detay:ok===false?'Profilinde aktif örgün eğitim öğrencisi olduğunu belirttin':ok===true?'Aktif örgün eğitim kaydın bulunmadığını belirttin':'Aktif örgün eğitim durumun profilde belirtilmedi'};
+}
+
 function uygun(i,d,durumHaric){
   // Kullanıcının "Bana uygun değil" olarak işaretlediği ilanları ana listeden gizle.
   try {
@@ -390,6 +403,7 @@ function pozisyonDurumlari(i,d){
  if(!ps.length)return null;
  const sayi=v=>{const m=String(v||'').replace(',','.').match(/\d+(?:\.\d+)?/);return m?Number(m[0]):0};
  const temiz=v=>norm(String(v||'').replace(/_/g,' '));
+ const genelOgrunKontrol=aktifOrgunGenelPozisyonKontrol(i,d,ps);
  const sonuc=ps.map(p=>{
   const C=[];
   const ekle=(ad,ok,detay)=>C.push({ad,ok,detay:detay||''});
@@ -460,6 +474,9 @@ function pozisyonDurumlari(i,d){
   if(aktifOrgunSarti){
    const ok=d.orgunOgrenci==='var'?false:d.orgunOgrenci==='yok'?true:null;
    ekle('Aktif örgün eğitim kaydı',ok,ok===false?'Profilinde aktif örgün eğitim öğrencisi olduğunu belirttin':ok===true?'Aktif örgün eğitim kaydın bulunmadığını belirttin':'Aktif örgün eğitim durumun profilde belirtilmedi');
+  }
+  else if(genelOgrunKontrol){
+   ekle('Aktif örgün eğitim kaydı',genelOgrunKontrol.ok,genelOgrunKontrol.detay);
   }
   const ogrenciOlmamak=!aktifOrgunSarti&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
   const ogrenciOlmak=!aktifOrgunSarti&&!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
