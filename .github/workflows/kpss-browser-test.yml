@@ -69,12 +69,12 @@ jobs:
       - uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
-          key: playwright-\${{ runner.os }}-chromium-v1259
+          key: playwright-${{ runner.os }}-chromium-v1259
       - name: Tarayıcı test aracını kur
         run: |
           npm install --no-save playwright
           npx playwright install --with-deps chromium
-      - name: Ana siteyi mobil ve masaüstü işlevleriyle test et
+      - name: Ana siteyi mobil işlevlerle test et
         run: node scripts/site_browser_test.mjs
       - name: Üç öğrenim düzeyini gerçek tarayıcıda test et
         run: node scripts/kpss_browser_test.mjs
