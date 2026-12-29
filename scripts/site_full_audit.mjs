@@ -194,6 +194,37 @@ try{
   return {total:list.length,clicked,disabled};
  });
  pass("Tüm sayfa düğmelerinde tıklama/JS hata taraması",JSON.stringify(sweep));
+ // Crawl all public content pages (homepage and KPSS tool have deeper dedicated tests).
+ function walkHtml(dir,rel=""){
+  const out=[];
+  for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+   const child=path.join(dir,entry.name),r=path.posix.join(rel,entry.name);
+   if(entry.isDirectory()){if([".git","node_modules","yayin"].includes(entry.name))continue;out.push(...walkHtml(child,r));}
+   else if(entry.isFile()&&entry.name.endsWith(".html"))out.push(r);
+  }
+  return out;
+ }
+ const publicRoutes=walkHtml(root).filter(r=>r==="bilgi.html"||r==="videolar.html"||r.startsWith("kesfet/")||r.startsWith("rehber/"));
+ let routeButtons=0,routePages=0,routeErrors=[];
+ for(const route of publicRoutes){
+  const rp=await browser.newPage({viewport:{width:390,height:844}});
+  rp.on("pageerror",e=>routeErrors.push(route+": "+String(e)));
+  rp.on("response",res=>{if(new URL(res.url()).origin===origin&&res.status()>=400)routeErrors.push(route+": HTTP "+res.status()+" "+res.url())});
+  const rr=await rp.goto(origin+"/"+route,{waitUntil:"domcontentloaded",timeout:30000});
+  assert.equal(rr.status(),200,"public page failed: "+route);
+  const audit=await rp.evaluate(()=>{
+   const bs=[...document.querySelectorAll("button")];
+   const unlabeled=bs.filter(b=>!(b.textContent||"").trim()&&!b.getAttribute("aria-label")&&!b.title).length;
+   const m={width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth};
+   return {buttons:bs.length,unlabeled,width:m.width,scrollWidth:m.scrollWidth};
+  });
+  assert.equal(audit.unlabeled,0,"unlabeled buttons on "+route);
+  assert.ok(audit.scrollWidth<=audit.width+1,"mobile overflow on "+route);
+  routeButtons+=audit.buttons;routePages++;
+  await rp.close();
+ }
+ assert.deepEqual(routeErrors,[],"public content page runtime/network errors: "+routeErrors.join("; "));
+ pass("Diğer tüm herkese açık HTML sayfaları",`${routePages} sayfa · ${routeButtons} düğme envanteri · mobil taşma ve JS/HTTP kontrolü`);
  // Check navigation destinations for internal pages: all local hrefs must resolve to existing files.
  const internal=await page.locator('a[href]').evaluateAll(as=>as.map(a=>a.getAttribute("href")).filter(h=>h&&!h.startsWith("#")&&!/^(https?:|mailto:|tel:|javascript:|intent:)/i.test(h)));
  const unique=[...new Set(internal.map(h=>h.split("?")[0].split("#")[0]))].filter(Boolean);
