@@ -1,0 +1,175 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import fs from "node:fs";
+import http from "node:http";
+import path from "node:path";
+
+const root = process.cwd();
+const mime = {".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",".css":"text/css; charset=utf-8",".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp",".svg":"image/svg+xml",".ico":"image/x-icon",".webmanifest":"application/manifest+json",".woff2":"font/woff2"};
+const server=http.createServer((req,res)=>{try{const pathname=decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname);const relative=pathname.endsWith("/")?pathname+"index.html":pathname;const file=path.resolve(root,"."+relative);if(!file.startsWith(root+path.sep)){res.writeHead(403);res.end("Forbidden");return;}const body=fs.readFileSync(file);res.writeHead(200,{"Content-Type":mime[path.extname(file)]||"application/octet-stream"});res.end(body);}catch{res.writeHead(404);res.end("Not found");}});
+await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+const port=server.address().port, origin=`http://127.0.0.1:${port}`;
+const browser=await chromium.launch({headless:true});
+const results=[];
+function pass(name,detail=""){results.push({name,status:"PASS",detail});console.log("PASS",name,detail);}
+function record(name,detail=""){results.push({name,status:"INFO",detail});console.log("INFO",name,detail);}
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1});
+ const jsErrors=[],failed=[],badResponses=[];
+ page.on("pageerror",e=>jsErrors.push(String(e)));
+ page.on("requestfailed",r=>{if(new URL(r.url()).origin===origin)failed.push(r.url()+" "+(r.failure()?.errorText||""))});
+ page.on("response",r=>{if(new URL(r.url()).origin===origin&&r.status()>=400)badResponses.push(r.status()+" "+r.url())});
+ const started=Date.now();
+ const response=await page.goto(origin+"/",{waitUntil:"domcontentloaded",timeout:45000});
+ assert.equal(response.status(),200,"homepage HTTP status");
+ await page.locator("#khOrgunStudent").waitFor({state:"attached",timeout:15000});
+ await page.waitForFunction(()=>document.querySelectorAll("#liste .ilan").length>0,null,{timeout:35000});
+ const interactiveReady=Date.now()-started;
+ pass("Ana sayfa açılıyor ve ilan kartları yükleniyor",`${await page.locator("#liste .ilan").count()} kart · ${interactiveReady} ms`);
+
+ // Capture navigation and resource performance; report timings and enforce only severe regressions.
+ const perf=await page.evaluate(()=>{
+  const n=performance.getEntriesByType("navigation")[0];
+  const resources=performance.getEntriesByType("resource");
+  const bytes=resources.reduce((s,r)=>s+(r.transferSize||0),0);
+  const slow=resources.filter(r=>r.duration>1500).map(r=>({url:r.name,duration:Math.round(r.duration)})).slice(0,8);
+  return {ttfb:Math.round(n.responseStart),domContentLoaded:Math.round(n.domContentLoadedEventEnd),load:Math.round(n.loadEventEnd),transferKB:Math.round(bytes/1024),resourceCount:resources.length,slow};
+ });
+ record("Performans ölçümü",JSON.stringify({...perf,interactiveReady}));
+ assert.ok(perf.ttfb<10000,"TTFB severe regression >10s");
+ assert.ok(interactiveReady<45000,"listing content did not become interactive within 45s");
+
+ // Count all rendered controls and flag unlabeled visible buttons/inputs.
+ const census=await page.evaluate(()=>({
+  buttons:document.querySelectorAll("button").length,
+  links:document.querySelectorAll("a[href]").length,
+  selects:document.querySelectorAll("select").length,
+  inputs:document.querySelectorAll("input:not([type=hidden])").length,
+  unlabeledButtons:[...document.querySelectorAll("button")].filter(b=>{const s=getComputedStyle(b);return s.display!=="none"&&s.visibility!=="hidden"&&!b.hidden&&!(b.innerText||"").trim()&&!b.getAttribute("aria-label")&&!b.title}).map(b=>b.outerHTML.slice(0,180)).slice(0,12),
+  emptyLinks:[...document.querySelectorAll("a[href]")].filter(a=>!a.getAttribute("href")||a.getAttribute("href")==="#").map(a=>a.outerHTML.slice(0,180)).slice(0,12)
+ }));
+ record("Arayüz envanteri",JSON.stringify(census));
+ assert.equal(census.unlabeledButtons.length,0,"visible buttons must have a text label, aria-label or title");
+
+ // Search and clear.
+ await page.locator("#q").fill("personel");
+ await page.locator("#btnAra").click();
+ await page.waitForTimeout(250);
+ assert.ok(await page.locator("#liste").isVisible(),"search result list remains visible");
+ await page.locator("#q").fill("");
+ await page.locator("#btnAra").click();
+ await page.waitForTimeout(250);
+ pass("Arama ve aramayı temizleme");
+
+ // Every filter select must have options and be operable; apply with a valid education choice.
+ const selects=["#fEgitim","#fBolum","#fSehir","#fEhliyet","#fTur","#fKurum","#fCalisma","#fKaynak","#fSira"];
+ const selectInfo=[];
+ for(const sel of selects){const el=page.locator(sel);if(await el.count()){const n=await el.locator("option").count();selectInfo.push(sel+":"+n);assert.ok(n>0,sel+" options missing");}}
+ const edu=page.locator("#fEgitim");
+ const eduOptions=await edu.locator("option").evaluateAll(os=>os.map(o=>o.value).filter(Boolean));
+ if(eduOptions.length){await edu.selectOption(eduOptions[0]);await page.locator("#btnTamam").click();await page.waitForTimeout(300);}
+ pass("Filtre seçenekleri ve uygula düğmesi",selectInfo.join(", "));
+ // Clear filters; status chips and tabs.
+ if(await page.locator("#btnTemizle").count()){await page.locator("#btnTemizle").click();await page.waitForTimeout(250);}
+ const tabs=page.locator("[data-sekme]");
+ const tabCount=await tabs.count();
+ if(tabCount){for(let i=0;i<Math.min(tabCount,8);i++){const t=tabs.nth(i);if(await t.isVisible())await t.click({timeout:3000}).catch(()=>{});}pass("İlan durum sekmeleri",`${tabCount} sekme denendi`);}
+ else record("İlan durum sekmeleri","data-sekme bulunamadı; sayfa DOM'u kontrol edilmeli");
+
+ // Listing detail modal and favourite toggle.
+ const first=page.locator("#liste .ilan").first();
+ await first.scrollIntoViewIfNeeded();
+ const fav=first.locator(".fav").first();
+ if(await fav.count()){
+  const before=await fav.getAttribute("class");
+  await fav.click();
+  const after=await fav.getAttribute("class");
+  assert.notEqual(after,before,"favourite click must change visual state");
+  pass("Favoriye ekle/çıkar");
+ }
+ await first.click({position:{x:Math.min(40,Math.max(10,(await first.boundingBox()).width/2)),y:30}});
+ if(await page.locator("#modal").count()){
+  await page.waitForTimeout(150);
+  const modalVisible=await page.locator("#modal").evaluate(e=>!e.hidden);
+  if(modalVisible){
+   const external=await page.locator("#modal a[href]").evaluateAll(as=>as.map(a=>a.href).filter(h=>/^https?:/.test(h)));
+   assert.ok(external.length>0,"listing detail should expose an official/source link");
+   await page.keyboard.press("Escape");
+   assert.equal(await page.locator("#modal").evaluate(e=>e.hidden),true,"modal should close on Escape");
+   pass("İlan detay penceresi, kaynak bağlantısı ve kapatma",`${external.length} bağlantı`);
+  }else record("İlan detay penceresi","Kart tıklaması modal açmadı; kartın kendi etkileşimi incelenmeli");
+ }
+ // Compare bar should not crash and has usable controls when available.
+ const compare=page.locator("#karsilastirmaCubugu");
+ if(await compare.count()&&await compare.isVisible()){
+  const buttons=await compare.locator("button").count();
+  if(buttons)pass("Karşılaştırma çubuğu",`${buttons} düğme`);
+ }
+ // Save-search controls.
+ if(await page.locator("#krSaveSearch").count()&&await page.locator("#krSaveSearch").isVisible()){
+  await page.locator("#krSaveSearch").click();
+  pass("Aramayı kaydet düğmesi");
+ }
+ // Notifications.
+ await page.locator("#btnZil").click();
+ assert.equal(await page.locator("#zilPanel").evaluate(e=>!e.hidden),true);
+ await page.locator("#zilSekAyar").click();
+ assert.equal(await page.locator("#zilAyar").evaluate(e=>!e.hidden),true);
+ await page.locator("#zilSekGelen").click();
+ assert.equal(await page.locator("#zilListe").evaluate(e=>!e.hidden),true);
+ await page.locator("#zilKapat").click();
+ assert.equal(await page.locator("#zilPanel").evaluate(e=>e.hidden),true);
+ pass("Bildirim paneli ve sekmeleri");
+ // Theme toggle.
+ const oldTheme=await page.locator("html").getAttribute("data-tema");
+ await page.locator("#btnTema").click();
+ const newTheme=await page.locator("html").getAttribute("data-tema");
+ assert.notEqual(newTheme,oldTheme,"theme button must toggle");
+ pass("Açık/koyu tema");
+ // Document selector overlay open/close.
+ if(await page.locator("#khDocOpen").count()&&await page.locator("#khDocOpen").isVisible()){
+  await page.locator("#khDocOpen").click();
+  const doc=page.locator("#khDocModal");
+  if(await doc.count()){
+   assert.equal(await doc.evaluate(e=>getComputedStyle(e).display!=="none"&&e.getAttribute("aria-hidden")!=="true"),true);
+   await page.locator("[data-doc-close]").first().click();
+   pass("Belge seçici penceresi aç/kapat");
+  }
+ }
+ // Tracked/suitable and unsuitable view toggles.
+ for(const id of ["#khTrackShowTracked","#khTrackShowUnsuitable"]){
+  if(await page.locator(id).count()&&await page.locator(id).isVisible()){await page.locator(id).click();pass("Başvuru/uygun değil görünümü",id);}
+ }
+ // Check navigation destinations for internal pages: all local hrefs must resolve to existing files.
+ const internal=await page.locator('a[href]').evaluateAll(as=>as.map(a=>a.getAttribute("href")).filter(h=>h&&!h.startsWith("#")&&!/^(https?:|mailto:|tel:|javascript:|intent:)/i.test(h)));
+ const unique=[...new Set(internal.map(h=>h.split("?")[0].split("#")[0]))].filter(Boolean);
+ const missing=[];
+ for(const href of unique){const pth=path.resolve(root,decodeURIComponent(href.replace(/^\.\//,"")));if(!pth.startsWith(root+path.sep)&&pth!==path.join(root,"index.html"))continue;if(!fs.existsSync(pth))missing.push(href);}
+ assert.deepEqual(missing,[],"internal navigation links point to missing files: "+missing.join(", "));
+ pass("Ana sayfadaki iç bağlantılar",`${unique.length} farklı hedef`);
+ // Layout checks on desktop and mobile.
+ for(const viewport of [{width:1440,height:1000},{width:390,height:844},{width:360,height:800}]){
+  await page.setViewportSize(viewport);await page.waitForTimeout(100);
+  const m=await page.evaluate(()=>({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth}));
+  assert.ok(m.scrollWidth<=m.width+1,`horizontal overflow at ${viewport.width}px: ${JSON.stringify(m)}`);
+ }
+ pass("Masaüstü ve mobil yatay taşma kontrolü","1440 / 390 / 360 px");
+ // Mobile menu/filter open and close.
+ await page.setViewportSize({width:390,height:844});
+ const mobileFilter=page.locator("#mobilFiltre");
+ if(await mobileFilter.isVisible()){
+  await mobileFilter.click();
+  assert.ok(await page.locator("#filtrePanel").evaluate(e=>e.classList.contains("acik")));
+  await mobileFilter.click();
+  pass("Mobil filtre aç/kapat");
+ }
+ // Image integrity.
+ const imageState=await page.locator("img").evaluateAll(imgs=>({total:imgs.length,broken:imgs.filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.src).slice(0,10)}));
+ record("Görsel kontrolü",JSON.stringify(imageState));
+ assert.equal(imageState.broken.length,0,"broken images detected");
+ assert.deepEqual(failed,[],"same-origin network requests failed: "+failed.join("; "));
+ assert.deepEqual(badResponses,[],"same-origin HTTP errors: "+badResponses.join("; "));
+ assert.deepEqual(jsErrors,[],"JavaScript runtime errors: "+jsErrors.join("; "));
+ pass("Ağ istekleri ve JavaScript hataları temiz");
+ console.log("FULL_AUDIT_JSON "+JSON.stringify({results,perf,interactiveReady,census}));
+}finally{await browser.close();await new Promise(resolve=>server.close(resolve));}
