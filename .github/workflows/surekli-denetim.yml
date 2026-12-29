@@ -95,6 +95,7 @@ jobs:
           npm install --no-save playwright
           npx playwright install --with-deps chromium
           node scripts/site_browser_test.mjs
+          node scripts/site_full_audit.mjs
 
       - name: Hata raporunu GitHub Issue olarak bildir
         if: always() && github.event_name != 'pull_request' && (steps.live.outputs.status == 'failure' || steps.browser.outcome == 'failure')
