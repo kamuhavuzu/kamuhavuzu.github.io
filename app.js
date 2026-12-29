@@ -194,14 +194,14 @@ function durumHesapla(i,puan,tur){
 /* ---------- filtre durumu ---------- */
 function adayEkBilgi(){
  const vals=sel=>Array.from(document.querySelectorAll(sel+':checked')).map(x=>x.value);
- return {sgkGun:parseInt($('krQuickSgk')&&$('krQuickSgk').value)||0,stajGun:parseInt($('krQuickIntern')&&$('krQuickIntern').value)||0,ehliyetSiniflari:vals('[data-profile-license]'),belgeler:vals('[data-profile-document]'),engelli:!!($('khDisabled')&&$('khDisabled').checked),guvenlik:!!($('khSecurity')&&$('khSecurity').checked),ogrenci:!!($('khStudent')&&$('khStudent').checked),sigortali:!!($('khInsured')&&$('khInsured').checked),hicCalismadi:!!($('khNeverWorked')&&$('khNeverWorked').checked)};
+ return {sgkGun:parseInt($('krQuickSgk')&&$('krQuickSgk').value)||0,stajGun:parseInt($('krQuickIntern')&&$('krQuickIntern').value)||0,ehliyetSiniflari:vals('[data-profile-license]'),belgeler:vals('[data-profile-document]'),orgunOgrenci:$('khOrgunStudent')?$('khOrgunStudent').value:'',engelli:!!($('khDisabled')&&$('khDisabled').checked),guvenlik:!!($('khSecurity')&&$('khSecurity').checked),ogrenci:!!($('khStudent')&&$('khStudent').checked),sigortali:!!($('khInsured')&&$('khInsured').checked),hicCalismadi:!!($('khNeverWorked')&&$('khNeverWorked').checked)};
 }
-function ekProfilYukle(){let p={};try{p=JSON.parse(oku('k_aday_ek')||'{}')}catch(x){};if($('krQuickSgk'))$('krQuickSgk').value=p.sgkGun||'';if($('krQuickIntern'))$('krQuickIntern').value=p.stajGun||'';['engelli','guvenlik','ogrenci','sigortali','hicCalismadi'].forEach((k,i)=>{const el=$(['khDisabled','khSecurity','khStudent','khInsured','khNeverWorked'][i]);if(el)el.checked=!!p[k]});(p.ehliyetSiniflari||[]).forEach(v=>{const el=Array.from(document.querySelectorAll('[data-profile-license]')).find(x=>x.value===v);if(el)el.checked=true});(p.belgeler||[]).forEach(v=>{const el=Array.from(document.querySelectorAll('[data-profile-document]')).find(x=>x.value===v);if(el)el.checked=true});}
+function ekProfilYukle(){let p={};try{p=JSON.parse(oku('k_aday_ek')||'{}')}catch(x){};if($('khOrgunStudent'))$('khOrgunStudent').value=['var','yok'].includes(p.orgunOgrenci)?p.orgunOgrenci:'';if($('krQuickSgk'))$('krQuickSgk').value=p.sgkGun||'';if($('krQuickIntern'))$('krQuickIntern').value=p.stajGun||'';['engelli','guvenlik','ogrenci','sigortali','hicCalismadi'].forEach((k,i)=>{const el=$(['khDisabled','khSecurity','khStudent','khInsured','khNeverWorked'][i]);if(el)el.checked=!!p[k]});(p.ehliyetSiniflari||[]).forEach(v=>{const el=Array.from(document.querySelectorAll('[data-profile-license]')).find(x=>x.value===v);if(el)el.checked=true});(p.belgeler||[]).forEach(v=>{const el=Array.from(document.querySelectorAll('[data-profile-document]')).find(x=>x.value===v);if(el)el.checked=true});}
 function durum(){return{
   q:norm($('q').value.trim()), egitim:$('fEgitim').value, bolum:$('fBolum').value, bolumYaz:norm(($('fBolumYaz').value||'').trim()), belge:norm(($('fBelge').value||'').trim()), tur:$('fTur').value,
   puan:parseFloat($('fPuan').value)||0, sehir:$('fSehir').value, kurum:$('fKurum').value, calisma:$('fCalisma').value,
   yas:parseInt($('fYas').value)||0, ehliyet:$('fEhliyet').value, kaynak:$('fKaynak').value, akademik:$('fAkademik').checked, bitmis:$('fBitmis').checked, liste:$('fListe').checked, ...adayEkBilgi()}}
-function kaydet(){const d=durum();['egitim','bolum','tur','puan','sehir','kurum','calisma','kaynak','yas','ehliyet'].forEach(k=>yaz('k_'+k,d[k]));yaz('k_cip',JSON.stringify([...cip]));yaz('k_aday_ek',JSON.stringify({sgkGun:d.sgkGun,stajGun:d.stajGun,ehliyetSiniflari:d.ehliyetSiniflari,belgeler:d.belgeler,engelli:d.engelli,guvenlik:d.guvenlik,ogrenci:d.ogrenci,sigortali:d.sigortali,hicCalismadi:d.hicCalismadi}));try{window.khSenkron&&khSenkron()}catch(x){}}
+function kaydet(){const d=durum();['egitim','bolum','tur','puan','sehir','kurum','calisma','kaynak','yas','ehliyet'].forEach(k=>yaz('k_'+k,d[k]));yaz('k_cip',JSON.stringify([...cip]));yaz('k_aday_ek',JSON.stringify({sgkGun:d.sgkGun,stajGun:d.stajGun,ehliyetSiniflari:d.ehliyetSiniflari,belgeler:d.belgeler,orgunOgrenci:d.orgunOgrenci,engelli:d.engelli,guvenlik:d.guvenlik,ogrenci:d.ogrenci,sigortali:d.sigortali,hicCalismadi:d.hicCalismadi}));try{window.khSenkron&&khSenkron()}catch(x){}}
 
 function yasSartiUygun(i,yas,ekMetin){
   if(!(yas>0))return null;
@@ -212,6 +212,11 @@ function yasSartiUygun(i,yas,ekMetin){
     return m[1]||m[2]?yas<limit:yas<=limit;
   }
   return i.yasMax>0?yas<=i.yasMax:true;
+}
+
+function aktifOrgunOgrenciSarti(metin){
+  const t=norm(String(metin||''));
+  return /AKTIF\s+ORGUN(?:\s+EGITIM)?[\s\S]{0,100}\bOGRENCI(?:SI)?\b[\s\S]{0,100}\b(?:KAYDI\s+BULUNMAMAK|KAYDININ\s+BULUNMAMASI|BULUNMAMAK|BULUNMAMASI|OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(t);
 }
 
 function uygun(i,d,durumHaric){
@@ -232,6 +237,7 @@ function uygun(i,d,durumHaric){
     const eslesmeler=pozisyonDurumlari(i,d)||[];
     if(eslesmeler.length&&eslesmeler.every(x=>x.durum==='uygun-degil'))return false;
   }else{
+    if(aktifOrgunOgrenciSarti(metin)&&d.orgunOgrenci==='var')return false;
     if(d.sehir&&d.sehir!=='Tümü'&&norm(i.city)!==norm(d.sehir)) return false;
     if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
     if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
@@ -304,8 +310,10 @@ function profilUyumu(i,d){
  if(d.bolumYaz){const b=norm(d.bolumYaz);if(i.ai&&i.ai.bolum)kriter.push(norm(i.ai.bolum).includes(b)?1:0);else if(i.description||i.title)kriter.push(norm((i.title||"")+" "+(i.description||"")).includes(b)?1:0)}
  if(d.yas>0&&i.yasMax>0)kriter.push(yasSartiUygun(i,d.yas)?1:0);
  const metin=i.metinN||'';
- const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
- const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
+ const aktifOrgunSarti=aktifOrgunOgrenciSarti(metin);
+ if(aktifOrgunSarti){if(!d.orgunOgrenci)return null;kriter.push(d.orgunOgrenci==='yok'?1:0)}
+ const ogrenciOlmamak=!aktifOrgunSarti&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(metin);
+ const ogrenciOlmak=!aktifOrgunSarti&&!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(metin);
  if(ogrenciOlmamak)kriter.push(d.ogrenci?0:1);else if(ogrenciOlmak)kriter.push(d.ogrenci?1:0);
  const sigortaSarti=/SIGORTALI[^.]{0,80}(?:CALIS|HIZMET|PRIM)|(?:CALISMA|HIZMET|PRIM)[^.]{0,80}SIGORTALI/.test(metin);
  if(sigortaSarti&&(d.sigortali||d.sgkGun>0))kriter.push(1);
@@ -447,9 +455,14 @@ function pozisyonDurumlari(i,d){
    const ok=d.yas>0?yasSartiUygun(i,d.yas,ozelMetin):null;
    ekle('Yaş şartı',ok,ok===null?'Yaşın profilinde belirtilmedi':'İstenen yaş koşulu ile profilindeki yaş karşılaştırıldı');
   }
-  const ogrenciOlmamak=/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
-  const ogrenciOlmak=!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
-  if(ogrenciOlmamak)ekle('Öğrencilik şartı',!d.ogrenci,'Bu pozisyon örgün öğretim öğrencisi olmamayı şart koşuyor');
+  const aktifOrgunSarti=aktifOrgunOgrenciSarti(ozelMetin);
+  if(aktifOrgunSarti){
+   const ok=d.orgunOgrenci==='var'?false:d.orgunOgrenci==='yok'?true:null;
+   ekle('Aktif örgün eğitim kaydı',ok,ok===false?'Profilinde aktif örgün eğitim öğrencisi olduğunu belirttin':ok===true?'Aktif örgün eğitim kaydın bulunmadığını belirttin':'Aktif örgün eğitim durumun profilde belirtilmedi');
+  }
+  const ogrenciOlmamak=!aktifOrgunSarti&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAMAK|OLMAMASI|OLMAMALIDIR|OLMAYAN)\b/.test(ozelMetin);
+  const ogrenciOlmak=!aktifOrgunSarti&&!ogrenciOlmamak&&/\bOGRENCI(?:SI)?\b[^.]{0,65}\b(?:OLMAK|OLMASI|OLMALIDIR|OLAN)\b/.test(ozelMetin);
+  if(ogrenciOlmamak)ekle('Öğrencilik şartı',!d.ogrenci,'Bu pozisyon öğrenci olmamayı şart koşuyor');
   else if(ogrenciOlmak)ekle('Öğrencilik şartı',!!d.ogrenci,'Bu pozisyon öğrenci olmayı şart koşuyor');
   if(/ENGELLI[^.]{0,60}(?:STATU|KADRO|ADAY|RAPOR|OLMAK)|EKPSS/.test(ozelMetin))
    ekle('Engelli statüsü',!!d.engelli,'Bu pozisyon engelli statüsü veya EKPSS şartı içeriyor');
@@ -588,6 +601,7 @@ function kart(i,idx){
   rz.push(kaynakDurumRozeti(i));
   const profilSkor=profilUyumu(i,durum());
   if(profilSkor!==null) rz.push('<span class="kr-fit-score">İlan genel eşleşmesi %'+profilSkor+'</span>');
+  if(aktifOrgunOgrenciSarti(i.metinN||'')&&!d.orgunOgrenci)rz.push('<span class="kr-fit-score">🟡 Aktif örgün öğrencilik durumunu belirt</span>');
   const pozOzet=pozisyonOzet(i,durum());if(pozOzet)rz.push(pozOzet);
   const f=favoriler.has(String(i.id)), secili=karsilastirma.has(String(i.id));
   return `<article class="ilan ${i.durum}${gorulen.has(String(i.id))?' gorulmus':''}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(idx,12)*30}ms">
@@ -860,6 +874,7 @@ function sekmeGecer(i,d,bugun,s){
   if(s==='son') return i.durum!=='arsiv'&&!i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
   if(s==='sartsiz') return i.durum!=='arsiv'&&!i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
   if(s==='uygun'){
+    if(aktifOrgunOgrenciSarti(i.metinN||'')&&d.orgunOgrenci!=='yok')return false;
     if(!(d.puan>0))return false;
     if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length){
       const es=pozisyonDurumlari(i,d)||[];
@@ -1070,8 +1085,8 @@ $('btnTamam').addEventListener('click',()=>{
 $('krQuickCity').innerHTML='<option value="">Tüm Türkiye</option>'+SEHIRLER.map(x=>'<option>'+esc(x)+'</option>').join('');
 $('krQuickEdu').value=oku('k_quick_edu')||'';$('krQuickCity').value=oku('k_quick_city')||'';$('krQuickScore').value=oku('k_quick_score')||'';$('krQuickDept').value=oku('k_quick_dept')||'';$('krQuickAge').value=oku('k_yas')||'';$('krQuickLicense').value=oku('k_ehliyet')||'';ekProfilYukle();
 $('krQuickApply').addEventListener('click',hizliProfilDoldur);
-$('krQuickReset').addEventListener('click',()=>{['krQuickEdu','krQuickCity','krQuickScore','krQuickDept','krQuickAge','krQuickLicense','krQuickSgk','krQuickIntern'].forEach(id=>$(id).value='');document.querySelectorAll('[data-profile-license],[data-profile-document],#khDisabled,#khSecurity,#khStudent,#khInsured,#khNeverWorked').forEach(x=>x.checked=false);hizliProfilDoldur()});
-document.querySelectorAll('[data-profile-license],[data-profile-document],#khDisabled,#khSecurity,#khStudent,#khInsured,#khNeverWorked,#krQuickSgk,#krQuickIntern').forEach(el=>{el.addEventListener('change',()=>{if(el.id==='khNeverWorked'&&el.checked){$('khInsured').checked=false;$('krQuickSgk').value='0';$('krQuickIntern').value='0'}if(el.id==='khInsured'&&el.checked)$('khNeverWorked').checked=false;kaydet();yenidenCiz()});el.addEventListener('input',()=>{kaydet();yenidenCiz()})});
+$('krQuickReset').addEventListener('click',()=>{['krQuickEdu','krQuickCity','krQuickScore','krQuickDept','krQuickAge','krQuickLicense','krQuickSgk','krQuickIntern','khOrgunStudent'].forEach(id=>$(id).value='');document.querySelectorAll('[data-profile-license],[data-profile-document],#khDisabled,#khSecurity,#khStudent,#khInsured,#khNeverWorked').forEach(x=>x.checked=false);hizliProfilDoldur()});
+document.querySelectorAll('[data-profile-license],[data-profile-document],#khDisabled,#khSecurity,#khStudent,#khInsured,#khNeverWorked,#khOrgunStudent,#krQuickSgk,#krQuickIntern').forEach(el=>{el.addEventListener('change',()=>{if(el.id==='khNeverWorked'&&el.checked){$('khInsured').checked=false;$('krQuickSgk').value='0';$('krQuickIntern').value='0'}if(el.id==='khInsured'&&el.checked)$('khNeverWorked').checked=false;kaydet();yenidenCiz()});el.addEventListener('input',()=>{kaydet();yenidenCiz()})});
 $('krSaveSearch').addEventListener('click',()=>{let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(e){};if(a.length>=8){alert('En fazla 8 arama saklayabilirsin. Önce birini sil.');return}const x=aramaAnlikDurum();x.name=prompt('Bu aramaya bir ad ver:',x.name);if(!x.name)return;a.push(x);yaz('k_saved_searches',JSON.stringify(a));kayitliAramaCiz()});
 $('krSavedSearches').addEventListener('change',e=>{if(e.target.value==='')return;let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};const x=a[+e.target.value];if(x){aramaUygula(x);ilanlaraKaydir()}});
 $('krDeleteSearch').addEventListener('click',()=>{const el=$('krSavedSearches');if(el.value===''){alert('Önce silinecek aramayı seç.');return}let a=[];try{a=JSON.parse(oku('k_saved_searches')||'[]')}catch(x){};a.splice(+el.value,1);yaz('k_saved_searches',JSON.stringify(a));kayitliAramaCiz()});
