@@ -116,7 +116,7 @@ BILGILER = [
     ("Başvurudan sonra ne yapmalı?", ["Başvuru çıktısını sakla", "Kurum duyurularını takip et", "Sınav yeri ve tarihini not al", "Evrak teslim süresini kaçırma"]),
 ]
 
-ACIK = "#46c3dc"
+ACIK = "#2fc9b2"
 
 
 def _agac(x, y, h, c):
@@ -140,30 +140,30 @@ def tema_bul(a):
 def cizim(tema):
     """Sag ustteki konuya uygun cizim (gercek fotograf yerine)."""
     s = ('<svg width="1080" height="640" viewBox="0 0 1080 640"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">'
-         '<stop offset="0" stop-color="#123a63"/><stop offset=".55" stop-color="#5f8f9c"/><stop offset=".8" stop-color="#e3b978"/>'
+         '<stop offset="0" stop-color="#0f4039"/><stop offset=".55" stop-color="#599289"/><stop offset=".8" stop-color="#e3b978"/>'
          '</linearGradient></defs><rect width="1080" height="640" fill="url(#g)"/><circle cx="905" cy="300" r="66" fill="#ffe2a8" opacity=".85"/>')
-    koyu, cam = "#0a1d33", "#ffd27a"
+    koyu, cam = "#08201d", "#ffd27a"
     if tema == "orman":
-        s += '<path fill="#4f7f8c" d="M0 430L190 300L330 390L520 250L700 400L860 310L1080 430V640H0Z"/>'
-        for c, y, h, n in (("#1f4c55", 520, 110, 30), ("#143a44", 580, 150, 22), ("#0c2a3a", 660, 190, 18)):
+        s += '<path fill="#498279" d="M0 430L190 300L330 390L520 250L700 400L860 310L1080 430V640H0Z"/>'
+        for c, y, h, n in (("#1c4e46", 520, 110, 30), ("#123c35", 580, 150, 22), ("#0a2c27", 660, 190, 18)):
             for i in range(n):
                 s += _agac(i * 1080 / n + (i * 37) % 41 - 10, y + (i * 23) % 29 - 14, h * (.75 + (i * 13) % 9 / 22), c)
         return s + '</svg>'
-    s += '<path fill="#2f6270" d="M0 500L240 410L430 480L650 390L880 490L1080 420V640H0Z"/>'
+    s += '<path fill="#2a655c" d="M0 500L240 410L430 480L650 390L880 490L1080 420V640H0Z"/>'
     pencere = lambda x0, y0, sut, sat, dx, dy: "".join(
         '<rect x="%d" y="%d" width="18" height="24" fill="%s" opacity=".85"/>' % (x0 + i * dx, y0 + j * dy, cam)
         for i in range(sut) for j in range(sat))
     if tema == "hava":
         s += ('<path fill="%s" d="M905 640L920 370H962L977 640ZM892 320H990L976 372H906ZM938 270h6v50h-6z"/>' % koyu
               + '<rect x="906" y="330" width="70" height="28" fill="%s"/>' % cam
-              + '<path fill="#e8f3f8" d="M720 250l150-28 40-52 22 4-20 52 60-10 24-22 14 3-14 34 8 30-15 2-18-20-60 12 6 56-22 8-34-54-98 20q-42 2-43-35z"/>')
+              + '<path fill="#e0f6f2" d="M720 250l150-28 40-52 22 4-20 52 60-10 24-22 14 3-14 34 8 30-15 2-18-20-60 12 6 56-22 8-34-54-98 20q-42 2-43-35z"/>')
     elif tema == "adalet":
         s += ('<g stroke="%s" stroke-width="12" fill="none" stroke-linecap="round"><path d="M925 270V600M860 600H990M820 320H1030"/>'
               '<path d="M820 320L785 420M820 320L855 420M1030 320L995 420M1030 320L1065 420" stroke-width="5"/></g>'
               '<g fill="%s"><path d="M775 420h90q-8 40-45 40t-45-40zM985 420h90q-8 40-45 40t-45-40z"/><circle cx="925" cy="268" r="18"/></g>') % (koyu, koyu)
     elif tema == "saglik":
         s += ('<rect x="810" y="330" width="230" height="310" fill="%s"/>' % koyu + pencere(832, 440, 5, 4, 40, 48)
-              + '<circle cx="925" cy="385" r="38" fill="#e8f3f8"/><path fill="#d94f5c" d="M915 362h20v13h13v20h-13v13h-20v-13h-13v-20h13z"/>')
+              + '<circle cx="925" cy="385" r="38" fill="#e0f6f2"/><path fill="#d94f5c" d="M915 362h20v13h13v20h-13v13h-20v-13h-13v-20h13z"/>')
     elif tema == "teknoloji":
         s += ('<path d="M925 220l105 40v90q-10 105-105 150-95-45-105-150v-90z" fill="%s" stroke="%s" stroke-width="6"/>'
               '<rect x="888" y="340" width="74" height="60" rx="8" fill="%s"/><path d="M902 340v-22a23 23 0 0146 0v22" fill="none" stroke="%s" stroke-width="10"/>'
@@ -174,7 +174,7 @@ def cizim(tema):
             x = 805
             for i in range(10):
                 w, h = 14 + (i * 7 + j) % 11, 40 + (i * 5 + j * 3) % 17
-                s += '<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % (x, 370 + j * 66 - h, w, h, (cam, ACIK, "#d8e6ee")[(i + j) % 3])
+                s += '<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % (x, 370 + j * 66 - h, w, h, (cam, ACIK, "#ceeae5")[(i + j) % 3])
                 x += w + 5
                 if x > 1025:
                     break
@@ -196,28 +196,28 @@ TAK = _ikon('<path d="M3 5h18v16H3zM3 10h18M8 2v5M16 2v5"/>')
 AG = _ikon('<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c4 4 4 16 0 20M12 2c-4 4-4 16 0 20"/>')
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;overflow:hidden;background:#0d2244;color:#fff;font-family:P;position:relative}
+body{width:1080px;height:1350px;overflow:hidden;background:#092723;color:#fff;font-family:P;position:relative}
 .art{position:absolute;top:0;left:0}
-.ort{position:absolute;top:0;left:0;right:0;height:645px;background:linear-gradient(90deg,#0d2244 18%,rgba(13,34,68,.78) 50%,rgba(13,34,68,0) 88%),linear-gradient(180deg,rgba(13,34,68,.35),rgba(13,34,68,0) 45%,#0d2244 98%)}
-.et{position:absolute;top:52px;left:64px;border:2px solid #2fa9c4;background:#14345f;border-radius:14px;padding:14px 24px;font:700 27px P}
+.ort{position:absolute;top:0;left:0;right:0;height:645px;background:linear-gradient(90deg,#092723 18%,rgba(9,39,35,.78) 50%,rgba(9,39,35,0) 88%),linear-gradient(180deg,rgba(9,39,35,.35),rgba(9,39,35,0) 45%,#092723 98%)}
+.et{position:absolute;top:52px;left:64px;border:2px solid #2aae9a;background:#0e3b34;border-radius:14px;padding:14px 24px;font:700 27px P}
 .marka{position:absolute;top:40px;right:56px;display:flex;gap:18px;align-items:center;font:800 40px/1.08 P}.marka img{width:112px;height:112px;border-radius:24px;border:3px solid #fff}
 .govde{position:absolute;top:185px;bottom:135px;left:64px;right:64px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
 h1{font:800 76px/1.18 P;text-shadow:0 3px 14px rgba(0,0,0,.45);max-height:390px}
-h1 small{display:block;font:800 .62em/1.25 P;color:#46c3dc;margin-bottom:8px}h1 em{display:block;font-style:normal;color:#e9b04e}
-.rz{align-self:flex-start;display:flex;align-items:center;gap:20px;border:3px solid #2f8fc0;border-radius:18px;background:#123562;padding:0 28px;font:800 36px/86px P}
-.rz b{background:#d9a13f;color:#0d2244;padding:0 26px;transform:skewX(-10deg);font-size:54px}
-.kart{border-radius:24px;background:#f6f4ec;color:#0d2244;border:4px solid #2f9fbd}
-.liste{padding:22px 34px;list-style:none}.liste li{display:flex;gap:20px;align-items:center;font:700 33px/1.3 P;padding:13px 0;border-bottom:2px solid #dde3e8}.liste li:last-child{border:0}
-.liste i{font-style:normal;flex:none;width:52px;height:52px;border-radius:50%;background:#14508a;color:#fff;display:flex;align-items:center;justify-content:center;font:800 26px P}
-.iki{display:grid;grid-template-columns:1fr 1fr;padding:22px 8px;border-color:#fff}.iki>div{padding:0 26px;font:500 30px/1.4 P;border-left:2px solid #cdd3dc}.iki>div:first-child{border:0}.iki b{display:block;font:800 28px P;margin:4px 0}.iki svg{color:#14508a}
+h1 small{display:block;font:800 .62em/1.25 P;color:#2fc9b2;margin-bottom:8px}h1 em{display:block;font-style:normal;color:#e9b04e}
+.rz{align-self:flex-start;display:flex;align-items:center;gap:20px;border:3px solid #259685;border-radius:18px;background:#0e3c35;padding:0 28px;font:800 36px/86px P}
+.rz b{background:#d9a13f;color:#092723;padding:0 26px;transform:skewX(-10deg);font-size:54px}
+.kart{border-radius:24px;background:#f6f4ec;color:#092723;border:4px solid #29a492}
+.liste{padding:22px 34px;list-style:none}.liste li{display:flex;gap:20px;align-items:center;font:700 33px/1.3 P;padding:13px 0;border-bottom:2px solid #d8e5e3}.liste li:last-child{border:0}
+.liste i{font-style:normal;flex:none;width:52px;height:52px;border-radius:50%;background:#15584e;color:#fff;display:flex;align-items:center;justify-content:center;font:800 26px P}
+.iki{display:grid;grid-template-columns:1fr 1fr;padding:22px 8px;border-color:#fff}.iki>div{padding:0 26px;font:500 30px/1.4 P;border-left:2px solid #c5d6d4}.iki>div:first-child{border:0}.iki b{display:block;font:800 28px P;margin:4px 0}.iki svg{color:#15584e}
 .son{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-color:#d9a13f}
-.son>div{display:flex;gap:20px;align-items:center;padding:22px 28px;font:500 23px/1.35 P}.son>div+div{background:#e4f4f6}.son small{display:block;font:800 25px P;color:#b07a17}.son>div+div small{color:#11748a}.son b{display:block;font:800 36px P}.son svg{flex:none;width:58px;height:58px;color:#b07a17}.son>div+div svg{color:#11748a}
-.ayak{position:absolute;left:0;right:0;bottom:0;height:120px;border-top:5px solid #2fa9c4;background:#0a1a36;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
-.ayak .s{display:flex;gap:18px;align-items:center;font:800 34px/1.15 P}.ayak img{width:74px;height:74px}.ayak small{display:block;font:500 21px P;color:#c8d6ea}
-.ayak .w{border:3px solid #2fa9c4;border-radius:50px;padding:12px 26px;font:700 29px P;display:flex;gap:12px;align-items:center}.ayak .w svg{width:34px;height:34px}
+.son>div{display:flex;gap:20px;align-items:center;padding:22px 28px;font:500 23px/1.35 P}.son>div+div{background:#e2f5f0}.son small{display:block;font:800 25px P;color:#b07a17}.son>div+div small{color:#1c7769}.son b{display:block;font:800 36px P}.son svg{flex:none;width:58px;height:58px;color:#b07a17}.son>div+div svg{color:#1c7769}
+.ayak{position:absolute;left:0;right:0;bottom:0;height:120px;border-top:5px solid #2aae9a;background:#071e1b;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.ayak .s{display:flex;gap:18px;align-items:center;font:800 34px/1.15 P}.ayak img{width:74px;height:74px}.ayak small{display:block;font:500 21px P;color:#abdfd7}
+.ayak .w{border:3px solid #2aae9a;border-radius:50px;padding:12px 26px;font:700 29px P;display:flex;gap:12px;align-items:center}.ayak .w svg{width:34px;height:34px}
 """
 
-TEMALAR = [("#0d2244",)]
+TEMALAR = [("#092723",)]
 
 
 def _liste(maddeler, numarali=True):
