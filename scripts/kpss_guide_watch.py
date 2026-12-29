@@ -300,7 +300,7 @@ def main():
         "parse_errors":parse_errors,
         "note":("Üç öğrenim düzeyinin kadro satırları ayrıştırıldı; yine de adayın tüm özel koşulları kılavuzdan doğrulanmalıdır."
                 if structured else "PDF'ler arşivlendi ancak üç öğrenim düzeyinin tablo satırları eksiksiz doğrulanamadı. Otomatik uygunluk sonucu üretilmez."),
-        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,"program_qualification_map":program_qualification_map,"program_qualification_map":program_qualification_map,
+        "documents":docs,"supporting_documents":support_docs,"catalogs":catalogs,"program_qualification_map":program_qualification_map,
         "catalog_counts":{"programs":{k:len(v) for k,v in catalogs["programs"].items()},"qualifications":{k:len(v) for k,v in catalogs["qualifications"].items()},"special_conditions":len(catalogs["special_conditions"]),"program_qualification_map":{k:len(v) for k,v in program_qualification_map.items()}}
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
