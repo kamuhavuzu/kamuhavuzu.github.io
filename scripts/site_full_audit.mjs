@@ -103,6 +103,14 @@ try{
   if(values.includes(original))await el.selectOption(original).catch(()=>{});
  }
  pass("Filtrelerdeki tüm seçenekler seçilebilir",`${optionTotal} seçenek denendi`);
+ // Toggle every visible enabled checkbox and restore its initial state.
+ const checkboxAudit=await page.evaluate(()=>{
+  const boxes=[...document.querySelectorAll('input[type="checkbox"]')].filter(b=>!b.disabled&&b.getClientRects().length>0);
+  let tested=0;
+  for(const b of boxes){const old=b.checked;b.click();if(b.checked===old)throw new Error("Checkbox did not toggle: "+(b.id||b.name||b.outerHTML.slice(0,100)));b.click();if(b.checked!==old)throw new Error("Checkbox did not restore: "+(b.id||b.name||"unnamed"));tested++;}
+  return {total:boxes.length,tested};
+ });
+ pass("Tüm görünür onay kutuları aç/kapat",JSON.stringify(checkboxAudit));
  // Clear filters; status chips and tabs.
  if(await page.locator("#btnTemizle").count()){await page.locator("#btnTemizle").click();await page.waitForTimeout(250);}
  const tabs=page.locator("[data-sekme]");
