@@ -80,6 +80,8 @@ jobs:
         run: node tests/listing-status.test.cjs
       - name: İlan tarama zamanlayıcısı testi
         run: node tests/scan-cadence.test.cjs
+      - name: GitHub Actions sürüm testi
+        run: node tests/github-actions-versions.test.cjs
       - name: Aktif örgün eğitim şartı testi
         run: node tests/active-orgun-student.test.cjs
       - name: Site yapılandırma ve profil senkronizasyonu testi
