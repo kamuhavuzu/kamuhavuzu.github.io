@@ -222,10 +222,6 @@ return /\b(?:AKTIF\s+)?ORGUN(?:\s+(?:EGITIM|OGRETIM|OGRENIM))?[\s\S]{0,120}\b(?:
 function aktifOrgunGenelPozisyonKontrol(i,d,ps){
  const metin=i.metinN||((i.title||'')+' '+(i.description||''));
  if(!aktifOrgunOgrenciSarti(metin))return null;
- const pozisyonlardaVar=ps.some(p=>{
-  const z=p&&p.zorunlu_sartlar;
-  return aktifOrgunOgrenciSarti(Array.isArray(z)?z.join(' '):String(z||''));
- });
  const tumPozisyonlardaVar=ps.length>0&&ps.every(p=>{
   const z=p&&p.zorunlu_sartlar;
   return aktifOrgunOgrenciSarti(Array.isArray(z)?z.join(' '):String(z||''));
