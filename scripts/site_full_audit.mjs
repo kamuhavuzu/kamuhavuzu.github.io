@@ -227,8 +227,8 @@ try{
   const card=allCards.nth(i);
   await card.scrollIntoViewIfNeeded();
   await card.click({position:{x:Math.min(120,(await card.boundingBox()).width/2),y:25},timeout:5000});
-  const isOpen=await page.waitForFunction(()=>{const m=document.querySelector("#modal");return !!m&&!m.hidden;},null,{timeout:900}).then(()=>true).catch(()=>false);
-  if(!isOpen){notOpened.push(i);continue;}
+  const isOpen=await page.waitForFunction(()=>{const m=document.querySelector("#modal");return !!m&&!m.hidden;},null,{timeout:400}).then(()=>true).catch(()=>false);
+  if(!isOpen){notOpened.push(i);if(notOpened.length>=3)break;continue;}
   const hasSource=await page.locator("#modal a[href^=" + '"http"' + "]").count();
   if(!hasSource)withoutSource++;
   opened++;await page.keyboard.press("Escape");
