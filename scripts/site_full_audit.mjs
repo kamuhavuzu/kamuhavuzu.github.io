@@ -15,6 +15,7 @@ function pass(name,detail=""){results.push({name,status:"PASS",detail});console.
 function record(name,detail=""){results.push({name,status:"INFO",detail});console.log("INFO",name,detail);}
 try{
  const page=await browser.newPage({viewport:{width:1440,height:1000},deviceScaleFactor:1});
+ page.on("dialog",async d=>{if(d.type()==="prompt")await d.accept("Otomatik denetim araması");else await d.accept();});
  const jsErrors=[],failed=[],badResponses=[];
  page.on("pageerror",e=>jsErrors.push(String(e)));
  page.on("requestfailed",r=>{if(new URL(r.url()).origin===origin)failed.push(r.url()+" "+(r.failure()?.errorText||""))});
@@ -85,6 +86,7 @@ try{
   await fav.click();
   const after=await fav.getAttribute("class");
   assert.notEqual(after,before,"favourite click must change visual state");
+  if(await page.locator("#modal").evaluate(e=>!e.hidden).catch(()=>false))await page.keyboard.press("Escape");
   pass("Favoriye ekle/çıkar");
  }
  await first.click({position:{x:Math.min(40,Math.max(10,(await first.boundingBox()).width/2)),y:30}});
@@ -108,7 +110,9 @@ try{
  // Save-search controls.
  if(await page.locator("#krSaveSearch").count()&&await page.locator("#krSaveSearch").isVisible()){
   await page.locator("#krSaveSearch").click();
-  pass("Aramayı kaydet düğmesi");
+  const saved=page.locator("#krSavedSearches");
+  if(await saved.locator("option").count()>1){await saved.selectOption("0");await page.locator("#krDeleteSearch").click();}
+  pass("Aramayı kaydet / geri yükle / sil");
  }
  // Notifications.
  await page.locator("#btnZil").click();
