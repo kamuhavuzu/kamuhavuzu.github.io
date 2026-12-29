@@ -220,7 +220,10 @@ def ilan_adaylari(havuz, gorulen, bugun, yay, atla):
     # yalniz ilana ozel resmi adresi olanlar; baslikta sayi yoksa resmi kayittaki kontenjan kullanilir
     havuz = [dict(a, kadro=a["kadro"] or (a["kota"] if not re.search(r"\d", a["baslik"]) else 0))
              for a in havuz if ozel_adres(a["resmi"])]
-    havuz = [a for a in havuz if a["id"] not in atla and a["kadro"] >= 5 and not benzer(a, yay)
+    # uzman/mufettis/denetci yardimciligi ilanlarinda kontenjan kayitta olmayabilir: sayisiz paylasilir
+    havuz = [a for a in havuz if a["id"] not in atla and not benzer(a, yay)
+             and (a["kadro"] >= 5 or (not a["kadro"] and not a["kota"] and a["bakanlik"] and not re.search(r"\d", a["baslik"])
+                  and re.search(r"(uzman|müfettiş|denetçi) yardımcı", tr_lower(a["baslik"]))))
              and not re.search(r"ikincil|kamupersonel|duyuruları", tr_lower(a["kurum"]))
              and a["bitisD"] and (a["bitisD"] - bugun).days >= 1]
     g = gruplar(havuz, gorulen, bugun, yay)
