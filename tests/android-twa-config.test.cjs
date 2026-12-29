@@ -10,5 +10,6 @@ assert.equal(packageName, "io.github.kamuhavuzu.twa");
 assert.ok(target.target.sha256_cert_fingerprints.length > 0, "Signing fingerprint missing");
 assert.ok(readme.includes(packageName), "README package ID differs from assetlinks.json");
 assert.ok(setup.includes(packageName), "Setup script package ID differs from assetlinks.json");
+assert.ok(!readme.includes("io.github.kamuhavuzu\\`"), "README must not advertise the retired package ID");
 assert.ok(readme.includes("imza sertifikasi") || readme.includes("imza parmak izi"), "README must explain signing fingerprint matching");
 console.log("Android TWA package ID and Digital Asset Links configuration match.");

@@ -39,5 +39,5 @@ Web sitesinde \`.well-known/assetlinks.json\` dosyasi yayindadir. Dosya \`io.git
 
 - \`android.keystore\` ve sifreleri asla repoya ekleme.
 - Imzalama anahtarini kaybedersen ayni uygulamaya guncelleme yayinlamak sorun olur.
-- Uygulama kimligi \`io.github.kamuhavuzu\` olarak secildi; yayinlamadan once degistirilmesi gerekirse paket kimligi ilk surumden once netlestirilmelidir.
+- Uygulama kimligi \`io.github.kamuhavuzu.twa\` olarak secildi; yayinlamadan once degistirilmesi gerekirse paket kimligi ilk surumden once netlestirilmelidir.
 - Bu klasordeki islem mevcut web sitesinin ilan, bildirim veya arayuz kodunu degistirmez.
