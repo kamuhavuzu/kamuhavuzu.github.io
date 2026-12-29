@@ -66,6 +66,23 @@ def netlestir(basliklar, olay):
     return olay if metin == olay[1] else (olay[0], metin, olay[2])
 
 
+def zaten_paylasildi(kimlik, gonderiler, simdi):
+    """gonderiler: Instagram'daki son gonderiler (elle paylasilanlar dahil). Ayni konu ve olay varsa True."""
+    konu_kod, olay_kod, _ = kimlik[len("radar-"):].rsplit("-", 2)
+    konu = next(k for k in KONULAR if k[0] == konu_kod)
+    desen = r"\bkpss\b" if konu_kod == "kpss" else konu[2]
+    olay = {"sonuc": r"sonuç|sonuc|yerleştirme", "sinav": r"sınav|mülakat", "kilavuz": r"kılavuz",
+            "basvuru": r"başvuru"}[olay_kod]
+    for g in gonderiler:
+        zaman = datetime.datetime.strptime(g["timestamp"][:19], "%Y-%m-%dT%H:%M:%S")
+        if (simdi - zaman).days >= TEKRAR_GUN:
+            continue
+        metin = kucuk(re.sub(r"#\S+", " ", g.get("caption") or ""))[:250].replace("\n", " ")
+        if re.search(desen, metin) and re.search(olay, metin):
+            return True
+    return False
+
+
 def bul(liste, simdi):
     """liste: [(baslik, site, zaman)]. Paylasim sartini saglayan (konu, olay) gruplari."""
     sinir = (simdi - datetime.timedelta(hours=3, minutes=0)).replace(tzinfo=datetime.timezone.utc)

@@ -184,7 +184,7 @@ def gruplar(havuz, gorulen, bugun, yayinlanan):
 def gun_plani(simdi, durum, rnd=random):
     """Gun icin en az 3 rastgele paylasim saati; o gun once paylasilanlar sayilir."""
     bugun = simdi.date().isoformat()
-    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun and v.get("tur") != "radar"]
+    bugunku = [v for v in durum.get("yayinlanan", {}).values() if v.get("tarih") == bugun and not str(v.get("tur")).startswith("radar")]
     plan = durum.setdefault("plan", {})
     if plan.get("gun") != bugun or "saatler" not in plan:
         kalan = max(rnd.choice((3, 3, 4)) - len(bugunku), 0)
@@ -566,6 +566,26 @@ def facebook_yayinla(img_url, caption):
     return r.get("id")
 
 
+def elle_paylasilmis(son):
+    """Radar duyurusu hesapta zaten varsa (elle paylasilmis olabilir) atlar."""
+    r = {}
+    for host in ("https://graph.facebook.com/v23.0", "https://graph.instagram.com/v23.0"):
+        r = http("%s/%s/media?fields=caption,timestamp&limit=30&access_token=%s" % (host, IGID, urllib.parse.quote(TOKEN)))
+        if "data" in r:
+            break
+    if "data" not in r:
+        print("radar: son gonderiler okunamadi:", str(r.get("error"))[:200])
+        return False
+    print("radar: son %d gonderi kontrol edildi" % len(r["data"]))
+    if not radar.zaten_paylasildi(son["id"], r["data"], tr_now()):
+        return False
+    durum = yukle_json(DURUM, {"yayinlanan": {}})
+    durum["yayinlanan"][son["id"]] = {"tarih": tr_now().date().isoformat(), "anahtar": son["anahtar"], "tur": "radar-atlandi"}
+    yaz_json(DURUM, durum)
+    print("radar: bu duyuru hesapta zaten var, atlandi")
+    return True
+
+
 def devam():
     """Gorsel push edildikten sonra: Instagram'a (ve Facebook'a) yayinla."""
     son = yukle_json(os.path.join(ROOT, "yayin", "son.json"), {})
@@ -576,6 +596,8 @@ def devam():
                 break
         except Exception:
             time.sleep(5)
+    if son.get("tur") == "radar" and elle_paylasilmis(son):
+        return
     pid, hata = None, None
     if son.get("video"):
         vurl = video_adresi(son["video"])
