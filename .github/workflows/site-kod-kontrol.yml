@@ -78,6 +78,8 @@ jobs:
         run: node tests/android-twa-config.test.cjs
       - name: KPSS tarayıcı testi rota doğrulaması
         run: node tests/kpss-browser-route.test.cjs
+      - name: JSON ve webmanifest bütünlük testi
+        run: node tests/json-integrity.test.cjs
       - name: Tüm HTML yerel bağlantı testi
         run: node tests/local-links.test.cjs
 
