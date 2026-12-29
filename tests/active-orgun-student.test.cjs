@@ -40,7 +40,9 @@ assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "yok" }, [{ zor
   "a single position must pass when the candidate has no active örgün record");
 assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [] }, { zorunlu_sartlar: [] }]).ok, null,
   "multi-position global conditions must be marked for manual review, not auto-suitable");
-assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [globalText] }, { zorunlu_sartlar: [] }]), null,
-  "position-specific student conditions must remain position-specific");
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [globalText] }, { zorunlu_sartlar: [] }]).ok, null,
+  "positions without explicit extraction must remain under manual review");
+assert.equal(globalCheck({ metinN: globalText }, { orgunOgrenci: "var" }, [{ zorunlu_sartlar: [globalText] }, { zorunlu_sartlar: [globalText] }]), null,
+  "fully position-specific conditions should not be applied twice");
 
 console.log("Aktif örgün eğitim şartı testleri başarılı.");
