@@ -23,7 +23,7 @@ Bu rapor, depo kodu, GitHub Actions yapılandırması ve Cloudflare'da dağıtı
 - Android TWA paket kimliği ile Digital Asset Links eşleşmesi.
 - KPSS simülasyonunda üç öğrenim düzeyi için gerçek tarayıcı testi.
 
-Ana dalda 29.12.2026 tarihinde JavaScript/site CI ve GitHub Pages dağıtımı başarılı çalıştı. KPSS tarayıcı uçtan uca testi, son rota düzeltmesinden sonra ayrıca tetiklendi; sonucu tamamlanmadan başarılı kabul edilmemeli.
+Ana dalın son birleştirilmiş sürümünde (commit `7d06a2db`) JavaScript/site CI ve GitHub Pages dağıtımı başarılı tamamlandı. KPSS tarayıcı uçtan uca testi de başarılı: üç öğrenim düzeyi, gerçek bölüm arama/seçimi, şehir filtresi, geçersiz puan uyarısı, form sıfırlama ve 390px mobil yatay taşma kontrolü geçti.
 
 ## Cloudflare / veri güvenliği incelemesi
 
@@ -34,15 +34,15 @@ Ana dalda 29.12.2026 tarihinde JavaScript/site CI ve GitHub Pages dağıtımı b
 
 ## Henüz uçtan uca doğrulanmayanlar
 
-- Gerçek kullanıcı hesabıyla kayıt, giriş, parola sıfırlama, hesap silme ve cihazlar arası senkron.
-- Gerçek cihazda Web Push izin ve teslimatı.
-- APK'nın imza sertifikasının assetlinks dosyasındaki SHA-256 parmak iziyle eşleşmesi.
+- Gerçek kullanıcı hesabıyla kayıt, giriş, parola sıfırlama, hesap silme ve cihazlar arası senkron uçtan uca denenmedi.
+- Gerçek Android cihazda Web Push izin ve teslimatı.
+- APK'nın imza sertifikasının assetlinks dosyasındaki SHA-256 parmak iziyle eşleşmesi; paket kimliği dokümanlarda eşitlendi ancak APK binary imzası doğrulanmadı.
 - Her ilanın eğitim, yaş, KPSS, ehliyet ve özel şartlarının resmî PDF/metinle tek tek karşılaştırılması.
 - Lighthouse/Core Web Vitals, gerçek cihaz erişilebilirlik ve görsel regresyon testleri.
-- Harici Worker'ların üretim API uçtan uca testleri.
+- Harici Worker'ların üretim API uçtan uca testleri; Worker kaynak kodu ve mimari salt-okunur incelendi, canlı istek/teslimat testi yapılmadı.
 - AdSense hesap/site onayı, KVKK/çerez onay altyapısı ve içerik kalite şartları. Reklam kodu bu nedenle etkinleştirilmedi.
-- Instagram yayın sistemi bu denetim kapsamında değiştirilmedi.
+- Instagram yayın sistemi bu denetim kapsamında değiştirilmedi. Mevcut yayın iş akışının bir tetiklenmesinde `Yayınla` adımı atlandı; yeni bir gönderi yayımlanmadı.
 
 ## Yayın notu
 
-PR #111, #112, #113, #114, #116 ve #117 ana dala birleştirildi. Son birleştirmelerin GitHub Pages dağıtımı ve CI sonuçları ayrıca takip edilmelidir. “Sitenin tamamı hatasız” sonucu, yukarıdaki uçtan uca doğrulamalar tamamlanmadan verilmemelidir.
+PR #111, #112, #113, #114, #116, #117, #118, #119, #120 ve #121 ana dala birleştirildi. Son sürüm için GitHub Pages dağıtımı, site CI ve KPSS tarayıcı uçtan uca testi başarılıdır. İlan tarama cron'u 15 dakikaya ayarlandı; ilk tam tarama çalışması denetim anında hâlâ sürüyordu, tamamlanma sonucu ayrıca doğrulanmalıdır. “Sitenin tamamı hatasız” sonucu, hesap/push/gerçek cihaz ve kaynak içerik kontrolleri tamamlanmadan verilmemelidir.
