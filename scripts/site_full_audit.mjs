@@ -211,7 +211,7 @@ try{
  }
  // Expand the listing feed and open every rendered listing card.
  let morePages=0;
- while(morePages<20 && await page.locator("#btnDaha").isVisible().catch(()=>false)){
+ while(morePages<60 && await page.locator("#btnDaha").isVisible().catch(()=>false)){
   await page.locator("#btnDaha").click();morePages++;await page.waitForTimeout(120);
  }
  const allCards=page.locator("#liste article.ilan");
