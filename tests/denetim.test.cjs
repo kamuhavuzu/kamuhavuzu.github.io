@@ -1,0 +1,21 @@
+const assert = require("node:assert/strict");
+(async () => {
+  const { bulgular } = await import("../scripts/denetim/ortak.mjs");
+  const { veriDenetimi } = await import("../scripts/denetim/veri.mjs");
+  const { baglantiDenetimi } = await import("../scripts/denetim/baglanti.mjs");
+  const { issuePlani } = await import("../scripts/denetim/rapor.mjs");
+  const log = console.log; console.log = () => {};
+  const i = { id: 1, institution: "Kurum", title: "İlan", link: "https://a.example/1", deadline: "2030-01-01", durum: "aktif" };
+  veriDenetimi({ guncelleme: "2029-01-01T00:00:00Z", ilanlar: [i, { ...i, id: 2 }, { ...i, id: 3, title: "Eski", deadline: "2020-01-01" }] }, new Date("2029-01-01T00:30:00Z"));
+  assert.deepEqual(bulgular.map(b => b.id).sort(), ["veri:mukerrer", "veri:suresi-dolmus"]);
+  bulgular.length = 0;
+  await baglantiDenetimi({ ilanlar: [i, { ...i, link: "https://a.example/2" }] }, { getir: async u => ({ status: u.endsWith("2") ? 404 : 403, ok: false }) });
+  assert.equal(bulgular.find(b => b.id === "baglanti:kopuk").baslik, "Kopuk başvuru bağlantısı (1)");
+  const acik = id => ({ number: 1, body: `<!-- kh-denetim:${id} -->` });
+  const b = { id: "veri:eski", onem: "kritik" };
+  assert.equal(issuePlani([b], new Set(["veri"]), [acik("veri:eski")]).ac.length, 0, "aynı hata tekrar açılmamalı");
+  assert.equal(issuePlani([], new Set(["veri"]), [acik("veri:eski")]).kapat.length, 1, "düzelen hata kapanmalı");
+  assert.equal(issuePlani([], new Set(), [acik("veri:eski")]).kapat.length, 0, "çalışmayan kontrol Issue kapatamaz");
+  console.log = log;
+  console.log("Denetim robotu mantık testleri başarılı.");
+})().catch(e => { console.error(e); process.exit(1); });
