@@ -118,13 +118,19 @@ function otomatik(){
  if(document.documentElement.classList.contains("uyg"))return; // uygulama gorunumunde otomatik tur menuyu acik birakiyordu
  var ilk=!ls(K),g=gorulen();
  if(!ilk&&!STEPS.some(function(s){return g.indexOf(s.id)<0}))return; // yeni adım yoksa sessiz
- var m=ilk?"hizli":"yeni";
- var n=0,iv=setInterval(function(){
-  n++;if(n>40){clearInterval(iv);return}
+ var m=ilk?"hizli":"yeni",etkilesim=false,iv=null;
+ // Kullanıcı aramaya, filtreye veya sayfaya dokunduysa sonradan tur açıp etkileşimi kesme.
+ var olaylar=["pointerdown","touchstart","keydown","input","click","scroll"];
+ function temizle(){olaylar.forEach(function(e){document.removeEventListener(e,kullanici,true)})}
+ function kullanici(){etkilesim=true;if(iv)clearInterval(iv);temizle()}
+ olaylar.forEach(function(e){document.addEventListener(e,kullanici,{once:true,capture:true,passive:true})});
+ var n=0;iv=setInterval(function(){
+  n++;if(n>40){clearInterval(iv);temizle();return}
+  if(etkilesim){clearInterval(iv);temizle();return}
   if(document.getElementById("krCerez"))return;           // çerez penceresi kapanınca başla
   if(!bul(".fav"))return;               // ilan kartları yüklenince
   clearInterval(iv);
-  setTimeout(function(){if(secim(m).length)basla(m)},600);
+  setTimeout(function(){if(!etkilesim&&secim(m).length){temizle();basla(m)}},600);
  },500);
 }
 function menu(){
