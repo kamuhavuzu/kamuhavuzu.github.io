@@ -41,6 +41,8 @@ try {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
+  // İlk ziyaret turu zamanlamaya bağlı açılıp tıklamaları kapatıyor; bu testte görülmüş say.
+  await page.addInitScript(() => { document.addEventListener("DOMContentLoaded", () => { const st = document.createElement("style"); st.textContent = ".kt-ov,.kt-tip{display:none!important}"; document.head.append(st); }); });
   await page.goto("http://127.0.0.1:8000/", { waitUntil: "domcontentloaded" });
   await page.locator("#khOrgunStudent").waitFor({ state: "attached", timeout: 15000 });
   await page.waitForFunction(() => document.querySelectorAll("#liste .ilan").length > 0,
