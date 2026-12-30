@@ -84,6 +84,27 @@ try {
   assert(mobile.scrollWidth <= mobile.width + 1,
     "homepage must not overflow horizontally on a 390px viewport: " + JSON.stringify(mobile));
   assert.deepEqual(errors, [], "homepage browser runtime errors: " + errors.join("; "));
+
+  // Regresyon: tazece açılan sayfada (profil boş) listenin tamamı hatasız çizilmeli.
+  const fresh = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: "block" });
+  const all = await fresh.newPage();
+  const listErrors = [];
+  all.on("pageerror", e => listErrors.push(String(e)));
+  await all.route(u => !u.href.startsWith("http://127.0.0.1:8000/"), r => r.abort());
+  await all.goto("http://127.0.0.1:8000/", { waitUntil: "domcontentloaded" });
+  await all.waitForFunction(() => document.querySelectorAll("#liste .ilan").length > 0, null, { timeout: 25000 });
+  const total = Number((await all.locator("#ozet").innerText()).match(/^(\d+) ilan/)?.[1]);
+  assert.ok(total > 0, "result summary should report the listing count");
+  for (let i = 0; i < 200; i++) {
+    const before = await all.locator("#liste .ilan").count();
+    if (before >= total) break;
+    await all.locator("#btnDaha").evaluate(b => b.click());
+    assert.deepEqual(listErrors, [], "listing render errors: " + listErrors[0]);
+    assert.ok(await all.locator("#liste .ilan").count() > before, "show-more did not add cards at " + before);
+  }
+  assert.equal(await all.locator("#liste .ilan").count(), total, "every listing should be reachable");
+  assert.deepEqual(listErrors, [], "listing render errors: " + listErrors[0]);
+  await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {
   await browser.close();
