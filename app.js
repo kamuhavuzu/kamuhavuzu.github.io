@@ -634,7 +634,7 @@ function kart(i,idx){
   rz.push(kaynakDurumRozeti(i));
   const profilSkor=profilUyumu(i,durum());
   if(profilSkor!==null) rz.push('<span class="kr-fit-score">İlan genel eşleşmesi %'+profilSkor+'</span>');
-  if(aktifOrgunOgrenciSarti(i.metinN||'')&&!d.orgunOgrenci)rz.push('<span class="kr-fit-score">🟡 Aktif örgün öğrencilik durumunu belirt</span>');
+  if(aktifOrgunOgrenciSarti(i.metinN||'')&&!durum().orgunOgrenci)rz.push('<span class="kr-fit-score">🟡 Aktif örgün öğrencilik durumunu belirt</span>');
   const pozOzet=pozisyonOzet(i,durum());if(pozOzet)rz.push(pozOzet);
   const f=favoriler.has(String(i.id)), secili=karsilastirma.has(String(i.id));
   return `<article class="ilan ${i.durum}${gorulen.has(String(i.id))?' gorulmus':''}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(idx,12)*30}ms">
