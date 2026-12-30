@@ -1,6 +1,6 @@
 // Kullanım: node scripts/denetim/calistir.mjs nobet|arayuz|veri|tam
 import fs from "node:fs";
-import { bulgular, calisanlar, kontrol } from "./ortak.mjs";
+import { bulgular, calisanlar, kontrol, teyitli } from "./ortak.mjs";
 import { raporMetni, issueUygula } from "./rapor.mjs";
 
 const mod = process.argv[2] || "tam";
@@ -9,7 +9,7 @@ let veri;
 if (mod === "nobet" || mod === "tam") {
   const { canliDenetim } = await import("./canli.mjs");
   const { veriDenetimi, guncellikDenetimi } = await import("./veri.mjs");
-  await kontrol("canli", async () => { veri = await canliDenetim(); });
+  await teyitli("canli", async () => { veri = await canliDenetim(); });
   if (veri) await kontrol("guncellik", async () => guncellikDenetimi(veri));
   // Ayrıntılı veri kalitesi yalnızca günlük tam denetimde.
   if (veri && mod === "tam") await kontrol("veri", async () => veriDenetimi(veri));
@@ -21,7 +21,7 @@ if (mod === "veri") {
 }
 if (mod === "tam" && veri) {
   const { baglantiDenetimi } = await import("./baglanti.mjs");
-  await kontrol("baglanti", () => baglantiDenetimi(veri));
+  await teyitli("baglanti", () => baglantiDenetimi(veri));
 }
 if (mod === "arayuz" || mod === "tam") {
   const { arayuzDenetimi } = await import("./arayuz.mjs");

@@ -23,6 +23,18 @@ export async function kontrol(ad, fn) {
   }
 }
 
+// Ağa bağlı kontrol sorun bulursa bir kez daha çalıştırılır; yalnızca iki denemede de görülen kalır.
+export async function teyitli(ad, fn, bekle = 60000) {
+  const bas = bulgular.length;
+  await kontrol(ad, fn);
+  if (bulgular.length === bas) return;
+  const ilk = new Set(bulgular.splice(bas).map(b => b.id));
+  calisanlar.delete(ad);
+  await new Promise(f => setTimeout(f, bekle));
+  await kontrol(ad, fn);
+  bulgular.push(...bulgular.splice(bas).filter(b => ilk.has(b.id) || b.onem === "bilgi"));
+}
+
 export async function sunucu(kok = process.cwd()) {
   const tur = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".ico": "image/x-icon" };
   const s = http.createServer((q, r) => {
