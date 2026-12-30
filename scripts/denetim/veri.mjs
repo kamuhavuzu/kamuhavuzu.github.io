@@ -17,10 +17,11 @@ export function veriDenetimi(veri, simdi = new Date()) {
   ekle("yuksek", "suresi-dolmus", "Süresi dolduğu halde aktif", aktif.filter(i => i.deadline && i.deadline.slice(0, 10) < bugun));
   const gorulen = new Map(), kopya = [];
   for (const i of aktif) {
-    const k = [i.institution, String(i.title).toLocaleLowerCase("tr").replace(/[^\p{L}\p{N}]/gu, ""), i.deadline].join("|");
+    // Aynı unvan farklı şehir/ilçe/kontenjan veya ayrı İŞKUR ilan numarasıyla ayrı bir kadrodur.
+    const k = [i.institution, String(i.title).toLocaleLowerCase("tr").replace(/[^\p{L}\p{N}]/gu, ""), i.deadline, i.city, i.quota, i.department, i.iskur_ilce, i.iskur_ilan_no].join("|");
     gorulen.has(k) ? kopya.push(i) : gorulen.set(k, i);
   }
-  ekle("orta", "mukerrer", "Mükerrer adayı (aynı kurum, başlık ve tarih)", kopya);
+  ekle("orta", "mukerrer", "Mükerrer adayı (tüm ayırt edici alanlar aynı)", kopya);
   ekle("orta", "kurum-adi", "Kurum adına tarih karışmış", aktif.filter(i => /^\d{1,2} \p{L}+ 20\d\d /u.test(i.institution || "")));
   ekle("bilgi", "tarihsiz", "Son başvuru tarihi olmayan", aktif.filter(i => !i.deadline));
   const bozuk = Object.entries(veri.kaynaklar || {}).filter(([, v]) => ["hata", "eski"].includes(v?.durum));
