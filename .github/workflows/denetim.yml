@@ -1,0 +1,48 @@
+name: KamuHavuzu denetim robotu
+
+on:
+  pull_request:
+    branches: [main]
+    paths: ["**/*.html", "**/*.js", "**/*.mjs", "**/*.css", "scripts/denetim/**", "tests/denetim.test.cjs", ".github/workflows/denetim.yml"]
+  schedule:
+    - cron: "22,52 * * * *"   # nöbet: canlı site ayakta ve güncel mi
+    - cron: "41 3 * * *"      # günlük tam denetim (TSİ 06:41)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: denetim-${{ github.event.schedule || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Robotun kendi testi
+        run: node tests/denetim.test.cjs
+      - name: Tarayıcıyı kur
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Denetle
+        env:
+          MOD: ${{ github.event_name == 'pull_request' && 'arayuz' || (github.event.schedule == '22,52 * * * *' && 'nobet' || 'tam') }}
+          ISSUE_YAZ: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && '1' || '0' }}
+          CALISMA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/denetim/calistir.mjs "$MOD"
+      - name: Raporu sakla
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: denetim-raporu
+          path: denetim-raporu.md
+          if-no-files-found: ignore
