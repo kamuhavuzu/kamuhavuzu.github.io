@@ -95,18 +95,37 @@ function girisEkrani(sek){
   go.disabled=true;msg(k,"Bekleniyor...");
   var g={eposta:e,sifre:s};if(sek==="kayit"){g.riza1=q(k,"#khR1").checked;g.riza2=q(k,"#khR2").checked}
   api(sek==="kayit"?"/kayit":"/giris","POST",g).then(function(j){
+   if(j.dogrulama){msg(k,j.mesaj,"t");return}
    if(!j.token){msg(k,j.hata||HATA,"h");go.disabled=false;return}
-   ls("kh_oturum",j.token);ls("kh_eposta",e);ls("kh_senk_t","0");
-   msg(k,"✓ Giriş yapıldı.","t");
-   api("/veri","GET").then(function(v){
-    if(v.veri){ls("kh_senk_t",String(v.guncelleme));KEYS.forEach(function(x){if(typeof v.veri[x]==="string")ls(x,v.veri[x])});location.reload()}
-    else gonder(true).then(function(){kapat();dugme()});
-   }).catch(function(){kapat();dugme()});
+   girildi(k,j.token,e);
   }).catch(function(){msg(k,HATA,"h");go.disabled=false});
  }
  go.onclick=gonderForm;
  q(k,"#khS").onkeydown=function(e){if(e.key==="Enter"&&!go.disabled)gonderForm()};
  q(k,"#khE").focus();
+}
+function girildi(k,token,eposta){
+ ls("kh_oturum",token);ls("kh_eposta",eposta);ls("kh_senk_t","0");
+ msg(k,"✓ Giriş yapıldı.","t");
+ api("/veri","GET").then(function(v){
+  if(v.veri){ls("kh_senk_t",String(v.guncelleme));KEYS.forEach(function(x){if(typeof v.veri[x]==="string")ls(x,v.veri[x])});location.reload()}
+  else gonder(true).then(function(){kapat();dugme()});
+ }).catch(function(){kapat();dugme()});
+}
+function dogrulaEkrani(tok){
+ var k=ac('<h2>E-postanı doğrula</h2><label for="khS">Üye olurken belirlediğin şifre</label><input type="password" id="khS" autocomplete="current-password" maxlength="200">'+
+  '<div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="b1" id="khGo">Hesabımı aç</button><button type="button" class="b2" id="khIptal">Vazgeç</button></div><div class="ms" aria-live="polite"></div>');
+ q(k,"#khIptal").onclick=kapat;
+ var go=q(k,"#khGo");
+ go.onclick=function(){
+  var s=q(k,"#khS").value;if(!s){msg(k,"Şifreni yaz.","h");return}
+  go.disabled=true;msg(k,"Bekleniyor...");
+  api("/dogrula","POST",{token:tok,sifre:s}).then(function(j){
+   if(!j.token){msg(k,j.hata||HATA,"h");go.disabled=false;return}
+   try{history.replaceState(null,"",location.pathname+location.hash)}catch(e){}
+   girildi(k,j.token,j.eposta);
+  }).catch(function(){msg(k,HATA,"h");go.disabled=false});
+ };
 }
 function unuttum(e0){
  var k=ac('<h2>Şifremi unuttum</h2><p class="alt">Kayıtlı e-posta adresine şifre sıfırlama bağlantısı göndeririz.</p><label for="khE">E-posta</label><input type="email" id="khE" autocomplete="email" maxlength="254">'+
@@ -158,6 +177,8 @@ function kur(){
   btn.onclick=function(){menu.closest("details").open=false;ls("kh_oturum")?hesapEkrani():girisEkrani("giris")};dugme()}
  var m=location.search.match(/[?&]sifirla=([^&]+)/);
  if(m)sifirlaEkrani(decodeURIComponent(m[1]));
+ var d=location.search.match(/[?&]dogrula=([^&]+)/);
+ if(d)dogrulaEkrani(decodeURIComponent(d[1]));
  yukle();
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",kur);else kur();
