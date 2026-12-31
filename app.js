@@ -1465,6 +1465,7 @@ window.addEventListener('online',()=>veriYenile(false));
 /* Sadeleştirme: "Sana uygun ilanları bul" kutusu varsayılan kapalı; başlığa veya üst düğmeye basınca açılır */
 (function(){
  var qm=document.querySelector('.kr-quick-match');if(!qm)return;
+ if(qm.closest('.kr-filter-card'))return; /* filtre panelinin kendi aç/kapat düğmesi var */
  var kayitli=false;try{kayitli=!!(localStorage.getItem('k_puan')||localStorage.getItem('kh_profile_v1'))}catch(e){}
  qm.classList.add('kr-kapali');
  qm.addEventListener('click',function(e){if(qm.classList.contains('kr-kapali')){qm.classList.remove('kr-kapali');e.preventDefault()}});

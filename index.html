@@ -857,7 +857,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/1798460822609.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
-<link rel="stylesheet" href="yenitasarim.css?v=3">
+<link rel="stylesheet" href="yenitasarim.css?v=4">
 
 <style id="kh-single-filter-trigger">
 /* Tek giriş düğmesi: masaüstü ve mobilde bütün profil + ilan şartları aynı panelde açılır. */
@@ -949,17 +949,20 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
     <button class="mobil-filtre" id="mobilFiltre" type="button" aria-controls="filtrePanel" aria-expanded="false">Sana uygun ilanları belirle</button>
     <div class="panel filtre" id="filtrePanel">
       <section class="kr-quick-match" aria-labelledby="krQuickTitle">
-    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL BİLGİLER</span><p id="krQuickTitle">Kişisel bilgilerin ilan şartlarıyla birlikte değerlendirilir.</p></div>
+    <div class="kr-quick-copy"><span class="kr-kicker">KİŞİSEL BİLGİLER</span><p id="krQuickTitle">Bilgilerini gir, sana uygun ilanları gösterelim.</p></div>
     <div class="kr-quick-grid">
       <label>Eğitim düzeyi<select id="krQuickEdu"><option value="">Fark etmez</option><option>Ortaöğretim</option><option>Ön Lisans</option><option>Lisans</option></select></label>
       <label>Şehir<select id="krQuickCity"><option value="">Tüm Türkiye</option></select></label>
       <label>KPSS puanın<input id="krQuickScore" type="number" min="0" max="100" step="0.01" placeholder="Örn. 00,00"></label>
       <label>Bölümün (isteğe bağlı)<input id="krQuickDept" type="text" maxlength="80" placeholder="Örn. Bölümü"></label>
-      <label>Yaşın (isteğe bağlı)<input id="krQuickAge" type="number" min="15" max="70" inputmode="numeric" placeholder="Yaşın"></label>
-      <label>Sürücü belgen<select id="krQuickLicense"><option value="">Belirtmek istemiyorum</option><option value="Var">Var</option><option value="Yok">Yok</option></select></label>
-      <label>Toplam SGK günün<input id="krQuickSgk" type="number" min="0" max="20000" inputmode="numeric" placeholder="Örn. 1200"></label>
-      <label>Staj günün (isteğe bağlı)<input id="krQuickIntern" type="number" min="0" max="10000" inputmode="numeric" placeholder="Örn. 40"></label>
-      <div class="kh-profile-extra"><b class="kh-profile-extra-title">Ek bilgiler ve belgeler</b>
+      <details class="kh-katla" id="khMore"><summary>Daha fazla bilgi <small>ehliyet, yaş, belgeler</small></summary>
+      <div class="kh-profile-extra">
+        <div class="kh-katla-grid">
+          <label>Yaşın (isteğe bağlı)<input id="krQuickAge" type="number" min="15" max="70" inputmode="numeric" placeholder="Yaşın"></label>
+          <label>Sürücü belgen<select id="krQuickLicense"><option value="">Belirtmek istemiyorum</option><option value="Var">Var</option><option value="Yok">Yok</option></select></label>
+          <label>Toplam SGK günün<input id="krQuickSgk" type="number" min="0" max="20000" inputmode="numeric" placeholder="Örn. 1200"></label>
+          <label>Staj günün (isteğe bağlı)<input id="krQuickIntern" type="number" min="0" max="10000" inputmode="numeric" placeholder="Örn. 40"></label>
+        </div>
         <div class="kh-profile-group"><b>Ehliyet sınıfları</b><div class="kh-profile-options" id="khLicenseOptions">
           <label><input type="checkbox" value="A" data-profile-license> A</label><label><input type="checkbox" value="B" data-profile-license> B</label><label><input type="checkbox" value="C" data-profile-license> C</label><label><input type="checkbox" value="CE" data-profile-license> CE</label><label><input type="checkbox" value="D" data-profile-license> D</label><label><input type="checkbox" value="E" data-profile-license> E</label><label><input type="checkbox" value="F" data-profile-license> F</label><label><input type="checkbox" value="G" data-profile-license> G</label><label><input type="checkbox" value="M" data-profile-license> M</label><label><input type="checkbox" value="T" data-profile-license> T</label>
         </div></div>
@@ -974,6 +977,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 <div id="khDocModal" class="kh-doc-modal" aria-hidden="true"><button type="button" class="kh-doc-backdrop" data-doc-close aria-label="Kapat"></button><section class="kh-doc-sheet" role="dialog" aria-modal="true" aria-labelledby="khDocTitle"><div class="kh-doc-handle"></div><header class="kh-doc-head"><h3 id="khDocTitle">▤　Sertifika / Belge Seç</h3><button type="button" data-doc-close>Tamam</button></header><label class="kh-doc-search">⌕ <input id="khDocSearch" type="search" placeholder="Belge ara veya yaz..." autocomplete="off"></label><div id="khDocCount" class="kh-doc-count"></div><div id="khDocList" class="kh-doc-list"></div><div class="kh-doc-other"><b>Diğer</b><p>Listede bulamadığın belgeyi kendin ekleyebilirsin.</p><div><input id="khDocCustom" type="text" maxlength="100" placeholder="Belge / sertifika adını yaz"><button type="button" id="khDocAdd">Ekle</button></div></div></section></div>
         <div class="kh-profile-sgk"><a href="https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu" target="_blank" rel="noopener">↗ e-Devlet SGK Tescil ve Hizmet Dökümü'nü aç</a><small>SGK gününü e-Devlet'ten kontrol edip kendin gir. Staj günleri kurumun ilan şartlarına göre ayrıca değerlendirilebilir.</small></div>
       </div>
+      </details>
     </div>
     <div class="kr-quick-actions"><button type="button" id="krQuickApply" hidden>Uygun ilanları göster</button><button type="button" class="kr-quick-reset" id="krQuickReset" hidden>Temizle</button><span>Profil tercihlerin bu cihazda saklanır; giriş yaparsan hesabınla şifreli eşitlenir.</span></div>
   </section>
@@ -986,7 +990,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
           <input id="fYas" type="number">
           <select id="fEhliyet"><option value="">Belirtme</option><option>Var</option><option>Yok</option></select>
       </div>
-      <div class="kr-filter-subheading">İlan şartları</div>
+      <details class="kh-katla" id="khAdv"><summary>İlan şartları <small>kurum, KPSS türü, kaynak</small></summary>
       <div class="kr-filter-grid">
           <div class="alan"><label for="fBolum">Bölüm</label><select id="fBolum"><option value="Tümü">Tümü</option></select></div>
           <div class="alan"><label for="fBelge">Belge / sertifika (ilanda geçen)</label><input id="fBelge" placeholder="Örn. ilk yardım, SRC, ECDL"></div>
@@ -998,6 +1002,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
           <input type="checkbox" id="fBitmis" hidden>
           <input type="checkbox" id="fListe" checked hidden>
         </div>
+      </details>
         
       <div class="kr-filter-actions"><button type="button" class="cip" id="btnTemizle">Temizle</button><button type="button" class="btn-tamam" id="btnTamam"><span class="ik">⌕</span><span class="mt">Filtreleri uygula</span></button></div>
     </div>
