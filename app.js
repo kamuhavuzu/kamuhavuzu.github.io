@@ -899,7 +899,7 @@ function listeleIc(){
   $('ozet').textContent=`${sonuc.length} ilan listeleniyor · toplam havuz ${tum.length}`;
   if(sekme==='sartsiz')$('ozet').textContent+=' · İlan metninde KPSS geçmeyen ilanlar. Başvurmadan önce resmî ilandan şartları doğrula.';
   $('liste').innerHTML=sonuc.length?sonuc.slice(0,gorunen).map(kart).join(''):
-    `<div class="bos" style="grid-column:1/-1">${sekme==='uygun'&&!(d.puan>0)?'"Bana uygun" listesi için soldan (telefonda ⚙ Filtreleri aç) eğitim durumunu ve KPSS puanını gir.':tum.length?'Bu filtrelere uygun ilan yok. Şehri veya eğitimi "Hepsi" yapıp ya da filtreleri temizleyip tekrar dene.':'Henüz ilan yok. Aşağıdaki "Veri kaynakları" bölümünde hangi kaynağın hata verdiğini görebilirsin.'}</div>`;
+    `<div class="bos" style="grid-column:1/-1">${sekme==='uygun'&&!(d.puan>0)?'"Bana uygun" listesi için soldan (telefonda ⚙ Filtreleri aç) eğitim durumunu ve KPSS puanını gir.':cip.has('fav')&&!favoriler.size?'Henüz favorin yok. Bir ilandaki ☆ simgesine dokunarak ekleyebilirsin.':tum.length?'Bu filtrelere uygun ilan yok. Şehri veya eğitimi "Hepsi" yapıp ya da filtreleri temizleyip tekrar dene.':'Henüz ilan yok. Aşağıdaki "Veri kaynakları" bölümünde hangi kaynağın hata verdiğini görebilirsin.'}</div>`;
   karsilastirmaCubugu();
   $('btnDaha').style.display=sonuc.length>gorunen?'block':'none';
   $('btnDaha').textContent=`Daha fazla göster (${sonuc.length-gorunen} ilan daha)`;
@@ -924,9 +924,11 @@ let sekme='hepsi';
 const bugunGun=()=>Math.floor(Date.now()/864e5);
 const basladiMi=(i,bugun)=>!(i.bas&&i.bas>bugun);
 function sekmeGecer(i,d,bugun,s){
+  /* Başvurusu henüz başlamayan ilan yalnızca "Yakında açılacak"ta görünür (favoriler ve arşiv hariç). */
+  if(s!=='yakin'&&s!=='arsiv'&&!cip.has('fav')&&i.durum!=='arsiv'&&i.bas&&i.bas>bugun) return false;
   if(s==='arsiv') return i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0);
   if(s==='tarihsiz') return i.kalan===null&&i.durum!=='arsiv';
-  if(s==='yakin') return i.durum!=='arsiv'&&!!(i.bas&&i.bas>bugun&&!i.akademik);
+  if(s==='yakin') return i.durum!=='arsiv'&&!!(i.bas&&i.bas>bugun);
   if(s==='yeni7') return i.durum!=='arsiv'&&!i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return i.durum!=='arsiv'&&!i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
   if(s==='sartsiz') return i.durum!=='arsiv'&&!i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
@@ -942,9 +944,10 @@ function sekmeGecer(i,d,bugun,s){
   return true;
 }
 function sekmeCiz(d,bugun){
-  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
+  const T=[['hepsi','Açık ilanlar'],['yakin','⏳ Yakında açılacak'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
-    const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:k==='arsiv'?tum.filter(i=>!i.iptal&&(i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0))).length:tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
+    const n=k==='arsiv'?((a)=>tum.filter(i=>uygun(i,a)&&sekmeGecer(i,a,bugun,k)).length)({...d,bitmis:true}):tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
+    const kutu={tarihsiz:'sBelirsiz',yakin:'sYakin',yeni7:'sYeni7',arsiv:'sArsiv'}[k];if(kutu)$(kutu).textContent=n;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
 }
 function yeniAnahtar(i){
@@ -1255,6 +1258,16 @@ document.addEventListener('click',e=>{
 });
 $('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
+/* Web'de "Bana uygun" kapalı filtre panelinde, "Başvurularım" ise boşken gizli: önce görünür yap, sonra kaydır. */
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href="#krQuickTitle"],a[href="#khTrack"]');
+  if(!a||document.documentElement.classList.contains('uyg'))return;
+  e.preventDefault();
+  let hedef;
+  if(a.getAttribute('href')==='#khTrack'){hedef=$('khTrack');hedef.classList.add('goster')}
+  else{if(!$('filtrePanel').classList.contains('acik')&&window.matchMedia('(max-width:900px)').matches)$('mobilFiltre').click();hedef=$('krQuickTitle')}
+  setTimeout(()=>hedef.scrollIntoView({block:'center',behavior:'smooth'}),80);
+});
 
 /* ---------- çoklu platform paylaşım penceresi ---------- */
 function khShareClose(){const el=document.getElementById('khShareSheet');if(el)el.remove()}

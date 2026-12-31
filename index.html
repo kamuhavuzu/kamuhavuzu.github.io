@@ -778,7 +778,7 @@ header.ust{background:#102a4c;border-bottom:1px solid rgba(255,255,255,.12)}
 .kr-stats .kr-stat:nth-of-type(2),.kr-stats .kr-stat:nth-of-type(3),.kr-stats [data-arsiv]{display:none}
 html:not(.uyg) .kr-stats{grid-template-columns:1.35fr repeat(3,1fr)}
 @media(max-width:900px){html:not(.uyg) .kr-stats{grid-template-columns:repeat(3,minmax(0,1fr))}html:not(.uyg) .kr-stats .kr-stat-primary{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--cizgi)}html:not(.uyg) .kr-stats .kr-stat{border-top:0!important;border-right:1px solid var(--cizgi)}html:not(.uyg) .kr-stats .kr-stat:nth-of-type(6){border-right:0}}
-html:not(.uyg) .kh-track-panel:has(.kh-track-empty){display:none}
+html:not(.uyg) .kh-track-panel:not(.goster):has(.kh-track-empty){display:none}
 .kr-analytics,.kr-kurum-rehberi{display:none}
 .kr-quick-match.kr-kapali .kr-quick-grid,.kr-quick-match.kr-kapali .kr-quick-actions,.kr-quick-match.kr-kapali .kr-quick-copy p,.kr-quick-match.kr-kapali .kr-kicker{display:none}
 .kr-quick-match.kr-kapali{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;cursor:pointer}
@@ -959,7 +959,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
       <div class="kh-profile-extra">
         <div class="kh-katla-grid">
           <label>Yaşın (isteğe bağlı)<input id="krQuickAge" type="number" min="15" max="70" inputmode="numeric" placeholder="Yaşın"></label>
-          <div class="kh-sec"><span>Ehliyetin</span><button type="button" id="khEhlAc" class="kh-sec-btn" aria-haspopup="dialog">Seç</button><input type="hidden" id="krQuickLicense"></div>
+          <div class="kh-sec"><span>Ehliyetin</span><button type="button" id="khEhlAc" class="kh-sec-btn" aria-haspopup="dialog">Seç</button><select id="krQuickLicense" hidden><option value="">Belirtmek istemiyorum</option><option value="Var">Var</option><option value="Yok">Yok</option></select></div>
           <label>Toplam SGK günün<input id="krQuickSgk" type="number" min="0" max="20000" inputmode="numeric" placeholder="Örn. 1200"></label>
           <label>Staj günün (isteğe bağlı)<input id="krQuickIntern" type="number" min="0" max="10000" inputmode="numeric" placeholder="Örn. 40"></label>
         </div>
