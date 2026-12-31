@@ -857,7 +857,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/1798460822609.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
-<link rel="stylesheet" href="yenitasarim.css?v=5">
+<link rel="stylesheet" href="yenitasarim.css?v=6">
 
 <style id="kh-single-filter-trigger">
 /* Tek giriş düğmesi: masaüstü ve mobilde bütün profil + ilan şartları aynı panelde açılır. */
@@ -887,8 +887,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
         <button type="button" id="mnFav">Favorilerim</button>
         <button type="button" id="mnTakvim">Takvime ekle</button>
         <button type="button" id="mnTur">Site turunu göster</button>
-        <button type="button" id="krInstallApp" hidden>Uygulamayı yükle</button>
-        <a id="krApk" href="KamuHavuzu.apk" download="KamuHavuzu.apk" hidden>📲 Android uygulamasını indir (APK)</a>
+        <button type="button" id="krInstallApp" class="kh-indir">📲 Uygulamayı indir</button>
         <a class="kh-menu-action" id="btnRehber" href="tercih/simulasyon.html" title="Tercih Simülasyonu" aria-label="Tercih Simülasyonu">🤖 Tercih Simülasyonu</a>
         <div class="sosyal kh-menu-social" id="sosyal"></div>
       </nav>
@@ -920,6 +919,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
         <input id="q" type="search" placeholder="Kurum, unvan veya şehir ara…" autocomplete="off" aria-label="İlan ara">
         <button type="button" id="btnAra">İlanları bul <span aria-hidden="true">→</span></button>
       </div>
+    <button type="button" id="khIndirAna" class="kh-indir kh-indir-ana">📲 Uygulamayı indir</button>
       <div class="kr-search-hint">Örn. büro personeli, hemşire, mühendis, zabıta...</div>
     </div>
     <div class="kr-trust"><span>✓ Ücretsiz</span><span>✓ Üyelik gerekmez</span><span>✓ Resmî ilan kaynakları</span></div>

@@ -1436,8 +1436,18 @@ $('btnTema').addEventListener('click',()=>{const r=document.documentElement,k=ma
 
 /* ---------- uygulama kurulumu ve bağlantı durumu ---------- */
 let krInstallPrompt=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();krInstallPrompt=e;$('krInstallApp').hidden=false});
-$('krInstallApp').addEventListener('click',async()=>{if(!krInstallPrompt){alert('Tarayıcı menüsünden “Ana ekrana ekle” seçeneğini kullanabilirsin.');return}krInstallPrompt.prompt();await krInstallPrompt.userChoice;krInstallPrompt=null;$('krInstallApp').hidden=true});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();krInstallPrompt=e});
+/* Kurulum yalnızca "Ana ekrana ekle" ile: tarayıcı izin veriyorsa doğrudan kurar, vermiyorsa adımı anlatır. */
+(function(){
+  const kurulu=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||/^android-app:/.test(document.referrer);
+  document.querySelectorAll('.kh-indir').forEach(btn=>{
+    if(kurulu){btn.hidden=true;return}
+    btn.addEventListener('click',async()=>{
+      if(!krInstallPrompt){alert(/iPhone|iPad|iPod/i.test(navigator.userAgent)?'Safari’de Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun.':'Tarayıcı menüsünü (⋮) aç, “Uygulamayı yükle” veya “Ana ekrana ekle”ye dokun.');return}
+      krInstallPrompt.prompt();await krInstallPrompt.userChoice;krInstallPrompt=null;
+    });
+  });
+})();
 
 /* ---------- ana ekrana ekle yönlendirmesi ---------- */
 window.addEventListener('load',function(){
@@ -1450,7 +1460,6 @@ window.addEventListener('load',function(){
  setTimeout(()=>{const e=$('krEkle');if(document.getElementById('krCerez'))e.style.bottom='230px';e.hidden=false},8000);
  $('krEkleKapat').addEventListener('click',()=>{$('krEkle').hidden=true;yaz('k_ekle_gizle','1')});
 });
-(function(){var a=$('krApk');if(!a)return;var st=matchMedia('(display-mode: standalone)').matches||navigator.standalone||/^android-app:/.test(document.referrer);if(st||!/Android/i.test(navigator.userAgent))return;fetch('KamuHavuzu.apk',{method:'HEAD',cache:'no-cache'}).then(function(r){if(r.ok)a.hidden=false}).catch(function(){})})();
 window.addEventListener('appinstalled',()=>{$('krInstallApp').hidden=true;krInstallPrompt=null});
 window.addEventListener('offline',()=>{$('canli').textContent='Çevrimdışısın. Son önbelleğe alınan ilan verileri görüntülenebilir; güncel başvuru için bağlantını kontrol et.'});
 window.addEventListener('online',()=>veriYenile(false));

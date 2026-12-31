@@ -643,3 +643,6 @@ html:not(.uyg) .kr-yeni .hero.kr-hero .arama-kutu{margin-top:14px!important}
 .kr-yeni .kr-filter-card .kh-katla-grid{row-gap:12px;margin-bottom:12px;align-items:end}
 .kr-yeni .kr-filter-card .kh-sec{color:var(--soluk)}
 .kr-yeni .kr-filter-card .kh-sec-btn{color:var(--yazi);height:36px}
+
+.kh-indir-ana{display:block;margin:12px auto 0;padding:10px 18px;border-radius:999px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);font:600 14px/1.2 inherit;cursor:pointer}
+.kh-indir[hidden]{display:none!important}
