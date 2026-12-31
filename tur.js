@@ -9,11 +9,11 @@ function gorulen(){var a=null;try{a=JSON.parse(ls(G)||"null")}catch(e){}if(!Arra
 var STEPS=[
  {id:"hesap",s:"#mnHesap",top:1,t:"Giriş yap / üye ol",d:"Favorilerin ve bildirim ayarların hesabına kaydolur, telefonda ve bilgisayarda aynı kalır."},
  {id:"zil",s:"#btnZil",top:1,hizli:1,t:"Bildirimleri aç",d:"Yeni ilan çıkınca ya da son başvuru günü yaklaşınca sana haber verelim."},
- {id:"yukle",s:"header details > summary",top:1,t:"Menü ve uygulama",d:"Menüden Takvime ekle, KPSS Tercih Analizi ve “Uygulamayı yükle” seçeneklerine ulaşırsın. Ana ekrana ekleyince site uygulama gibi açılır."},
+ {id:"yukle",s:"header details > summary",top:1,t:"Menü ve uygulama",d:"Menüden Takvime ekle, Tercih Simülasyonu ve “Uygulamayı indir” seçeneklerine ulaşırsın. Ana ekrana ekleyince site uygulama gibi açılır."},
  {id:"video",s:"#khVideoBtn",top:1,t:"Günün ilanı videosu",d:"Öne çıkan ilanı kısa bir videoyla öğrenebilirsin."},
  {id:"ara",s:"#q",hizli:1,t:"İlan ara",d:"Kurum, unvan veya şehir yaz; örneğin “zabıta” ya da “Ankara”."},
  {id:"puan",s:".kr-quick-match",hizli:1,t:"Sana uygun ilanları bul",d:"Eğitim, bölüm ve KPSS puanını gir; uygun ilanları renklerle gösterelim. Bilgiler tarayıcında hesaplanır."},
- {id:"tercih",s:"#btnRehber",ac:1,top:1,hizli:1,t:"KPSS Tercih Analizi",d:"Merkezi atama tercihlerini planla: puanını, bölümünü ve sertifikalarını gir, 30 tercihini zor, orta ve kesin diye değerlendir. Son karar sende."},
+ {id:"tercih",s:"#btnRehber",ac:1,top:1,hizli:1,t:"Tercih Simülasyonu",d:"Merkezi atama tercihlerini planla: puanını, bölümünü ve sertifikalarını gir, 30 tercihini zor, orta ve kesin diye değerlendir. Son karar sende."},
  {id:"iller",s:"#mnIller",ac:1,top:1,t:"Şehirlere göre ilanlar",d:"Yaşamak istediğin ili seç, sadece o şehirdeki alımları gör."},
  {id:"takip",s:".detay",hizli:1,t:"Başvurularını takip et",d:"İlanın detayını aç, “Başvurularımda takip et” ile ekle. Durumunu sayfadaki Başvurularım bölümünden izlersin."},
  {id:"filtre",s:".kr-stats",t:"Hızlı filtreler",d:"Son günü yaklaşan, yakında açılacak ve yeni eklenen ilanlara buradan tek dokunuşla ulaş."},

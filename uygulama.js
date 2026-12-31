@@ -89,6 +89,9 @@ function kur(){
  daha.appendChild(grup("Keşfet ve öğren",[
   satir("Keşfet","Kurum ve şehir sayfaları",E("🧭"),"a","kesfet/"),
   satir("Rehber","KPSS, başvuru ve ilan rehberleri",E("📘"),"a","rehber/"),
+  satir("Tercih Simülasyonu","30 tercihini planla",E("🤖"),"a","tercih/simulasyon.html"),
+  satir("Kariyer Rehberi","Meslek rehberleri",E("🎓"),"a","https://kamuhavuzurehber.github.io/"),
+  satir("Topluluk","Soru sor, cevapla",E("💬"),"a","https://kamuhavuzu-topluluk.nazanamk.workers.dev/"),
   satir("Nasıl çalışır?","Sık sorulan sorular",E("💡"),"b",function(){gor("sss")}),
   satir("Sık sorulan 28 soru","KPSS süresi, yaş sınırı, 4/B hakları",E("❓"),"a","rehber/kamu-alimi-merak-edilenler.html"),
   satir("Sınav takvimi 2027","KPSS, ALES, MEB-AGS tarihleri",E("🗓️"),"a","rehber/sinav-takvimi-2027.html"),
@@ -96,7 +99,7 @@ function kur(){
   satir("Sözleşmeliden geçiş","4/B personel kurum değiştirme",E("🔁"),"a","rehber/sozlesmeliden-sozlesmeliye-gecis.html")
  ]));
  var oge=[
-  satir("Bildirimler","Yeni ilan ve son gün hatırlatmaları",E("🔔"),"b",function(){tikla("btnZil")}),
+  satir("Bildirimler","Yeni ilan ve son gün hatırlatmaları",E("🔔"),"b",function(){setTimeout(function(){tikla("btnZil")},0)}),
   satir("Giriş yap / Hesabım","İsteğe bağlı üyelik",E("👤"),"b",function(){tikla("mnHesap")}),
   satir("Açık / koyu tema","Görünümü değiştir",E("🌓"),"b",function(){tikla("btnTema")})
  ];

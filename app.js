@@ -1256,6 +1256,12 @@ document.addEventListener('click',e=>{
   const menuItem=e.target.closest('.menu-katalog .menu a, .menu-katalog .menu button');if(!menuItem)return;
   const details=menuItem.closest('details.menu-katalog');if(details)details.open=false;
 });
+/* Menü dışına dokununca ya da Esc ile kapanır. */
+document.addEventListener('click',e=>{
+  const d=document.querySelector('header details.menu-katalog[open]');
+  if(d&&!e.target.closest('details.menu-katalog')&&!e.target.closest('.kt-tip,.kt-ov'))d.open=false;
+});
+document.addEventListener('keydown',e=>{const d=document.querySelector('header details.menu-katalog[open]');if(d&&e.key==='Escape')d.open=false});
 $('mnFav').addEventListener('click',()=>{cip.has('fav')?cip.delete('fav'):cip.add('fav');yenidenCiz();ilanlaraKaydir()});
 $('mnTakvim').addEventListener('click',ics);
 /* Web'de "Bana uygun" kapalı filtre panelinde, "Başvurularım" ise boşken gizli: önce görünür yap, sonra kaydır. */

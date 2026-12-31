@@ -52,6 +52,17 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 1: üst çubuk ve menü
+  await page.locator("details.menu-katalog > summary").click();
+  await page.keyboard.press("Escape");
+  assert.equal(await menu.evaluate(el => el.open), false, "Escape should close the menu");
+  await page.locator("details.menu-katalog > summary").click();
+  await page.mouse.click(5, 700);
+  assert.equal(await menu.evaluate(el => el.open), false, "outside tap should close the menu");
+  const temaOnce = await page.evaluate(() => document.documentElement.dataset.tema || "");
+  await page.locator("#btnTema").click();
+  assert.notEqual(await page.evaluate(() => document.documentElement.dataset.tema), temaOnce, "theme button should switch theme");
+  await page.locator("#btnTema").click();
   await page.locator("details.menu-katalog > summary").click();
   assert.equal(await menu.evaluate(el => el.open), true, "mobile menu should open");
   await menu.locator('a[href="#ilanlar"]').click();

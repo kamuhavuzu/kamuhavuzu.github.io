@@ -857,7 +857,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/1798460822609.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
-<link rel="stylesheet" href="yenitasarim.css?v=6">
+<link rel="stylesheet" href="yenitasarim.css?v=7">
 
 <style id="kh-single-filter-trigger">
 /* Tek giriş düğmesi: masaüstü ve mobilde bütün profil + ilan şartları aynı panelde açılır. */
@@ -874,28 +874,31 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
     <details class="menu-katalog">
       <summary aria-label="Menüyü aç">☰ Menü</summary>
       <nav class="menu" aria-label="Ana menü">
-        <a href="#ilanlar">İlanlar</a>
-        <a href="#krQuickTitle">Bana uygun</a>
-        <a href="#khTrack">Başvurularım</a>
-        <a href="kesfet/">Keşfet</a>
-        <a href="rehber/">Site rehberi</a>
-        <a href="https://kamuhavuzurehber.github.io/" target="_blank" rel="noopener noreferrer">Kariyer Rehberi ↗</a>
-        <a href="https://kamuhavuzu-topluluk.nazanamk.workers.dev/" target="_blank" rel="noopener noreferrer">Topluluk ↗</a>
-        <a href="#sss">Nasıl çalışır?</a>
-        <a href="bilgi.html#hakkinda">Hakkımızda</a>
-        <button type="button" id="mnIller">Şehirlere göre</button>
-        <button type="button" id="mnFav">Favorilerim</button>
-        <button type="button" id="mnTakvim">Takvime ekle</button>
-        <button type="button" id="mnTur">Site turunu göster</button>
+        <span class="menu-baslik">İlanlar</span>
+        <a href="#ilanlar">📋 İlanlar</a>
+        <a href="#krQuickTitle">🎯 Bana uygun</a>
+        <button type="button" id="mnIller">📍 Şehirlere göre</button>
+        <button type="button" id="mnFav">❤️ Favorilerim</button>
+        <a href="#khTrack">✅ Başvurularım</a>
+        <button type="button" id="mnTakvim">📅 Takvime ekle</button>
+        <span class="menu-baslik">Keşfet</span>
+        <a href="kesfet/">🧭 Keşfet</a>
+        <a class="kh-menu-action" id="btnRehber" href="tercih/simulasyon.html">🤖 Tercih Simülasyonu</a>
+        <a href="https://kamuhavuzurehber.github.io/" target="_blank" rel="noopener noreferrer">🎓 Kariyer Rehberi ↗</a>
+        <a href="https://kamuhavuzu-topluluk.nazanamk.workers.dev/" target="_blank" rel="noopener noreferrer">💬 Topluluk ↗</a>
+        <span class="menu-baslik">Yardım</span>
+        <a href="rehber/">📘 Başvuru rehberi</a>
+        <a href="#sss">💡 Nasıl çalışır?</a>
+        <button type="button" id="mnTur">🧩 Site turu</button>
+        <a href="bilgi.html#hakkinda">ℹ️ Hakkımızda</a>
+        <span class="menu-baslik">Hesabım</span>
         <button type="button" id="krInstallApp" class="kh-indir">📲 Uygulamayı indir</button>
-        <a class="kh-menu-action" id="btnRehber" href="tercih/simulasyon.html" title="Tercih Simülasyonu" aria-label="Tercih Simülasyonu">🤖 Tercih Simülasyonu</a>
         <div class="sosyal kh-menu-social" id="sosyal"></div>
       </nav>
     </details>
     <button class="ikon-btn kh-theme-toggle" id="btnTema" type="button" title="Açık / koyu tema" aria-label="Açık ve koyu tema arasında geçiş yap">
-      <span aria-hidden="true" style="font-size:22px;line-height:1">🌓</span>
+      <span aria-hidden="true">🌓</span>
     </button>
-    <a class="kh-header-guide" href="https://kamuhavuzurehber.github.io/" target="_blank" rel="noopener noreferrer" aria-label="KamuHavuzu Rehber sitesini aç"><span class="kh-guide-long">KamuHavuzu Rehber</span><span class="kh-guide-short">Rehber</span></a>
     <button type="button" id="btnZil" class="ikon-btn kh-header-notify" title="Bildirimler" aria-label="Bildirimler" aria-haspopup="dialog" aria-expanded="false">🔔<span class="zil-sayi" id="zilSayi" hidden>0</span></button>
   </div>
 </header>
