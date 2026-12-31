@@ -26,7 +26,7 @@ function css(){
  if(document.getElementById("khTurCss"))return;
  var s=document.createElement("style");s.id="khTurCss";
  s.textContent=".kt-ov{position:fixed;inset:0;z-index:99990;pointer-events:auto;touch-action:none}"+
- ".kt-hole{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(7,18,46,.72);border:2px solid #f5b000;transition:all .25s ease;pointer-events:none}"+
+ ".kt-hole{position:fixed;border-radius:14px;box-shadow:0 0 0 9999px rgba(7,18,46,.45);border:2px solid #f5b000;transition:all .25s ease;pointer-events:none}"+
  ".kt-tip{position:fixed;z-index:99991;width:min(340px,calc(100vw - 24px));background:#fff;color:#0f172a;border-radius:16px;padding:14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.4);font:500 15px/1.45 Inter,system-ui,sans-serif;touch-action:none}"+
  ".kt-tip b{display:block;font-size:17px;margin-bottom:4px}"+
  ".kt-tip p{margin:0 0 12px;color:#334155}"+
