@@ -60,7 +60,8 @@ try {
   await page.locator("#mobilFiltre").click();
   assert.equal(await page.locator("#filtrePanel").evaluate(el => el.classList.contains("acik")), true,
     "mobile filter panel should open");
-  await page.locator("#khOrgunStudent").selectOption("var");
+  await page.locator("#khMore > summary").click();
+  await page.locator("#khOgrenim").selectOption("orgun");
   await page.waitForFunction(() =>
     JSON.parse(localStorage.getItem("k_aday_ek") || "{}").orgunOgrenci === "var",
     null, { timeout: 5000 });
@@ -68,6 +69,8 @@ try {
   await page.locator("#khOrgunStudent").waitFor({ state: "attached" });
   assert.equal(await page.locator("#khOrgunStudent").inputValue(), "var",
     "active örgün student profile should persist after reload");
+  assert.equal(await page.locator("#khOgrenim").inputValue(), "orgun",
+    "visible student status should reflect the saved profile");
 
   await page.locator("#btnZil").click();
   assert.equal(await page.locator("#zilPanel").evaluate(el => !el.hidden), true,
