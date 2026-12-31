@@ -924,9 +924,11 @@ let sekme='hepsi';
 const bugunGun=()=>Math.floor(Date.now()/864e5);
 const basladiMi=(i,bugun)=>!(i.bas&&i.bas>bugun);
 function sekmeGecer(i,d,bugun,s){
+  /* Başvurusu henüz başlamayan ilan yalnızca "Yakında açılacak"ta görünür (favoriler ve arşiv hariç). */
+  if(s!=='yakin'&&s!=='arsiv'&&!cip.has('fav')&&i.durum!=='arsiv'&&i.bas&&i.bas>bugun) return false;
   if(s==='arsiv') return i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0);
   if(s==='tarihsiz') return i.kalan===null&&i.durum!=='arsiv';
-  if(s==='yakin') return i.durum!=='arsiv'&&!!(i.bas&&i.bas>bugun&&!i.akademik);
+  if(s==='yakin') return i.durum!=='arsiv'&&!!(i.bas&&i.bas>bugun);
   if(s==='yeni7') return i.durum!=='arsiv'&&!i.akademik&&basladiMi(i,bugun)&&yeniAnahtar(i)[0]>=bugunGun()-7;
   if(s==='son') return i.durum!=='arsiv'&&!i.akademik&&!i.iptal&&i.kalan!==null&&i.kalan>=0&&i.kalan<=5;
   if(s==='sartsiz') return i.durum!=='arsiv'&&!i.akademik&&!i.alesAkd&&!i.iptal&&!i.sonuc_ilani&&i.kpssVar===false&&basladiMi(i,bugun);
@@ -942,9 +944,9 @@ function sekmeGecer(i,d,bugun,s){
   return true;
 }
 function sekmeCiz(d,bugun){
-  const T=[['hepsi','Tüm ilanlar'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yakin','⏳ Yakında açılacak'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
+  const T=[['hepsi','Açık ilanlar'],['yakin','⏳ Yakında açılacak'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
-    const n=k==='hepsi'?tum.filter(i=>uygun(i,d)).length:k==='arsiv'?((a)=>tum.filter(i=>uygun(i,a)&&sekmeGecer(i,a,bugun,k)).length)({...d,bitmis:true}):tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
+    const n=k==='arsiv'?((a)=>tum.filter(i=>uygun(i,a)&&sekmeGecer(i,a,bugun,k)).length)({...d,bitmis:true}):tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
     const kutu={tarihsiz:'sBelirsiz',yakin:'sYakin',yeni7:'sYeni7',arsiv:'sArsiv'}[k];if(kutu)$(kutu).textContent=n;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
 }
