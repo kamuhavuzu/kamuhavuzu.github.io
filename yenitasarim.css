@@ -609,3 +609,37 @@ html:not(.uyg) .kr-yeni .hero.kr-hero .arama-kutu{margin-top:14px!important}
  :root:not([data-tema="acik"]) .kr-yeni .kh-brand-blue{color:#67d7b0!important}
  :root:not([data-tema="acik"]) .kr-yeni .kh-brand-yellow{color:#e3f5eb!important}
 }
+
+/* Sade filtre paneli */
+.kr-yeni .kr-filter-card .kr-quick-copy .kr-kicker{display:none!important}
+.kr-yeni .kr-filter-card .kr-quick-copy p{font-size:13px!important}
+.kr-yeni .kr-filter-card .kh-katla{grid-column:1/-1;border-top:1px solid var(--cizgi)}
+.kr-yeni .kr-filter-card .kh-katla>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font-size:13px;font-weight:750;color:var(--yazi)}
+.kr-yeni .kr-filter-card .kh-katla>summary::-webkit-details-marker{display:none}
+.kr-yeni .kr-filter-card .kh-katla>summary small{font-weight:500;font-size:11px;color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-katla>summary::after{content:"+";margin-left:auto;font-size:18px;color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-katla[open]>summary::after{content:"−"}
+.kr-yeni .kr-filter-card .kh-profile-extra{padding:0 0 10px!important;border:0!important;background:transparent!important}
+.kr-yeni .kr-filter-card .kh-katla-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.kr-yeni .kr-filter-card .kh-katla-grid>label{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;min-width:0;margin:0;font-size:11px;font-weight:700;color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-profile-group{margin-top:14px}
+.kr-yeni .kr-filter-card #khLicenseOptions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.kr-yeni .kr-filter-card .kh-profile-flags{display:grid;gap:0}
+.kr-yeni .kr-filter-card .kh-profile-flags label{border:0!important;background:transparent!important;padding:4px 0!important;font-size:12px!important}
+.kr-yeni .kr-filter-card .kh-profile-group small,.kr-yeni .kr-filter-card .kh-profile-group p{font-size:11px!important;line-height:1.45;color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-doc-selected{min-height:0}
+.kr-yeni .kr-filter-card .kh-doc-empty{display:none}
+.kr-yeni .kr-filter-card .kh-doc-open{margin-top:8px;padding:10px}
+.kr-yeni .kr-filter-card .kr-quick-actions>span{font-size:11px;color:var(--soluk)}
+
+/* Seçim penceresi düğmesi */
+.kr-yeni .kr-filter-card .kh-sec{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;min-width:0}
+.kr-yeni .kr-filter-card .kh-sec-btn{width:100%;text-align:left;padding:10px 11px;border:1px solid var(--cizgi);border-radius:10px;background:var(--bg);color:var(--yazi);font:inherit;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kr-yeni .kr-filter-card .kh-sec-btn::after{content:"▾";float:right}
+.kr-yeni .kr-filter-card .kh-katla-grid label[hidden]{display:none!important}
+/* Seçim satırları: onay kutusu küçük, yazı yanında */
+.kr-yeni .kr-filter-card .kh-doc-list label.kh-doc-option{display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:12px 14px!important;margin:0 0 6px;font-size:14px!important;color:var(--yazi)}
+.kr-yeni .kr-filter-card .kh-doc-list label.kh-doc-option input[type=checkbox]{flex:0 0 20px;width:20px!important;height:20px!important;min-height:0!important;padding:0!important;margin:0!important;accent-color:#187f75;-webkit-appearance:checkbox!important;appearance:checkbox!important}
+.kr-yeni .kr-filter-card .kh-katla-grid{row-gap:12px;margin-bottom:12px;align-items:end}
+.kr-yeni .kr-filter-card .kh-sec{color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-sec-btn{color:var(--yazi);height:36px}
