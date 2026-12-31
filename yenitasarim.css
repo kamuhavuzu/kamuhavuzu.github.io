@@ -631,3 +631,15 @@ html:not(.uyg) .kr-yeni .hero.kr-hero .arama-kutu{margin-top:14px!important}
 .kr-yeni .kr-filter-card .kh-doc-empty{display:none}
 .kr-yeni .kr-filter-card .kh-doc-open{margin-top:8px;padding:10px}
 .kr-yeni .kr-filter-card .kr-quick-actions>span{font-size:11px;color:var(--soluk)}
+
+/* Seçim penceresi düğmesi */
+.kr-yeni .kr-filter-card .kh-sec{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;min-width:0}
+.kr-yeni .kr-filter-card .kh-sec-btn{width:100%;text-align:left;padding:10px 11px;border:1px solid var(--cizgi);border-radius:10px;background:var(--bg);color:var(--yazi);font:inherit;font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kr-yeni .kr-filter-card .kh-sec-btn::after{content:"▾";float:right}
+.kr-yeni .kr-filter-card .kh-katla-grid label[hidden]{display:none!important}
+/* Seçim satırları: onay kutusu küçük, yazı yanında */
+.kr-yeni .kr-filter-card .kh-doc-list label.kh-doc-option{display:flex!important;flex-direction:row!important;align-items:center;gap:12px;padding:12px 14px!important;margin:0 0 6px;font-size:14px!important;color:var(--yazi)}
+.kr-yeni .kr-filter-card .kh-doc-list label.kh-doc-option input[type=checkbox]{flex:0 0 20px;width:20px!important;height:20px!important;min-height:0!important;padding:0!important;margin:0!important;accent-color:#187f75;-webkit-appearance:checkbox!important;appearance:checkbox!important}
+.kr-yeni .kr-filter-card .kh-katla-grid{row-gap:12px;margin-bottom:12px;align-items:end}
+.kr-yeni .kr-filter-card .kh-sec{color:var(--soluk)}
+.kr-yeni .kr-filter-card .kh-sec-btn{color:var(--yazi);height:36px}
