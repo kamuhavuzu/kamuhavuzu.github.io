@@ -62,6 +62,14 @@ function kur(){
  var main=d.getElementById("ilanlar");
  var duyuru=d.querySelector(".duyuru");
  var kaynak=d.getElementById("kaynaklar");
+
+ /* "Bana uygun" formu web'de filtre panelinin içinde; uygulamada o panel gizli olduğu için formu dışarı al. */
+ var qm=d.querySelector(".kr-quick-match"),fk=d.querySelector(".kr-filter-card");
+ if(main&&qm&&fk&&fk.parentNode===main){
+  var sar=d.createElement("div");sar.className="kr-filter-card uyg-form";sar.appendChild(qm);main.insertBefore(sar,fk);
+  var kd=d.getElementById("krQuickApply"),ks=d.getElementById("krQuickReset");
+  if(kd)kd.hidden=false; if(ks)ks.hidden=false;
+ }
  var daha=d.createElement("section");daha.id="uygDaha";
  function satir(ad,alt,ik,tur,hedef){
   var e=d.createElement(tur==="a"?"a":"button");

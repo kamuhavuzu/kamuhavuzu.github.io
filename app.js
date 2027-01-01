@@ -900,6 +900,8 @@ function listeleIc(){
     if(sira==='kontenjan') return (parseInt(b.quota)||0)-(parseInt(a.quota)||0);
     return (a.kalan??99999)-(b.kalan??99999);});
 
+  const uygulaMt=document.querySelector('#btnTamam:not(.tamam):not(.yukleniyor) .mt');if(uygulaMt)uygulaMt.textContent=`${sonuc.length} ilanı göster`;
+  if(document.documentElement.classList.contains('uyg')&&$('krQuickApply'))$('krQuickApply').textContent=`${sonuc.length} ilanı göster`;
   $('ozet').textContent=`${sonuc.length} ilan listeleniyor · toplam havuz ${tum.length}`;
   if(sekme==='sartsiz')$('ozet').textContent+=' · İlan metninde KPSS geçmeyen ilanlar. Başvurmadan önce resmî ilandan şartları doğrula.';
   $('liste').innerHTML=sonuc.length?sonuc.slice(0,gorunen).map(kart).join(''):
@@ -1155,11 +1157,14 @@ $('btnTamam').addEventListener('click',()=>{
   kaydet(); b.classList.remove('tamam'); b.classList.add('yukleniyor'); ik.textContent='⟳'; mt.textContent='Filtreleniyor...';
   setTimeout(()=>{gorunen=SAYFA;const n=listele();b.classList.remove('yukleniyor');b.classList.add('tamam');ik.textContent='✓';mt.textContent=`Tamam · ${n} ilan listelendi`;
     $('ozet').scrollIntoView({behavior:'smooth',block:'center'});
-    setTimeout(()=>{b.classList.remove('tamam');ik.textContent='🔍';mt.textContent='Tamam / Filtrele'},1700)},450);
+    setTimeout(()=>{b.classList.remove('tamam');ik.textContent='⌕';listele()},1700)},450);
 });
 $('krQuickCity').innerHTML='<option value="">Tüm Türkiye</option>'+SEHIRLER.map(x=>'<option>'+esc(x)+'</option>').join('');
 $('krQuickEdu').value=oku('k_quick_edu')||'';$('krQuickCity').value=oku('k_quick_city')||'';$('krQuickScore').value=oku('k_quick_score')||'';$('krQuickDept').value=oku('k_quick_dept')||'';$('krQuickAge').value=+oku('k_yas')>0?oku('k_yas'):'';$('krQuickLicense').value=oku('k_ehliyet')||'';ekProfilYukle();
 $('krQuickApply').addEventListener('click',hizliProfilDoldur);
+/* Seçim yapıldıkça liste hemen güncellenir; ayrıca "Uygula"ya basmak gerekmez. */
+let hizliZaman;
+['krQuickEdu','krQuickCity','krQuickScore','krQuickDept','krQuickAge'].forEach(id=>['input','change'].forEach(t=>$(id).addEventListener(t,()=>{clearTimeout(hizliZaman);hizliZaman=setTimeout(()=>{const s=$('krQuickScore');if(+s.value>100)s.value='100';hizliProfilDoldur(true)},350)})));
 const khDegisti=id=>$(id).dispatchEvent(new Event('change'));
 $('khOgrenim').addEventListener('change',e=>{const v=e.target.value;$('khOrgunStudent').value=v==='orgun'?'var':v?'yok':'';$('khStudent').checked=v==='orgun'||v==='acik';khDegisti('khOrgunStudent')});
 $('khCalisma').addEventListener('change',e=>{const v=e.target.value;if($('khNeverWorked').checked&&v!=='hic'){$('krQuickSgk').value='';$('krQuickIntern').value=''}$('khNeverWorked').checked=v==='hic';$('khInsured').checked=v==='var';khDegisti(v==='hic'?'khNeverWorked':'khInsured');khSecimEsitle()});
@@ -1547,7 +1552,7 @@ window.addEventListener('online',()=>veriYenile(false));
 /* Sadeleştirme: "Sana uygun ilanları bul" kutusu varsayılan kapalı; başlığa veya üst düğmeye basınca açılır */
 (function(){
  var qm=document.querySelector('.kr-quick-match');if(!qm)return;
- if(qm.closest('.kr-filter-card'))return; /* filtre panelinin kendi aç/kapat düğmesi var */
+ if(qm.closest('.kr-filter-card')||document.documentElement.classList.contains('uyg'))return; /* filtre panelinin kendi aç/kapat düğmesi var */
  var kayitli=false;try{kayitli=!!(localStorage.getItem('k_puan')||localStorage.getItem('kh_profile_v1'))}catch(e){}
  qm.classList.add('kr-kapali');
  qm.addEventListener('click',function(e){if(qm.classList.contains('kr-kapali')){qm.classList.remove('kr-kapali');e.preventDefault()}});

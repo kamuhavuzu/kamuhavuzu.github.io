@@ -52,6 +52,17 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 7: seçim yapınca liste "Uygula"ya basmadan güncellenir; uygulamada "Bana uygun" boş olmaz
+  const appPage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  await appPage.goto(new URL("?uygulama=1", page.url()).href, { waitUntil: "domcontentloaded" });
+  await appPage.locator("#liste .ilan").first().waitFor({ state: "attached" });
+  await appPage.getByText("Bana uygun", { exact: true }).last().click();
+  await appPage.locator("#krQuickEdu").waitFor({ state: "visible" });
+  await appPage.locator("#krQuickScore").fill("75");
+  await appPage.waitForFunction(() => /^\d+$/.test(document.querySelector("#sekmeler [data-sekme=uygun] b")?.textContent || ""), null, { timeout: 5000 });
+  await appPage.locator("#krQuickReset").click();
+  await appPage.close();
+
   // Bölüm 5: ilan kartı
   const firstCard = page.locator("#liste article.ilan").first();
   await firstCard.focus();

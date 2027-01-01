@@ -695,3 +695,15 @@ article.ilan .fav.acik{color:#f5a400!important}
 .m-katla>summary:after{content:"＋";font-size:18px}
 .m-katla[open]>summary:after{content:"－"}
 .m-katla[open]{padding-bottom:10px}
+
+/* 01.01.2027 bölüm 7: filtre ve Bana uygun */
+.kr-quick-match select,.kr-quick-match input:not([type=checkbox]){min-height:44px}
+html.uyg .kr-quick-match .kr-quick-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+html.uyg .kr-quick-match .kr-quick-actions button{min-height:46px;flex:1}
+html.uyg main.kr-main>.kr-filter-card.uyg-form{display:none!important}
+html.uyg[data-gor="uygun"] main.kr-main>.kr-filter-card.uyg-form{display:block!important}
+html.uyg .uyg-form .kr-quick-match{display:block!important;padding:16px!important;background:var(--kart)!important;border:1px solid var(--cizgi)!important;border-radius:20px!important}
+html.uyg .uyg-form .kr-quick-actions{display:flex!important}
+html.uyg .uyg-form .kr-quick-actions>span{flex-basis:100%}
+html.uyg .uyg-form .kh-katla-grid .kh-sec{display:flex;flex-direction:column;align-items:stretch;gap:5px}
+html.uyg .uyg-form .kh-sec-btn{min-height:44px}
