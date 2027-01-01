@@ -10,7 +10,7 @@ const account = fs.readFileSync("hesap.js", "utf8");
 
 assert.match(workflow, /^\s+- cron:\s*"7,37 \* \* \* \*"?\s*$/m,
   "İlan güncelleme 30 dakikalık 7/37 dakikalarında çalışmalı");
-assert.match(sw, /CACHE_NAME\s*=\s*["']kamuhavuzu-shell-v137["']/,
+assert.match(sw, /CACHE_NAME\s*=\s*["']kamuhavuzu-shell-v138["']/,
   "PWA cache version must be bumped when shell assets change");
 
 const shell = sw.match(/const SHELL\s*=\s*\[([^\]]+)\]/);

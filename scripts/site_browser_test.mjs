@@ -251,6 +251,11 @@ try {
   await all.evaluate(() => { Object.defineProperty(navigator, "onLine", { configurable: true, get: () => false }); dispatchEvent(new Event("offline")); });
   assert.equal(await all.locator("#uygCevrimdisi").isVisible(), true, "offline notice must show in the app");
   await all.evaluate(() => sessionStorage.clear());
+  await all.goto("http://127.0.0.1:8000/", { waitUntil: "domcontentloaded" });
+  await all.waitForFunction(() => typeof tum !== "undefined" && tum.length);
+  assert.equal(await all.evaluate(() => listeAdresi("https://kamuilan.sbb.gov.tr/#fbe5640419") && !listeAdresi("https://www.ilan.gov.tr/ilan/123/x")), true);
+  const listOnly = await all.evaluate(() => { const i = tum.find(x => listeAdresi(x.link) && !x.basvuru_link); if (!i) return null; modalAc(i.id); return document.querySelector("#modalIc .m-aksiyon").innerText; });
+  if (listOnly) assert.ok(!listOnly.includes("Resmî ilanı aç"), "a list page must not be labelled as the listing itself");
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

@@ -794,15 +794,18 @@ function modalAc(id){
   if(!i.sonuc_ilani&&d.puan>0&&i.durum!=='notr') fit+='<small style="display:block;margin:6px 0">Bu değerlendirme girdiğin bilgileri ('+esc([d.egitim,'KPSS '+virg(d.puan)].filter(x=>x&&x!=='Tümü').join(', '))+') ilandan otomatik okunan şartlarla karşılaştırır. Yaş, sağlık, belge gibi diğer şartları resmî ilandan kontrol et.</small>';
   const analizKart='';
   const giris=(i.durum==='bilinmiyor')?`<div class="puan-giris"><input type="number" step="0.01" min="40" max="100" placeholder="Taban puanı biliyorsan yaz" data-id="${esc(i.id)}"><button type="button" data-kaydet="${esc(i.id)}">Kaydet</button></div>`:'';
-  const f=favoriler.has(id), kopya=String(i.link).includes('#');
+  const f=favoriler.has(id), yalnizListe=listeAdresi(i.link), kopya=!yalnizListe&&String(i.link).includes('#');
+  const listeNotu=yalnizListe?'<p class="m-liste-notu" style="margin:0;font-size:12.5px;line-height:1.45">⚠️ Bu ilanın kendi adresi henüz alınamıyor. Düğme kaynağın ilan listesini açar ve kurum adını kopyalar; oradaki arama kutusuna yapıştır.</p>':'';
+  const metinDugmesi=ad=>yalnizListe?'📋 Kaynak listesini aç':ad, metinKopya=yalnizListe?i.institution:(kopya?i.title:'');
   let bv=null; try{const u=new URL(String(i.basvuru_link||'')); if(u.protocol==='https:') bv={url:u.href,host:u.hostname,genel:i.basvuru_tur==='genel',ana:i.basvuru_tur==='ana'};
     else if(u.protocol==='mailto:'&&/^[^\s@<>"']+@[^\s@<>"']+$/.test(u.pathname)) bv={url:'mailto:'+u.pathname,host:u.pathname,eposta:true}}catch(e){}
   $('modalIc').innerHTML=`<button type="button" class="m-kapat" data-mkapat aria-label="Kapat">✕</button>
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
    <div class="m-aksiyon">
      ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${guvenliHref(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
-     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
-     :`<a class="btn-ana" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
+     <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${metinKopya?` data-kopya="${esc(metinKopya)}"`:''}>${metinDugmesi('📄 İlan metnini oku')}</a>`
+     :`<a class="btn-ana" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${metinKopya?` data-kopya="${esc(metinKopya)}"`:''}>${metinDugmesi('📄 Resmî ilanı aç')}</a>`}
+     ${listeNotu}
      <button type="button" class="btn-ikinci" data-fav="${esc(i.id)}">${f?'★ Favorilerden çıkar':'☆ Favoriye ekle'}</button>
    </div>
    <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir${String(b).replace(/<[^>]*>/g,'').length>45?' uzun':''}"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
@@ -833,6 +836,10 @@ function modalKapat(){$('modal').hidden=true;document.body.classList.remove('mod
 function yalnizAkademik(baslik){
   const t=String(baslik||'').toLocaleUpperCase('tr');
   return /ÖĞRETİM (ÜYESİ|GÖREVLİSİ|ELEMANI)|ARAŞTIRMA GÖREVLİSİ/.test(t)&&!/İDARİ|SÖZLEŞMELİ PERSONEL|MEMUR|İŞÇİ/.test(t);
+}
+/* Robotun ilana özel adres alamadığı kayıtlar: uydurma "#kod" eki ya da yalnız ana sayfa. */
+function listeAdresi(link){
+  return /#[0-9a-f]{10}$/.test(String(link||''))||/^https?:\/\/[^\/?#]+\/?$/.test(String(link||''));
 }
 function ozetCiz(d,bugun){
   const k=$('khOzet'); if(!k) return;
