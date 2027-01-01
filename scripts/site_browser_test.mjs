@@ -229,6 +229,12 @@ try {
   await all.locator("#khOzet [data-oz=uygun]").click();
   assert.equal(await all.evaluate(() => document.documentElement.dataset.gor), "ilan", "summary box must open the list view");
   await all.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
+  await all.goto("http://127.0.0.1:8000/?uygulama=1", { waitUntil: "domcontentloaded" });
+  await all.locator("#uygNav [data-t=takip]").click();
+  await all.reload({ waitUntil: "domcontentloaded" });
+  await all.locator("#uygNav").waitFor();
+  assert.equal(await all.evaluate(() => document.documentElement.dataset.gor), "takip", "reload must keep the open tab");
+  await all.evaluate(() => sessionStorage.clear());
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

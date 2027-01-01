@@ -347,11 +347,14 @@ function kur(){
  var ara=d.getElementById("btnAra");
  if(ara)ara.addEventListener("click",function(){gor("ilan",{kaydirma:true})});
 
- var bas=hashtan(location.hash)||ss("kh_uyg_gor")||"ilan";
+ /* Boş adres parçası "ilan" sayılmasın; yoksa sayfa yenilenince açık sekme unutulur. */
+ var bas=(location.hash&&hashtan(location.hash))||ss("kh_uyg_gor")||"ilan";
  try{history.replaceState({uyg:"ilan"},"")}catch(e){}
  simdi="";
  gor(bas==="daha"||bas==="sss"?"ilan":bas,{geri:true,kaydirma:true});
- if(bas==="uygun"||bas==="takip")try{history.pushState({uyg:bas},"")}catch(e){}
+ if(bas==="uygun"||bas==="takip"||bas==="profil"||bas==="kurs")try{history.pushState({uyg:bas},"")}catch(e){}
+ if(bas==="profil"&&window.khUygProfilAc)window.khUygProfilAc();
+ if(bas==="kurs"&&window.khUygKursAc)window.khUygKursAc();
 }
 if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",kur);else kur();
 })();
