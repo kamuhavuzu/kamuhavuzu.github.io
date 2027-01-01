@@ -329,6 +329,12 @@ function kur(){
  window.addEventListener("popstate",function(e){
   var v=(e.state&&e.state.uyg)||"ilan";gor(v,{geri:true,kaydirma:false});
  });
+ /* "Benim özetim" kutuları listeyi ya da takip panelini açar; görünümü de oraya geçir. */
+ d.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest("[data-oz]");if(!b)return;
+  var a=b.getAttribute("data-oz");
+  if(a==="takip")gor("takip");else if(a!=="puan")gor("ilan");
+ },true);
  var kayit=d.getElementById("krQuickApply");
  if(kayit)kayit.addEventListener("click",function(){
   setTimeout(function(){

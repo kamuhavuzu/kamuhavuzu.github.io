@@ -222,6 +222,13 @@ try {
   assert.equal(parseInt(await all.locator("#ozet").innerText(), 10), chipCount, "app filter chip count must match the list");
   await all.locator("#uygFiltre [data-b=online]").click();
   await all.evaluate(() => { localStorage.removeItem("kh_uyg_f"); sessionStorage.clear(); });
+  await all.goto("http://127.0.0.1:8000/?uygulama=1", { waitUntil: "domcontentloaded" });
+  await all.waitForFunction(() => document.querySelector("#uygFiltre [data-b=online] b"));
+  await all.locator("#uygNav [data-t=uygun]").click();
+  await all.locator("#krQuickScore").fill("72");
+  await all.locator("#khOzet [data-oz=uygun]").click();
+  assert.equal(await all.evaluate(() => document.documentElement.dataset.gor), "ilan", "summary box must open the list view");
+  await all.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {
