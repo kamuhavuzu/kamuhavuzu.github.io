@@ -70,6 +70,17 @@ try {
   await page.locator("#btnKarsilastirmaTemizle").click();
   assert.equal(await page.locator(".kr-compare-dock").count(), 0);
 
+  // Bölüm 9: giriş formu eksik e-postayı sunucuya göndermeden söyler
+  await page.locator("details.menu-katalog > summary").click();
+  await page.locator("#mnHesap").click();
+  await page.locator("#khE").fill("abc");
+  await page.locator("#khS").fill("12345678");
+  await page.locator("#khGo").click();
+  assert.match(await page.locator(".khH .ms").innerText(), /eksik/);
+  await page.locator("#khGoster").check();
+  assert.equal(await page.locator("#khS").getAttribute("type"), "text");
+  await page.keyboard.press("Escape");
+
   // Bölüm 5: ilan kartı
   const firstCard = page.locator("#liste article.ilan").first();
   await firstCard.focus();

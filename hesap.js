@@ -52,6 +52,9 @@ st.textContent=".khH-ov{position:fixed;inset:0;z-index:2147482000;background:rgb
 "#mnHesap{background:#2563eb;color:#fff;border:0;border-radius:10px;height:36px;padding:0 12px;font:700 13.5px system-ui,Arial,sans-serif;cursor:pointer;white-space:nowrap}#mnHesap:hover{background:#1d4ed8}"+
 "#btnZil{color:#f5b301;background:rgba(245,179,1,.16)}#btnZil:hover{background:rgba(245,179,1,.28)}"+
 ".khH .lnk{background:none;border:0;padding:0;color:#174d7a;text-decoration:underline;font-weight:600}";
+st.textContent+=".khH button{min-height:44px}"+
+":root[data-tema=koyu] .khH .lnk,:root[data-tema=koyu] .khH a{color:#8fd0ff}:root[data-tema=koyu] .khH .alt{color:#b6c6d3}:root[data-tema=koyu] .khH .ms.h{color:#ff9b93}:root[data-tema=koyu] .khH .ms.t{color:#7fe0a8}"+
+"@media(prefers-color-scheme:dark){:root:not([data-tema=acik]) .khH .lnk,:root:not([data-tema=acik]) .khH a{color:#8fd0ff}:root:not([data-tema=acik]) .khH .alt{color:#b6c6d3}}";
 document.head.appendChild(st);
 
 /* Masaüstü erişilebilirlik ve kontrast düzeltmeleri */
@@ -79,19 +82,23 @@ function girisEkrani(sek){
   '<div class="sek"><button type="button" class="'+(sek==="giris"?"ac":"pa")+'" data-s="giris">Giriş yap</button><button type="button" class="'+(sek==="kayit"?"ac":"pa")+'" data-s="kayit">Üye ol</button></div>'+
   '<label for="khE">E-posta</label><input type="email" id="khE" autocomplete="email" maxlength="254">'+
   '<label for="khS">Şifre'+(sek==="kayit"?' (en az 8 karakter)':'')+'</label><input type="password" id="khS" autocomplete="'+(sek==="kayit"?"new-password":"current-password")+'" maxlength="200">'+
+  '<label class="o"><input type="checkbox" id="khGoster"> Şifreyi göster</label>'+
   (sek==="kayit"?'<label class="o"><input type="checkbox" id="khR1"><span><a href="'+BILGI+'" target="_blank" rel="noopener">Aydınlatma metnini</a> okudum. E-posta adresimin, bölüm/puan/sertifika bilgilerimin ve favori ilanlarımın hesabımın oluşturulması ve site deneyiminin bana göre hazırlanması amacıyla işlenmesine açık rıza veriyorum.</span></label>'+
    '<label class="o"><input type="checkbox" id="khR2"><span>Verilerimin hizmetin sunulması amacıyla yurt dışında bulunan altyapı ve e-posta hizmet sağlayıcılarına aktarılmasına açık rıza veriyorum.</span></label>'+
-   '<p class="alt">Rızanı dilediğin zaman hesabını silerek geri alabilirsin. Ad, T.C. kimlik no, doğum tarihi istenmez.</p>':
+   '<p class="alt">“Üye ol” düğmesi iki kutu işaretlenince açılır.</p><p class="alt">Rızanı dilediğin zaman hesabını silerek geri alabilirsin. Ad, T.C. kimlik no, doğum tarihi istenmez.</p>':
    '<p><button type="button" class="lnk" id="khUnut">Şifremi unuttum</button></p>')+
   '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button type="button" class="b1" id="khGo">'+(sek==="kayit"?"Üye ol":"Giriş yap")+'</button><button type="button" class="b2" id="khIptal">Vazgeç</button></div><div class="ms" aria-live="polite"></div>');
  var bs=k.querySelectorAll(".sek button");for(var i=0;i<bs.length;i++)bs[i].onclick=function(){girisEkrani(this.getAttribute("data-s"))};
  q(k,"#khIptal").onclick=kapat;
+ q(k,"#khGoster").onchange=function(){q(k,"#khS").type=this.checked?"text":"password"};
  var go=q(k,"#khGo");
  if(sek==="kayit"){var r1=q(k,"#khR1"),r2=q(k,"#khR2");go.disabled=true;var gunc=function(){go.disabled=!(r1.checked&&r2.checked)};r1.onchange=gunc;r2.onchange=gunc}
  else q(k,"#khUnut").onclick=function(){unuttum(q(k,"#khE").value)};
  function gonderForm(){
   var e=q(k,"#khE").value.trim(),s=q(k,"#khS").value;
   if(!e||!s){msg(k,"E-posta ve şifre yaz.","h");return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){msg(k,"E-posta adresi eksik görünüyor.","h");return}
+  if(sek==="kayit"&&s.length<8){msg(k,"Şifre en az 8 karakter olmalı.","h");return}
   go.disabled=true;msg(k,"Bekleniyor...");
   var g={eposta:e,sifre:s};if(sek==="kayit"){g.riza1=q(k,"#khR1").checked;g.riza2=q(k,"#khR2").checked}
   api(sek==="kayit"?"/kayit":"/giris","POST",g).then(function(j){
