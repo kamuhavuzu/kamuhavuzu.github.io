@@ -33,15 +33,15 @@ assert.match(account, /["']k_aday_ek["']/,
 
 
 const notify = fs.readFileSync("bildirim.js", "utf8");
-assert.match(notify, /function egitimProfilden[\\s\\S]*k_quick_edu[\\s\\S]*k_egitim/,
+assert.match(notify, /function egitimProfilden[\s\\S]*k_quick_edu[\s\\S]*k_egitim/,
   "Bildirim eğitim düzeyini önce ortak profilden okumalı");
-assert.match(notify, /function bolumProfilden[\\s\\S]*k_quick_dept[\\s\\S]*k_bolum/,
+assert.match(notify, /function bolumProfilden[\s\\S]*k_quick_dept[\s\\S]*k_bolum/,
   "Bildirim bölüm bilgisini ortak profilden okumalı");
-assert.match(notify, /function puan\\(\\)[\\s\\S]*k_quick_score[\\s\\S]*k_puan/,
+assert.match(notify, /function puan\(\)[\s\\S]*k_quick_score[\s\\S]*k_puan/,
   "Bildirim KPSS puanını ortak profilden öncelikli okumalı");
-assert.match(notify, /g\\.bolum=bolumProfilden\\(\\)/,
+assert.match(notify, /g\.bolum=bolumProfilden\(\)/,
   "Bölüm bilgisi push aboneliği payload'ına eklenmeli");
-assert.match(notify, /window\\.khSenkron=function\\(\\)[\\s\\S]*egitimProfilden[\\s\\S]*ciz\\(\\)/,
+assert.match(notify, /window\.khSenkron=function\(\)[\s\\S]*egitimProfilden[\s\\S]*ciz\(\)/,
   "Profil güncellenince açık bildirim ayarları yeniden çizilmeli");
 
 console.log("Site yapılandırma ve profil senkronizasyon kontrolleri başarılı.");
