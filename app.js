@@ -725,9 +725,9 @@ function ilanDurumlariniAyir(liste){
 function analitikCiz(){
  const el=$("krAnalytics");if(!el)return;
  const {acik}=ilanDurumlariniAyir(tum);
- const groups=[["Eğitim düzeyi",i=>i.egitimler[0]||i.education_level||"Belirtilmemiş"],["Kurum türü",i=>i.tur||"Diğer"],["Şehir",i=>i.city||"Belirtilmemiş"]];
+ const groups=[["Eğitim düzeyi (bir ilan birkaç düzeyde sayılabilir)",i=>i.egitimler.length?[...new Set(i.egitimler)]:[i.education_level||"Belirtilmemiş"]],["Kurum türü",i=>i.tur||"Diğer"],["Şehir",i=>i.city||"Belirtilmemiş"]];
  el.innerHTML='<div class="kr-analytics-grid">'+groups.map(([title,fn])=>{
-  const counts={};acik.forEach(i=>{const k=fn(i);counts[k]=(counts[k]||0)+1});
+  const counts={};acik.forEach(i=>{[].concat(fn(i)).forEach(k=>counts[k]=(counts[k]||0)+1)});
   const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,6),max=Math.max(1,...top.map(x=>x[1]));
   return '<section><h3>'+title+'</h3>'+top.map(([k,v])=>'<div class="kr-bar-row"><div><div>'+esc(k)+'</div><div class="kr-bar-track"><div class="kr-bar-fill" style="width:'+(v/max*100)+'%"></div></div></div><b>'+v+'</b></div>').join('')+'</section>';
  }).join('')+'</div>';

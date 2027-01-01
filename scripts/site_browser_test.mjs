@@ -201,6 +201,7 @@ try {
   assert.equal(await all.locator("#zilHepsi").isDisabled(), !unread, "mark-all is only enabled with unread items");
   if (unread) { await all.locator("#zilHepsi").click(); assert.equal(await all.locator("#zilHepsi").isDisabled(), true); }
   assert.deepEqual(listErrors, [], "notification errors: " + listErrors[0]);
+  assert.ok(!(await all.locator("#sss").innerText()).includes("İncele"), "help text must not name a button that does not exist");
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

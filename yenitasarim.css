@@ -196,6 +196,7 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 .kr-yeni #zilAyar .kh-sw{position:relative}
 .kr-yeni #zilAyar .kh-sw::after{content:"";position:absolute;inset:-7px -6px}
 .kr-yeni #zilAyar button:not(.kh-sw){min-height:44px}
+footer nav a,footer .yasal a{display:inline-block;padding:4px 0}
 .kr-yeni .zil-bas b{color:var(--yazi)!important}
 .kr-yeni .zil-bas button{color:var(--soluk)!important}
 .kr-yeni .zil-sek{background:var(--bg)!important;border-bottom:1px solid var(--cizgi)!important}
