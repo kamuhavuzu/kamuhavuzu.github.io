@@ -952,7 +952,7 @@ function sekmeCiz(d,bugun){
   const T=[['hepsi','Açık ilanlar'],['yakin','⏳ Yakında açılacak'],['uygun','✅ Bana uygun'],['sartsiz','🆓 KPSS şartı görünmüyor'],['son','⏰ Son 5 gün'],['yeni7','🆕 Son 7 günde'],['tarihsiz','⚠️ Son tarihi belirsiz'],['arsiv','Arşiv']];
   $('sekmeler').innerHTML=T.map(([k,a])=>{
     const n=k==='arsiv'?((a)=>tum.filter(i=>uygun(i,a)&&sekmeGecer(i,a,bugun,k)).length)({...d,bitmis:true}):tum.filter(i=>uygun(i,d)&&sekmeGecer(i,d,bugun,k)).length;
-    const kutu={tarihsiz:'sBelirsiz',yakin:'sYakin',yeni7:'sYeni7',arsiv:'sArsiv'}[k];if(kutu)$(kutu).textContent=n;
+    const kutu={hepsi:'sAcik',son:'sBugun',tarihsiz:'sBelirsiz',yakin:'sYakin',yeni7:'sYeni7',arsiv:'sArsiv'}[k];if(kutu)$(kutu).textContent=n;
     return `<button type="button" class="sekme ${sekme===k?'aktif':''}" data-sekme="${k}">${a}<b>${k==='uygun'&&!(d.puan>0)?'?':n}</b></button>`}).join('');
 }
 function yeniAnahtar(i){
@@ -1006,17 +1006,11 @@ function cipSayilari(){cipCiz()}
 
 function istatistik(){
   const bugun=new Date();bugun.setHours(0,0,0,0);
-  const {acik,tarihsiz}=ilanDurumlariniAyir(tum);
-  $('sAcik').textContent=acik.length;
-  $('sBelirsiz').textContent=tarihsiz.length;
+  const {acik}=ilanDurumlariniAyir(tum);
   const kont=acik.reduce((t,i)=>t+(parseInt(i.quota)||0),0);
   $('sKontenjan').textContent=kont.toLocaleString('tr-TR');
   $('sKontenjan').parentNode.style.display=kont>0?'':'none';   // kontenjan verisi yoksa kutuyu gizle
   $('sKurum').textContent=new Set(acik.map(i=>i.institution)).size;
-  $('sBugun').textContent=acik.filter(i=>i.kalan!==null&&i.kalan<=1).length;
-  $('sYakin').textContent=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&!i.akademik&&i.bas&&i.bas>bugun).length;
-  $('sYeni7').textContent=tum.filter(i=>!i.iptal&&i.durum!=='arsiv'&&!i.akademik&&basladiMi(i,bugun)&&(i.kalan===null||i.kalan>=0)&&yeniAnahtar(i)[0]>=bugunGun()-7).length;
-  $('sArsiv').textContent=tum.filter(i=>!i.iptal&&(i.durum==='arsiv'||(i.kalan!==null&&i.kalan<0))).length;
   analitikCiz();
 }
 
@@ -1193,6 +1187,7 @@ function sekmeAc(k){sekme=k;$('fBitmis').checked=k==='arsiv';yenidenCiz();ilanla
 $('liste').addEventListener('click',e=>{const b=e.target.closest('[data-ara-sekme]');if(b)sekmeAc(b.dataset.araSekme)});
 $('sekmeler').addEventListener('click',e=>{const b=e.target.closest('.sekme');if(b)sekmeAc(b.dataset.sekme)});
 document.querySelectorAll('.sayac[data-sekme]').forEach(x=>x.addEventListener('click',()=>sekmeAc(x.dataset.sekme)));
+document.querySelectorAll('.sayac[role=button]').forEach(x=>x.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();x.click()}}));
 document.querySelectorAll('.sayac[data-arsiv]').forEach(x=>x.addEventListener('click',()=>{
   $('fBitmis').checked=true; sekme='arsiv'; kaydet(); yenidenCiz(); ilanlaraKaydir();
 }));
@@ -1204,7 +1199,7 @@ $('btnDaha').addEventListener('click',()=>{gorunen+=SAYFA;listele()});
 $('aktifBar').addEventListener('click',e=>{if(e.target.id==='btnHepsiniKaldir')$('btnTemizle').click()});
 $('btnTemizle').addEventListener('click',()=>{$('krQuickReset').click();$('q').value='';$('fBolumYaz').value='';$('fBelge').value='';$('fEgitim').value='';bolumDoldur();$('fTur').value='P3';$('fPuan').value='';$('fYas').value='';$('fEhliyet').value='';$('fSira').value='uygun';sekme='hepsi';$('fSehir').value='Tümü';$('fKurum').value='Tümü';$('fCalisma').value='';$('fKaynak').value='Tümü';$('fAkademik').checked=true;$('fBitmis').checked=false;$('fListe').checked=true;cip.clear();durumFiltre='hepsi';kaydet();yenidenCiz()});
 $('cipler').addEventListener('click',e=>{const b=e.target.closest('.cip');if(!b)return;const k=b.dataset.cip;
-  if(EG[k]){$('fEgitim').value=$('fEgitim').value===EG[k]?'':EG[k];bolumDoldur();otoTur();kaydet()}
+  if(EG[k]){$('fEgitim').value=$('fEgitim').value===EG[k]?'':EG[k];if($('krQuickEdu'))$('krQuickEdu').value=$('fEgitim').value;bolumDoldur();otoTur();kaydet()}
   else{cip.has(k)?cip.delete(k):cip.add(k);kaydet()} yenidenCiz()});
 $('durumAlani').addEventListener('click',e=>{const b=e.target.closest('.durum-btn');if(!b)return;durumFiltre=b.dataset.durum;yenidenCiz()});
 $('iller').addEventListener('click',e=>{const b=e.target.closest('.il');if(!b)return;$('fSehir').value=b.dataset.il;kaydet();yenidenCiz();window.scrollTo({top:$('ilanlar').offsetTop,behavior:'smooth'})});

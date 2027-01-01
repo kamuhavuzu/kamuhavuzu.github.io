@@ -52,6 +52,12 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 3: sayaçlar ve çipler
+  for (const [box, tab] of [["sAcik", "hepsi"], ["sBugun", "son"]]) {
+    assert.equal(await page.locator("#" + box).innerText(), await page.locator(`#sekmeler [data-sekme=${tab}] b`).innerText(),
+      box + " counter must match its tab");
+  }
+
   // Bölüm 2: arama ve indir
   await page.fill("#q", "hemşire");
   await page.waitForFunction(() => /^[1-9]/.test(document.querySelector("#sekmeler")?.textContent.match(/Açık ilanlar\s*(\d+)|Yakında açılacak\s*(\d+)|Arşiv\s*(\d+)/)?.slice(1).find(Boolean) || "")

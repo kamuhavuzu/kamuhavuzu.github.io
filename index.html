@@ -857,7 +857,7 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","inLanguage":"tr","description":"Kamu personel alım ilanları tek yerde: eğitim, KPSS puanı ve şehre göre süzülebilir."},{"@type":"Organization","name":"KamuHavuzu","url":"https://kamuhavuzu.github.io/","logo":"https://kamuhavuzu.github.io/1798460822609.png","sameAs":["https://www.instagram.com/oneynsemre","https://www.tiktok.com/@oneynsemre","https://www.youtube.com/@KAMUHAVUZU"]}]}</script>
-<link rel="stylesheet" href="yenitasarim.css?v=8">
+<link rel="stylesheet" href="yenitasarim.css?v=9">
 
 <style id="kh-single-filter-trigger">
 /* Tek giriş düğmesi: masaüstü ve mobilde bütün profil + ilan şartları aynı panelde açılır. */
@@ -932,14 +932,14 @@ header.ust .menu-katalog .menu .kh-menu-social{grid-column:1/-1;display:flex;jus
 <main class="kap kr-main" id="ilanlar">
   <section class="kh-ozet" id="khOzet" aria-label="Benim özetim" hidden></section>
     <div class="kr-stats">
-    <div class="sayac kr-stat-primary"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
-    <div class="sayac kr-stat kr-stat-unknown kr-stat-link" data-sekme="tarihsiz" title="Son tarihi belirtilmeyen ilanları göster"><b id="sBelirsiz">0</b><span>son tarihi belirsiz</span></div>
+    <div class="sayac kr-stat-primary kr-stat-link" data-sekme="hepsi" role="button" tabindex="0" title="Açık ilanları göster"><b id="sAcik">0</b><span>başvurusu açık ilan</span></div>
+    <div class="sayac kr-stat kr-stat-link kr-stat-deadline" data-sekme="son" role="button" tabindex="0" title="Son başvurusu yaklaşan ilanlar"><b id="sBugun">0</b><span>5 gün içinde bitiyor</span></div>
+    <div class="sayac kr-stat kr-stat-link " data-sekme="yeni7" role="button" tabindex="0" title="Son 7 günde eklenen ilanlar"><b id="sYeni7">0</b><span>yeni eklenen</span></div>
+    <div class="sayac kr-stat kr-stat-link " data-sekme="yakin" role="button" tabindex="0" title="Başvurusu henüz başlamamış ilanlar"><b id="sYakin">0</b><span>yakında açılacak</span></div>
+    <div class="sayac kr-stat kr-stat-link kr-stat-unknown" data-sekme="tarihsiz" role="button" tabindex="0" title="Son tarihi belirtilmeyen ilanları göster"><b id="sBelirsiz">0</b><span>son tarihi belirsiz</span></div>
+    <div class="sayac kr-stat kr-stat-link " data-arsiv="1" role="button" tabindex="0" title="Arşiv ilanlarını göster"><b id="sArsiv">0</b><span>arşiv</span></div>
     <div class="sayac kr-stat kr-stat-kontenjan"><b id="sKontenjan">0</b><span>toplam kontenjan</span></div>
     <div class="sayac kr-stat kr-stat-kurum"><b id="sKurum">0</b><span>kurum</span></div>
-    <div class="sayac kr-stat kr-stat-deadline kr-stat-link" data-sekme="son" title="Son başvurusu yaklaşan ilanlar"><b id="sBugun">0</b><span>bugün / yarın bitiyor</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-sekme="yakin" title="Başvurusu henüz başlamamış ilanlar"><b id="sYakin">0</b><span>yakında açılacak</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-sekme="yeni7" title="Son 7 günde eklenen ilanlar"><b id="sYeni7">0</b><span>yeni eklenen</span></div>
-    <div class="sayac kr-stat kr-stat-link" data-arsiv="1" title="Arşiv ilanlarını göster"><b id="sArsiv">0</b><span>arşiv</span></div>
     <div class="kr-live" id="canli">İlan verileri yükleniyor…</div>
   </div>
 
