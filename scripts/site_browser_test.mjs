@@ -52,6 +52,18 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 2: arama ve indir
+  await page.fill("#q", "hemşire");
+  await page.waitForFunction(() => /^[1-9]/.test(document.querySelector("#sekmeler")?.textContent.match(/Açık ilanlar\s*(\d+)|Yakında açılacak\s*(\d+)|Arşiv\s*(\d+)/)?.slice(1).find(Boolean) || "")
+    || document.querySelectorAll("#liste .ilan, #liste [data-ara-sekme]").length > 0, null, { timeout: 5000 });
+  await page.fill("#q", "qqqqzzz");
+  await page.waitForFunction(() => document.querySelectorAll("#liste .ilan").length === 0, null, { timeout: 5000 });
+  await page.fill("#q", "");
+  await page.waitForFunction(() => document.querySelectorAll("#liste .ilan").length > 0, null, { timeout: 5000 });
+  await page.locator("#khIndirAna").click();
+  await page.locator("#khKur button").click();
+  assert.equal(await page.locator("#khKur").count(), 0, "install help should close");
+
   // Bölüm 1: üst çubuk ve menü
   await page.locator("details.menu-katalog > summary").click();
   await page.keyboard.press("Escape");

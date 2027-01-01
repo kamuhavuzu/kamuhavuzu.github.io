@@ -657,3 +657,13 @@ header.ust .menu-katalog .menu .kh-menu-social svg{width:22px;height:22px}
 @media(prefers-color-scheme:dark){:root:not([data-tema="acik"]) header.ust .menu-katalog .menu .menu-baslik{color:#cfe0db}}
 @media(min-width:700px){header.ust details.menu-katalog .menu{width:540px!important;max-width:calc(100vw - 32px)!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;max-height:calc(100vh - 110px)!important;overflow-y:auto!important}
 header.ust .menu-katalog .menu>#krInstallApp,header.ust .menu-katalog .menu>#mnHesap{grid-column:span 1}}
+
+/* 31.12.2026 bölüm 2: arama ve indir */
+html.uyg .kr-yeni .hero.kr-hero{padding:12px 14px 14px!important}
+.kh-ara-diger{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.kh-ara-diger .cip{min-height:44px}
+.kh-kur{position:fixed;inset:0;z-index:2147481000;background:rgba(10,20,35,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.kh-kur>div{background:var(--kart,#fff);color:var(--yazi,#13233a);border-radius:18px;padding:20px;max-width:360px;width:100%;box-shadow:0 18px 48px rgba(0,0,0,.3)}
+.kh-kur h3{margin:0 0 10px;font-size:18px}
+.kh-kur ol{margin:0 0 16px;padding-left:20px;line-height:1.9}
+.kh-kur button{width:100%;min-height:44px}

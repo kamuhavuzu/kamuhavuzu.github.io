@@ -160,7 +160,7 @@ function hazirla(i,bugun){
   const ehlSinif=(metin.match(/\b([A-E]\d?) SINIFI SURUCU/)||[])[1]||'';
   const yds=/\bYDS\b|\bKPDS\b|YABANCI DIL (?:SINAV|PUAN|BELGE)/.test(metin);
   const deney=/(?:\d+|BIR|IKI|UC|DORT|BES) *(?:\(\d+\))? *YIL[^.]{0,60}(?:DENEYIM|TECRUBE|CALISMIS)|DENEYIM SAHIBI|FIILEN[^.]{0,30}CALISMIS/.test(metin);
-  return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')+' '+kisaltmaEk(i.institution)),fark:0,durum:'notr'};
+  return {...i,alesAkd,yasMax,ehlZorunlu,ehlSinif,yds,deney,metinN:' '+metin,puanlar,egitimler,siralama,minP,pk,bitis,bas:bas_,kalan,tur:kurumTuru(i),kaynak:i.source_name||'ilan.gov.tr',kpssVar,aranan:norm((i.institution||'')+' '+(i.title||'')+' '+(i.city||'')+' '+(i.department||'')+' '+((i.ai&&Array.isArray(i.ai.pozisyonlar))?i.ai.pozisyonlar.map(p=>[p&&p.unvan,p&&p.bolumler].flat().join(' ')).join(' '):'')+' '+kisaltmaEk(i.institution)),fark:0,durum:'notr'};
 }
 /* Taban puanı ilanda yazmayanlar için: aynı kurumun / aynı türdeki kurumların geçmiş ilanlarından emsal puan (tahmini). */
 let emsalAcik=(()=>{try{return localStorage.getItem('k_emsal')!=='0'}catch(e){return true}})();
@@ -900,6 +900,11 @@ function listeleIc(){
   if(sekme==='sartsiz')$('ozet').textContent+=' · İlan metninde KPSS geçmeyen ilanlar. Başvurmadan önce resmî ilandan şartları doğrula.';
   $('liste').innerHTML=sonuc.length?sonuc.slice(0,gorunen).map(kart).join(''):
     `<div class="bos" style="grid-column:1/-1">${sekme==='uygun'&&!(d.puan>0)?'"Bana uygun" listesi için soldan (telefonda ⚙ Filtreleri aç) eğitim durumunu ve KPSS puanını gir.':cip.has('fav')&&!favoriler.size?'Henüz favorin yok. Bir ilandaki ☆ simgesine dokunarak ekleyebilirsin.':tum.length?'Bu filtrelere uygun ilan yok. Şehri veya eğitimi "Hepsi" yapıp ya da filtreleri temizleyip tekrar dene.':'Henüz ilan yok. Aşağıdaki "Veri kaynakları" bölümünde hangi kaynağın hata verdiğini görebilirsin.'}</div>`;
+  if(!sonuc.length&&d.q){
+    const diger=[['hepsi','Açık ilanlar'],['yakin','Yakında açılacak'],['arsiv','Arşiv']].filter(([k])=>k!==sekme)
+      .map(([k,ad])=>{const x=k==='arsiv'?{...d,bitmis:true}:d;return [k,ad,tum.filter(i=>uygun(i,x)&&sekmeGecer(i,x,bugun,k)).length]}).filter(y=>y[2]);
+    if(diger.length) $('liste').innerHTML='<div class="bos" style="grid-column:1/-1">Bu aramada bu sekmede ilan yok. Şurada var:<div class="kh-ara-diger">'+diger.map(([k,ad,n])=>`<button type="button" class="cip" data-ara-sekme="${k}">${ad} (${n})</button>`).join('')+'</div></div>';
+  }
   karsilastirmaCubugu();
   $('btnDaha').style.display=sonuc.length>gorunen?'block':'none';
   $('btnDaha').textContent=`Daha fazla göster (${sonuc.length-gorunen} ilan daha)`;
@@ -1185,6 +1190,7 @@ $('fPuan').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fYas').addEventListener('input',()=>{kaydet();yenidenCiz()});
 $('fEhliyet').addEventListener('change',()=>{kaydet();yenidenCiz()});
 function sekmeAc(k){sekme=k;$('fBitmis').checked=k==='arsiv';yenidenCiz();ilanlaraKaydir()}
+$('liste').addEventListener('click',e=>{const b=e.target.closest('[data-ara-sekme]');if(b)sekmeAc(b.dataset.araSekme)});
 $('sekmeler').addEventListener('click',e=>{const b=e.target.closest('.sekme');if(b)sekmeAc(b.dataset.sekme)});
 document.querySelectorAll('.sayac[data-sekme]').forEach(x=>x.addEventListener('click',()=>sekmeAc(x.dataset.sekme)));
 document.querySelectorAll('.sayac[data-arsiv]').forEach(x=>x.addEventListener('click',()=>{
@@ -1443,13 +1449,21 @@ $('btnTema').addEventListener('click',()=>{const r=document.documentElement,k=ma
 /* ---------- uygulama kurulumu ve bağlantı durumu ---------- */
 let krInstallPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();krInstallPrompt=e});
+function khKurulumAnlat(){
+  const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),d=document.createElement('div');
+  d.className='kh-kur';d.id='khKur';
+  d.innerHTML='<div role="dialog" aria-modal="true" aria-labelledby="khKurB"><h3 id="khKurB">📲 Telefona ekle</h3><ol>'+(ios?'<li>Siteyi <b>Safari</b>’de aç.</li><li>Alttaki <b>Paylaş</b> düğmesine dokun.</li><li><b>Ana Ekrana Ekle</b>’yi seç.</li>':'<li>Siteyi <b>Chrome</b>’da aç.</li><li>Sağ üstteki <b>⋮</b> menüsüne dokun.</li><li><b>Uygulamayı yükle</b> veya <b>Ana ekrana ekle</b>’yi seç.</li>')+'</ol><button type="button" class="btn-tamam">Tamam</button></div>';
+  const kapat=()=>{d.remove();document.removeEventListener('keydown',esc_)},esc_=e=>{if(e.key==='Escape')kapat()};
+  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('button'))kapat()});
+  document.addEventListener('keydown',esc_);document.body.appendChild(d);d.querySelector('button').focus();
+}
 /* Kurulum yalnızca "Ana ekrana ekle" ile: tarayıcı izin veriyorsa doğrudan kurar, vermiyorsa adımı anlatır. */
 (function(){
   const kurulu=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true||/^android-app:/.test(document.referrer);
   document.querySelectorAll('.kh-indir').forEach(btn=>{
     if(kurulu){btn.hidden=true;return}
     btn.addEventListener('click',async()=>{
-      if(!krInstallPrompt){alert(/iPhone|iPad|iPod/i.test(navigator.userAgent)?'Safari’de Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun.':'Tarayıcı menüsünü (⋮) aç, “Uygulamayı yükle” veya “Ana ekrana ekle”ye dokun.');return}
+      if(!krInstallPrompt){khKurulumAnlat();return}
       krInstallPrompt.prompt();await krInstallPrompt.userChoice;krInstallPrompt=null;
     });
   });
