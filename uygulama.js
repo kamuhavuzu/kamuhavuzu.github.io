@@ -150,13 +150,20 @@ function kur(){
  if(sek&&sek.parentNode)sek.parentNode.insertBefore(fBar,sek);
  function fKaydet(){try{ls.setItem(FK,JSON.stringify(F))}catch(e){}}
  function fCiz(){
-  var A=typeof tum!=="undefined"?tum.filter(function(i){return !i.iptal&&(i.kalan===null||i.kalan===undefined||i.kalan>=0)}):[];
-  function n(k){return A.filter(function(i){return bsek(i).indexOf(k)>=0}).length}
-  var sn=A.filter(sonucMu).length;
+  /* Her sayı, o düğmeye basınca "Açık ilanlar"da listelenecek ilan sayısıdır (listeyle aynı süzgeç). */
+  var hazir=typeof tum!=="undefined"&&tum.length&&typeof uygun==="function"&&typeof sekmeGecer==="function";
+  function say(gecici){
+   if(!hazir)return 0;
+   var eski=F;F=gecici;
+   try{var dd=durum(),bg=new Date();bg.setHours(0,0,0,0);return tum.filter(function(i){return uygun(i,dd)&&sekmeGecer(i,dd,bg,"hepsi")}).length}
+   finally{F=eski}
+  }
+  function n(k){return say({b:[k],s:F.s})}
+  var sn=say({b:F.b,s:true});
   var T=[["online","💻 Online"],["sahsen","🏢 Şahsen / elden"],["eposta","✉️ E-posta"]];
   fBar.innerHTML='<div class="uyg-fe">Başvuru şekli</div><div class="uyg-fc">'+T.map(function(t){
-   return '<button type="button" class="uyg-ch'+(F.b.indexOf(t[0])>=0?" on":"")+'" data-b="'+t[0]+'">'+t[1]+(A.length?' <b>'+n(t[0])+'</b>':'')+'</button>'
-  }).join("")+'<button type="button" class="uyg-ch uyg-ch-s'+(F.s?" on":"")+'" data-s="1">📢 Açıklanan sonuçlar'+(A.length?' <b>'+sn+'</b>':'')+'</button></div>';
+   return '<button type="button" class="uyg-ch'+(F.b.indexOf(t[0])>=0?" on":"")+'" data-b="'+t[0]+'">'+t[1]+(hazir?' <b>'+n(t[0])+'</b>':'')+'</button>'
+  }).join("")+'<button type="button" class="uyg-ch uyg-ch-s'+(F.s?" on":"")+'" data-s="1">📢 Açıklanan sonuçlar'+(hazir?' <b>'+sn+'</b>':'')+'</button></div>';
  }
  fBar.addEventListener("click",function(e){
   var b=e.target.closest("button");if(!b)return;
