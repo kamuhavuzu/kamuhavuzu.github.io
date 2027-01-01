@@ -53,3 +53,6 @@ box.addEventListener("click",function(e){var b=e.target.closest("[data-kh-item]"
 fetch("data/kilavuz-2026-2.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("catalog");return r.json()}).then(build).then(render).catch(function(){box.innerHTML='<p class="soluk">ÖSYM bölüm ve koşul kataloğu yüklenemedi. Ana tercih ekranındaki bölüm listesi ve kılavuz bağlantılarını kullan.</p>'});
 var params=new URLSearchParams(location.search),prefill=params.get("ara");if(prefill){input.value=prefill;setTimeout(render,300)}
 })();
+
+/* Dönem uyarısı yalnızca yazıldığı kılavuz için geçerlidir; robot yeni döneme geçince gizlenir. */
+(function(){var u=document.getElementById("khDonem"),n=0;if(!u)return;var t=setInterval(function(){var d=window.KPSS_DATA_CACHE;if(d&&d.period){if(d.period!==u.dataset.period)u.hidden=true;clearInterval(t)}else if(++n>60)clearInterval(t)},500)})();
