@@ -187,6 +187,15 @@ body.kr-yeni{background:var(--bg)!important;color:var(--yazi)!important;letter-s
 /* Bildirim, ilan detaylari ve belge secici: ana arayuzle ayni tasarim dili */
 .kr-yeni .zil-panel{background:var(--kart)!important;color:var(--yazi)!important;border:1px solid var(--cizgi)!important;border-radius:16px!important;box-shadow:0 20px 55px rgba(15,45,40,.18)!important}
 .kr-yeni .zil-bas{background:var(--kart)!important;border-color:var(--cizgi)!important}
+.kr-yeni .zil-bas button{min-height:44px}
+.kr-yeni .zil-bas button#zilKapat{min-width:44px}
+.kr-yeni .zil-bas button:disabled{opacity:.45;cursor:default;text-decoration:none}
+.kr-yeni button.zil-daha{display:block;width:100%;min-height:44px;background:none;border:0;text-align:left;font:inherit;font-size:13px;font-weight:700;color:#176e64;cursor:pointer;padding:0 4px}
+:root[data-tema="koyu"] .kr-yeni button.zil-daha{color:#7fd8c0}
+@media (prefers-color-scheme:dark){:root:not([data-tema="acik"]) .kr-yeni button.zil-daha{color:#7fd8c0}}
+.kr-yeni #zilAyar .kh-sw{position:relative}
+.kr-yeni #zilAyar .kh-sw::after{content:"";position:absolute;inset:-7px -6px}
+.kr-yeni #zilAyar button:not(.kh-sw){min-height:44px}
 .kr-yeni .zil-bas b{color:var(--yazi)!important}
 .kr-yeni .zil-bas button{color:var(--soluk)!important}
 .kr-yeni .zil-sek{background:var(--bg)!important;border-bottom:1px solid var(--cizgi)!important}

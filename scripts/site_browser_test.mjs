@@ -194,6 +194,13 @@ try {
   }
   assert.equal(await all.locator("#liste .ilan").count(), total, "every listing should be reachable");
   assert.deepEqual(listErrors, [], "listing render errors: " + listErrors[0]);
+  await all.locator("#btnZil").click();
+  await all.locator("#zilSekGelen").click();
+  assert.ok((await all.locator("#zilKapat").boundingBox()).height >= 44, "notification close button must be 44px");
+  const unread = await all.locator("#zilSayi").isVisible();
+  assert.equal(await all.locator("#zilHepsi").isDisabled(), !unread, "mark-all is only enabled with unread items");
+  if (unread) { await all.locator("#zilHepsi").click(); assert.equal(await all.locator("#zilHepsi").isDisabled(), true); }
+  assert.deepEqual(listErrors, [], "notification errors: " + listErrors[0]);
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

@@ -1390,12 +1390,12 @@ function zilIlanSatir(i){
 }
 function zilCiz(){
  const L=bildirimGorunur(), sayi=L.filter(b=>!bildirimOkundu(b)).length;
- const s=$('zilSayi'); s.hidden=!sayi; s.textContent=sayi>9?'9+':String(sayi);
+ const s=$('zilSayi'); $('zilHepsi').disabled=!sayi; s.hidden=!sayi; s.textContent=sayi>9?'9+':String(sayi);
  $('btnZil').setAttribute('aria-label',sayi?'Bildirimler, '+sayi+' okunmamış':'Bildirimler');
  if($('zilPanel').hidden) return;
  $('zilListe').innerHTML=L.length?L.slice(0,30).map(b=>{
   const ok=bildirimOkundu(b), ils=bildirimIlanlari(b);
-  const alt=ils.length>1?'<div class="zil-ilanlar">'+ils.slice(0,4).map(i=>'<button type="button" class="zil-ilan'+(gorulen.has(String(i.id))?' okundu':'')+'" data-zil-ilan="'+esc(i.id)+'">'+zilIlanSatir(i)+'</button>').join('')+(ils.length>4?'<span class="zil-daha">+'+(ils.length-4)+' ilan daha</span>':'')+'</div>':'';
+  const alt=ils.length>1?'<div class="zil-ilanlar">'+ils.slice(0,4).map(i=>'<button type="button" class="zil-ilan'+(gorulen.has(String(i.id))?' okundu':'')+'" data-zil-ilan="'+esc(i.id)+'">'+zilIlanSatir(i)+'</button>').join('')+(b.sekme?'<button type="button" class="zil-daha" data-zil-ac="'+esc(b.id)+'">Tümünü listede gör →</button>':(ils.length>4?'<span class="zil-daha">+'+(ils.length-4)+' ilan daha</span>':''))+'</div>':'';
   return '<div class="zil-oge '+(ok?'okundu':'yeni')+'"><button type="button" class="zil-ana" data-zil-ac="'+esc(b.id)+'"><span class="zil-nokta"></span><span class="zil-metin"><b>'+esc(b.baslik)+'</b><span>'+esc(b.govde)+'</span><small>'+esc(zilZaman(b.t))+'</small></span></button>'+alt+'</div>';
  }).join(''):'<div class="zil-bos">Henüz bildirim yok. Yeni ilanlar ve son gün hatırlatmaları burada da görünür.</div>';
 }
