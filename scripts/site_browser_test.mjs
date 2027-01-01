@@ -81,6 +81,15 @@ try {
   assert.equal(await page.locator("#khS").getAttribute("type"), "text");
   await page.keyboard.press("Escape");
 
+  // Bölüm 10: takip edilen ilan panelden açılır
+  await page.locator("#liste article.ilan h3").first().click();
+  await page.locator("#khTrackStatus").selectOption("plan");
+  await page.keyboard.press("Escape");
+  await page.locator("#khTrackList [data-kh-open]").first().click();
+  assert.equal(await page.locator("#modal").isVisible(), true, "tracked listing should open");
+  await page.locator("#khTrackStatus").selectOption("");
+  await page.keyboard.press("Escape");
+
   // Bölüm 5: ilan kartı
   const firstCard = page.locator("#liste article.ilan").first();
   await firstCard.focus();

@@ -716,3 +716,9 @@ html.uyg:not([data-gor="ilan"]) .kr-compare-dock{display:none!important}
 .kr-compare-dock button{min-height:44px}
 .kr-compare-dock button:disabled{opacity:.5}
 body:has(.kr-compare-dock) .kr-main{padding-bottom:90px}
+
+/* 01.01.2027 bölüm 10: başvurularım */
+.kh-track-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kh-track-controls select{flex-basis:100%;min-height:44px}
+.kh-track-controls button{min-height:44px;flex:1}
+.kh-track-open{border:0;border-radius:10px;background:#177a6f;color:#fff;font-weight:800;cursor:pointer}
