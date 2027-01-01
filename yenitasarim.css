@@ -672,3 +672,12 @@ html.uyg .kr-yeni .hero.kr-hero{padding:12px 14px 14px!important}
 .kr-stat-link{cursor:pointer}
 .kr-stat-link:focus-visible{outline:3px solid #187f75;outline-offset:-3px}
 .cipler .cip{min-height:40px}
+
+/* 01.01.2027 bölüm 5: ilan kartı alt satırı ve favori */
+article.ilan .alt{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+article.ilan .alt>div:first-child{grid-column:1/-1}
+article.ilan .alt>button,article.ilan .alt>.detay{display:flex!important;flex-direction:row!important;align-items:center;justify-content:center;gap:4px;min-height:44px!important;margin:0!important;padding:6px 4px!important;white-space:nowrap;font-size:13px!important;border-radius:11px!important}
+article.ilan .alt>.detay{background:#177a6f;color:#fff!important;font-weight:800}
+article.ilan .fav{color:#8a9a97!important;min-width:44px;min-height:44px}
+article.ilan .fav.acik{color:#f5a400!important}
+:root[data-tema="koyu"] article.ilan .rozet.r-yesil,:root[data-tema="koyu"] article.ilan .rozet.r-resmi{color:#7fe0b0!important}

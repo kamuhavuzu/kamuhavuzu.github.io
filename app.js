@@ -629,7 +629,7 @@ function kart(i,idx){
   else if(i.kpssVar===false) rz.push('<span class="rozet r-yesil">KPSS şartı görünmüyor</span>');
   if(i.egitimler.length) rz.push(`<span class="rozet">🎓 ${esc(i.egitimler.join(' / '))}</span>`);
   else if(i.education_level) rz.push(`<span class="rozet">${esc(i.education_level)}</span>`);
-  rz.push(`<span class="rozet">${esc(i.employment_type||'Diğer')}</span>`);
+  if(i.employment_type&&i.employment_type!=='Diğer') rz.push(`<span class="rozet">${esc(i.employment_type)}</span>`);
   if(i.bas&&i.bas>new Date()) rz.push(`<span class="rozet r-mavi">📅 ${gunFmt(i.bas)} başlıyor</span>`);
   rz.push(kaynakDurumRozeti(i));
   const profilSkor=profilUyumu(i,durum());
@@ -640,7 +640,7 @@ function kart(i,idx){
   return `<article class="ilan ${i.durum}${gorulen.has(String(i.id))?' gorulmus':''}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(idx,12)*30}ms">
    <div class="kurum-satir">${avatarHtml(i)}
      <div><div class="kurum-ad">${esc(i.institution)}</div><div class="sehir">${esc(i.city||'Şehir belirtilmemiş')} · ${esc(i.tur)}</div></div>
-     <button class="fav ${f?'acik':''}" data-fav="${esc(i.id)}" title="Favori">${f?'★':'☆'}</button></div>
+     <button class="fav ${f?'acik':''}" data-fav="${esc(i.id)}" title="Favori" aria-label="Favorilere ekle" aria-pressed="${f}">${f?'★':'☆'}</button></div>
    <h3 class="baslik">${esc(i.title)}${i.bas&&i.bas>new Date()?' <span class="yakin-et">⏳ Yakında açılacak</span>':''}</h3>
    <div class="rozetler">${rz.filter(Boolean).join('')}</div>
    <div class="alt"><div>${son(i)}</div><button type="button" class="btn-share" data-share-id="${esc(i.id)}" aria-label="İlanı paylaş">Paylaş ↗</button><button type="button" class="btn-karsilastir" data-compare="${esc(i.id)}">${secili?"✓ Seçildi":"＋ Karşılaştır"}</button><span class="detay">Detay →</span></div></article>`;
@@ -1240,6 +1240,8 @@ function gorIsaretle(e){
 ['click','auxclick'].forEach(t=>{$('liste').addEventListener(t,gorIsaretle);$('yeniler').addEventListener(t,gorIsaretle)});
 $('liste').addEventListener('click',karsilastirmaTik);
 $('liste').addEventListener('click',listeTik);
+/* Klavyeyle: kart odaktayken Enter detayı açar. */
+['liste','yeniler'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('article.ilan')){e.preventDefault();e.target.click()}}));
 $('yeniler').addEventListener('click',e=>{
   if(e.target.closest('[data-gsifirla]')){gorulen.clear();yaz('k_gorulen','[]');document.querySelectorAll('.gorulmus').forEach(x=>x.classList.remove('gorulmus'));yenilerCiz();try{zilCiz()}catch(x){}return}
   const ok=e.target.closest('[data-ky]');

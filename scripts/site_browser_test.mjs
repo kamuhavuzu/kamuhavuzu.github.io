@@ -52,6 +52,14 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 5: ilan kartı
+  const firstCard = page.locator("#liste article.ilan").first();
+  await firstCard.focus();
+  await page.keyboard.press("Enter");
+  assert.equal(await page.locator("#modal").isVisible(), true, "Enter on a card should open details");
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator("#liste article.ilan .fav").first().getAttribute("aria-pressed"), "false", "favourite state must be announced");
+
   // Bölüm 4: arşivdeki ilan açık listeye sızmamalı
   const undatedOpen = await page.evaluate(async () => {
     const data = await (await fetch("ilanlar-site.json")).json();
