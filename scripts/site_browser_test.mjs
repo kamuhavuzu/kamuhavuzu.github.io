@@ -52,6 +52,14 @@ try {
   assert.ok(listingCount > 0, "homepage must render real listing cards from ilanlar-site.json");
 
   const menu = page.locator("details.menu-katalog");
+  // Bölüm 4: arşivdeki ilan açık listeye sızmamalı
+  const undatedOpen = await page.evaluate(async () => {
+    const data = await (await fetch("ilanlar-site.json")).json();
+    return data.ilanlar.filter(i => !i.deadline && i.durum !== "arsiv").length;
+  });
+  const undatedShown = Number(await page.locator("#sekmeler [data-sekme=tarihsiz] b").innerText());
+  assert.ok(undatedShown <= undatedOpen, `undated tab shows ${undatedShown}, data has ${undatedOpen} non-archived`);
+
   // Bölüm 3: sayaçlar ve çipler
   for (const [box, tab] of [["sAcik", "hepsi"], ["sBugun", "son"]]) {
     assert.equal(await page.locator("#" + box).innerText(), await page.locator(`#sekmeler [data-sekme=${tab}] b`).innerText(),
