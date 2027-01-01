@@ -208,6 +208,12 @@ try {
   await all.locator("#krVeriSil").click();
   await all.waitForFunction(() => document.querySelector("#krVeriSilSonuc").textContent.includes("silindi"));
   assert.equal(await all.evaluate(() => localStorage.length), 0, "delete-my-data must clear this device");
+  await all.goto("http://127.0.0.1:8000/?uygulama=1", { waitUntil: "domcontentloaded" });
+  await all.locator("#uygNav [data-t=profil]").click();
+  assert.equal(await all.locator("#pvFoto").isVisible(), false, "raw file input must stay hidden");
+  await all.locator("#uygNav [data-t=daha]").click();
+  assert.equal(await all.evaluate(() => document.documentElement.dataset.gor), "daha");
+  await all.evaluate(() => sessionStorage.clear());
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

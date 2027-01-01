@@ -2,7 +2,14 @@
 .kr-advanced>summary b{color:#F0CE69}
 
 /* KamuHavuzu uygulama arayuzu: yalnizca html.uyg (ana ekrandan acilinca) iken gecerli. Web sitesini etkilemez. */
-html.uyg{--uyg-nav:64px;--uyg-ak:#2563eb}
+html.uyg{--uyg-nav:64px;--uyg-ak:#176e64}
+:root[data-tema="koyu"].uyg{--uyg-ak:#23826f}
+:root[data-tema="koyu"].uyg #uygNav button.on{color:#7fd8c0}
+@media(prefers-color-scheme:dark){:root:not([data-tema="acik"]).uyg{--uyg-ak:#23826f}:root:not([data-tema="acik"]).uyg #uygNav button.on{color:#7fd8c0}}
+html.uyg #uygProfil input[type=file]{display:none!important}
+html.uyg #uygProfil label.uyg-btn{color:#fff!important;justify-content:center;min-height:44px}
+html.uyg #uygProfil .uyg-pk .uyg-btn-s{color:var(--yazi)!important;min-height:44px}
+html.uyg .kh-indir{display:none!important}
 html.uyg body{background:var(--bg);padding-bottom:calc(var(--uyg-nav) + env(safe-area-inset-bottom,0px) + 14px);-webkit-tap-highlight-color:transparent}
 html.uyg .duyuru,html.uyg .sosyal,html.uyg footer,html.uyg #krInstallApp,html.uyg .kr-eyebrow,html.uyg .hero h1,html.uyg .hero p,html.uyg .kr-hero-cta,html.uyg .kr-trust,html.uyg .kr-search-hint,html.uyg .kr-quick-copy>p,html.uyg .mobil-filtre{display:none!important}
 
@@ -186,10 +193,10 @@ html.uyg .menu-katalog .menu a:active,
 html.uyg .menu-katalog .menu button:active,
 html.uyg .menu-katalog .menu a:focus-visible,
 html.uyg .menu-katalog .menu button:focus-visible{
-  background:color-mix(in srgb,var(--uyg-ak,#2563eb) 13%,var(--kart,#fff))!important;
+  background:color-mix(in srgb,var(--uyg-ak,#176e64) 13%,var(--kart,#fff))!important;
   color:var(--yazi,#17243a)!important;
-  border-color:var(--uyg-ak,#2563eb)!important;
-  outline:2px solid color-mix(in srgb,var(--uyg-ak,#2563eb) 30%,transparent);
+  border-color:var(--uyg-ak,#176e64)!important;
+  outline:2px solid color-mix(in srgb,var(--uyg-ak,#176e64) 30%,transparent);
   outline-offset:1px;
 }
 :root[data-tema="koyu"] html.uyg .menu-katalog .menu,

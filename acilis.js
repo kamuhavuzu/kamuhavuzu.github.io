@@ -26,6 +26,6 @@
     document.body.appendChild(k);
     var kapat=function(){k.style.opacity='0';setTimeout(function(){k.remove();},350);};
     k.addEventListener('click',kapat);
-    setTimeout(kapat,3000);
+    setTimeout(kapat,1800);
   }catch(e){}
 })();
