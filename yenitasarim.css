@@ -681,3 +681,17 @@ article.ilan .alt>.detay{background:#177a6f;color:#fff!important;font-weight:800
 article.ilan .fav{color:#8a9a97!important;min-width:44px;min-height:44px}
 article.ilan .fav.acik{color:#f5a400!important}
 :root[data-tema="koyu"] article.ilan .rozet.r-yesil,:root[data-tema="koyu"] article.ilan .rozet.r-resmi{color:#7fe0b0!important}
+
+/* 01.01.2027 bölüm 6: detay penceresi */
+.m-aksiyon{display:grid;gap:8px;margin:12px 0 4px}
+.m-aksiyon .btn-ana,.m-aksiyon .btn-ikinci{margin:0!important}
+.m-aksiyon .btn-ana{text-align:center;display:block}
+.m-aksiyon .m-not{margin:0}
+.modal-ic .m-satir.uzun{flex-direction:column!important;align-items:flex-start!important;gap:4px}
+.modal-ic .m-satir.uzun b{text-align:left!important;font-weight:600;max-width:100%}
+.modal-ic .m-kapat{min-width:44px;min-height:44px}
+.m-katla{margin:10px 0;border:1px solid var(--cizgi);border-radius:12px;padding:0 12px}
+.m-katla>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;font-weight:800}
+.m-katla>summary:after{content:"＋";font-size:18px}
+.m-katla[open]>summary:after{content:"－"}
+.m-katla[open]{padding-bottom:10px}

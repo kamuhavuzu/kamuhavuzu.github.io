@@ -735,6 +735,8 @@ function analitikCiz(){
 
 /* ---------- ilan ayrıntı penceresi ---------- */
 
+/* Uzun bölümler kapalı gelir; dokununca açılır. */
+function katla(html,baslik,kapali){return html&&kapali?'<details class="m-katla"><summary>'+baslik+'</summary>'+html+'</details>':html}
 function modalAc(id){
   const i=tum.find(x=>String(x.id)===String(id)); if(!i) return;
   id=String(i.id);
@@ -787,7 +789,7 @@ function modalAc(id){
       kirmizi:['r-kirmizi','🔴 Puanın düşük',`${on}${i.fark.toFixed(2).replace('.',',')} puan eksik (taban ${on}${virg(tb)}).${emNot}`],
       bilinmiyor:['',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'⚪ Taban puan ilanda yazmıyor':'⚪ Taban puan henüz okunamadı',i.puan_kontrol_durumu==='resmi_metinde_puan_yok'?'Alım puan sırasına göre yapılıyor olabilir. Benzer geçmiş ilan bulunamadığı için tahmin yok; biliyorsan aşağıya yaz.':'Sistem resmî ilanı ve PDF eklerini yeniden tarıyor.']}[i.durum];
     fit=`<div class="mfit ${m[0]}"><b>${m[1]}</b><br>${m[2]}</div>`;
-  } else fit='<div class="mfit"><b>Sana göre değerlendirme</b><br>Soldaki filtrelerden eğitim durumunu ve KPSS puanını girersen burada uygun olup olmadığını görürsün.</div>';
+  } else fit='<div class="mfit"><b>Sana göre değerlendirme</b><br>Filtrelerden eğitim durumunu ve KPSS puanını girersen burada uygun olup olmadığını görürsün.</div>';
   if(!i.sonuc_ilani&&d.puan>0&&i.durum!=='notr') fit+='<small style="display:block;margin:6px 0">Bu değerlendirme girdiğin bilgileri ('+esc([d.egitim,'KPSS '+virg(d.puan)].filter(x=>x&&x!=='Tümü').join(', '))+') ilandan otomatik okunan şartlarla karşılaştırır. Yaş, sağlık, belge gibi diğer şartları resmî ilandan kontrol et.</small>';
   const analizKart='';
   const giris=(i.durum==='bilinmiyor')?`<div class="puan-giris"><input type="number" step="0.01" min="40" max="100" placeholder="Taban puanı biliyorsan yaz" data-id="${esc(i.id)}"><button type="button" data-kaydet="${esc(i.id)}">Kaydet</button></div>`:'';
@@ -796,15 +798,17 @@ function modalAc(id){
     else if(u.protocol==='mailto:'&&/^[^\s@<>"']+@[^\s@<>"']+$/.test(u.pathname)) bv={url:'mailto:'+u.pathname,host:u.pathname,eposta:true}}catch(e){}
   $('modalIc').innerHTML=`<button type="button" class="m-kapat" data-mkapat aria-label="Kapat">✕</button>
    <h2 id="mBaslik">${esc(i.title)}</h2><div class="m-kurum">${esc(i.institution)}</div>
-   <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
-   <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${pozisyonAnalizHtml(i,d)}${fit}${analizKart}${giris}
+   <div class="m-aksiyon">
      ${bv?`<a class="btn-ana" ${bv.eposta?'':'target="_blank" '}rel="noopener noreferrer" href="${guvenliHref(bv.url)}"${bv.genel?` data-kopya="${esc(i.institution)}"`:''}>${bv.eposta?'✉️ E-posta ile başvur':'📝 Başvuru sayfasına git'}<br><small style="font-weight:500">${esc(bv.host)}</small></a>${bv.genel?'<div class="m-not">Bu genel bir sayfa. Kurum adı kopyalanır, açılan sayfada arama kutusuna yapıştır.</div>':bv.eposta?'<div class="m-not">Bu ilanda başvuru e-postayla yapılıyor. İlandaki belgeleri bu adrese gönder.</div>':bv.ana?'<div class="m-not">Bu kurumun ana sayfası; başvuru bağlantısını sayfada ara.</div>':''}
      <a class="btn-ikinci" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 İlan metnini oku</a>`
      :`<a class="btn-ana" target="_blank" rel="noopener" href="${guvenliHref(i.link)}"${kopya?` data-kopya="${esc(i.title)}"`:''}>📄 Resmî ilanı aç</a>`}
      <button type="button" class="btn-ikinci" data-fav="${esc(i.id)}">${f?'★ Favorilerden çıkar':'☆ Favoriye ekle'}</button>
+   </div>
+   <div class="m-govde"><div class="m-tablo">${S.map(([a,b])=>`<div class="m-satir${String(b).replace(/<[^>]*>/g,'').length>45?' uzun':''}"><span>${a}</span><b>${b}</b></div>`).join('')}</div>
+   <div class="m-yan">${window.khUygUygunluk?window.khUygUygunluk(i):''}${fit}${katla(pozisyonAnalizHtml(i,d),'🎯 Kadro kadro uygunluk'+(i.ai&&Array.isArray(i.ai.pozisyonlar)?' ('+i.ai.pozisyonlar.length+')':''),i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length>2)}${analizKart}${giris}
      <button type="button" class="btn-ikinci" data-share-id="${esc(i.id)}">↗ İlanı paylaş</button>
      <button type="button" class="btn-ikinci" data-linkkopya="${esc(ilanPaylasUrl(i))}">🔗 KamuHavuzu bağlantısını kopyala</button>
-     ${checklistHtml(i)}
+     ${katla(checklistHtml(i),'☑ Başvuru kontrol listem',true)}
      <div class="kr-ai-help"><b>İlan danışmanı</b><p>İlan verilerinden hızlı yanıt al. Eksik bilgi tahmin edilmez.</p><div class="kr-ai-questions"><button type="button" data-aiq="kpss">KPSS şartı ne?</button><button type="button" data-aiq="egitim">Eğitim / bölüm şartı?</button><button type="button" data-aiq="belge">Özel şartlar / belgeler?</button></div><div class="kr-ai-answer" id="krAiAnswer" aria-live="polite">Bir konu seç. Yapay zekâ analizinin bulunmadığı alanlarda resmî ilanı kontrol etmen istenir.</div></div>
      <div class="m-not" style="border-left:3px solid #d97706;padding-left:8px">⚠ Kamu personeli alımı başvurusu için aracılara para ödeme. Bilgilerini yalnızca resmî ilandaki adreste gir; ilan metni dışındaki kişi veya bağlantılara güvenme.</div>
      <div class="m-not">Bilgiler ilan metninden otomatik okunur ve hatalı olabilir. Başvuru her zaman resmî ilandaki yöntemle yapılır.</div></div></div>`;

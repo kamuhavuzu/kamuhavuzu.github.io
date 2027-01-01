@@ -57,6 +57,8 @@ try {
   await firstCard.focus();
   await page.keyboard.press("Enter");
   assert.equal(await page.locator("#modal").isVisible(), true, "Enter on a card should open details");
+  const applyBox = await page.locator("#modalIc .m-aksiyon .btn-ana").boundingBox();
+  assert.ok(applyBox && applyBox.y < 700, "apply button should be visible without scrolling");
   await page.keyboard.press("Escape");
   assert.equal(await page.locator("#liste article.ilan .fav").first().getAttribute("aria-pressed"), "false", "favourite state must be announced");
 
