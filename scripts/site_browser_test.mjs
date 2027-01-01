@@ -63,6 +63,13 @@ try {
   await appPage.locator("#krQuickReset").click();
   await appPage.close();
 
+  // Bölüm 8: karşılaştırma çubuğu ekranda görünür kalır
+  await page.locator("#liste .btn-karsilastir").first().click();
+  const dock = await page.locator(".kr-compare-dock").boundingBox();
+  assert.ok(dock && dock.y + dock.height <= 845 && dock.y > 600, "compare bar should stick to the bottom");
+  await page.locator("#btnKarsilastirmaTemizle").click();
+  assert.equal(await page.locator(".kr-compare-dock").count(), 0);
+
   // Bölüm 5: ilan kartı
   const firstCard = page.locator("#liste article.ilan").first();
   await firstCard.focus();
