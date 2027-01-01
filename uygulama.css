@@ -213,3 +213,6 @@ html.uyg .menu-katalog .menu button:focus-visible{
     -webkit-text-fill-color:#e3f5eb!important;border-color:#405451!important;
   }
 }
+
+#uygCevrimdisi{display:none}
+html.uyg #uygCevrimdisi:not([hidden]){display:block;position:fixed;left:10px;right:10px;bottom:calc(var(--uyg-nav) + env(safe-area-inset-bottom) + 8px);z-index:60;margin:0;padding:10px 14px;border-radius:12px;background:#3b2f0b;color:#ffe9a8;font-size:12.5px;text-align:center;pointer-events:none}

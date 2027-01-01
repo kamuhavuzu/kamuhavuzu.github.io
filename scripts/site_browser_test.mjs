@@ -245,6 +245,12 @@ try {
   assert.match(await all.locator("#pvKaydet").innerText(), /0–100/, "an impossible score must be rejected");
   assert.equal(await all.evaluate(() => yalnizAkademik("X Üniversitesi Öğretim Üyesi Alım İlanı") && !yalnizAkademik("Öğretim Elemanı ve İdari Personel Alımı")), true);
   await all.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
+  await all.goto("http://127.0.0.1:8000/?uygulama=1", { waitUntil: "domcontentloaded" });
+  await all.locator("#uygNav").waitFor();
+  assert.equal(await all.locator("#uygCevrimdisi").isVisible(), false);
+  await all.evaluate(() => { Object.defineProperty(navigator, "onLine", { configurable: true, get: () => false }); dispatchEvent(new Event("offline")); });
+  assert.equal(await all.locator("#uygCevrimdisi").isVisible(), true, "offline notice must show in the app");
+  await all.evaluate(() => sessionStorage.clear());
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

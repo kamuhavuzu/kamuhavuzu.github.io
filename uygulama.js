@@ -111,8 +111,6 @@ function kur(){
   satir("Giriş yap / Hesabım","İsteğe bağlı üyelik",E("👤"),"b",function(){tikla("mnHesap")}),
   satir("Açık / koyu tema","Görünümü değiştir",E("🌓"),"b",function(){tikla("btnTema")})
  ];
- var tur=d.getElementById("mnTur");
- if(tur)oge.push(satir("Site turunu göster","Kısa tanıtım turu",E("🎯"),"b",function(){gor("ilan");tikla("mnTur")}));
  daha.appendChild(grup("Hesap ve ayarlar",oge));
  daha.appendChild(grup("Hakkında",[
   satir("Hakkımızda","KamuHavuzu nedir?",E("ℹ️"),"a","bilgi.html#hakkinda"),
@@ -343,6 +341,12 @@ function kur(){
   var a=b.getAttribute("data-oz");
   if(a==="takip")gor("takip");else if(a!=="puan")gor("ilan");
  },true);
+ /* Çevrimdışı uyarısı: her sekmede görünür. */
+ var cd=d.createElement("p");cd.id="uygCevrimdisi";cd.setAttribute("role","status");
+ cd.textContent="📴 Çevrimdışısın. Kayıtlı ilanlar gösteriliyor; güncel olmayabilir.";
+ d.body.appendChild(cd);
+ function ag(){cd.hidden=navigator.onLine!==false}
+ window.addEventListener("online",ag);window.addEventListener("offline",ag);ag();
  var kayit=d.getElementById("krQuickApply");
  if(kayit)kayit.addEventListener("click",function(){
   setTimeout(function(){
