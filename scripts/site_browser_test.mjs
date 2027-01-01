@@ -235,6 +235,16 @@ try {
   await all.locator("#uygNav").waitFor();
   assert.equal(await all.evaluate(() => document.documentElement.dataset.gor), "takip", "reload must keep the open tab");
   await all.evaluate(() => sessionStorage.clear());
+  await all.goto("http://127.0.0.1:8000/?uygulama=1", { waitUntil: "domcontentloaded" });
+  await all.locator("#uygNav [data-t=profil]").click();
+  await all.locator("#pvSertG").fill("SRC");
+  await all.locator("#pvSertG").press("Enter");
+  assert.equal(await all.locator("#pvSert .uyg-ch").count(), 1, "Enter must add the certificate");
+  await all.locator("#pvPuan").fill("172");
+  await all.locator("#pvKaydet").click();
+  assert.match(await all.locator("#pvKaydet").innerText(), /0–100/, "an impossible score must be rejected");
+  assert.equal(await all.evaluate(() => yalnizAkademik("X Üniversitesi Öğretim Üyesi Alım İlanı") && !yalnizAkademik("Öğretim Elemanı ve İdari Personel Alımı")), true);
+  await all.evaluate(() => { localStorage.clear(); sessionStorage.clear(); });
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

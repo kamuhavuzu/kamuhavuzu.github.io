@@ -267,6 +267,7 @@ function uygunHesapla(i,d,durumHaric){
     const aktifOrgunSarti=aktifOrgunOgrenciSarti(metin);
     if(aktifOrgunSarti&&d.orgunOgrenci==='var')return false;
     if(d.sehir&&d.sehir!=='Tümü'&&norm(i.city)!==norm(d.sehir)) return false;
+    if((d.egitim==='Ortaöğretim'||d.egitim==='Ön Lisans')&&yalnizAkademik(i.title)) return false;
     if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
     if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
     if(d.bolumYaz&&!i.metinN.includes(d.bolumYaz)) return false;
@@ -827,6 +828,12 @@ window.addEventListener('popstate',()=>{ if(katman){ katman=false; const m=!$('m
 
 function modalKapat(){$('modal').hidden=true;document.body.classList.remove('modal-acik');modalId=null;katmanBirak()}
 
+/* Akademik kadrolar en az lisans ister; ilan metninde geçen "ön lisans" sözü (ör. meslek yüksekokulu) bunu değiştirmez.
+   Başlıkta idari/işçi alımı da geçiyorsa ilan elenmez. */
+function yalnizAkademik(baslik){
+  const t=String(baslik||'').toLocaleUpperCase('tr');
+  return /ÖĞRETİM (ÜYESİ|GÖREVLİSİ|ELEMANI)|ARAŞTIRMA GÖREVLİSİ/.test(t)&&!/İDARİ|SÖZLEŞMELİ PERSONEL|MEMUR|İŞÇİ/.test(t);
+}
 function ozetCiz(d,bugun){
   const k=$('khOzet'); if(!k) return;
   let bv={}; try{bv=JSON.parse(localStorage.getItem('k_basvuru')||'{}')||{}}catch(e){}

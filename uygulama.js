@@ -250,6 +250,11 @@ function kur(){
   if(id==="pvAdi"){P.ad=e.target.value.trim();pKaydet();pCiz()}
   else if(id==="pvSoyad"){P.soyad=e.target.value.trim();pKaydet();pCiz()}
  });
+ pv.addEventListener("keydown",function(e){
+  if(e.key!=="Enter")return;
+  var id=e.target.id,dugme=id==="pvSertG"?"pvSertEkle":(id==="pvTecG"||id==="pvTecY")?"pvTecEkle":"";
+  if(dugme){e.preventDefault();Q(dugme).click()}
+ });
  pv.addEventListener("change",function(e){
   if(e.target.id!=="pvFoto"||!e.target.files||!e.target.files[0])return;
   var fr=new FileReader();fr.onload=function(){var im=new Image();im.onload=function(){
@@ -266,7 +271,10 @@ function kur(){
   else if(b.hasAttribute("data-ds")){P.sert.splice(+b.getAttribute("data-ds"),1);pKaydet();pCiz();pOzel()}
   else if(b.hasAttribute("data-dt")){P.tecrube.splice(+b.getAttribute("data-dt"),1);pKaydet();pCiz();pOzel()}
   else if(b.id==="pvBel")gor("uygun");
-  else if(b.id==="pvKaydet"){pUygula();pKaydet();pOzel();b.textContent="Kaydedildi ✓";setTimeout(function(){b.textContent="Kaydet ve bana özel ilanları getir"},1600)}
+  else if(b.id==="pvKaydet"){
+   var pn=Q("pvPuan");
+   if(pn.validity.badInput||(pn.value!==""&&(+pn.value<0||+pn.value>100))){b.textContent="KPSS puanı 0–100 arasında olmalı";pn.focus();setTimeout(function(){b.textContent="Kaydet ve bana özel ilanları getir"},2200);return}
+   pUygula();pKaydet();pOzel();b.textContent="Kaydedildi ✓";setTimeout(function(){b.textContent="Kaydet ve bana özel ilanları getir"},1600)}
   else if(b.classList.contains("uyg-oz")&&typeof modalAc==="function")modalAc(b.getAttribute("data-id"));
  });
  pDoldur();

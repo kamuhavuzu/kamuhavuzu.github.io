@@ -1,4 +1,4 @@
-const CACHE_NAME="kamuhavuzu-shell-v135";
+const CACHE_NAME="kamuhavuzu-shell-v136";
 const SHELL=["./","./index.html","./bilgi.html","./bilgi.js","./videolar.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./logo-simge.png","./badge-96.png","./acilis.js?v=2","./kaynak-guven.js","./app.js","./hesap.js","./bildirim.js","./basvuru-takip.js","./tur.js","./uygulama.css","./yenitasarim.css?v=16","./ortak-tema.css?v=1","./uygulama.js","./kesfet/index.html","./rehber/index.html","./tercih/simulasyon.html","./tercih/simulasyon.js","./tercih/arama.js","./tercih/data.js"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
