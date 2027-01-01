@@ -202,6 +202,12 @@ try {
   if (unread) { await all.locator("#zilHepsi").click(); assert.equal(await all.locator("#zilHepsi").isDisabled(), true); }
   assert.deepEqual(listErrors, [], "notification errors: " + listErrors[0]);
   assert.ok(!(await all.locator("#sss").innerText()).includes("İncele"), "help text must not name a button that does not exist");
+  await all.goto("http://127.0.0.1:8000/bilgi.html", { waitUntil: "domcontentloaded" });
+  await all.evaluate(() => localStorage.setItem("k_fav", "[1]"));
+  all.once("dialog", d => d.accept());
+  await all.locator("#krVeriSil").click();
+  await all.waitForFunction(() => document.querySelector("#krVeriSilSonuc").textContent.includes("silindi"));
+  assert.equal(await all.evaluate(() => localStorage.length), 0, "delete-my-data must clear this device");
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {
