@@ -82,6 +82,18 @@ jobs:
               exit 1
             fi
           fi
+      - name: Hizli duyuru taramasi zamani geldi mi (ozel depodaki zamanlayici gunde 3-4 kez calisiyor)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.MOTOR_TOKEN }}
+        run: |
+          cd motor
+          if [ "$(python hizli_duyuru_takip.py gerekli)" = "evet" ]; then
+            gh workflow run hizli-duyuru.yml -R kamuhavuzu/kamuhavuzu-motor --ref main && echo "Hizli tarama tetiklendi."
+          else
+            echo "Hizli tarama yeterince yeni."
+          fi
       - name: Kacirilan ilan dedektoru (haberde gecen kurumun sitede ilani yoksa issue acar)
         if: always()
         continue-on-error: true
