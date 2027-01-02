@@ -256,6 +256,9 @@ try {
   assert.equal(await all.evaluate(() => listeAdresi("https://kamuilan.sbb.gov.tr/#fbe5640419") && !listeAdresi("https://www.ilan.gov.tr/ilan/123/x")), true);
   const listOnly = await all.evaluate(() => { const i = tum.find(x => listeAdresi(x.link) && !x.basvuru_link); if (!i) return null; modalAc(i.id); return document.querySelector("#modalIc .m-aksiyon").innerText; });
   if (listOnly) assert.ok(!listOnly.includes("Resmî ilanı aç"), "a list page must not be labelled as the listing itself");
+  // İl süzgeci: Türkiye geneli ve çok illi ilanlar da eşleşmeli
+  const ilSonuc = await all.evaluate(() => [sehirUyar('Türkiye geneli', 'Bursa'), sehirUyar('Gaziantep, Adıyaman, Kilis', 'Kilis'), sehirUyar('ANKARA', 'Ankara'), sehirUyar('Konya', 'Ankara'), sehirUyar('', 'Ankara')]);
+  assert.deepEqual(ilSonuc, [true, true, true, false, false]);
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

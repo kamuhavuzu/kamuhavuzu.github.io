@@ -226,7 +226,7 @@ function kur(){
   var dd=durum(),sehir=Q("pvSehir").value;
   var kel=[].concat(P.sert,P.tecrube.map(function(x){return x.u}),[Q("pvBolum").value]).join(" ").split(/[\s,\/]+/).map(nz).filter(function(w){return w.length>=4});
   var L=tum.filter(function(i){return !i.iptal&&(i.kalan===null||i.kalan===undefined||i.kalan>=0)&&uygun(i,dd)}).map(function(i){
-   var p=0;if(sehir&&norm(i.city)===norm(sehir))p+=3;
+   var p=0;if(sehir&&sehirUyar(i.city,sehir))p+=3;
    kel.forEach(function(w){if((i.metinN||"").indexOf(w)>=0)p+=2});
    if(i.kalan!==null&&i.kalan!==undefined&&i.kalan<=7)p+=1;
    var ps=i.ai&&Array.isArray(i.ai.pozisyonlar)?i.ai.pozisyonlar:[];

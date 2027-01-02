@@ -80,6 +80,8 @@ const gorulen=new Set((()=>{try{return JSON.parse(oku('k_gorulen')||'[]').map(St
 const NORM_HARF={'İ':'I','ı':'I','Ö':'O','ö':'O','Ü':'U','ü':'U','Ş':'S','ş':'S','Ç':'C','ç':'C','Ğ':'G','ğ':'G'};
 const NORM_BELLEK=new Map();
 const norm=s=>{const a=String(s??'');let r=NORM_BELLEK.get(a);if(r===undefined){r=a.replace(/[İıÖöÜüŞşÇçĞğ]/g,c=>NORM_HARF[c]).toUpperCase();if(NORM_BELLEK.size>60000)NORM_BELLEK.clear();NORM_BELLEK.set(a,r)}return r};
+// İlan birden çok il ("Gaziantep, Kilis") ya da "Türkiye geneli" olabilir; il süzgecinde bunlar da çıkmalı.
+const sehirUyar=(yer,il)=>{const c=norm(yer);return c==='TURKIYE GENELI'||c.split(',').some(x=>x.trim()===norm(il))};
 let CIZIM=null; /* yalnızca tek bir listele() çalışması boyunca geçerli */
 function cizimBellegi(ad,d,i,hesapla){
   if(!CIZIM)return hesapla();
@@ -266,7 +268,7 @@ function uygunHesapla(i,d,durumHaric){
   }else{
     const aktifOrgunSarti=aktifOrgunOgrenciSarti(metin);
     if(aktifOrgunSarti&&d.orgunOgrenci==='var')return false;
-    if(d.sehir&&d.sehir!=='Tümü'&&norm(i.city)!==norm(d.sehir)) return false;
+    if(d.sehir&&d.sehir!=='Tümü'&&!sehirUyar(i.city,d.sehir)) return false;
     if((d.egitim==='Ortaöğretim'||d.egitim==='Ön Lisans')&&yalnizAkademik(i.title)) return false;
     if(d.egitim){ if(i.egitimler.length){ if(!i.egitimler.includes(d.egitim)) return false } else if(i.education_level&&i.education_level!==d.egitim) return false }
     if(d.bolum!=='Tümü'&&d.egitim&&bolumBelirtilmis(i,d.egitim)&&!bolumGecer(i,d.bolum)) return false;
@@ -334,7 +336,7 @@ function profilUyumu(i,d){
  if(i.ai&&Array.isArray(i.ai.pozisyonlar)&&i.ai.pozisyonlar.length)return null;
  const kriter=[];
  if(d.egitim){if(i.egitimler.length)kriter.push(i.egitimler.includes(d.egitim)?1:0);else if(i.education_level)kriter.push(i.education_level===d.egitim?1:0)}
- if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(norm(i.city)===norm(d.sehir)?1:0);
+ if(d.sehir&&d.sehir!=="Tümü"&&i.city)kriter.push(sehirUyar(i.city,d.sehir)?1:0);
  if(d.puan>0&&d.tur){const taban=i.puanlar[d.tur]||((i.kpss_type===d.tur)?i.minP:0);if(taban>0)kriter.push(d.puan>=taban?1:0)}
  if(d.bolumYaz){const b=norm(d.bolumYaz);if(i.ai&&i.ai.bolum)kriter.push(norm(i.ai.bolum).includes(b)?1:0);else if(i.description||i.title)kriter.push(norm((i.title||"")+" "+(i.description||"")).includes(b)?1:0)}
  if(d.yas>0&&i.yasMax>0)kriter.push(yasSartiUygun(i,d.yas)?1:0);
@@ -476,7 +478,7 @@ function pozisyonHesapla(i,d){
    const ilanSehri=temiz(i.city||'');
    if(/TURKIYE(?: GENELI)?|81 IL|ULKE GENELI|YURT GENELI|HER IL/.test(yer))ekle('Şehir',true,p.yer||'Türkiye geneli');
    else if(yerSehri)ekle('Şehir',temiz(yerSehri)===secili,'Pozisyon yeri: '+p.yer);
-   else if(ilanSehri)ekle('Şehir',ilanSehri===secili,'İlanın şehri: '+(i.city||''));
+   else if(ilanSehri)ekle('Şehir',sehirUyar(i.city,d.sehir),'İlanın şehri: '+(i.city||''));
    else ekle('Şehir',null,'Pozisyona özel şehir bilgisi bulunamadı');
   }
   const ozel=Array.isArray(p.zorunlu_sartlar)?p.zorunlu_sartlar:[];
@@ -887,7 +889,7 @@ function listeleIc(){
   try{ozetCiz(d,bugun)}catch(e){}
 
   // il sayıları (şehir süzgeci hariç)
-  if(iller){const s={};tum.filter(i=>uygun(i,{...d,sehir:''})).forEach(i=>{if(i.city){const k=norm(i.city);s[k]=(s[k]||0)+1}});
+  if(iller){const s={};tum.filter(i=>uygun(i,{...d,sehir:''})).forEach(i=>{if(!i.city)return;const c=norm(i.city);(c==='TURKIYE GENELI'?SEHIRLER.map(norm):c.split(',').map(x=>x.trim())).forEach(k=>{s[k]=(s[k]||0)+1})});
     $('iller').innerHTML=SEHIRLER.map(c=>{const n=s[norm(c)]||0;return `<div class="il ${n?'':'sifir'}" data-il="${c}">${c}<b>${n}</b></div>`}).join('')}
 
   // uygunluk düğmeleri
