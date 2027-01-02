@@ -259,6 +259,11 @@ try {
   // İl süzgeci: Türkiye geneli ve çok illi ilanlar da eşleşmeli
   const ilSonuc = await all.evaluate(() => [sehirUyar('Türkiye geneli', 'Bursa'), sehirUyar('Gaziantep, Adıyaman, Kilis', 'Kilis'), sehirUyar('ANKARA', 'Ankara'), sehirUyar('Konya', 'Ankara'), sehirUyar('', 'Ankara')]);
   assert.deepEqual(ilSonuc, [true, true, true, false, false]);
+  /* Profil degisince bildirim panelindeki egitim hemen guncellenmeli */
+  for (const [secim, beklenen] of [["Lisans", "Lisans"], ["Ön Lisans", "Ön lisans"]]) {
+    await all.evaluate((v) => { const e = document.getElementById("krQuickEdu"); e.value = v; e.dispatchEvent(new Event("change", { bubbles: true })); }, secim);
+    await all.waitForFunction((b) => document.querySelector("#zilAyar .kh-duzey b + div b")?.textContent === b, beklenen, { timeout: 5000 });
+  }
   await fresh.close();
   console.log("PASS: homepage listings, mobile menu, filter panel, active örgün profile persistence, notifications, theme toggle, and 390px layout.");
 } finally {

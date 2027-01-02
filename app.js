@@ -681,7 +681,8 @@ function sehirSecimineKaydir(){
 function hizliProfilDoldur(sessiz=false){
  const edu=$("krQuickEdu").value,city=$("krQuickCity").value,score=$("krQuickScore").value,dept=$("krQuickDept").value,age=$("krQuickAge").value,license=$("krQuickLicense").value;
  $("fEgitim").value=edu;bolumDoldur();otoTur();$("fSehir").value=city||"Tümü";$("fPuan").value=score;const bs=Array.from($("fBolum").options).find(o=>o.value!=="Tümü"&&norm(o.value)===norm(dept.trim()));$("fBolum").value=bs?bs.value:"Tümü";$("fBolumYaz").value=bs?"":dept;$("fYas").value=age;$("fEhliyet").value=license;
- kaydet();yaz("k_quick_edu",edu);yaz("k_quick_city",city);yaz("k_quick_score",score);yaz("k_quick_dept",dept);
+ /* k_quick_* once yazilir: kaydet() bildirim panelini bu degerlerden yeniler */
+ yaz("k_quick_edu",edu);yaz("k_quick_city",city);yaz("k_quick_score",score);yaz("k_quick_dept",dept);kaydet();
  khSecimEsitle();yenidenCiz();if(!sessiz)ilanlaraKaydir();
 }
 /* Tek soru - tek alan: görünen seçimler, eşleştirmede kullanılan gizli alanları doldurur. */
