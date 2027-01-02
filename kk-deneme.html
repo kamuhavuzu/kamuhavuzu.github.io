@@ -1,8 +1,0 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Deneme</title></head>
-<body style="font:20px/1.5 system-ui;padding:24px"><h1 style="font-size:22px">Kariyer Kapısı denemesi</h1><p id="s">Deneniyor…</p>
-<script>
-const s = document.getElementById('s');
-fetch('https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({krM_ID:0,searchText:'',il:'0',ilanTuru:'0'}), signal:AbortSignal.timeout(30000)})
-  .then(r => { s.textContent = r.ok ? 'OLUYOR ✅' : 'OLMUYOR ❌ (' + r.status + ')'; })
-  .catch(e => { s.textContent = 'OLMUYOR ❌ (' + e.name + ')'; });
-</script></body></html>
