@@ -288,7 +288,7 @@ function kur(){
 
  /* ===== Halk egitimi kurslari (kurslar.json) ===== */
  var kv=d.createElement("section");kv.id="uygKurs";
- kv.innerHTML='<div class="uyg-form"><h3>Ücretsiz kurslar</h3><p class="uyg-not" style="text-align:left;margin:0 0 10px">Halk eğitimi merkezlerinde açılan kurslar. Kontenjan ve tarihleri kurumun sayfasından teyit et.</p>'+
+ kv.innerHTML='<div class="uyg-form"><h3>Ücretsiz kurslar</h3><p class="uyg-not" style="text-align:left;margin:0 0 10px">Ücretsiz çevrim içi HEMBA kursları. Şehrindeki yüz yüze halk eğitimi kursları için e-Yaygın düğmesine dokun.</p>'+
   '<div class="uyg-iki"><label>Şehir<select id="kuSehir">'+opts("krQuickCity")+'</select></label><label>Ara<input id="kuAra" placeholder="Kurs adı"></label></div><div class="uyg-lst" style="margin-top:10px"><a class="uyg-btn" target="_blank" rel="noopener noreferrer" href="https://e-yaygin.meb.gov.tr/pageKurslar.aspx">e-Yaygın kursları</a><a class="uyg-btn uyg-btn-s" target="_blank" rel="noopener noreferrer" href="https://www.hemba.gov.tr/">HEMBA (e-Devlet onaylı sertifika)</a></div></div><div id="kuLst" class="uyg-ozel"></div><div id="kuDet" class="uyg-kd" hidden></div>';
  if(main)main.insertBefore(kv,main.firstChild);
  var KU=null;
