@@ -64,6 +64,8 @@ def resmi_baglanti(x):
 def ozel_adres(u):
     """Ana sayfa ya da genel basvuru sayfasi degil, tek bir ilana giden adres mi?"""
     p = urllib.parse.urlparse(u)
+    if re.fullmatch(r"[0-9a-f]{10}", p.fragment):   # robotun listeye ekledigi uydurma kod: liste sayfasidir
+        return False
     return bool(p.path.strip("/")) and p.path.rstrip("/").lower() != "/isealim"
 
 
